@@ -3,10 +3,13 @@ from contextlib import closing
 import math
 import sqlite3
 import time
+import threading
 
 import pandas as pd
 import requests
 
+WRITE_LOCK = threading.Lock()
+FETCH_LOCKS = [threading.Lock() for _ in range(128)]
 ZONES = {"us": "America/New_York", "hk": "Asia/Hong_Kong"}
 FIELDS = ("open", "high", "low", "close", "volume")
 
@@ -53,20 +56,23 @@ def download(venue, symbol, span):
 
 
 def hourly(store, venue, symbol, start, end):
-    from quantit.data.daily_store import LOCKS
     zone = ZONES[venue]
     def epoch(value):
         t = pd.Timestamp(value)
         return int((t if t.tzinfo else t.tz_localize(zone)).timestamp())
     begin, finish = epoch(start), min(epoch(end), int(time.time()))
     key = venue, symbol
-    with LOCKS[hash(key) % len(LOCKS)], closing(sqlite3.connect(
+    with FETCH_LOCKS[hash(key) % len(FETCH_LOCKS)], closing(sqlite3.connect(
             store.path.with_name("hourly.sqlite3"), timeout=10)) as db:
-        db.execute("""CREATE TABLE IF NOT EXISTS hourly(
-            venue TEXT,symbol TEXT,t INTEGER,finished INTEGER,open REAL,high REAL,low REAL,
-            close REAL,volume REAL, PRIMARY KEY(venue,symbol,t)) WITHOUT ROWID""")
-        db.execute("""CREATE TABLE IF NOT EXISTS checked(
-            venue TEXT,symbol TEXT,at INTEGER,failed INTEGER,PRIMARY KEY(venue,symbol))""")
+        if not db.execute("PRAGMA user_version").fetchone()[0]:
+            with WRITE_LOCK:
+                db.execute("PRAGMA journal_mode=WAL")
+                db.execute("""CREATE TABLE IF NOT EXISTS hourly(
+                    venue TEXT,symbol TEXT,t INTEGER,finished INTEGER,open REAL,high REAL,low REAL,
+                    close REAL,volume REAL, PRIMARY KEY(venue,symbol,t)) WITHOUT ROWID""")
+                db.execute("""CREATE TABLE IF NOT EXISTS checked(
+                    venue TEXT,symbol TEXT,at INTEGER,failed INTEGER,PRIMARY KEY(venue,symbol))""")
+                db.execute("PRAGMA user_version=1")
         last = db.execute("SELECT at,failed FROM checked WHERE venue=? AND symbol=?", key).fetchone()
         now = int(time.time())
         if not last or now-last[0] >= 300 or now//1800 != last[0]//1800:
@@ -76,11 +82,17 @@ def hourly(store, venue, symbol, start, end):
                 failed = max(v[0] for v in rows.values()) < (latest or 0)
             except ValueError:
                 rows, failed = {}, True
-            with db:
-                if not failed:
-                    db.executemany("INSERT OR REPLACE INTO hourly VALUES(?,?,?,?,?,?,?,?,?)",
-                                   ((*key,t,*v) for t,v in rows.items()))
-                db.execute("INSERT OR REPLACE INTO checked VALUES(?,?,?,?)", (*key,now,failed))
+            try:
+                with WRITE_LOCK, db:
+                    db.execute("BEGIN IMMEDIATE")
+                    if not failed:
+                        db.executemany("INSERT OR REPLACE INTO hourly VALUES(?,?,?,?,?,?,?,?,?)",
+                                       ((*key,t,*v) for t,v in rows.items()))
+                    db.execute("INSERT OR REPLACE INTO checked VALUES(?,?,?,?)", (*key,now,failed))
+            except sqlite3.OperationalError as exc:
+                if "locked" not in str(exc):
+                    raise
+                failed = True
         else:
             failed = last[1]
         df = pd.read_sql_query("""SELECT t,open,high,low,close,volume,finished FROM hourly

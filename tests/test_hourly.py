@@ -54,3 +54,16 @@ def test_hourly_cache_fallback_and_date_bounds(tmp_path,monkeypatch):
     now += 301
     assert read().attrs["hourly_saved"]
     assert store.read("us","PG") is None
+
+
+def test_parallel_updates_and_reads(tmp_path, monkeypatch):
+    from concurrent.futures import ThreadPoolExecutor
+    store = DailyStore(tmp_path/"daily.sqlite3")
+    def load(venue, symbol, span):
+        start = stamp("2026-07-01 09:30","us")
+        return {start:(start+3600,10,12,9,11,100)}
+    monkeypatch.setattr(h,"download",load)
+    def read(symbol):
+        return h.hourly(store,"us",symbol,"2026-07-01","2026-07-02").close.iloc[0]
+    with ThreadPoolExecutor(8) as pool:
+        assert list(pool.map(read, list("ABCDEFGH")*3)) == [11]*24

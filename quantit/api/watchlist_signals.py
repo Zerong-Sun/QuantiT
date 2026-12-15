@@ -663,9 +663,20 @@ class WatchScanner:
 
     def warm_hours(self, market):
         """Keep the blue-chip hourly history rolling after the corresponding close."""
+        from quantit.data.daily_store import cutoff
         members = json.loads(Path(__file__).with_name("blue_chips.json").read_text())
+        path = self.store.path.with_name("hourly.sqlite3")
+        ready = set()
+        if path.exists():
+            zone = self.registry.get(market).timezone
+            close = (cutoff(market) + pd.Timedelta(hours=16)).tz_localize(zone).timestamp()
+            with closing(sqlite3.connect(path)) as db:
+                if db.execute("SELECT 1 FROM sqlite_master WHERE name='hourly'").fetchone():
+                    ready = {r[0] for r in db.execute(
+                        "SELECT DISTINCT symbol FROM hourly WHERE venue=? AND finished>=?", (market,close))}
+
         for row in members:
-            if row["market"] != market:
+            if row["market"] != market or row["symbol"] in ready:
                 continue
             if self.stop.wait(.35):
                 return
