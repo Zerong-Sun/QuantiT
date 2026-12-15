@@ -475,3 +475,14 @@ tbody tr:hover { background: #f8faf9; }
 .watch-detail { background:white; padding:12px 18px; border:1px solid #dce4e1; border-radius:10px; margin:16px 0; }
 .watch-detail .chart-host { height:360px; }
 .watch-detail strong { margin-right:auto; }
+
+.trend-books { grid-column: 1 / -1; min-width: 0; padding: 16px; margin: 12px 0; background: white; border: 1px solid var(--line); border-radius: 10px; }
+.trend-markets { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(240px,100%),1fr)); gap: 10px; margin: 12px 0; }
+.trend-markets button { display: grid; gap: 7px; text-align: left; background: #f6f9f8; color: #244738; border: 1px solid #dbe5df; padding: 12px; font-variant-numeric: tabular-nums; }
+.trend-markets button[aria-pressed=true] { background: #e5f4ec; border-color: #29825b; }
+.trend-markets strong { font-size: 17px; }
+.trend-books summary, .trend-fold summary { cursor: pointer; color: #22654d; padding: 8px 0; font-weight: 600; }
+.trend-books .desk-tabs { margin: 12px 0; flex-wrap: wrap; }
+.trend-books table, .book-ledger table { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.trend-books .ledger-table, .book-ledger .ledger-table { max-width: 100%; }
+.trend-books th, .book-ledger th { position: sticky; top: 0; background: #f1f6f4; }

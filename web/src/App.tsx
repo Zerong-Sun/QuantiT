@@ -9,6 +9,7 @@ import { CloseloopPage } from "./components/CloseloopPage";
 import { HistoryPage } from "./components/HistoryPage";
 import { ObservatoryPage } from "./components/ObservatoryPage";
 import { IndicesPage } from "./components/IndicesPage";
+import { TrendBooks } from "./components/TrendBooks";
 import { TrendLinePanel } from "./components/TrendLinePanel";
 import { Poly60Sg41Watchlist } from "./components/Poly60Sg41Watchlist";
 import { InstrumentProfileCard } from "./components/InstrumentProfileCard";
@@ -95,7 +96,7 @@ export function App() {
   const [libraryId, setLibraryId] = useState("");
   const blotterGen = useRef(0);
   const symbolLoadGen = useRef(0);
-  const [watchPreset, setWatchPreset] = useState(false);
+  const [watchPreset, setWatchPreset] = useState("");
   const pendingSearch = useRef<AbortController | null>(null);
   const pendingSymbol = useRef<AbortController | null>(null);
   const userLoadGen = useRef(0);
@@ -317,16 +318,16 @@ export function App() {
   }
 
 
-  async function openWatchlistSymbol(book: string, nextSymbol: string) {
+  async function openWatchlistSymbol(book: string, nextSymbol: string, preset: string) {
     if (submitting) return;
-    setWatchPreset(true);
+    setWatchPreset(preset);
     setMarket(book); setSymbol(nextSymbol); setQuery(nextSymbol); setInterval("1d");
     goPage("desk");
   }
 
   async function switchMarket(id: string) {
     if (submitting) return;
-    setWatchPreset(false);
+    setWatchPreset("");
     setMarket(id);
     const next = DEFAULT_SYMBOL[id] ?? query;
     setInterval("1d");
@@ -403,6 +404,7 @@ export function App() {
       {page === "compare" && <Compare />}
       {page === "library" && <main className="overview-page">
         <h1>策略与股票池</h1>
+        <TrendBooks />
         <p className="hint">查看策略规则与适用账户。运行状态请查看组合监控。</p>
         {deskLoading ? "加载策略中…" : <StrategyDesk strategies={strategies} selectedId={libraryId}
           onSelect={setLibraryId} market={strategies.find(s => s.id === libraryId)?.book_id ?? strategies[0]?.book_id ?? market} />}
@@ -416,6 +418,7 @@ export function App() {
           <button disabled={runnerBusy || !runner} onClick={() => controlRunner("toggle")}>{runner?.running ? "暂停策略调度" : "启动策略调度"}</button></div>
       </> : null}
       {page === "history" ? <HistoryPage /> : null}
+      {["overview", "history"].includes(page) && <div className="overview-page"><TrendBooks /></div>}
       {page === "indices" ? <IndicesPage /> : null}
       {page === "observatory" ? <ObservatoryPage /> : null}
       {page === "portfolio" ? <PortfolioPage /> : null}
@@ -435,7 +438,7 @@ export function App() {
       {page === "watchlist" ? (
         <Poly60Sg41Watchlist
           disabled={submitting}
-          onOpen={(book, next) => { void openWatchlistSymbol(book, next); }}
+          onOpen={openWatchlistSymbol}
         />
       ) : null}
       {page === "desk" ? (
@@ -479,8 +482,9 @@ export function App() {
             <p>{symbolError}</p><button onClick={() => void loadSymbol(market, symbol)}>重新加载</button>
           </details> : null}
           <KLineChart bars={bars} overlays={trendOverlays} crosses={trendCrosses} viewKey={market + ":" + symbol + ":" + interval} />
+          <details className="trend-fold"><summary>趋势线设置</summary>
           <TrendLinePanel
-            key={watchPreset ? "watch" : "custom"}
+            key={watchPreset || "custom"}
             watchPreset={watchPreset}
             market={market}
             symbol={symbol}
@@ -490,6 +494,7 @@ export function App() {
               setTrendCrosses(result?.crosses ?? []);
             }}
           />
+          </details>
           <InstrumentProfileCard market={market} symbol={symbol} />
           <ReasonBanner signals={signals?.signals ?? []} />
         </ResizableCard>
@@ -536,6 +541,7 @@ export function App() {
           ) : null}
         </ResizableCard>
 
+        <TrendBooks />
         <div className="desk-tabs">
           {([
             ["blotter", "账户记录"],

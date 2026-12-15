@@ -30,12 +30,32 @@ try {
   assert.equal(await page.locator("tbody tr").count(), 5);
   await open("/library", ".strategy-tabs button");
   await open("/portfolio", ".metric-grid");
+  await page.locator(".trend-markets button").nth(2).waitFor();
+  await page.locator(".trend-books summary").click();
+  await page.locator(".trend-books").getByText("股票池", {exact:true}).click();
+  for (const account of await page.locator(".trend-markets button").all()) {
+    await account.click();
+    assert.equal(await page.locator(".trend-books tbody tr").count(), 20);
+  }
+  await page.locator(".trend-books").getByText("买卖记录", {exact:true}).click();
+  assert.ok(await page.locator(".trend-books tbody tr").count() > 0);
   await open("/history", ".history-panel");
   await open("/observatory", ".observatory-panel");
   await open("/research", "main");
   await open("/indices", "canvas");
   await open("/watchlist", "tbody tr");
   assert.equal(await page.locator("tbody tr").count(), 123);
+  await page.getByLabel("观察范围").selectOption("trend");
+  await page.locator("tbody tr").nth(59).waitFor();
+  await page.getByLabel("EMA 8 / 30").check();
+  await page.getByLabel("SMA 50 / 200").check();
+  await page.getByRole("button", {name:"刷新信号"}).click();
+  await page.getByText(/已检查所选方法/).waitFor();
+  await page.getByLabel("仅同日买卖一致").check();
+  await page.getByLabel("仅同日买卖一致").uncheck();
+  await page.getByLabel("查看方法").selectOption("poly");
+  await page.getByLabel("观察范围").selectOption("original");
+  await page.locator("tbody tr").nth(122).waitFor();
   await page.getByLabel("市场", {exact:true}).selectOption("us");
   assert.equal(await page.locator("tbody tr").count(), 5);
   await page.locator("tbody button").first().click();
@@ -47,6 +67,12 @@ try {
   assert.equal(indicators.find(i => i.id === "savgol").params.causal, 1);
   await page.locator(".quote-bar .last strong").filter({hasText:/[0-9]/}).waitFor();
 
+  const fold = page.locator(".trend-fold");
+  assert.equal(await fold.locator(".trend-panel").isVisible(), false);
+  await fold.locator("summary").click();
+  await fold.locator(".trend-panel").waitFor();
+  await fold.locator("summary").click();
+  await page.locator(".book-ledger").getByText("估值日", {exact:true}).waitFor();
   // A quote outage must leave the chart readable and both order buttons disabled.
   await page.route("**/api/v1/quote?*", route => route.fulfill({status:503,json:{detail:"test outage"}}));
   await open("/desk", ".quote-error");

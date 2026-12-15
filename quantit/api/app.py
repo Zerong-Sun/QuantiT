@@ -172,7 +172,7 @@ def create_app(
 
     attach_trendline_routes(app, display)
     attach_instrument_profile_routes(app, registry)
-    attach_watchlist_signal_routes(app, display)
+    attach_watchlist_signal_routes(app, display, store)
 
     def _adapter(market_id: str):
         try:

@@ -107,13 +107,13 @@ export function TrendLinePanel({
   interval,
   onResult,
   computeUrl,
-  watchPreset = false,
+  watchPreset = "",
 }: {
   market: string;
   symbol: string;
   interval: string;
   computeUrl?: string;
-  watchPreset?: boolean;
+  watchPreset?: string;
   onResult: (result: ComputeResult | null, selection: TrendSelectionItem[]) => void;
 }) {
   const [catalog, setCatalog] = useState<Catalog | null>(null);
@@ -139,7 +139,7 @@ export function TrendLinePanel({
         const nextEnabled: Record<string, boolean> = {};
         const nextParams: Record<string, Record<string, number>> = {};
         const preset = watchPreset
-          ? (data.observation_presets ?? FALLBACK_PRESETS).find(p => p.id === "polyreg_60_2_savgol_41_2")
+          ? (data.observation_presets ?? FALLBACK_PRESETS).find(p => p.id === watchPreset)
           : undefined;
         for (const ind of data.indicators) {
           const option = preset?.selection.find(item => item.id === ind.id);

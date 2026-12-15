@@ -1,27 +1,36 @@
-"""Observation-watchlist day signals for poly60 + causal SG41 full-position rule."""
+"""Daily watch signals, versioned SQLite snapshots and background scans."""
 
 from __future__ import annotations
 
 import json
+import logging
 import math
-import re
 import os
+import re
+import sqlite3
+from contextlib import closing
 from functools import lru_cache
 from tempfile import NamedTemporaryFile
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from typing import Any, List, Optional
+from typing import Any, List, Literal, Optional
 
 import pandas as pd
 from fastapi import FastAPI, HTTPException, Query
 from pydantic import BaseModel, Field
 
-from quantit.analysis.trendlines import polynomial_regression, savitzky_golay
+from quantit.analysis.trendlines import polynomial_regression, savitzky_golay, ema, sma
 from quantit.paper.books import venue_of
 
 RULE_ID = "poly60_sg41_full_position_v1"
+Method = Literal["poly", "ema", "sma"]
+METHODS = {
+    "poly": (RULE_ID, "多项式 60", "因果 SG 41"),
+    "ema": ("ema_8_30_v1", "EMA 30", "EMA 8"),
+    "sma": ("sma_50_200_v1", "SMA 200", "SMA 50"),
+}
 DEFAULT_ENTRY = 0.015
 DEFAULT_SELL = 0.05
 CACHE_DIR = Path.home() / ".quantit" / "cache" / "watchlist_signals"
@@ -328,12 +337,41 @@ def _choose_bars(adapter, venue: str, canonical: str, live_df, live_error):
 
 
 
-def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *, refresh=False, chart=False) -> dict[str, Any]:
+def signal_db():
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    db = sqlite3.connect(CACHE_DIR / "signals.sqlite3", timeout=15)
+    db.execute("""CREATE TABLE IF NOT EXISTS signals(
+        method TEXT, market TEXT, symbol TEXT, day TEXT, stamp TEXT, payload TEXT,
+        PRIMARY KEY(method, market, symbol, day)) WITHOUT ROWID""")
+    return db
+
+
+def save_signal(method, row, stamp):
+    with closing(signal_db()) as db, db:
+        db.execute("INSERT OR REPLACE INTO signals VALUES(?,?,?,?,?,?)",
+                   (method, row["market"], row["symbol"], row["asof"], stamp,
+                    json.dumps(row, ensure_ascii=False, allow_nan=False)))
+
+
+def source_versions(store):
+    if store is None:
+        return {}
+    with closing(store.connect()) as db:
+        rows = db.execute("""SELECT venue,symbol,source,last_day,updated,n FROM coverage
+                             ORDER BY last_day,n""")
+        return {(v, s): (day, json.dumps([src, day, updated, n]))
+                for v,s,src,day,updated,n in rows if n >= MIN_WINDOW}
+
+
+def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *, refresh=False, chart=False, method: Method="poly", stamp=None) -> dict[str, Any]:
+    rule_id, slow, fast = METHODS[method]
     rule = _rule_meta(entry, sell)
+    if method != "poly":
+        rule["combo_label"] = fast + " / " + slow
     base: dict[str, Any] = {
         "market": market,
         "symbol": symbol,
-        "rule_id": RULE_ID,
+        "rule_id": rule_id,
         "asof": None,
         "action": "none",
         "action_label": "无建议",
@@ -353,7 +391,7 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
         if not re.fullmatch(r"[A-Za-z0-9.^=_-]{1,64}", canonical):
             raise ValueError("代码格式错误")
         latest = _cache_key(market, canonical, entry, sell, "latest")
-        if not refresh and not chart:
+        if not refresh and not chart and method == "poly":
             hit = _read_cache(latest)
             if hit and hit.get("symbol") == canonical and hit.get("market") == market:
                 from quantit.data.daily_store import cutoff
@@ -380,8 +418,13 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
             return base
         base["bars_source"] = bars_source
         close = df["close"].astype(float)
-        poly = polynomial_regression(close, 60, 2)
-        sg = savitzky_golay(close, 41, 2, causal=True)
+        if method == "ema":
+            poly, sg = ema(close, 30), ema(close, 8)
+        elif method == "sma":
+            poly, sg = sma(close, 200), sma(close, 50)
+        else:
+            poly = polynomial_regression(close, 60, 2)
+            sg = savitzky_golay(close, 41, 2, causal=True)
         gap = (sg - poly) / close.where(close > 0)
         valid = gap.replace([float("inf"), -float("inf")], float("nan")).dropna()
         if valid.empty or valid.index[-1] != df.index[-1]:
@@ -403,14 +446,14 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
             action, action_label = "buy", "买入"
             why = (
                 f"信号日 {asof} 收盘 gap={gap_v*100:+.2f}% ≥ 入场 {entry*100:.2f}% "
-                f"（因果SG {sg_v:.4f} 高于多项式 {poly_v:.4f}，多项式相对更低）。"
+                f"（{fast} {sg_v:.4f} 高于 {slow} {poly_v:.4f}）。"
                 "按股单标注全仓规则给出买入建议；交叉本身不平仓；下一开盘才成交。"
             )
         elif gap_v <= -sell:
             action, action_label = "sell", "卖出"
             why = (
                 f"信号日 {asof} 收盘 gap={gap_v*100:+.2f}% ≤ −卖出 {sell*100:.2f}% "
-                f"（因果SG {sg_v:.4f} 低于多项式 {poly_v:.4f}）。"
+                f"（{fast} {sg_v:.4f} 低于 {slow} {poly_v:.4f}）。"
                 "按股单标注全仓规则给出卖出建议；交叉本身不平仓；下一开盘才成交。"
             )
         else:
@@ -431,7 +474,7 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
         out = {
             "market": market,
             "symbol": canonical,
-            "rule_id": RULE_ID,
+            "rule_id": rule_id,
             "asof": asof,
             "action": action,
             "action_label": action_label,
@@ -443,7 +486,7 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
             "bars_source": bars_source,
             "basis": (
                 f"依据：{rule['combo_label']} · {rule['rule_label']}；"
-                f"gap=(SG−poly)/close；入场 {rule['entry_label']} / 卖出 {rule['sell_label']}。"
+                f"gap=({fast}−{slow})/close；入场 {rule['entry_label']} / 卖出 {rule['sell_label']}。"
                 + why
                 + source_note
                 + " 非分批规则。"
@@ -466,10 +509,16 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
             out["series"] = [
                 dict(id=key, label=label, color=color, points=[
                     dict(time=_bar_date(day), value=float(val)) for day, val in values.reindex(bars.index).dropna().items()])
-                for key, label, color, values in [("polyreg","多项式 60","#2563eb",poly),("savgol","因果 SG 41","#c26b18",sg)]]
+                for key, label, color, values in [("polyreg" if method == "poly" else method+"_slow",slow,"#2563eb",poly),("savgol" if method == "poly" else method+"_fast",fast,"#c26b18",sg)]]
             return out
-        _write_cache(_cache_key(market, canonical, entry, sell, asof), out)
-        _write_cache(latest, out)
+        if entry == DEFAULT_ENTRY and sell == DEFAULT_SELL:
+            if df.attrs.get("updated") and df.attrs.get("source") and (not stamp or json.loads(stamp)[2] != df.attrs["updated"]):
+                store = getattr(getattr(adapter, "provider", None), "store", None)
+                if store is not None:
+                    stamp = source_versions(store).get((venue_of(market), canonical), (None, None))[1]
+            save_signal(method, out, stamp)
+        if method == "poly":
+            _write_cache(latest, out)
         return out
     except Exception as exc:
         base["error"] = f"{type(exc).__name__}: {exc}"
@@ -481,29 +530,22 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
         return base
 
 
-def latest_snapshot():
-    rows = {}
-    pattern = f"*_{DEFAULT_ENTRY:.6f}_{DEFAULT_SELL:.6f}_*.json"
-    for path in CACHE_DIR.glob(pattern):
-        try:
-            payload = json.loads(path.read_text())
-            row = payload["data"]
-            key = (row["market"], row["symbol"])
-            if row.get("rule_id") != RULE_ID or not row.get("asof"):
-                continue
-            if not isinstance(row["asof"], str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", row["asof"]):
-                continue
-            rank = (row["asof"], float(payload["_cached_at"]))
-            if key not in rows or rank > rows[key][0]:
-                rows[key] = (rank, row)
-        except (OSError, ValueError, KeyError, TypeError):
-            continue
-    return [row for _, row in rows.values()]
+def latest_snapshot(method="poly"):
+    with closing(signal_db()) as db:
+        records = db.execute("""SELECT payload,stamp FROM signals JOIN (
+            SELECT market,symbol,max(day) day FROM signals WHERE method=? GROUP BY market,symbol
+            ) USING(market,symbol,day) WHERE method=?""", (method,method)).fetchall()
+    return [dict(json.loads(raw), stamp=stamp) for raw,stamp in records]
 
 
 class WatchScanner:
     """Single background worker. Never places orders or changes account selection."""
-    def __init__(self, registry):
+    def __init__(self, registry, method="poly", store=None):
+        self.positions = None
+        self.workers = [self]
+        self.method = method
+        self.store = store
+        self.skipped = 0
         self.registry = registry
         self.stop = threading.Event()
         self.lock = threading.Lock()
@@ -513,23 +555,32 @@ class WatchScanner:
         self.universe = json.loads(Path(__file__).with_name("watch_universe.json").read_text())
         self.batch_size = len(self.universe)
 
-    def start(self, failed_only=False):
+    def start(self, failed_only=False, allowed=None):
         with self.lock:
             if self.running:
                 return
-            items = [x for x in self.universe if not failed_only or x[1] in self.errors]
+            from quantit.data.daily_store import cutoff
+            versions = source_versions(self.store)
+            ready = {(r["market"],r["symbol"]) for r in latest_snapshot(self.method)
+                     if r["stamp"] and r["asof"] >= str(cutoff(r["market"]).date())
+                     and versions.get((r["market"],r["symbol"])) == (r["asof"],r["stamp"])}
+            requested = [x for x in self.universe if (allowed is None or tuple(x) in allowed)
+                         and (not failed_only or x[1] in self.errors)]
+            items = [x for x in requested if tuple(x) not in ready or x[1] in self.errors]
+            self.skipped = len(requested) - len(items)
+            self.done = 0
+            self.batch_size = len(items)
             if not items:
                 return
             self.running = True
-            self.done = 0
-            self.batch_size = len(items)
         def scan():
             try:
                 for market, symbol in items:
                     if self.stop.is_set():
                         break
                     try:
-                        row = compute_one(self.registry, market, symbol, DEFAULT_ENTRY, DEFAULT_SELL, refresh=True)
+                        row = compute_one(self.registry, market, symbol, DEFAULT_ENTRY, DEFAULT_SELL, refresh=True,
+                                          method=self.method, stamp=versions.get((market,symbol),(None,None))[1])
                     except Exception as exc:
                         row = {"error": type(exc).__name__}
                     with self.lock:
@@ -547,7 +598,12 @@ class WatchScanner:
         from quantit.markets.assets import asset_class
         from quantit.paper.recovery import BOOK_SYMBOLS
         seen = {tuple(pair) for pair in self.universe}
-        for book, symbols in BOOK_SYMBOLS.items():
+        baskets = {book: list(symbols) for book, symbols in BOOK_SYMBOLS.items()}
+        if self.positions:
+            for pos in self.positions():
+                if venue_of(pos.market_id) in {"us", "hk", "cn"}:
+                    baskets.setdefault(pos.market_id, []).append(pos.symbol)
+        for book, symbols in baskets.items():
             venue = venue_of(book)
             for symbol in symbols:
                 if (venue, symbol) in seen or asset_class(venue, symbol) not in {"equity", "etf"}:
@@ -570,19 +626,45 @@ class WatchScanner:
                 now = pd.Timestamp.now(tz="Asia/Shanghai")
                 slot = (str(now.date()), now.hour >= 17)
                 if now.hour >= 6 and slot != last and not self.running:
-                    self.start()
-                    last = slot
-                    # Warm other portfolio equities only after the interactive list.
-                    while self.running and not self.stop.wait(2):
-                        pass
-                    if not self.stop.is_set():
+                    try:
+                        if self.store is not None:
+                            from quantit.paper.trend_books import run
+                            run(self.store, refresh=True)
+                        for worker in self.workers:
+                            worker.start()
+                            while worker.running and not self.stop.wait(1):
+                                pass
+                            if self.stop.is_set():
+                                return
                         self.warm_baskets()
+                        last = slot
+                    except Exception:
+                        logging.getLogger(__name__).exception("Watch update failed, retrying in five minutes")
                 self.stop.wait(300)
         threading.Thread(target=loop, daemon=True, name="watchlist-clock").start()
 
 
-def attach_watchlist_signal_routes(app: FastAPI, registry) -> None:
-    scanner = WatchScanner(registry)
+def attach_watchlist_signal_routes(app: FastAPI, registry, store=None) -> None:
+    workers = {key: WatchScanner(registry, key, store) for key in METHODS}
+    from quantit.paper.trend_books import POOL
+    trend_pool = [dict(market=market, **item) for market, entries in json.loads(POOL.read_text()).items()
+                  for item in entries]
+    scanner = workers["poly"]
+    base_pool = set(map(tuple, scanner.universe))
+    if store is not None:
+        for worker in workers.values():
+            worker.universe.extend([r["market"], r["symbol"]] for r in trend_pool
+                                   if (r["market"], r["symbol"]) not in base_pool)
+    scanner.positions = getattr(getattr(app.state, "broker", None), "list_positions", None)
+    scanner.workers = list(workers.values())
+    for worker in scanner.workers:
+        worker.stop = scanner.stop
+
+    @app.get("/api/v1/trend-books")
+    def trend_books():
+        from quantit.paper.trend_books import reports
+        return reports(store) if store is not None else []
+
     app.state.scanner = scanner
 
     @app.get("/api/v1/desk/daily")
@@ -603,26 +685,30 @@ def attach_watchlist_signal_routes(app: FastAPI, registry) -> None:
             for day, row in frame.iterrows()])
 
     @app.get("/api/v1/watchlist/snapshot")
-    def snapshot():
+    def snapshot(method: Method = "poly", trend: bool = False):
+        scanner = workers[method]
         from quantit.data.daily_store import cutoff
-        allowed = {tuple(pair) for pair in scanner.universe}
+        allowed = {(r["market"], r["symbol"]) for r in trend_pool} if trend else base_pool
         dates = {v: str(cutoff(v).date()) for v in ("us","hk","cn")}
-        items = [dict(r, stale=r["asof"] < dates[r["market"]]) for r in latest_snapshot()
+        items = [dict(r, stale=r["asof"] < dates[r["market"]]) for r in latest_snapshot(method)
                  if (r["market"], r["symbol"]) in allowed]
+        symbols = {sym for _, sym in allowed}
         with scanner.lock:
-            return dict(items=items, running=scanner.running, done=scanner.done, batch_size=scanner.batch_size,
-                        errors=scanner.errors.copy(), total=len(scanner.universe))
+            return dict(items=items, pool=trend_pool if trend else [], skipped=scanner.skipped,
+                        running=scanner.running, done=scanner.done, batch_size=scanner.batch_size,
+                        errors={s:e for s,e in scanner.errors.items() if s in symbols}, total=len(allowed))
 
     @app.post("/api/v1/watchlist/refresh")
-    def refresh(failed_only: bool = False):
-        scanner.start(failed_only)
+    def refresh(failed_only: bool = False, method: Method = "poly", trend: bool = False):
+        scanner = workers[method]
+        scanner.start(failed_only, {(r["market"],r["symbol"]) for r in trend_pool} if trend else base_pool)
         return {"running": scanner.running}
 
     @app.get("/api/v1/watchlist/chart")
-    def chart(market: str, symbol: str):
+    def chart(market: str, symbol: str, method: Method = "poly"):
         if [market, symbol] not in scanner.universe:
             raise HTTPException(404, "不在观察池")
-        return compute_one(registry, market, symbol, DEFAULT_ENTRY, DEFAULT_SELL, chart=True)
+        return compute_one(registry, market, symbol, DEFAULT_ENTRY, DEFAULT_SELL, chart=True, method=method)
 
     @app.post("/api/v1/watchlist/signals")
     def watchlist_signals(body: WatchSignalsIn):

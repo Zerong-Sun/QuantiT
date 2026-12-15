@@ -175,6 +175,8 @@ export interface Runner {
 }
 
 export interface PortfolioPosition {
+  mark_source?: string;
+  mark_day?: string | null;
   market_id: MarketId;
   symbol: string;
   name?: string;
@@ -194,6 +196,8 @@ export interface PortfolioPosition {
 }
 
 export interface PortfolioBook {
+  last_buy?: string | null;
+  last_sell?: string | null;
   valuation_complete?: boolean;
   unpriced_symbols?: string[];
   market_id: MarketId;

@@ -104,14 +104,14 @@ class DailyStore:
             db.execute("DELETE FROM daily WHERE venue=? AND symbol=? AND source=?", keys)
             db.executemany("INSERT INTO daily VALUES(?,?,?,?,?,?,?,?,?)",
                            ((*keys, day, *values) for day, values in zip(days, frame.itertuples(index=False, name=None))))
-            db.execute("INSERT OR REPLACE INTO coverage VALUES(?,?,?,?,?,?,?,datetime('now'))",
+            db.execute("INSERT OR REPLACE INTO coverage VALUES(?,?,?,?,?,?,?,strftime('%Y-%m-%d %H:%M:%f','now'))",
                        (*keys, basis, days[0], days[-1], len(days)))
 
-    def read(self, venue, symbol, minimum=1, *, limit=-1):
+    def read(self, venue, symbol, minimum=1, *, limit=-1, source=None):
         with closing(self.connect()) as db:
             db.execute("BEGIN")
-            row = db.execute("""SELECT source,basis,updated FROM coverage WHERE venue=? AND symbol=? AND n>=?
-                              ORDER BY last_day DESC,n DESC LIMIT 1""", (venue,symbol,minimum)).fetchone()
+            row = db.execute("""SELECT source,basis,updated FROM coverage WHERE venue=? AND symbol=? AND n>=? AND (? IS NULL OR source=?)
+                              ORDER BY last_day DESC,n DESC LIMIT 1""", (venue,symbol,minimum,source,source)).fetchone()
             if not row:
                 return None
             frame = pd.read_sql_query("""SELECT day,open,high,low,close,volume FROM daily

@@ -265,3 +265,43 @@ def test_retry_progress_is_per_batch_and_recovers(setup,monkeypatch):
         assert not scanner.running
         assert scanner.batch_size == scanner.done == count
     assert calls == ["one","two","one"] and not scanner.errors
+
+
+def test_watch_methods_are_isolated_and_persisted(setup):
+    client, frame, _ = setup
+    root = "/api/v1/watchlist/"
+    for method in ("poly", "ema"):
+        row = watch.compute_one(client.app.state.scanner.registry, "cn", "000333.SZ",
+                                .015, .05, method=method, refresh=True)
+        assert row["rule_id"] == watch.METHODS[method][0]
+        params = dict(market="cn", symbol="000333.SZ", method=method)
+        chart = client.get(root+"chart", params=params).json()
+        assert chart["series"][0]["label"] == watch.METHODS[method][1]
+        assert client.get(root+"snapshot", params={"method":method}).json()["items"][0]["gap"] == row["gap"]
+    assert client.get(root+"snapshot?method=wrong").status_code == 422
+    assert client.get(root+"snapshot?method=sma").json()["items"] == []
+    assert client.get(root+"chart?method=sma&market=cn&symbol=000333.SZ").json()["error"] == "指标不足"
+
+
+def test_skip_only_unchanged_watch_rows(setup, monkeypatch):
+    from quantit.data.daily_store import DailyStore
+    client, frame, _ = setup
+    store = DailyStore(watch.CACHE_DIR / "test.db")
+    store.save("cn", "000333.SZ", "fixture", "adjusted", frame)
+    scanner = watch.WatchScanner(client.app.state.scanner.registry, store=store)
+    scanner.universe = [["cn","000333.SZ"]]
+    monkeypatch.setattr("quantit.data.daily_store.cutoff", lambda v: frame.index[-1])
+    stamp = watch.source_versions(store)[("cn","000333.SZ")][1]
+    watch.compute_one(scanner.registry, "cn", "000333.SZ", .015, .05, stamp=stamp)
+    scanner.start()
+    assert scanner.skipped == 1 and scanner.batch_size == 0 and not scanner.running
+    with store.connect() as db:
+        db.execute("UPDATE coverage SET updated='corrected'")
+    scanner.start()
+    assert scanner.skipped == 0 and scanner.batch_size == 1
+    import time
+    for _ in range(100):
+        if not scanner.running:
+            break
+        time.sleep(.01)
+    assert not scanner.running and not scanner.errors

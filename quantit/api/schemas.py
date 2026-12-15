@@ -215,10 +215,13 @@ class PortfolioPositionOut(BaseModel):
     unrealized_pct: Optional[float] = None
     day_pnl: Optional[float] = None
     weight: float = 0.0
+    mark_day: Optional[str] = None
     mark_source: str = "quote"
 
 
 class PortfolioBookOut(BaseModel):
+    last_buy: Optional[datetime] = None
+    last_sell: Optional[datetime] = None
     market_id: str
     currency: str
     cash: float

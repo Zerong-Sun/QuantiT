@@ -202,7 +202,10 @@ def build_overview(broker: PaperBroker, *, daily_store=None) -> dict[str, Any]:
     month_start = starts["month"]
     for pos in positions:
         symbols_needed.setdefault(pos.market_id, set()).add(pos.symbol)
+    latest_fill = {}
     for trade in trades:
+        key = (trade.market_id, trade.side)
+        latest_fill[key] = max(latest_fill.get(key, trade.timestamp), trade.timestamp)
         if trade.timestamp >= month_start:
             symbols_needed.setdefault(trade.market_id, set()).add(trade.symbol)
 
@@ -292,6 +295,8 @@ def build_overview(broker: PaperBroker, *, daily_store=None) -> dict[str, Any]:
             {
                 "market_id": market_id,
                 "currency": account.currency,
+                "last_buy": latest_fill.get((market_id, "buy")),
+                "last_sell": latest_fill.get((market_id, "sell")),
                 "cash": float(account.cash),
                 "invested": invested,
                 "equity": equity,
@@ -337,6 +342,7 @@ def build_overview(broker: PaperBroker, *, daily_store=None) -> dict[str, Any]:
                     "cost_value": cost,
                     "unrealized": unrealized,
                     "unrealized_pct": (unrealized / cost) if quoted and cost else None,
+                    "mark_day": str(frames[(market_id, pos.symbol)].index[-1].date()) if quoted else None,
                     "mark_source": "quote" if quoted else "cost_estimate",
                     "day_pnl": day_move,
                     "weight": (value / invested) if invested else 0.0,

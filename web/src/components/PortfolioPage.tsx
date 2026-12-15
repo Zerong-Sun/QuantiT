@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { TrendBooks } from "./TrendBooks";
 import { api } from "../api";
 import { BarChart, DonutChart, colorAt } from "./AllocationCharts";
 import { ResizableCard } from "./ResizableCard";
@@ -89,6 +90,7 @@ export function PortfolioPage() {
   return (
     <main className="dashboard portfolio-dashboard">
       <div className="page-heading"><div><p className="eyebrow">PORTFOLIO</p><h1>资产组合</h1><p>按独立账户查看净值、盈亏与持仓分布。</p></div></div>
+      <TrendBooks />
       <div className="desk-tabs">
         {(data?.books ?? []).map((b) => (
           <button key={b.market_id} className={b.market_id === book?.market_id ? "active" : ""} onClick={() => setMarket(b.market_id)}>
@@ -138,7 +140,7 @@ export function PortfolioPage() {
             缺少有效行情：{book.unpriced_symbols?.join(", ")}。净值含成本估值，盈亏暂不可用。
           </p>
         ) : null}
-        {data?.asof ? <p className="hint asof">as of {data.asof.replace("T", " ").slice(0, 19)} · delayed marks</p> : null}
+        {data?.asof ? <p className="hint asof">报表生成 {data.asof.replace("T", " ").slice(0, 19)} UTC · 最近买入 {book?.last_buy?.slice(0, 10) ?? "—"} · 最近卖出 {book?.last_sell?.slice(0, 10) ?? "—"}（UTC）</p> : null}
       </ResizableCard>
 
       <ResizableCard id="pf-donut" title="持仓分布" className="pane" loading={loading} minWidth={280} minHeight={240}>
@@ -159,7 +161,7 @@ export function PortfolioPage() {
             <tr>
               <th>标的</th>
               <th>数量</th>
-              <th>最新价</th>
+              <th>估值价</th><th>估值日</th>
               <th>均价</th>
               <th>市值</th>
               <th>占比</th>
@@ -169,12 +171,12 @@ export function PortfolioPage() {
           </thead>
           <tbody>
             {rows.length === 0 ? (
-              <tr><td colSpan={8}>暂无持仓</td></tr>
+              <tr><td colSpan={9}>暂无持仓</td></tr>
             ) : rows.map((p) => (
               <tr key={`${p.market_id}-${p.symbol}`}>
                 <td>{instrumentLabel(p.market_id, p.symbol, p.name)}</td>
                 <td>{p.quantity}</td>
-                <td>{fmt(p.last)}</td>
+                <td>{fmt(p.last)}</td><td>{p.mark_day ?? "成本估值"}</td>
                 <td>{fmt(p.avg_cost)}</td>
                 <td>{fmt(p.market_value, 0)}</td>
                 <td>{(p.weight * 100).toFixed(1)}%</td>
