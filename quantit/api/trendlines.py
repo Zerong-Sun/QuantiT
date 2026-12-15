@@ -74,6 +74,8 @@ def attach_trendline_routes(app: FastAPI, registry) -> None:
                 if item["id"] in catalog["default_selection"]
             ]
         result = compute_selection(df, selection, interval=body.interval)
+        if df.attrs.get("hourly_saved"):
+            result.setdefault("warnings", []).append("小时行情更新失败，使用本地记录至 " + df.attrs["through"])
         if df.attrs.get("saved"):
             result.setdefault("warnings", []).append(f"使用已保存日线，截至 {df.index[-1].date()}")
         result["market"] = body.market

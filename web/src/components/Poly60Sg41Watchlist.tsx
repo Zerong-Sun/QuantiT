@@ -10,7 +10,7 @@ type Signal = {
   basis: string; gap_label: string; change?: string; stale?: boolean; bars_source: string; error?: string;
 };
 type Snapshot = { pool?: {market:string; symbol:string; excess?:number; name?:string; sector?:string; cap?:number; date?:string}[]; skipped?: number; items: Signal[]; running: boolean; batch_size: number; done: number; errors: Record<string, string> };
-type Chart = Signal & { bars: Bar[]; series: OverlaySeries[] };
+type Chart = Signal & { interval?:string; count?:number; previous_gap?:string; saved?:boolean; bars: Bar[]; series: OverlaySeries[] };
 const presets = {
   poly: { label: "多项式 60/阶2 + 因果 SG 41/阶2", preset: "polyreg_60_2_savgol_41_2" },
   short: { label:"多项式 40/阶2 + 因果 SG 21/阶3", preset:"polyreg_40_2_savgol_21_3" },
@@ -29,12 +29,12 @@ const pct = (x: number | null) => x == null ? "—" : (100 * x).toFixed(1) + "%"
 
 async function read<T>(url: string, init?: RequestInit): Promise<T> {
   const response = await fetch("/api/v1/watchlist/" + url, init);
-  if (!response.ok) throw new Error("观察服务返回 " + response.status);
+  if (!response.ok) throw new Error((await response.json().catch(() => null))?.detail ?? "观察服务返回 " + response.status);
   return response.json();
 }
 
 export function Poly60Sg41Watchlist({ disabled, onOpen }: {
-  disabled?: boolean; onOpen: (market: string, symbol: string, preset: string) => void;
+  disabled?: boolean; onOpen: (market: string, symbol: string, preset: string, interval: string) => void;
 }) {
   const [scope, setScope] = useState("original");
   const trend = scope === "trend";
@@ -59,6 +59,7 @@ export function Poly60Sg41Watchlist({ disabled, onOpen }: {
   const [action, setAction] = useState("");
   const [change, setChange] = useState("");
   const [selected, select] = useState<Row>();
+  const [period, setPeriod] = useState("1d");
   const [chart, setChart] = useState<Chart>();
   const [chartError, setChartError] = useState("");
   useEffect(() => {
@@ -118,11 +119,13 @@ export function Poly60Sg41Watchlist({ disabled, onOpen }: {
     setChart(undefined); setChartError("");
     if (!selected) return;
     const ctrl = new AbortController();
-    read<Chart>("chart?" + new URLSearchParams({ market: selected.book, symbol: selected.symbol, method }), { signal: ctrl.signal })
-      .then(v => { if (!ctrl.signal.aborted) v.error ? setChartError(v.error) : setChart(v); })
+    const refreshChart = () => read<Chart>("chart?" + new URLSearchParams({ market: selected.book, symbol: selected.symbol, method, interval:period }), { signal: ctrl.signal })
+      .then(v => { if (!ctrl.signal.aborted) v.error ? setChartError(v.error) : (setChartError(""), setChart(v)); })
       .catch(e => { if (!ctrl.signal.aborted) setChartError(String(e)); });
-    return () => ctrl.abort();
-  }, [selected, method, selectedSignal?.asof, selectedSignal?.gap_label]);
+    void refreshChart();
+    const timer = period === "1h" ? window.setInterval(() => { if (!document.hidden) void refreshChart(); }, 60000) : undefined;
+    return () => { ctrl.abort(); clearInterval(timer); };
+  }, [selected, period, method, selectedSignal?.asof, selectedSignal?.gap_label]);
 
   const maps = new Map(chosen.map(m => [m, new Map(results[m]?.items.map(s => [s.symbol, s]))]));
   const signals = maps.get(method)!;
@@ -178,11 +181,16 @@ export function Poly60Sg41Watchlist({ disabled, onOpen }: {
     {snapshot && Object.keys(snapshot.errors).length > 0 && <button disabled={snapshot.running} onClick={() => refresh(true)}>重试失败项（{Object.keys(snapshot.errors).length}）</button>}
     {selected && <section className="watch-detail" key={selected.symbol}>
       <div className="watch-tools"><strong>{selected.symbol} · {selected.name}</strong>
+        {["us","hk"].includes(selected.market) && <div className="desk-tabs">
+          {["1d","1h"].map(id => <button key={id} aria-pressed={period===id} className={period===id ? "active":""}
+            onClick={() => setPeriod(id)}>{id==="1h"?"小时线":"日线"}</button>)}
+        </div>}
         <button onClick={() => select(undefined)}>关闭图表</button>
-        <button disabled={disabled} onClick={() => onOpen(selected.book, selected.symbol, methods[method].preset)}>进入模拟交易</button></div>
-      {chartError ? <p role="alert">{chartError}</p> : chart?.symbol === selected.symbol ?
-        <><p>{chart.asof} · {chart.series.map(line => <b key={line.id} style={{color:line.color}}> {line.label} </b>)} · {chart.gap_label} · {chart.stale ? "历史信号，待更新" : chart.action_label}</p>
-        <KLineChart bars={chart.bars} overlays={chart.series} viewKey={chart.symbol}/></> : <p>读取日线与趋势线…</p>}
+        <button disabled={disabled} onClick={() => onOpen(selected.book, selected.symbol, methods[method].preset, period)}>进入模拟交易</button></div>
+      {chartError ? <p role="alert">{chartError}</p> : chart?.symbol === selected.symbol && (chart.interval ?? "1d") === period ?
+        <><p>{period === "1h" ? (chart.saved ? "更新失败，缓存截至 " : "已完成至 ") + chart.asof.slice(0,16).replace("T"," ") : chart.asof} · {chart.series.map(line => <b key={line.id} style={{color:line.color}}> {line.label} </b>)} · {chart.gap_label} · {period === "1h" ? "上一根 " + chart.previous_gap : chart.stale ? "历史信号，待更新" : chart.action_label}</p>
+        {period === "1h" && <p className="hint">Yahoo Finance · {selected.market === "us" ? "纽约" : "香港"}时间 · 共 {chart.count} 根，展示最近 300 根。窗口按柱数计算，包含时段边界的半小时柱。仅比较线差，表格仍为日线信号。</p>}
+        <KLineChart bars={chart.bars} overlays={chart.series} viewKey={chart.symbol+period}/></> : <p>读取行情与趋势线…</p>}
     </section>}
     <div className="watch-tools">
       <input placeholder="搜索代码或名称" aria-label="搜索观察股" value={query} onChange={e => search(e.target.value)}/>
@@ -205,7 +213,7 @@ export function Poly60Sg41Watchlist({ disabled, onOpen }: {
         const s = signals.get(r.symbol);
         const failure = snapshot?.errors[r.symbol];
         return <tr key={r.symbol} className={selected?.symbol === r.symbol ? "active" : ""}>
-          <td><button className="linkish" onClick={() => { select(r); window.scrollTo(0,0); }}>{r.symbol} {r.name !== r.symbol && r.name}</button></td>
+          <td><button className="linkish" onClick={() => { setPeriod("1d"); select(r); window.scrollTo(0,0); }}>{r.symbol} {r.name !== r.symbol && r.name}</button></td>
           <td>{markets[r.market]}</td><td>{s?.asof ?? "—"}{s?.stale && <small> · 待更新</small>}</td>
           <td className={failure || s?.stale ? "" : "sig-" + s?.action}>{failure ? "更新失败" : s?.stale ? "历史信号" : s?.action_label ?? "待计算"}</td>
           <td>{failure || s?.stale ? "—" : s?.change ?? "—"}</td><td>{failure ? "—" : s?.gap_label ?? "—"}</td><td>{r.tags.join(" · ")}</td>

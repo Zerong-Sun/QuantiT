@@ -318,10 +318,10 @@ export function App() {
   }
 
 
-  async function openWatchlistSymbol(book: string, nextSymbol: string, preset: string) {
+  async function openWatchlistSymbol(book: string, nextSymbol: string, preset: string, period: string) {
     if (submitting) return;
     setWatchPreset(preset);
-    setMarket(book); setSymbol(nextSymbol); setQuery(nextSymbol); setInterval("1d");
+    setMarket(book); setSymbol(nextSymbol); setQuery(nextSymbol); setInterval(period);
     goPage("desk");
   }
 
@@ -481,10 +481,12 @@ export function App() {
             <summary>{quote ? "部分数据不可用，已暂停手动下单" : "报价暂不可用，已暂停手动下单"}</summary>
             <p>{symbolError}</p><button onClick={() => void loadSymbol(market, symbol)}>重新加载</button>
           </details> : null}
+          {interval === "1h" && ["us","us_book","hk","hk_theme"].includes(market) && <p className="hint">Yahoo Finance · {market.startsWith("us") ? "纽约" : "香港"}时间 · 最近已完成柱起点 {bars[bars.length-1]?.time.slice(0,16).replace("T"," ") ?? "加载中"} · 含时段边界短柱，策略信号仍按日线</p>}
           <KLineChart bars={bars} overlays={trendOverlays} crosses={trendCrosses} viewKey={market + ":" + symbol + ":" + interval} />
           <details className="trend-fold"><summary>趋势线设置</summary>
           <TrendLinePanel
             key={watchPreset || "custom"}
+            barVersion={interval==="1h" ? bars[bars.length-1]?.time : undefined}
             watchPreset={watchPreset}
             market={market}
             symbol={symbol}

@@ -30,7 +30,8 @@ function toChartTime(time: string): Time {
   if (/^\d{4}-\d{2}-\d{2}$/.test(time)) {
     return time;
   }
-  const ms = Date.parse(time);
+  // Exchange-local wall time for regular-session candles and overlays.
+  const ms = Date.parse(time.replace(/(?:-0[45]:00|[+]08:00)$/, "Z"));
   if (Number.isNaN(ms)) {
     return time;
   }

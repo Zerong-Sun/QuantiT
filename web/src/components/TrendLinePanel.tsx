@@ -108,12 +108,14 @@ export function TrendLinePanel({
   interval,
   onResult,
   computeUrl,
+  barVersion,
   watchPreset = "",
 }: {
   market: string;
   symbol: string;
   interval: string;
   computeUrl?: string;
+  barVersion?: string;
   watchPreset?: string;
   onResult: (result: ComputeResult | null, selection: TrendSelectionItem[]) => void;
 }) {
@@ -213,7 +215,7 @@ export function TrendLinePanel({
         if (!controller.signal.aborted) setBusy(false);
       });
     return () => controller.abort();
-  }, [catalog, market, symbol, interval, JSON.stringify(selection), showMarkers, computeUrl]);
+  }, [catalog, market, symbol, interval, JSON.stringify(selection), showMarkers, computeUrl, barVersion]);
 
 
   function restoreDefaults() {

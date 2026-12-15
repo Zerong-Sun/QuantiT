@@ -160,6 +160,9 @@ class DailyReader(DataProvider):
         import time as clock
         venue = self.venue
         pattern = {"cn": r"\d{6}\.(SS|SZ)", "hk": r"\d{4}\.HK", "us": r"[A-Z][A-Z.-]{0,9}"}[venue]
+        if interval == "1h" and venue in ("us", "hk") and re.fullmatch(pattern, symbol):
+            from quantit.data.hourly import hourly
+            return hourly(self.store, venue, symbol, start, end)
         if interval != "1d" or not re.fullmatch(pattern, symbol):
             return self.original.fetch(symbol, start, end, interval)
         begin, finish = (pd.Timestamp(d).tz_localize(None).normalize() for d in (start,end))

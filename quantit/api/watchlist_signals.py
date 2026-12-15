@@ -661,6 +661,20 @@ class WatchScanner:
                     # Coverage reports the last actual session, never a made-up price.
                     continue
 
+    def warm_hours(self, market):
+        """Keep the blue-chip hourly history rolling after the corresponding close."""
+        members = json.loads(Path(__file__).with_name("blue_chips.json").read_text())
+        for row in members:
+            if row["market"] != market:
+                continue
+            if self.stop.wait(.35):
+                return
+            end = pd.Timestamp.utcnow()
+            try:
+                self.registry.get(market).fetch_bars(row["symbol"], "1h", end-pd.Timedelta(days=365), end)
+            except ValueError:
+                logging.getLogger(__name__).warning("Missing hourly bars: %s", row["symbol"])
+
     def schedule(self):
         # One pass after US close and one after Asian closes, Shanghai time.
         def loop():
@@ -680,11 +694,36 @@ class WatchScanner:
                             if self.stop.is_set():
                                 return
                         self.warm_baskets()
+                        if self.store is not None:
+                            self.warm_hours("hk" if slot[1] else "us")
                         last = slot
                     except Exception:
                         logging.getLogger(__name__).exception("Watch update failed, retrying in five minutes")
                 self.stop.wait(300)
         threading.Thread(target=loop, daemon=True, name="watchlist-clock").start()
+
+
+def hourly_chart(registry, market, symbol, method):
+    if market not in ("us", "hk"):
+        raise HTTPException(422, "小时观察暂支持美股和港股")
+    end = pd.Timestamp.utcnow()
+    try:
+        df = registry.get(market).fetch_bars(symbol, "1h", end-pd.Timedelta(days=365), end)
+    except ValueError as exc:
+        raise HTTPException(503, str(exc)) from exc
+    a, b = pair_spec(method)
+    if len(df) < max(a[1], b[1])+1:
+        raise HTTPException(422, "已完成小时线不足，无法计算本组合")
+    first, second = (evaluate_line(df.close, line) for line in (a,b))
+    gap = (second-first)/df.close
+    tail = df.tail(300)
+    lines = [dict(id=key, label=spec[3], color=color,
+                  points=[dict(time=t.isoformat(),value=float(v)) for t,v in values.tail(300).dropna().items()])
+             for key,spec,color,values in [("A",a,"#2563eb",first),("B",b,"#c26b18",second)]]
+    return dict(symbol=symbol, market=market, interval="1h", count=len(df),
+                asof=df.attrs["through"], saved=df.attrs["hourly_saved"],
+                gap_label=f"{gap.iloc[-1]:+.2%}", previous_gap=f"{gap.iloc[-2]:+.2%}",
+                series=lines, bars=[dict(time=t.isoformat(), **row.to_dict()) for t,row in tail.iterrows()])
 
 
 def attach_watchlist_signal_routes(app: FastAPI, registry, store=None) -> None:
@@ -780,10 +819,14 @@ def attach_watchlist_signal_routes(app: FastAPI, registry, store=None) -> None:
         return {"running": scanner.running}
 
     @app.get("/api/v1/watchlist/chart")
-    def chart(market: str, symbol: str, method: Method = "poly"):
+    def chart(market: str, symbol: str, method: Method = "poly", interval: str = "1d"):
         pair_spec(method)
         if [market, symbol] not in scanner.universe:
             raise HTTPException(404, "不在观察池")
+        if interval == "1h":
+            return hourly_chart(registry, market, symbol, method)
+        if interval != "1d":
+            raise HTTPException(422, "不支持该观察周期")
         return compute_one(registry, market, symbol, DEFAULT_ENTRY, DEFAULT_SELL, chart=True, method=method)
 
     @app.post("/api/v1/watchlist/signals")

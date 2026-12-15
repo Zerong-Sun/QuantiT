@@ -59,6 +59,13 @@ try {
   await page.getByLabel("多项式 40/阶2 + 因果 SG 21/阶3").check();
   await page.locator("tbody button").first().click();
   await page.locator(".watch-detail").getByText("因果 SG 21/阶3", {exact:true}).waitFor();
+  await page.getByRole("button", {name:"小时线",exact:true}).click();
+  await page.locator(".watch-detail").getByText(/纽约时间/).waitFor();
+  await page.locator(".watch-detail canvas").first().waitFor();
+  await page.getByLabel("市场", {exact:true}).selectOption("hk");
+  await page.locator("tbody button").first().click();
+  await page.getByRole("button", {name:"小时线",exact:true}).click();
+  await page.locator(".watch-detail").getByText(/香港时间/).waitFor();
   await page.locator(".pair-builder summary").click();
   await page.getByLabel("比较线 B窗口").fill("22");
   assert.ok(await page.getByText("加入并刷新").isDisabled());
@@ -69,10 +76,14 @@ try {
   await page.getByText("加入并刷新").click();
   assert.ok((await saved).ok());
   await page.locator("tbody button").first().click();
+  await page.getByRole("button", {name:"小时线",exact:true}).click();
   await page.locator(".watch-detail").getByText("因果 SG 23/阶3", {exact:true}).waitFor();
+  await page.locator(".watch-detail").getByText(/香港时间/).waitFor();
   const custom = page.waitForRequest(req => req.url().endsWith("/trendlines/compute"));
   await page.getByRole("button", {name:"进入模拟交易",exact:true}).click();
-  assert.deepEqual((await custom).postDataJSON().selection, [
+  const body = (await custom).postDataJSON();
+  assert.equal(body.interval, "1h");
+  assert.deepEqual(body.selection, [
     {id:"ema",params:{fast:36,single:1}}, {id:"savgol",params:{window:23,degree:3,causal:1}}
   ]);
   await open("/watchlist", "tbody tr");
