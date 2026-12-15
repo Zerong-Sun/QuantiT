@@ -38,7 +38,7 @@ from quantit.api.schemas import (
 from quantit.markets.assets import allowed_list
 from quantit.markets.display import lookup_name
 from quantit.markets.registry import MarketRegistry, get_registry
-from quantit.paper.books import PAPER_BOOKS, venue_of
+from quantit.paper.books import PAPER_BOOKS, PAUSED_STRATEGIES, venue_of
 from quantit.paper.broker import PaperBroker
 from quantit.paper.db import create_session, session_on
 from quantit.paper.notes import NoteBook
@@ -335,7 +335,7 @@ def create_app(
         snap = runner.snapshot()
         for action in snap.get("actions") or []:
             action["name"] = _name(action.get("market_id"), action.get("symbol"))
-        return RunnerOut(**snap)
+        return RunnerOut(**snap, paused_strategies=PAUSED_STRATEGIES)
 
     @app.get("/api/v1/runner", response_model=RunnerOut)
     def runner_status() -> RunnerOut:
@@ -356,6 +356,8 @@ def create_app(
         market: Optional[str] = None,
         force: bool = False,
     ) -> RunnerOut:
+        if market in PAUSED_STRATEGIES:
+            raise HTTPException(409, PAUSED_STRATEGIES[market])
         markets = (market,) if market else None
         try:
             runner.tick(markets=markets, force=force)

@@ -37,7 +37,13 @@ DESK_BOOK_IDS: tuple[str, ...] = tuple(book.book_id for book in PAPER_BOOKS if b
 
 # Background / desk "Run now" set. MA/RSI ``us_book`` is opt-in via
 # ``QUANTIT_US_BOOK_AUTO=1`` (or an explicit ``markets=`` that includes it).
-AUTO_DESK_BOOK_IDS: tuple[str, ...] = tuple(bid for bid in DESK_BOOK_IDS if bid != "us_book")
+# Keep original book IDs available for marks, manual position management and frozen replays.
+PAUSED_STRATEGIES = {
+    "cn_etf": "2026-12-15 暂停行业轮动。回放最大回撤 32.75%，平均仓位 99.6%。保留持仓估值，不再自动调仓。",
+}
+AUTO_DESK_BOOK_IDS: tuple[str, ...] = tuple(
+    bid for bid in DESK_BOOK_IDS if bid != "us_book" and bid not in PAUSED_STRATEGIES
+)
 
 _VENUE_ALIAS: dict[str, str] = {book.book_id: book.venue for book in PAPER_BOOKS}
 

@@ -194,6 +194,7 @@ class RunnerOut(BaseModel):
     watchlists: dict
     actions: List[RunnerActionOut]
     books: dict = Field(default_factory=dict)
+    paused_strategies: dict[str, str] = Field(default_factory=dict)
     auto_books: List[str] = Field(default_factory=list)
     recovery: dict = Field(default_factory=dict)
 

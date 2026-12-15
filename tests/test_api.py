@@ -211,3 +211,14 @@ class TestStrategyExperimentRoutes:
         assert "不可读" in result.json()["detail"]
         path.write_text('{"strategies":[{"id":"incomplete"}]}')
         assert client.get("/api/v1/closeloop/experiments").status_code == 503
+
+
+def test_paused_etf_stays_visible_but_cannot_be_forced(client):
+    before = client.get("/api/v1/accounts").json()
+    assert any(book["market_id"] == "cn_etf" for book in before)
+    snap = client.get("/api/v1/runner").json()
+    assert "cn_etf" in snap["paused_strategies"]
+    assert "cn_etf" not in snap["auto_books"]
+    for force in ("true", "false"):
+        assert client.post("/api/v1/runner/tick?market=cn_etf&force="+force).status_code == 409
+    assert client.get("/api/v1/accounts").json() == before

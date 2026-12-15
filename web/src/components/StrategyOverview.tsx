@@ -2,6 +2,8 @@ import type { Account, Market, Runner } from "../types";
 import { marketUi } from "../markets/config";
 
 export function bookState(runner: Runner | null, id: string) {
+  const paused = runner?.paused_strategies?.[id];
+  if (paused) return { label: "策略已停用", tone: "neutral", detail: paused };
   const recovery = runner?.recovery?.[id];
   const current = runner?.books?.[id];
   if (recovery && recovery.status !== "complete")
@@ -59,7 +61,7 @@ export function StrategyOverview({ markets, accounts, runner, onOpen, onResearch
           <div className="recovery-line">{recovery
             ? `${recovery.status === "complete" ? "历史补跑至" : "历史恢复阻塞于"} ${recovery.day}`
             : "尚无历史恢复记录"}</div>
-          {state.detail ? <details className="status-detail"><summary>查看阻塞原因</summary><p>{state.detail}</p></details> : null}
+          {state.detail ? <details className="status-detail"><summary>查看状态说明</summary><p>{state.detail}</p></details> : null}
           <button className="open-book" onClick={() => onOpen(book.id)} aria-label={`打开${marketUi(book.id).label}`}>进入工作台 <span aria-hidden="true">↗</span></button>
         </article>;
       })}

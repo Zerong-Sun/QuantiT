@@ -161,6 +161,7 @@ export interface RunnerAction {
 
 export interface Runner {
   books?: Record<string, { state: string; last_tick: string; error?: string | null; orders?: number }>;
+  paused_strategies?: Record<string, string>;
   auto_books?: string[];
   recovery?: Record<string, { day: string; status: string; detail: string; equity?: number | null }>;
   running: boolean;
