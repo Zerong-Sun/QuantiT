@@ -12,6 +12,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from quantit.api.closeloop_bridge import LoopWorker, attach_closeloop_routes, make_worker
 from quantit.api.frontend import mount_frontend
+from quantit.api.factor_lab import factor_lab
 from quantit.api.history import attach_history_routes
 from quantit.api.observatory import attach_observatory_routes
 from quantit.api.trendlines import attach_trendline_routes
@@ -435,6 +436,7 @@ def create_app(
     def health() -> dict:
         return {"status": "ok"}
 
+    app.get("/api/v1/factor-lab")(factor_lab)
     mount_frontend(app)
     return app
 

@@ -55,6 +55,7 @@ def mount_frontend(app: FastAPI) -> None:
     dist = frontend_dist()
     if dist is None:
 
+        @app.get("/factor-lab", include_in_schema=False)
         @app.get("/coverage", include_in_schema=False)
         @app.get("/compare", include_in_schema=False)
         @app.get("/library", include_in_schema=False)
@@ -81,6 +82,7 @@ def mount_frontend(app: FastAPI) -> None:
     if assets.is_dir():
         app.mount("/assets", StaticFiles(directory=str(assets)), name="assets")
 
+    @app.get("/factor-lab", include_in_schema=False)
     @app.get("/coverage", include_in_schema=False)
     @app.get("/compare", include_in_schema=False)
     @app.get("/library", include_in_schema=False)

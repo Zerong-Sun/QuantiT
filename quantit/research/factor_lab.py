@@ -156,11 +156,15 @@ def weights(score, old, can_trade, broad=False, buffer=True):
     return target
 
 
-def simulate(score,y,tradable,cost,broad=False,buffer=True):
+def simulate(score,y,tradable,cost,broad=False,buffer=True, *, hold_if_sparse=False):
     old = pd.Series(0.,index=y.columns)
     records, holdings = [], []
     for t in y.index:
-        w = weights(score.loc[t],old,tradable.loc[t],broad,buffer)
+        if hold_if_sparse and score.loc[t].count() < 15:
+            # Drift existing holdings without trading through reporting gaps.
+            w = old.copy()
+        else:
+            w = weights(score.loc[t],old,tradable.loc[t],broad,buffer)
         r = y.loc[t]
         if r[w>0].isna().any():
             raise ValueError(f"unpriced holding at {t}")

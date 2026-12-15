@@ -1,3 +1,4 @@
+import { FactorLab } from "./components/FactorLab";
 import { Coverage, Compare } from "./components/MarketData";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { api } from "./api";
@@ -43,7 +44,7 @@ const areas = [
   { title: "组合监控", pages: [["overview", "运行总览"], ["portfolio", "资产组合"], ["history", "逐日历史"], ["coverage", "数据来源"]] },
   { title: "市场观察", pages: [["watchlist", "观察股单"], ["indices", "指数看板"], ["observatory", "宏观、新闻与因子表现"]] },
   { title: "模拟交易", pages: [["desk", "模拟交易"]] },
-  { title: "策略研究", pages: [["library", "策略与股票池"], ["research", "因子与模型"], ["compare", "趋势与因子检验"]] },
+  { title: "策略研究", pages: [["factor-lab", "因子研究室"], ["library", "策略与股票池"], ["research", "模型实验与闭环"], ["compare", "趋势与因子检验"]] },
 ] as const;
 type Page = typeof areas[number]["pages"][number][0];
 
@@ -400,6 +401,7 @@ export function App() {
         {area.pages.map(([id, label]) => <button key={id} aria-current={id === page ? "page" : undefined}
           onClick={() => goPage(id)}>{label}</button>)}
       </nav>}
+      {page === "factor-lab" && <FactorLab />}
       {page === "coverage" && <Coverage />}
       {page === "compare" && <Compare />}
       {page === "library" && <main className="overview-page">
