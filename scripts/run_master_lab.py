@@ -27,9 +27,9 @@ def train(path):
     from master import MASTER
     import torch
 
-    torch.manual_seed(42)
-    torch.set_num_threads(2)
     data = np.load(path)
+    torch.manual_seed(int(data["seed"]) if "seed" in data else 42)
+    torch.set_num_threads(2)
     x, target, dates = data["x"], data["target"], data["dates"]
     n = x.shape[-1] - 3
     model = MASTER(n, 32, 2, 2, 0.1, 0.1, n, n + 3, 1.0)
@@ -63,36 +63,43 @@ def train(path):
     np.save(path + ".npy", scores)
 
 
+def predict(r, extra, mask, y, seed=42):
+    from quantit.research.factor_lab import features
+
+    values = list(features(r, extra, mask).values())
+    for state in [r.mean(axis=1), r.std(axis=1), (r > 0).mean(axis=1)]:
+        values.append(pd.DataFrame({s: state.shift() for s in r}))
+    x = np.stack([v.reindex_like(y).to_numpy() for v in values], axis=-1)
+    target = y.where(np.isfinite(x).all(axis=-1)).rank(axis=1, pct=True) - 0.5
+    with tempfile.TemporaryDirectory() as folder:
+        path = str(Path(folder) / "inputs.npz")
+        np.savez(
+            path,
+            seed=seed,
+            x=x,
+            target=target.values,
+            dates=np.array(list(map(str, y.index))),
+        )
+        env = dict(
+            os.environ,
+            PYTHONPATH=os.pathsep.join(map(str, [EXT / "torchdeps", EXT / "python"])),
+        )
+        subprocess.run(
+            [os.getenv("MASTER_PYTHON", ".venv311/bin/python"), __file__, path],
+            check=True,
+            env=env,
+        )
+        score = pd.DataFrame(np.load(path + ".npy"), index=y.index, columns=y.columns)
+    return score
+
+
 def run():
-    from quantit.research.factor_lab import local_panel, features, simulate, COST
+    from quantit.research.factor_lab import local_panel, simulate, COST
 
     strategies = []
     for venue in ("us", "cn", "hk"):
         r, extra, mask, y, can, _ = local_panel(ROOT, venue)
-        values = list(features(r, extra, mask).values())
-        for state in [r.mean(axis=1), r.std(axis=1), (r > 0).mean(axis=1)]:
-            values.append(pd.DataFrame({s: state.shift() for s in r}))
-        x = np.stack([v.reindex_like(y).to_numpy() for v in values], axis=-1)
-        target = y.where(np.isfinite(x).all(axis=-1)).rank(axis=1, pct=True) - 0.5
-        with tempfile.TemporaryDirectory() as folder:
-            path = str(Path(folder) / "inputs.npz")
-            np.savez(
-                path, x=x, target=target.values, dates=np.array(list(map(str, y.index)))
-            )
-            env = dict(
-                os.environ,
-                PYTHONPATH=os.pathsep.join(
-                    map(str, [EXT / "torchdeps", EXT / "python"])
-                ),
-            )
-            subprocess.run(
-                [os.getenv("MASTER_PYTHON", ".venv311/bin/python"), __file__, path],
-                check=True,
-                env=env,
-            )
-            score = pd.DataFrame(
-                np.load(path + ".npy"), index=y.index, columns=y.columns
-            )
+        score = predict(r, extra, mask, y)
         y = y.loc["2024":]
         net, _ = simulate(score, y, can, COST[venue])
         base, _ = simulate(score, y, can, COST[venue], broad=True)

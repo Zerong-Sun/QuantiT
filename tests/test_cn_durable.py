@@ -120,14 +120,16 @@ def test_pool_preview_uses_exact_snapshot_row_without_loading_price_history(tmp_
     from quantit.api.cn_quality import _durable_snapshot_uncached
     from quantit.data.cn_quality import atomic_json
     f=durable_frame().assign(report_date=pd.Timestamp('2026-06-30'),quality_reason='pass')
-    f.index=pd.bdate_range(end=pd.Timestamp.now().normalize(),periods=len(f))
+    f.index=pd.bdate_range(end=pd.Timestamp("2026-12-15"),periods=len(f))
     last=f.index[-1]
     atomic_json(tmp_path/'current.json',{'snapshot':'preview','symbols':[SYMBOL]})
     atomic_json(tmp_path/'snapshots/preview/pool.json',[{'symbol':SYMBOL,'price_date':str(last.date()),
         'actual_name':'美的集团','current_row':json.loads(f.tail(1).to_json(orient='records',date_format='iso'))[0]}])
     monkeypatch.setattr('quantit.data.cn_durable.data_root',lambda:tmp_path)
     monkeypatch.setattr('quantit.data.cn_durable.load_snapshot',lambda:pytest.fail('Preview must not reload long history'))
-    result=_durable_snapshot_uncached()
+    before=_durable_snapshot_uncached(as_of=pd.Timestamp("2026-12-15 14:59",tz="Asia/Shanghai"))
+    assert next(r for r in before["rows"] if r["symbol"]==SYMBOL)["quality_reason"]=="证据缺失"
+    result=_durable_snapshot_uncached(as_of=pd.Timestamp("2026-12-15 15:00",tz="Asia/Shanghai"))
     row=next(r for r in result['rows'] if r['symbol']==SYMBOL)
     assert row['quality_ok'] and row['quality_tier']=='A'
     assert row['target']==pytest.approx(.048)

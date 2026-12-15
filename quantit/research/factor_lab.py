@@ -140,7 +140,7 @@ def forecasts(x, y, first=FIRST):
     return scores
 
 
-def weights(score, old, can_trade, broad=False, buffer=True):
+def weights(score, old, can_trade, broad=False, buffer=True, *, all_tradable=False):
     """Equal weight, top quintile; incumbents retained inside top 35%."""
     frozen = (~can_trade) & old.gt(0)
     target = old.where(frozen,0.)
@@ -151,12 +151,15 @@ def weights(score, old, can_trade, broad=False, buffer=True):
     keep = ranked.head(int(np.ceil(.35*len(ranked)))).index if buffer and not broad else []
     kept = [s for s in keep if old[s]>0 and can_trade[s]]
     names = (kept+[s for s in ranked.index if s not in kept and can_trade[s]])[:max(0,n-int(frozen.sum()))]
+    if broad and all_tradable:
+        # Out-of-universe frozen names consume cash but never displace an eligible name.
+        names = list(score.index[score.notna() & can_trade])
     if names:
         target.loc[names] = max(0,1-target.sum())/len(names)
     return target
 
 
-def simulate(score,y,tradable,cost,broad=False,buffer=True, *, hold_if_sparse=False):
+def simulate(score,y,tradable,cost,broad=False,buffer=True, *, hold_if_sparse=False, all_tradable=False):
     old = pd.Series(0.,index=y.columns)
     records, holdings = [], []
     for t in y.index:
@@ -164,7 +167,7 @@ def simulate(score,y,tradable,cost,broad=False,buffer=True, *, hold_if_sparse=Fa
             # Drift existing holdings without trading through reporting gaps.
             w = old.copy()
         else:
-            w = weights(score.loc[t],old,tradable.loc[t],broad,buffer)
+            w = weights(score.loc[t],old,tradable.loc[t],broad,buffer,all_tradable=all_tradable)
         r = y.loc[t]
         if r[w>0].isna().any():
             raise ValueError(f"unpriced holding at {t}")

@@ -16,6 +16,7 @@ FILES = (
     "alpha158",
     "optimizer",
     "model_eval",
+    "focus",
 )
 ROOT = Path.home() / ".quantit/research/factor_lab/results"
 
@@ -33,6 +34,7 @@ def signature(root):
 @lru_cache(maxsize=2)
 def snapshot(version):
     result = dict(factors=[], strategies=[], projects=[], notes=[])
+    focus = None
     for path, modified, _ in version:
         try:
             if modified is None:
@@ -40,6 +42,16 @@ def snapshot(version):
             data = json.loads(path.read_bytes())
             if not isinstance(data, dict):
                 raise ValueError()
+            if path.stem == "focus":
+                items = data.get("items")
+                if not isinstance(items, list) or not items or any(
+                    not isinstance(item, dict) or not item.get("variants") or not item.get("id")
+                    for item in items
+                ):
+                    raise ValueError()
+                json.dumps(data, allow_nan=False)
+                focus = data
+                continue
             for field in result:
                 items = data.get(field, [])
                 if not isinstance(items, list):
@@ -60,6 +72,8 @@ def snapshot(version):
             continue
         for field in result:
             result[field].extend(data.get(field, []))
+    if focus is not None:
+        result["focus"] = focus
     raw = json.dumps(result, ensure_ascii=False, separators=(",", ":")).encode()
     return (
         raw,

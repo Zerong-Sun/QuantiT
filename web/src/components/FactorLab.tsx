@@ -18,7 +18,7 @@ type Strategy = Entry & {
   holdings?: {symbol: string; weight: number}[];
 };
 type Project = Entry & { url: string; status: string; evidence: string };
-type Research = { notes: string[]; strategies: Strategy[]; factors: Factor[]; projects: Project[] };
+type Research = { focus?: Focus; notes: string[]; strategies: Strategy[]; factors: Factor[]; projects: Project[] };
 const sections = { strategies: "策略对比", factors: "因子库", projects: "开源项目" };
 type Section = keyof typeof sections;
 const venues: Record<string,string> = {
@@ -170,6 +170,135 @@ function StrategyPanel({ entry }: {entry:Strategy}) {
   </>;
 }
 
+type Variant = {
+  id: string; name: string; series: Month[];
+  trimmed?: number; lower?: number; upper?: number;
+  annual: number | null; base: number | null; stress: number | null; stressBase: number | null;
+  drawdown: number | null; vol: number | null; tracking: number | null; turnover: number | null;
+};
+type FocusItem = {
+  id: string; name: string; venue: string; asof: string; advice: string;
+  forward?: {month:string; dates:string[]; holdings:number; baseline:number}[];
+  recordedAt?: string; earliestTrade?: string; months: number; forwardMonths: number; variants: Variant[];
+  sectors: {name: string; weight: number; base: number; contribution: number}[];
+  contributors: {symbol: string; contribution: number}[];
+  holdings: {symbol: string; weight: number}[];
+};
+type Focus = {notes: string[]; items: FocusItem[]};
+
+function Attribution({item}: {item:FocusItem}) {
+  const [mode,setMode] = useState("行业偏离");
+  const sectors = item.sectors ?? [];
+  const rows = mode==="个股贡献"
+    ? (item.contributors ?? []).map(c=>({label:c.symbol,value:c.contribution,detail:""}))
+    : sectors.map(s=>({
+      label:s.name, value:mode==="行业偏离" ? s.weight-s.base : s.contribution,
+      detail:mode==="行业偏离" ? pct(s.weight)+" / "+pct(s.base) : "",
+    }));
+  rows.sort((a,b)=>Math.abs(b.value)-Math.abs(a.value));
+  const scale = Math.max(.00001,...rows.map(r=>Math.abs(r.value)).filter(finite));
+  return <section className="fl-block">
+    <h3>风险归因 · {item.variants?.[0]?.name}</h3>
+    <div className="fl-segment fl-attribution-toggle">
+      {["行业偏离","行业贡献","个股贡献"].map(k=>
+        <button key={k} aria-pressed={mode===k} onClick={()=>setMode(k)}>{k}</button>)}
+    </div>
+    <p className="fl-caption">{mode==="行业偏离"
+      ? "末期历史权重（策略 / 基准），条形为两者之差。"
+      : "各月相对基准的毛收益贡献相加，未扣交易成本，未按复利计算。"}
+      按绝对值排序，单位为百分点。</p>
+    {rows.length ? <div className="fl-attribution" key={mode}>
+      {rows.map(r=><div key={r.label}>
+        <span>{r.label}{r.detail && <small>{r.detail}</small>}</span>
+        <span className="fl-track">{finite(r.value) && <i style={{width:ratio(Math.abs(r.value)/scale/2),
+          ...(r.value<0 ? {right:"50%",background:"#b65c47"} : {left:"50%"})}}/>}</span>
+        <b>{finite(r.value)?(r.value>0?"+":"")+(r.value*100).toFixed(2):"—"}</b>
+      </div>)}
+    </div> : <p className="fl-empty">暂无{mode}数据。</p>}
+  </section>;
+}
+
+function FocusDetail({item}: {item:FocusItem}) {
+  const [chosen,select] = useState("");
+  const variants = item.variants ?? [];
+  const active = variants.find(v=>v.id===chosen) ?? variants[0];
+  return <article className="fl-detail">
+    <div className="fl-flex">
+      <h2>{item.name}</h2><span className="fl-tag">信号截至 {item.asof || "待更新"}</span>
+    </div>
+    <p>历史回放 {decimal(item.months)} 个月 · 前瞻记录 {decimal(item.forwardMonths)} 个月
+      {item.forwardMonths===0 && "，尚无完整前瞻月份"}</p>
+    <p className="fl-caption">记录时间（UTC） {item.recordedAt || "待记录"} · 最早允许观察成交日期 {item.earliestTrade || "待确定"}，尚需核实成交。</p>
+    {!!item.forward?.length && <div className="fl-table">
+      <table aria-label="前瞻观察收益"><thead><tr><th>已核对开盘区间</th><th>目标组合</th><th>同池等权</th></tr></thead>
+        <tbody>{item.forward.map(row=><tr key={row.month}><td>{row.dates.join(" 至 ")}</td>
+          <td>{pct(row.holdings)}</td><td>{pct(row.baseline)}</td></tr>)}</tbody>
+      </table>
+      <p className="fl-caption">逐期独立估值，含建仓和平仓成本。首期可能不足一个月。</p>
+    </div>}
+    <Evidence source="" advice={item.advice}/>
+    {active ? <>
+      <h3>历史方案对比</h3>
+      <div className="fl-table fl-variants" tabIndex={0} role="region" aria-label="横向滚动查看风险数据">
+        <table aria-label="历史方案对比">
+          <thead><tr>{["方案及回放区间","年化收益","基准年化","双倍成本年化","双倍成本基准","最大回撤","年化波动","年化跟踪误差","月均双边成交比例"].map(h=><th key={h}>{h}</th>)}</tr></thead>
+          <tbody>{variants.map(v=><tr key={v.id} className={active===v?"fl-current":""}>
+            <td><button aria-pressed={active===v} onClick={()=>select(v.id)}>{v.name}</button>
+              {!!v.series?.length && <small>{v.series[0].date} 至 {last(v.series).date}</small>}</td>
+            {[v.annual,v.base,v.stress,v.stressBase,v.drawdown,v.vol,v.tracking,v.turnover].map((n,i)=><td key={i}>{pct(n)}</td>)}
+          </tr>)}</tbody>
+        </table>
+      </div>
+      <p className="fl-caption">选择方案查看曲线和稳健性检验。各方案回放区间可能不同，归因固定为原策略全期。</p>
+      <div className="fl-robustness">
+        <div><h3>{active.name} · 剔除最佳三个月后</h3>
+          <strong>{finite(active.trimmed)?points(active.trimmed):"—"}</strong>
+          <small>按月主动收益剔除最高三个月，再计算策略与基准的复合年化收益差。</small>
+        </div>
+        <div><h3>算术年化主动收益的 95% 区间</h3>
+          <strong>{finite(active.lower) && finite(active.upper) ? pct(active.lower)+" 至 "+pct(active.upper) : "—"}</strong>
+          <small>按六个月区块重采样估算。区间包含零时，样本不足以确认收益方向。</small>
+        </div>
+      </div>
+      <div className="fl-focus-columns">
+        <section className="fl-block">
+          <StrategyPanel key={active.id} entry={{id:active.id,name:active.name,venue:item.venue,
+            series:active.series ?? [],description:"",advice:"",source:""}}/>
+        </section>
+        <Attribution item={item}/>
+      </div>
+    </> : <p className="fl-empty">暂无历史对照方案。</p>}
+    <section className="fl-block">
+      <h3>影子研究目标 · {item.holdings?.length ?? 0} 只</h3>
+      <small>信号截至 {item.asof || "待更新"}。仅列目标权重，不代表成交或实际持仓。</small>
+      <div className="fl-picks">{item.holdings?.map(h=><span key={h.symbol}>{h.symbol} <b>{pct(h.weight)}</b></span>)}</div>
+    </section>
+  </article>;
+}
+
+function FocusPanel({snapshot}: {snapshot?:Focus}) {
+  const [chosen,select] = useState("");
+  const items = snapshot?.items ?? [];
+  const active = items.find(i=>i.id===chosen) ?? items[0];
+  return <div className="fl-focus">
+    {!!snapshot?.notes?.length && <ul className="fl-notes">{snapshot.notes.map((n,i)=><li key={i}>{n}</li>)}</ul>}
+    {!active ? <p className="fl-empty" role="status">暂无重点跟踪快照。仍可查询策略、因子和开源项目。</p> : <>
+      <div className="fl-focus-cards">
+        {items.map(item=>{
+          const v = item.variants?.[0];
+          return <button key={item.id} aria-pressed={item===active} onClick={()=>select(item.id)}>
+            <span>{venueName(item.venue)} · 前瞻 {decimal(item.forwardMonths)} 个月</span>
+            <strong>{item.name}</strong>
+            <span>历史年化 <b>{pct(v?.annual)}</b>　基准 <b>{pct(v?.base)}</b></span>
+            <span>最大回撤 <b>{pct(v?.drawdown)}</b>　历史 {decimal(item.months)} 个月</span>
+          </button>;
+        })}
+      </div>
+      <FocusDetail key={active.id} item={active}/>
+    </>}
+  </div>;
+}
+
 function FactorPanel({entry, filter}:{entry:Factor; filter:string}) {
   const [venue,setVenue] = useState(filter);
   const [months,setMonths] = useState(36);
@@ -299,7 +428,7 @@ function Catalog({data,section}:{data:Research;section:Section}) {
 
 export function FactorLab() {
   const [data,setData] = useState<Research>();
-  const [section,setSection] = useState<Section>("strategies");
+  const [section,setSection] = useState<Section | "focus">("strategies");
   const [revision,retry] = useState(0);
   const [error,setError] = useState("");
   useEffect(()=>{
@@ -322,10 +451,12 @@ export function FactorLab() {
         <div className="fl-flex fl-head"><div className="fl-segment">
           {(Object.keys(sections) as Section[]).map(k=><button key={k} aria-pressed={section===k} onClick={()=>setSection(k)}>
             {sections[k]} <span>{data[k].length}</span></button>)}
+          <button aria-pressed={section==="focus"} onClick={()=>setSection("focus")}>
+            重点跟踪 <span>{data.focus?.items?.length ?? 0}</span></button>
         </div></div>
         {!!data.notes?.length && <details className="fl-notes"><summary>数据范围与研究限制</summary>
           <ul>{data.notes.map((n,i)=><li key={i}>{n}</li>)}</ul></details>}
-        <Catalog key={section} data={data} section={section}/>
+        {section==="focus" ? <FocusPanel snapshot={data.focus}/> : <Catalog key={section} data={data} section={section}/>}
       </>}
   </main>;
 }

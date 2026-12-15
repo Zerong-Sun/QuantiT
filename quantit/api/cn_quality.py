@@ -61,7 +61,7 @@ def durable_snapshot() -> dict:
         return value
 
 
-def _durable_snapshot_uncached() -> dict:
+def _durable_snapshot_uncached(*, as_of=None) -> dict:
     from quantit.data.cn_durable import load_snapshot, data_root as durable_root
     from quantit.data.cn_durable_pool import DURABLE_CANDIDATES, POOL_VERSION as durable_version
     from quantit.strategy.cn_durable import CNDurableSwingStrategy
@@ -79,7 +79,7 @@ def _durable_snapshot_uncached() -> dict:
             panels[symbol]=f
     else:
         panels,manifest=load_snapshot()
-    now=pd.Timestamp.now(tz="Asia/Shanghai")
+    now=pd.Timestamp.now(tz="Asia/Shanghai") if as_of is None else as_of.tz_convert("Asia/Shanghai")
     cutoff=now.tz_localize(None).normalize()-pd.Timedelta(days=int(now.hour<15))
     strategy=CNDurableSwingStrategy(**strategy_params("cn_quality_book"))
     strategy.set_execution_context({"equity":1_000_000.,"positions":{}})
