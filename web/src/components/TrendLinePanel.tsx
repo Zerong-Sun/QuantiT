@@ -107,11 +107,13 @@ export function TrendLinePanel({
   interval,
   onResult,
   computeUrl,
+  watchPreset = false,
 }: {
   market: string;
   symbol: string;
   interval: string;
   computeUrl?: string;
+  watchPreset?: boolean;
   onResult: (result: ComputeResult | null, selection: TrendSelectionItem[]) => void;
 }) {
   const [catalog, setCatalog] = useState<Catalog | null>(null);
@@ -136,9 +138,13 @@ export function TrendLinePanel({
         setCatalog(data);
         const nextEnabled: Record<string, boolean> = {};
         const nextParams: Record<string, Record<string, number>> = {};
+        const preset = watchPreset
+          ? (data.observation_presets ?? FALLBACK_PRESETS).find(p => p.id === "polyreg_60_2_savgol_41_2")
+          : undefined;
         for (const ind of data.indicators) {
-          nextEnabled[ind.id] = data.default_selection.includes(ind.id) || ind.default_on;
-          nextParams[ind.id] = defaultsFor(ind);
+          const option = preset?.selection.find(item => item.id === ind.id);
+          nextEnabled[ind.id] = preset ? !!option : data.default_selection.includes(ind.id) || ind.default_on;
+          nextParams[ind.id] = { ...defaultsFor(ind), ...option?.params };
         }
         setEnabled(nextEnabled);
         setParams(nextParams);
@@ -147,7 +153,7 @@ export function TrendLinePanel({
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [watchPreset]);
 
   const selection = useMemo(() => {
     if (!catalog) return [] as TrendSelectionItem[];
@@ -182,6 +188,7 @@ export function TrendLinePanel({
         return res.json() as Promise<ComputeResult>;
       })
       .then((data) => {
+        if (controller.signal.aborted) return;
         setWarnings(data.warnings ?? []);
         const series = recolorSeries(data.series ?? []);
         setDrawn(series);

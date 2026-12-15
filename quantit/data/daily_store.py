@@ -36,7 +36,9 @@ def clean(frame, venue):
     frame.index = pd.DatetimeIndex(frame.index).tz_localize(None).normalize()
     frame = frame[~frame.index.duplicated(keep="last")].sort_index().loc[:cutoff(venue)]
     valid = np.isfinite(frame).all(axis=1) & (frame.volume >= 0)
-    valid &= (frame[COLUMNS[:4]] > 0).all(axis=1) & (frame.high >= frame.low)
+    valid &= (frame[COLUMNS[:4]] > 0).all(axis=1)
+    valid &= (frame.high >= frame.low) & (frame.high + 1e-6 >= frame[["open", "close"]].max(axis=1))
+    valid &= frame.low - 1e-6 <= frame[["open", "close"]].min(axis=1)
     frame = frame[valid]
     if frame.empty:
         raise ValueError("没有已收盘的有效日线")
@@ -60,6 +62,29 @@ class DailyStore:
                 ) WITHOUT ROWID;
             """)
 
+            self._isolate_invalid(db)
+
+    @staticmethod
+    def _isolate_invalid(db):
+        """One-time migration of legacy display data. Preserve the original rows."""
+        db.execute("BEGIN IMMEDIATE")
+        if db.execute("PRAGMA user_version").fetchone()[0] >= 1:
+            db.commit()
+            return
+        invalid = """high < low OR max(open,close)>high+0.000001
+                     OR min(open,close)<low-0.000001 OR low<=0 OR volume<0"""
+        db.execute(f"CREATE TABLE IF NOT EXISTS daily_quarantine AS SELECT * FROM daily WHERE {invalid}")
+        db.execute(f"DELETE FROM daily WHERE {invalid}")
+        for key in db.execute("SELECT DISTINCT venue,symbol,source FROM daily_quarantine").fetchall():
+            where = "WHERE venue=? AND symbol=? AND source=?"
+            stats = db.execute("SELECT min(day),max(day),count(*) FROM daily "+where, key).fetchone()
+            if stats[2]:
+                db.execute("UPDATE coverage SET first_day=?,last_day=?,n=? "+where, (*stats,*key))
+            else:
+                db.execute("DELETE FROM coverage "+where, key)
+        db.execute("PRAGMA user_version=1")
+        db.commit()
+
     def connect(self):
         return sqlite3.connect(self.path, timeout=15)
 
@@ -68,8 +93,12 @@ class DailyStore:
         keys = venue, symbol, source
         days = frame.index.strftime("%Y-%m-%d")
         with closing(self.connect()) as db, db:
+            db.execute("BEGIN IMMEDIATE")
             # Replace one source atomically. Never splice differently adjusted series.
             prior = db.execute("SELECT last_day,n FROM coverage WHERE venue=? AND symbol=? AND source=?", keys).fetchone()
+            # Do not silently replace a mature series with a truncated response.
+            if prior and prior[1] >= 60 and len(days) < 60:
+                return
             if prior and (prior[0] > days[-1] or (prior[0] == days[-1] and prior[1] > len(days))):
                 return
             db.execute("DELETE FROM daily WHERE venue=? AND symbol=? AND source=?", keys)
@@ -80,6 +109,7 @@ class DailyStore:
 
     def read(self, venue, symbol, minimum=1, *, limit=-1):
         with closing(self.connect()) as db:
+            db.execute("BEGIN")
             row = db.execute("""SELECT source,basis,updated FROM coverage WHERE venue=? AND symbol=? AND n>=?
                               ORDER BY last_day DESC,n DESC LIMIT 1""", (venue,symbol,minimum)).fetchone()
             if not row:
@@ -140,6 +170,8 @@ class DailyReader(DataProvider):
                 for name,basis,load in sources(venue,symbol):
                     try:
                         fresh = clean(load(), venue)
+                        if len(fresh) < 60 and frame is not None and len(frame) >= 60:
+                            continue
                         if frame is None or fresh.index[-1] >= frame.index[-1]:
                             self.store.save(venue,symbol,name,basis,fresh)
                             frame = self.store.read(venue,symbol)

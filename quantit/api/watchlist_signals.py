@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import math
 import re
 import os
 from functools import lru_cache
@@ -14,7 +15,7 @@ from pathlib import Path
 from typing import Any, List, Optional
 
 import pandas as pd
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Query
 from pydantic import BaseModel, Field
 
 from quantit.analysis.trendlines import polynomial_regression, savitzky_golay
@@ -34,8 +35,8 @@ class WatchItem(BaseModel):
 
 class WatchSignalsIn(BaseModel):
     items: List[WatchItem] = Field(default_factory=list)
-    entry: float = DEFAULT_ENTRY
-    sell: float = DEFAULT_SELL
+    entry: float = Field(DEFAULT_ENTRY, gt=0, allow_inf_nan=False)
+    sell: float = Field(DEFAULT_SELL, gt=0, allow_inf_nan=False)
 
 
 def _rule_meta(entry: float, sell: float) -> dict[str, Any]:
@@ -61,7 +62,10 @@ def _rule_meta(entry: float, sell: float) -> dict[str, Any]:
 
 
 def _cache_key(market: str, symbol: str, entry: float, sell: float, asof: str) -> str:
-    return f"{market}|{symbol}|{entry:.6f}|{sell:.6f}|{asof}"
+    def precise(value):
+        rounded = f"{value:.6f}"
+        return rounded if float(rounded) == value else repr(value)
+    return f"{market}|{symbol}|{precise(entry)}|{precise(sell)}|{asof}"
 
 
 def _cache_path(key: str) -> Path:
@@ -75,11 +79,17 @@ def _read_cache(key: str) -> dict[str, Any] | None:
         return None
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
-    except Exception:
+        age = time.time() - float(payload["_cached_at"])
+        row = payload["data"]
+        if not 0 <= age <= CACHE_TTL_SEC or not isinstance(row, dict):
+            return None
+        if row.get("rule_id") != RULE_ID or not isinstance(row.get("asof"), str):
+            return None
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", row["asof"]):
+            return None
+        return row
+    except (OSError, TypeError, ValueError, KeyError):
         return None
-    if time.time() - float(payload.get("_cached_at", 0)) > CACHE_TTL_SEC:
-        return None
-    return payload.get("data")
 
 
 def _write_cache(key: str, data: dict[str, Any]) -> None:
@@ -199,7 +209,7 @@ def _load_akshare_us_daily(symbol: str) -> tuple[pd.DataFrame | None, str]:
     try:
         import akshare as ak
 
-        raw = ak.stock_us_daily(symbol=symbol)
+        raw = ak.stock_us_daily(symbol=symbol, adjust="qfq")
     except Exception as exc:  # noqa: BLE001
         return None, f"akshare.stock_us_daily 失败：{type(exc).__name__}"
     if raw is None or raw.empty or "close" not in raw.columns:
@@ -208,6 +218,29 @@ def _load_akshare_us_daily(symbol: str) -> tuple[pd.DataFrame | None, str]:
     with _AK_US_LOCK:
         _AK_US_CACHE[symbol] = (now, df)
     return df.copy(), "akshare.stock_us_daily"
+
+
+def saved_bars(adapter, canonical):
+    """Share a single adjusted fallback between the daily chart and its overlays."""
+    from quantit.data.daily_store import clean
+    from quantit.paper.history_data import adjusted
+
+    if not re.fullmatch(r"[A-Za-z0-9.^=_-]+", canonical):
+        return None, ""
+    venue = adapter.market_id
+    store = getattr(getattr(adapter, "provider", None), "store", None)
+    if store is not None:
+        frame = store.read(venue, canonical)
+        if frame is not None:
+            return frame, frame.attrs["source"] + " · " + frame.attrs["basis"]
+    for load in (_load_history_bars, _load_cached_bars):
+        frame, source = load(canonical)
+        if frame is not None:
+            try:
+                return clean(adjusted(frame), venue), source
+            except (ValueError, KeyError):
+                continue
+    return None, ""
 
 
 def _choose_bars(adapter, venue: str, canonical: str, live_df, live_error):
@@ -238,6 +271,12 @@ def _choose_bars(adapter, venue: str, canonical: str, live_df, live_error):
     candidates: list[tuple[pd.Timestamp, int, int, pd.DataFrame, str]] = []
     if live_ok and live_last is not None:
         candidates.append((live_last, live_n, 3, live_df, "live"))
+    store = getattr(getattr(adapter, "provider", None), "store", None)
+    if store is not None:
+        stored = store.read(venue, canonical, minimum=MIN_WINDOW)
+        if stored is not None:
+            label = stored.attrs["source"] + " · " + stored.attrs["basis"]
+            candidates.append((stored.index[-1], len(stored), 4, stored, label))
     cached, cached_label = _load_cached_bars(canonical)
     if cached is not None:
         cached = _drop_unfinished(adapter, _normalize_bars(cached))
@@ -246,7 +285,8 @@ def _choose_bars(adapter, venue: str, canonical: str, live_df, live_error):
             candidates.append((last, _valid_close_count(cached), 0, cached, cached_label))
     hist, hist_label = _load_history_bars(canonical)
     if hist is not None:
-        hist = _drop_unfinished(adapter, hist)
+        from quantit.paper.history_data import adjusted
+        hist = _drop_unfinished(adapter, adjusted(hist))
         last = _last_day(hist)
         if last is not None:
             candidates.append((last, _valid_close_count(hist), 2, hist, hist_label))
@@ -310,13 +350,14 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
         adapter = registry.get(venue_of(market))
         canonical = adapter.normalize_symbol(symbol)
         base["symbol"] = canonical
-        if not re.fullmatch(r"[A-Za-z0-9.^=_-]+", canonical):
+        if not re.fullmatch(r"[A-Za-z0-9.^=_-]{1,64}", canonical):
             raise ValueError("代码格式错误")
         latest = _cache_key(market, canonical, entry, sell, "latest")
         if not refresh and not chart:
             hit = _read_cache(latest)
-            if hit:
-                return dict(hit, cached=True)
+            if hit and hit.get("symbol") == canonical and hit.get("market") == market:
+                from quantit.data.daily_store import cutoff
+                return dict(hit, cached=True, stale=hit["asof"] < str(cutoff(venue_of(market)).date()))
         end_ts = pd.Timestamp.utcnow()
         start_ts = end_ts - pd.Timedelta(days=365 * 4)
         live_df: pd.DataFrame | None = None
@@ -341,7 +382,7 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
         close = df["close"].astype(float)
         poly = polynomial_regression(close, 60, 2)
         sg = savitzky_golay(close, 41, 2, causal=True)
-        gap = (sg - poly) / close.replace(0, pd.NA)
+        gap = (sg - poly) / close.where(close > 0)
         valid = gap.replace([float("inf"), -float("inf")], float("nan")).dropna()
         if valid.empty or valid.index[-1] != df.index[-1]:
             base["error"] = "指标不足"
@@ -410,8 +451,10 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
             "error": None,
             "cached": False,
         }
-        previous = float(valid.iloc[-2]) if len(valid) > 1 else None
+        previous = float(gap.iloc[-2]) if len(gap) > 1 and math.isfinite(gap.iloc[-2]) else None
         prev = None if previous is None else "buy" if previous >= entry else "sell" if previous <= -sell else "none"
+        from quantit.data.daily_store import cutoff
+        out["stale"] = idx < cutoff(venue_of(market))
         out["previous"] = prev
         out["change"] = ("首条" if prev is None else "持续" if prev == action else
                          "退出" if action == "none" else "新增" if prev == "none" else "反转")
@@ -440,14 +483,17 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
 
 def latest_snapshot():
     rows = {}
-    for path in CACHE_DIR.glob("*_0.015000_0.050000_*.json"):
+    pattern = f"*_{DEFAULT_ENTRY:.6f}_{DEFAULT_SELL:.6f}_*.json"
+    for path in CACHE_DIR.glob(pattern):
         try:
             payload = json.loads(path.read_text())
             row = payload["data"]
             key = (row["market"], row["symbol"])
             if row.get("rule_id") != RULE_ID or not row.get("asof"):
                 continue
-            rank = (row["asof"], payload["_cached_at"])
+            if not isinstance(row["asof"], str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", row["asof"]):
+                continue
+            rank = (row["asof"], float(payload["_cached_at"]))
             if key not in rows or rank > rows[key][0]:
                 rows[key] = (rank, row)
         except (OSError, ValueError, KeyError, TypeError):
@@ -465,20 +511,27 @@ class WatchScanner:
         self.errors = {}
         self.done = 0
         self.universe = json.loads(Path(__file__).with_name("watch_universe.json").read_text())
+        self.batch_size = len(self.universe)
 
     def start(self, failed_only=False):
         with self.lock:
             if self.running:
                 return
+            items = [x for x in self.universe if not failed_only or x[1] in self.errors]
+            if not items:
+                return
             self.running = True
             self.done = 0
-            items = [x for x in self.universe if not failed_only or x[1] in self.errors]
+            self.batch_size = len(items)
         def scan():
             try:
                 for market, symbol in items:
                     if self.stop.is_set():
                         break
-                    row = compute_one(self.registry, market, symbol, DEFAULT_ENTRY, DEFAULT_SELL, refresh=True)
+                    try:
+                        row = compute_one(self.registry, market, symbol, DEFAULT_ENTRY, DEFAULT_SELL, refresh=True)
+                    except Exception as exc:
+                        row = {"error": type(exc).__name__}
                     with self.lock:
                         if row.get("error"):
                             self.errors[symbol] = row["error"]
@@ -534,22 +587,16 @@ def attach_watchlist_signal_routes(app: FastAPI, registry) -> None:
 
     @app.get("/api/v1/desk/daily")
     def saved_daily(market: str, symbol: str):
-        adapter = registry.get(venue_of(market))
-        canonical = adapter.normalize_symbol(symbol)
+        try:
+            adapter = registry.get(venue_of(market))
+            canonical = adapter.normalize_symbol(symbol)
+        except (KeyError, ValueError) as exc:
+            raise HTTPException(400, "市场或代码无效") from exc
         if not re.fullmatch(r"[A-Za-z0-9.^=_-]+", canonical):
             raise HTTPException(400, "代码格式错误")
-        store = getattr(adapter.provider, "store", None)
-        frame = store.read(venue_of(market), canonical) if store else None
-        if frame is not None:
-            source = frame.attrs["source"]
-        else:
-            frame, source = _load_history_bars(canonical)
-        if frame is None:
-            frame, source = _load_cached_bars(canonical)
+        frame, source = saved_bars(adapter, canonical)
         if frame is None:
             raise HTTPException(404, "没有已保存日线")
-        frame = _drop_unfinished(adapter, _normalize_bars(frame))
-        frame = frame.dropna(subset=["open", "high", "low", "close"])
         return dict(source=source, bars=[dict(time=_bar_date(day),
             **{k: float(row[k]) for k in ("open", "high", "low", "close")},
             volume=float(row["volume"]) if pd.notna(row.get("volume")) else 0)
@@ -563,7 +610,7 @@ def attach_watchlist_signal_routes(app: FastAPI, registry) -> None:
         items = [dict(r, stale=r["asof"] < dates[r["market"]]) for r in latest_snapshot()
                  if (r["market"], r["symbol"]) in allowed]
         with scanner.lock:
-            return dict(items=items, running=scanner.running, done=scanner.done,
+            return dict(items=items, running=scanner.running, done=scanner.done, batch_size=scanner.batch_size,
                         errors=scanner.errors.copy(), total=len(scanner.universe))
 
     @app.post("/api/v1/watchlist/refresh")
@@ -602,8 +649,8 @@ def attach_watchlist_signal_routes(app: FastAPI, registry) -> None:
     def watchlist_signal_one(
         market: str,
         symbol: str,
-        entry: float = DEFAULT_ENTRY,
-        sell: float = DEFAULT_SELL,
+        entry: float = Query(DEFAULT_ENTRY, gt=0, allow_inf_nan=False),
+        sell: float = Query(DEFAULT_SELL, gt=0, allow_inf_nan=False),
     ):
         row = compute_one(registry, market, symbol, float(entry), float(sell))
         return {"rule": _rule_meta(entry, sell), "item": row}

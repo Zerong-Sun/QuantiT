@@ -26,41 +26,41 @@ export function PortfolioPage() {
   const [error, setError] = useState("");
   const [market, setMarket] = useState("us");
 
-  async function load(opts?: { quiet?: boolean }) {
-    if (!opts?.quiet) {
-      setLoading(true);
-      setError("");
-    }
-    const ctrl = new AbortController();
-    const timer = window.setTimeout(() => ctrl.abort(), 25_000);
-    try {
-      const next = await api.portfolio(ctrl.signal);
-      setData(next);
-      setMarket((prev) => (next.books.some((b) => b.market_id === prev) ? prev : next.books[0]?.market_id ?? "us"));
-      setError("");
-    } catch (err) {
-      if (!opts?.quiet) {
-        const message = err instanceof Error ? err.message : String(err);
-        const aborted = (err instanceof DOMException && err.name === "AbortError") || /abort/i.test(message);
-        setError(aborted ? "持仓数据加载超时，请刷新重试。" : message);
-      }
-    } finally {
-      window.clearTimeout(timer);
-      if (!opts?.quiet) {
-        setLoading(false);
-      }
-    }
-  }
-
   useEffect(() => {
     let active = true;
     let timer: number;
-    async function refresh(first = false) {
-      if (!document.hidden) await load({quiet: !first});
-      if (active) timer = window.setTimeout(refresh, 60000);
+    let request: AbortController | undefined;
+    async function refresh() {
+      if (!active || request || document.hidden) return;
+      window.clearTimeout(timer);
+      const ctrl = new AbortController();
+      request = ctrl;
+      const timeout = window.setTimeout(() => ctrl.abort(), 25000);
+      try {
+        const next = await api.portfolio(ctrl.signal);
+        if (!active) return;
+        setData(next);
+        setMarket(prev => next.books.some(b => b.market_id === prev) ? prev : next.books[0]?.market_id ?? "us");
+        setError("");
+      } catch (err) {
+        if (active) setError(ctrl.signal.aborted ? "持仓数据加载超时，将自动重试。" : String(err));
+      } finally {
+        window.clearTimeout(timeout);
+        request = undefined;
+        if (active) {
+          setLoading(false);
+          timer = window.setTimeout(refresh, ctrl.signal.aborted ? 5000 : 60000);
+        }
+      }
     }
-    void refresh(true);
-    return () => { active = false; window.clearTimeout(timer); };
+    document.addEventListener("visibilitychange", refresh);
+    void refresh();
+    return () => {
+      active = false;
+      request?.abort();
+      window.clearTimeout(timer);
+      document.removeEventListener("visibilitychange", refresh);
+    };
   }, []);
 
   const book: PortfolioBook | undefined = data?.books.find((b) => b.market_id === market) ?? data?.books[0];

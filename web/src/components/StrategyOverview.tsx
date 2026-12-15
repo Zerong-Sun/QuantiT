@@ -39,7 +39,7 @@ export function StrategyOverview({ markets, accounts, runner, onOpen, onResearch
       <span className="environment-label">模拟交易 · 资金按账户隔离</span>
     </div>
     <div className="overview-metrics">
-      <div><span>模拟账户</span><strong>{books.length || "—"}</strong><small>自动调度 {runner?.auto_books?.length ?? "—"} · 本轮已评估 {runner ? Object.values(runner.books ?? {}).filter(b => b.state === "evaluated").length : "—"}</small></div>
+      <div><span>模拟账户</span><strong>{books.length || "—"}</strong><small>自动调度 {runner?.auto_books?.length ?? "—"} · 最近状态为已评估 {runner ? Object.values(runner.books ?? {}).filter(b => b.state === "evaluated").length : "—"}</small></div>
       <div><span>历史恢复完成</span><strong>{runner ? complete : "—"}</strong><small>按各市场完整交易日补跑</small></div>
       <div><span>需要关注</span><strong className={blocked ? "warning-text" : ""}>{runner ? blocked : "—"}</strong><small>阻塞账户不影响其他策略</small></div>
     </div>

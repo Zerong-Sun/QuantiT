@@ -95,6 +95,9 @@ export function App() {
   const [libraryId, setLibraryId] = useState("");
   const blotterGen = useRef(0);
   const symbolLoadGen = useRef(0);
+  const [watchPreset, setWatchPreset] = useState(false);
+  const pendingSearch = useRef<AbortController | null>(null);
+  const pendingSymbol = useRef<AbortController | null>(null);
   const userLoadGen = useRef(0);
   const viewRef = useRef({ market: "us", symbol: "JNJ" });
   const seenTradeIds = useRef<Set<number> | null>(null);
@@ -148,7 +151,14 @@ export function App() {
     if (opts?.quiet && userLoadGen.current) {
       return;
     }
-    const gen = opts?.quiet ? symbolLoadGen.current : ++symbolLoadGen.current;
+    if (opts?.quiet && pendingSymbol.current) return;
+    pendingSymbol.current?.abort();
+    if (!opts?.quiet) pendingSearch.current?.abort();
+    const controller = new AbortController();
+    pendingSymbol.current = controller;
+    const {signal} = controller;
+    const timeout = window.setTimeout(() => controller.abort(), 30000);
+    const gen = ++symbolLoadGen.current;
     if (!opts?.quiet) {
       userLoadGen.current = gen;
     }
@@ -176,21 +186,21 @@ export function App() {
         } catch (err) { failures.push(label + "：" + String(err)); }
       }
       await Promise.all([
-        part("标的", api.instrument(nextMarket, nextSymbol), inst => {
+        part("标的", api.instrument(nextMarket, nextSymbol, signal), inst => {
           setInstrument(inst); setSymbol(inst.symbol);
           if (!opts?.quiet) setQuery(inst.symbol);
         }),
-        part("报价", api.quote(nextMarket, nextSymbol), setQuote),
-        part("K 线", api.bars(nextMarket, nextSymbol, nextInterval).catch(async reason => {
-          if (nextInterval !== "1d" || opts?.quiet) throw reason;
-          const res = await fetch("/api/v1/desk/daily?" + new URLSearchParams({ market: nextMarket, symbol: nextSymbol }));
+        part("报价", api.quote(nextMarket, nextSymbol, signal), setQuote),
+        part("K 线", api.bars(nextMarket, nextSymbol, nextInterval, signal).catch(async reason => {
+          if (signal.aborted || nextInterval !== "1d" || opts?.quiet) throw reason;
+          const res = await fetch("/api/v1/desk/daily?" + new URLSearchParams({ market: nextMarket, symbol: nextSymbol }), {signal});
           if (!res.ok) throw reason;
           const saved: {bars: Bar[]} = await res.json();
           if (!saved.bars.length) throw reason;
           failures.push("仅展示已保存日线，截至 " + saved.bars[saved.bars.length - 1].time);
           return saved.bars;
         }), setBars),
-        part("策略信号", api.signals(nextMarket, nextSymbol), setSignals),
+        part("策略信号", api.signals(nextMarket, nextSymbol, signal), setSignals),
       ]);
       if (gen === symbolLoadGen.current) setSymbolError(failures.join(" · "));
     } catch (err) {
@@ -199,6 +209,8 @@ export function App() {
       }
       setSymbolError(err instanceof Error ? err.message : String(err));
     } finally {
+      window.clearTimeout(timeout);
+      if (pendingSymbol.current === controller) pendingSymbol.current = null;
       if (!opts?.quiet && userLoadGen.current === gen) {
         userLoadGen.current = 0;
       }
@@ -249,7 +261,12 @@ export function App() {
 
   useEffect(() => {
     if (page === "desk" && !userLoadGen.current) void loadSymbol(market, symbol);
-    return () => { symbolLoadGen.current++; userLoadGen.current = 0; };
+    return () => {
+      pendingSearch.current?.abort();
+      pendingSymbol.current?.abort();
+      symbolLoadGen.current++;
+      userLoadGen.current = 0;
+    };
   }, [page]);
 
   useEffect(() => {
@@ -270,7 +287,7 @@ export function App() {
   useEffect(() => {
     if (page !== "desk") return;
     const timer = window.setInterval(() => {
-      if (!document.hidden && !symbolLoading && !symbolError) void loadSymbol(market, symbol, interval, { quiet: true });
+      if (!document.hidden && !symbolLoading && !pendingSearch.current) void loadSymbol(market, symbol, interval, { quiet: true });
     }, 60000);
     return () => window.clearInterval(timer);
   }, [page, market, symbol, interval, symbolLoading, symbolError]);
@@ -278,28 +295,42 @@ export function App() {
   async function onSearch(event: FormEvent) {
     event.preventDefault();
     if (submitting || symbolLoading || !query.trim()) return;
+    pendingSearch.current?.abort();
+    const search = new AbortController();
+    pendingSearch.current = search;
+    const searchTimeout = window.setTimeout(() => {
+      if (!search.signal.aborted) setError("标的搜索超时，请重试。");
+      search.abort();
+    }, 20000);
     const selection = symbolLoadGen.current;
     try {
-      const hits = await api.search(market, query.trim());
-      if (selection !== symbolLoadGen.current || market !== viewRef.current.market) return;
+      const hits = await api.search(market, query.trim(), search.signal);
+      if (search.signal.aborted || selection !== symbolLoadGen.current || market !== viewRef.current.market) return;
       if (!hits[0]) { setError("未找到标的，请检查代码。"); return; }
       await loadSymbol(market, hits[0].symbol);
-    } catch (err) { setError(err instanceof Error ? err.message : String(err)); }
+    } catch (err) {
+      if (!search.signal.aborted) setError(err instanceof Error ? err.message : String(err));
+    } finally {
+      window.clearTimeout(searchTimeout);
+      if (pendingSearch.current === search) pendingSearch.current = null;
+    }
   }
 
 
   async function openWatchlistSymbol(book: string, nextSymbol: string) {
     if (submitting) return;
+    setWatchPreset(true);
     setMarket(book); setSymbol(nextSymbol); setQuery(nextSymbol); setInterval("1d");
     goPage("desk");
   }
 
   async function switchMarket(id: string) {
     if (submitting) return;
+    setWatchPreset(false);
     setMarket(id);
     const next = DEFAULT_SYMBOL[id] ?? query;
     setInterval("1d");
-    const match = strategies.find((s) => s.book_id === id) ?? strategies.find((s) => s.markets.includes(id));
+    const match = strategies.find((s) => s.book_id === id) ?? strategies.find((s) => !s.book_id && s.markets.includes(id));
     if (match) {
       setStrategyId(match.id);
     }
@@ -393,7 +424,7 @@ export function App() {
         <div className="desk-context">
           <div className="markets" aria-label="选择策略账户">{markets.filter((m) => m.id !== "cl" && (DESK_MARKET_IDS as readonly string[]).includes(m.id)).map((m) =>
             <button key={m.id} disabled={submitting} aria-pressed={m.id === market} className={m.id === market ? "active" : ""} onClick={() => switchMarket(m.id)}>{marketUi(m.id).label}</button>)}</div>
-          <form className="search" onSubmit={onSearch}><input aria-label="标的代码" disabled={submitting} value={query} onChange={(e) => setQuery(e.target.value.toUpperCase())} placeholder="输入标的代码" />
+          <form className="search" onSubmit={onSearch}><input aria-label="标的代码" disabled={submitting} value={query} onChange={(e) => { pendingSearch.current?.abort(); setQuery(e.target.value.toUpperCase()); }} placeholder="输入标的代码" />
             <button type="submit" disabled={symbolLoading || submitting || !query.trim()}>{symbolLoading ? "加载中…" : "查看行情"}</button></form>
         </div>
         <div className="book-context"><strong>{ui.label}</strong><span className={`status-pill ${state.tone}`}>{state.label}</span>
@@ -449,6 +480,8 @@ export function App() {
           </details> : null}
           <KLineChart bars={bars} overlays={trendOverlays} crosses={trendCrosses} viewKey={market + ":" + symbol + ":" + interval} />
           <TrendLinePanel
+            key={watchPreset ? "watch" : "custom"}
+            watchPreset={watchPreset}
             market={market}
             symbol={symbol}
             interval={interval}

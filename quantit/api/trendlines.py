@@ -37,11 +37,10 @@ def _bars_frame(adapter, symbol: str, interval: str, start: str, end: str) -> pd
     except ValueError:
         if interval != "1d" or start or end:
             raise
-        from quantit.api.watchlist_signals import _load_history_bars, _drop_unfinished
-        df, _ = _load_history_bars(adapter.normalize_symbol(symbol))
+        from quantit.api.watchlist_signals import saved_bars
+        df, _ = saved_bars(adapter, adapter.normalize_symbol(symbol))
         if df is None:
             raise
-        df = _drop_unfinished(adapter, df)
         df.attrs["saved"] = True
         return df
 

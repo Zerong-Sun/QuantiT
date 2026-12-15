@@ -175,3 +175,93 @@ def test_index_secondary_source_avoids_duplicate_fetch(monkeypatch, tmp_path):
         value, _ = indices._fetch_symbol("^GSPC","2026-01-01","2026-01-10")
         assert len(value)==10
     assert calls==["^GSPC"]
+
+
+@pytest.mark.parametrize("bad", ["0", "-0.5", "inf", "nan"])
+def test_invalid_watch_thresholds_rejected(setup, bad):
+    client, _, _ = setup
+    url = "/api/v1/watchlist/signals"
+    assert client.get(url, params={"market": "cn", "symbol": "000333.SZ", "entry": bad}).status_code == 422
+    assert client.post(url, json={"items": [], "sell": bad}).status_code == 422
+
+
+def test_cache_damage_and_precision(setup):
+    client, _, _ = setup
+    key = watch._cache_key("cn", "000333.SZ", .015, .05, "latest")
+    assert key != watch._cache_key("cn", "000333.SZ", .0150001, .05, "latest")
+    path = watch._cache_path(key)
+    for broken in ["{", "null", '{"_cached_at":"bad","data":{}}', '{"data":{"asof":7}}']:
+        path.write_text(broken)
+        assert watch._read_cache(key) is None
+        assert client.get("/api/v1/watchlist/snapshot").json()["items"] == []
+
+
+def test_quarantine_existing_data_once(tmp_path):
+    from quantit.data.daily_store import DailyStore, COLUMNS
+    path = tmp_path/"daily.sqlite3"
+    store = DailyStore(path)
+    bars = pd.DataFrame({c:[1.,2.,3.] for c in COLUMNS}, index=pd.date_range("2025-05-01", periods=3))
+    store.save("us","TEST","original","raw",bars)
+    with store.connect() as db:
+        db.execute("DROP TABLE daily_quarantine")
+        db.execute("PRAGMA user_version=0")
+        db.execute("UPDATE daily SET close=99 WHERE day='2025-05-03'")
+    for _ in range(2):
+        store = DailyStore(path)
+        assert store.read("us","TEST").close.tolist() == [1.,2.]
+        assert store.summary()[0]["latest"] == "2025-05-02"
+        with store.connect() as db:
+            assert db.execute("SELECT close FROM daily_quarantine").fetchall() == [(99.,)]
+
+
+def test_reject_bad_and_truncated_prices(tmp_path):
+    from quantit.data.daily_store import DailyStore, COLUMNS
+    store = DailyStore(tmp_path/"daily.sqlite3")
+    frame = pd.DataFrame({k: np.arange(1., 91.) for k in COLUMNS}, index=pd.bdate_range("2025-01-01", periods=90))
+    frame.iloc[-1, frame.columns.get_loc("high")] = 2
+    store.save("cn","TEST","one","raw",frame)
+    store.save("cn","TEST","one","raw",frame.tail(1).assign(high=90))
+    assert store.read("cn","TEST").close.tolist() == list(range(1,90))
+
+
+def test_stored_chart_and_overlay_share_snapshot(setup, monkeypatch):
+    from quantit.api.trendlines import _bars_frame
+    client, frame, adapter = setup
+    frame.attrs.update(source="test", basis="adjusted")
+    adapter.provider = SimpleNamespace(store=SimpleNamespace(read=lambda *_:frame))
+    def fail(*args):
+        raise ValueError("offline")
+    adapter.fetch_bars = fail
+    data = client.get("/api/v1/desk/daily?market=cn&symbol=000333.SZ").json()
+    saved = _bars_frame(adapter,"000333.SZ","1d","","")
+    assert saved.attrs["saved"]
+    assert data["bars"][-1]["time"] == str(saved.index[-1].date())
+    assert data["bars"][-1]["close"] == saved.close.iloc[-1]
+    with pytest.raises(ValueError):
+        _bars_frame(adapter,"000333.SZ","1h","","")
+
+
+def test_retry_progress_is_per_batch_and_recovers(setup,monkeypatch):
+    import threading
+    scanner = setup[0].app.state.scanner
+    scanner.universe = [["cn","one"],["cn","two"]]
+    calls = []
+    done = threading.Event()
+    def compute(_, market, symbol, *args, **kwargs):
+        calls.append(symbol)
+        if len(calls) == 1:
+            raise ValueError("unavailable")
+        done.set()
+        return {}
+    monkeypatch.setattr(watch,"compute_one",compute)
+    for retry, count in [(False,2),(True,1)]:
+        done.clear()
+        scanner.start(retry)
+        assert done.wait(3)
+        for _ in range(100):
+            if not scanner.running:
+                break
+            threading.Event().wait(.005)
+        assert not scanner.running
+        assert scanner.batch_size == scanner.done == count
+    assert calls == ["one","two","one"] and not scanner.errors
