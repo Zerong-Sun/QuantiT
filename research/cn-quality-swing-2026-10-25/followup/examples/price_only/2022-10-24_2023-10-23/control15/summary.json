@@ -1,0 +1,31 @@
+{
+  "universe": "examples",
+  "mode": "price_only",
+  "case": "control15",
+  "start": "2022-10-24",
+  "end": "2023-10-23",
+  "params": {
+    "universe": [
+      "000756.SZ",
+      "002241.SZ",
+      "603000.SS",
+      "603888.SS"
+    ],
+    "require_quality": false,
+    "stop_loss": 0.15,
+    "regime_guard": false
+  },
+  "total_return": 0.02660803932945477,
+  "cagr": 0.026700622262950224,
+  "max_drawdown": -0.046234078192245676,
+  "sharpe": 0.5268116084898606,
+  "annual_volatility": 0.05244507104304149,
+  "fills": 29,
+  "completed_cycles": 5,
+  "average_exposure": 0.11787064725334999,
+  "costs": 1444.9626599099613,
+  "turnover_annual": 1.1930484512000672,
+  "begin": "2022-10-24",
+  "path": "examples/price_only/2022-10-24_2023-10-23/control15",
+  "worst_position_float": -0.18004378315492708
+}

@@ -1,0 +1,6381 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610121830365381",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-10-12 17:00:04:400",
+      "eiTime": "2026-10-12 17:01:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于回购公司股份比例达到1%暨回购进展的公告",
+      "title_ch": "京新药业:关于回购公司股份比例达到1%暨回购进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610071830185277",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-10-07 15:32:16:158",
+      "eiTime": "2026-10-07 15:33:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-08 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于股份回购进展公告",
+      "title_ch": "京新药业:关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609201829668330",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-20 16:17:31:323",
+      "eiTime": "2026-09-20 16:20:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-21 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于向香港联交所递交H股发行上市申请并刊发申请资料的进展公告",
+      "title_ch": "京新药业:关于向香港联交所递交H股发行上市申请并刊发申请资料的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609011828879805",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-09-01 16:23:05:267",
+      "eiTime": "2026-09-01 16:24:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-02 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于股份回购进展公告",
+      "title_ch": "京新药业:关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828546217",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-27 17:40:06:567",
+      "eiTime": "2026-08-27 17:39:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "324",
+      "title": "002020京新药业投资者关系管理信息20260827",
+      "title_ch": "002020京新药业投资者关系管理信息20260827",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828493875",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-08-26 19:16:07:333",
+      "eiTime": "2026-08-26 19:17:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:非经营性资金占用及其他关联资金往来汇总表",
+      "title_ch": "京新药业:非经营性资金占用及其他关联资金往来汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828493869",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-26 19:16:07:327",
+      "eiTime": "2026-08-26 19:17:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第九届董事会第六次会议决议公告",
+      "title_ch": "京新药业:第九届董事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608260006751925",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-26 19:15:40:581",
+      "eiTime": "2026-08-26 19:16:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2026年半年度报告摘要",
+      "title_ch": "京新药业:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608260006751926",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-26 19:15:40:569",
+      "eiTime": "2026-08-26 19:16:04:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002020%26fn%3D%E4%BA%AC%E6%96%B0%E8%8D%AF%E4%B8%9A%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002020%26fn%3D%E4%BA%AC%E6%96%B0%E8%8D%AF%E4%B8%9A%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2026年半年度报告",
+      "title_ch": "京新药业:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828493654",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2026-08-26 19:14:15:396",
+      "eiTime": "2026-08-26 19:15:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2026年半年度募集资金存放、管理与使用情况专项报告",
+      "title_ch": "京新药业:2026年半年度募集资金存放、管理与使用情况专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608031827584818",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-08-03 15:58:07:193",
+      "eiTime": "2026-08-03 15:59:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-04 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于股份回购进展公告",
+      "title_ch": "京新药业:关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607231827289021",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-07-23 16:57:07:279",
+      "eiTime": "2026-07-23 16:58:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于首次回购公司股份的公告",
+      "title_ch": "京新药业:关于首次回购公司股份的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607201827151292",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-07-20 18:23:26:454",
+      "eiTime": "2026-07-20 18:23:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-21 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:上海市锦天城律师事务所关于浙江京新药业股份有限公司2026年第二次临时股东会的法律意见书",
+      "title_ch": "京新药业:上海市锦天城律师事务所关于浙江京新药业股份有限公司2026年第二次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607201827151322",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009002001",
+          "column_name": "回购报告书"
+        }
+      ],
+      "display_time": "2026-07-20 18:23:26:417",
+      "eiTime": "2026-07-20 18:23:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-21 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:回购报告书",
+      "title_ch": "京新药业:回购报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607201827151299",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-07-20 18:23:26:362",
+      "eiTime": "2026-07-20 18:24:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-21 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2026年第二次临时股东会决议公告",
+      "title_ch": "京新药业:2026年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607201827151318",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002007001007003",
+          "column_name": "通知债权人公告"
+        },
+        {
+          "column_code": "001002007003008",
+          "column_name": "资产重组债权人会议"
+        }
+      ],
+      "display_time": "2026-07-20 18:23:26:230",
+      "eiTime": "2026-07-20 18:24:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-21 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于回购公司股份用于注销并减少注册资本暨通知债权人公告",
+      "title_ch": "京新药业:关于回购公司股份用于注销并减少注册资本暨通知债权人公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607161827026756",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-07-16 17:35:05:314",
+      "eiTime": "2026-07-16 17:36:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-17 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+      "title_ch": "京新药业:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607061826746506",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-07-06 16:53:04:356",
+      "eiTime": "2026-07-06 16:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-07 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+      "title_ch": "京新药业:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607031826701459",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "2026-07-03 18:20:10:504",
+      "eiTime": "2026-07-03 18:21:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-04 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于股价异动的公告",
+      "title_ch": "京新药业:关于股价异动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607021826663938",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-07-02 17:52:08:355",
+      "eiTime": "2026-07-02 17:52:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于召开公司2026年第二次临时股东会的通知",
+      "title_ch": "京新药业:关于召开公司2026年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607021826663950",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-07-02 17:52:08:264",
+      "eiTime": "2026-07-02 17:53:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第九届董事会第五次会议决议公告",
+      "title_ch": "京新药业:第九届董事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607021826663954",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-07-02 17:52:08:283",
+      "eiTime": "2026-07-02 17:52:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于回购公司股份用于注销并减少注册资本的公告",
+      "title_ch": "京新药业:关于回购公司股份用于注销并减少注册资本的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607011826634260",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006003",
+          "column_name": "获得认证"
+        }
+      ],
+      "display_time": "2026-07-01 17:40:08:331",
+      "eiTime": "2026-07-01 17:41:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-02 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于获得盐酸卡立哌嗪胶囊药品注册证书的公告",
+      "title_ch": "京新药业:关于获得盐酸卡立哌嗪胶囊药品注册证书的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606241823812030",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001001",
+          "column_name": "回购预案"
+        }
+      ],
+      "display_time": "2026-06-24 17:13:20:604",
+      "eiTime": "2026-06-24 17:14:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于实际控制人、董事长提议回购公司部分股份的提示性公告",
+      "title_ch": "京新药业:关于实际控制人、董事长提议回购公司部分股份的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606081823361543",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-08 17:33:11:403",
+      "eiTime": "2026-06-08 17:34:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-09 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于高级管理人员辞职的公告",
+      "title_ch": "京新药业:关于高级管理人员辞职的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823211446",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-06-03 18:35:20:534",
+      "eiTime": "2026-06-03 18:36:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年年度权益分派实施公告",
+      "title_ch": "京新药业:2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605151822354304",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-15 19:52:09:391",
+      "eiTime": "2026-05-15 19:52:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-16 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:上海市锦天城关于京新药业2025年年度股东会的法律意见书",
+      "title_ch": "京新药业:上海市锦天城关于京新药业2025年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605151822354209",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-15 19:50:13:190",
+      "eiTime": "2026-05-15 19:51:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-16 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年度股东会决议公告",
+      "title_ch": "京新药业:2025年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605141822318837",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-14 18:22:00:521",
+      "eiTime": "2026-05-14 18:21:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-14 12:00:00",
+      "source_type": "324",
+      "title": "京新药业:002020京新药业投资者关系管理信息20260514",
+      "title_ch": "京新药业:002020京新药业投资者关系管理信息20260514",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821751381",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 21:30:10:799",
+      "eiTime": "2026-04-29 17:32:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于举行2025年度网上业绩说明会的公告",
+      "title_ch": "京新药业:关于举行2025年度网上业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821549185",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-24 17:44:09:739",
+      "eiTime": "2026-04-24 17:43:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "324",
+      "title": "京新药业:002020京新药业投资者关系管理信息20260424",
+      "title_ch": "京新药业:002020京新药业投资者关系管理信息20260424",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515733",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:663",
+      "eiTime": "2026-04-23 20:35:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于续聘2026年度审计机构的公告",
+      "title_ch": "京新药业:关于续聘2026年度审计机构的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515726",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:608",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:公司独立董事2025年度述职报告(黄韬)",
+      "title_ch": "京新药业:公司独立董事2025年度述职报告(黄韬)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515757",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:579",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会关于独立董事独立性自查情况的专项报告",
+      "title_ch": "京新药业:董事会关于独立董事独立性自查情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515766",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:582",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:公司独立董事2025年度述职报告(张大亮)",
+      "title_ch": "京新药业:公司独立董事2025年度述职报告(张大亮)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515735",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:576",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:利益冲突管理制度(草案)(2026年4月制定)",
+      "title_ch": "京新药业:利益冲突管理制度(草案)(2026年4月制定)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515763",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:566",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:公司第九届董事会第四次会议决议公告",
+      "title_ch": "京新药业:公司第九届董事会第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515758",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002004",
+          "column_name": "募集资金补充流动资金"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:556",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于募投项目结项并将节余募集资金永久补充流动资金的公告",
+      "title_ch": "京新药业:关于募投项目结项并将节余募集资金永久补充流动资金的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515771",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:553",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:会计师事务所对非经营性资金占用及其他关联资金往来情况专项报告",
+      "title_ch": "京新药业:会计师事务所对非经营性资金占用及其他关联资金往来情况专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515731",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:532",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于会计师事务所履职情况的评估报告",
+      "title_ch": "京新药业:关于会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515774",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:535",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:公司独立董事2025年度述职报告(徐攀)",
+      "title_ch": "京新药业:公司独立董事2025年度述职报告(徐攀)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515722",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:525",
+      "eiTime": "2026-04-23 20:35:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:内部控制及风险管理制度(2026年4月制定)",
+      "title_ch": "京新药业:内部控制及风险管理制度(2026年4月制定)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515750",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:522",
+      "eiTime": "2026-04-23 20:35:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年年度审计报告",
+      "title_ch": "京新药业:2025年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515754",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:513",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于募集资金存放、管理与使用情况的专项报告",
+      "title_ch": "京新药业:关于募集资金存放、管理与使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515734",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:497",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于召开2025年度股东会的通知",
+      "title_ch": "京新药业:关于召开2025年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515746",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:497",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于对全资子公司提供担保的公告",
+      "title_ch": "京新药业:关于对全资子公司提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515737",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:468",
+      "eiTime": "2026-04-23 20:35:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:平安证券股份有限公司关于浙江京新药业股份有限公司2025年度募集资金存放、管理与使用情况专项核查意见",
+      "title_ch": "京新药业:平安证券股份有限公司关于浙江京新药业股份有限公司2025年度募集资金存放、管理与使用情况专项核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515739",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:476",
+      "eiTime": "2026-04-23 20:35:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于2026年度日常关联交易预计的公告",
+      "title_ch": "京新药业:关于2026年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515748",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:479",
+      "eiTime": "2026-04-23 20:35:13:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002020%26fn%3D%E4%BA%AC%E6%96%B0%E8%8D%AF%E4%B8%9A%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002020%26fn%3D%E4%BA%AC%E6%96%B0%E8%8D%AF%E4%B8%9A%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年年度报告",
+      "title_ch": "京新药业:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515724",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:477",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会审计委员会对会计师事务所2025年度履职情况评估及履行监督职责情况的报告",
+      "title_ch": "京新药业:董事会审计委员会对会计师事务所2025年度履职情况评估及履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515755",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:479",
+      "eiTime": "2026-04-23 20:35:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年度环境、社会和治理(ESG)报告",
+      "title_ch": "京新药业:2025年度环境、社会和治理(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515745",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:479",
+      "eiTime": "2026-04-23 20:35:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事、高级管理人员薪酬与绩效考核管理制度(2026年4月制定)",
+      "title_ch": "京新药业:董事、高级管理人员薪酬与绩效考核管理制度(2026年4月制定)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515770",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:477",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于2025年度利润分配方案的公告",
+      "title_ch": "京新药业:关于2025年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515741",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-23 20:34:44:418",
+      "eiTime": "2026-04-23 20:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年度内部控制自我评价报告",
+      "title_ch": "京新药业:2025年度内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515613",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-04-23 20:32:27:502",
+      "eiTime": "2026-04-23 20:33:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "京新药业:非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515575",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-23 20:32:27:455",
+      "eiTime": "2026-04-23 20:32:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年度内部控制审计报告",
+      "title_ch": "京新药业:2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515584",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-23 20:32:27:433",
+      "eiTime": "2026-04-23 20:32:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年年度报告摘要",
+      "title_ch": "京新药业:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515609",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-23 20:32:27:419",
+      "eiTime": "2026-04-23 20:33:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:平安证券股份有限公司关于浙江京新药业股份有限公司募投项目结项并将节余募集资金永久补充流动资金的核查意见",
+      "title_ch": "京新药业:平安证券股份有限公司关于浙江京新药业股份有限公司募投项目结项并将节余募集资金永久补充流动资金的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515556",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-23 20:32:27:373",
+      "eiTime": "2026-04-23 20:33:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于开展外汇套期保值业务的公告",
+      "title_ch": "京新药业:关于开展外汇套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515573",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-23 20:32:27:365",
+      "eiTime": "2026-04-23 20:32:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2026年一季度报告",
+      "title_ch": "京新药业:2026年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821515558",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-23 20:32:27:253",
+      "eiTime": "2026-04-23 20:33:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:公司独立董事2025年度述职报告(雷英)",
+      "title_ch": "京新药业:公司独立董事2025年度述职报告(雷英)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821498167",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        },
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-04-23 16:59:19:630",
+      "eiTime": "2026-04-23 17:00:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于使用闲置自有资金进行委托理财的公告",
+      "title_ch": "京新药业:关于使用闲置自有资金进行委托理财的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821337718",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002005",
+          "column_name": "归还募集资金"
+        }
+      ],
+      "display_time": "2026-04-20 16:56:11:201",
+      "eiTime": "2026-04-20 16:57:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于提前归还暂时补充流动资金的募集资金的公告",
+      "title_ch": "京新药业:关于提前归还暂时补充流动资金的募集资金的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602231819982047",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008001",
+          "column_name": "保荐代表人（机构）变更"
+        }
+      ],
+      "display_time": "2026-02-23 16:13:08:226",
+      "eiTime": "2026-02-23 16:14:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-24 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于更换持续督导保荐代表人的公告",
+      "title_ch": "京新药业:关于更换持续督导保荐代表人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602121819890297",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-02-12 08:03:05:461",
+      "eiTime": "2026-02-12 08:04:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-12 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于向香港联交所递交境外上市股份(H股)发行上市申请并刊发申请资料的公告",
+      "title_ch": "京新药业:关于向香港联交所递交境外上市股份(H股)发行上市申请并刊发申请资料的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601281818509806",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-01-28 18:21:09:497",
+      "eiTime": "2026-01-28 18:21:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-29 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2026年第一次临时股东会决议公告",
+      "title_ch": "京新药业:2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601281818509814",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-01-28 18:21:09:479",
+      "eiTime": "2026-01-28 18:21:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-29 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:上海市锦天城律师事务所关于浙江京新药业股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_ch": "京新药业:上海市锦天城律师事务所关于浙江京新药业股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601221818280061",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-01-22 18:09:26:309",
+      "eiTime": "2026-01-22 18:10:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-23 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第四期员工持股计划首次授予部分非交易过户完成公告",
+      "title_ch": "京新药业:第四期员工持股计划首次授予部分非交易过户完成公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601221818280060",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-01-22 18:09:26:301",
+      "eiTime": "2026-01-22 18:10:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-23 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第四期员工持股计划持有人第一次会议决议公告",
+      "title_ch": "京新药业:第四期员工持股计划持有人第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952931",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:376",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:反洗钱及经济制裁管理制度(H股发行上市后适用)(2026年1月制定)",
+      "title_ch": "京新药业:反洗钱及经济制裁管理制度(H股发行上市后适用)(2026年1月制定)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952938",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:356",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关联(连)交易管理办法(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_ch": "京新药业:关联(连)交易管理办法(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952923",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:350",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:募集资金管理办法(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_ch": "京新药业:募集资金管理办法(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952920",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:331",
+      "eiTime": "2026-01-12 20:50:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于修订《公司章程》的公告",
+      "title_ch": "京新药业:关于修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952942",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:344",
+      "eiTime": "2026-01-12 20:50:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:《公司章程》(2026年1月修订)",
+      "title_ch": "京新药业:《公司章程》(2026年1月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952928",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:342",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会秘书与公司秘书工作细则(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_ch": "京新药业:董事会秘书与公司秘书工作细则(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952935",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:356",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事专门会议工作制度(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_ch": "京新药业:独立董事专门会议工作制度(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952932",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:344",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会薪酬与考核委员会议事规则(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_ch": "京新药业:董事会薪酬与考核委员会议事规则(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952937",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:330",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:公司章程(草案)(H股发行上市后适用)",
+      "title_ch": "京新药业:公司章程(草案)(H股发行上市后适用)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952941",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:326",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会提名委员会议事规则(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_ch": "京新药业:董事会提名委员会议事规则(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952921",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:335",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:股东通讯政策(草案)(H股发行并上市后适用)(2026年1月制定)",
+      "title_ch": "京新药业:股东通讯政策(草案)(H股发行并上市后适用)(2026年1月制定)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952940",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        },
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:279",
+      "eiTime": "2026-01-12 20:50:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于制定公司于H股发行上市后适用的〈公司章程(草案)〉及相关议事规则(草案)(H股上市后适用)的公告",
+      "title_ch": "京新药业:关于制定公司于H股发行上市后适用的〈公司章程(草案)〉及相关议事规则(草案)(H股上市后适用)的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952925",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:327",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会议事规则(草案)(H股发行上市后适用)(2026年1月制定)",
+      "title_ch": "京新药业:董事会议事规则(草案)(H股发行上市后适用)(2026年1月制定)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952924",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:275",
+      "eiTime": "2026-01-12 20:50:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:投资者关系管理制度(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_ch": "京新药业:投资者关系管理制度(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952926",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:306",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:境外发行证券和上市相关保密和档案管理工作制度(草案)(H股发行并上市后适用)(2026年1月制定)",
+      "title_ch": "京新药业:境外发行证券和上市相关保密和档案管理工作制度(草案)(H股发行并上市后适用)(2026年1月制定)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952930",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:300",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会审计委员会议事规则(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_ch": "京新药业:董事会审计委员会议事规则(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952934",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:255",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会成员及雇员多元化政策(草案)(H股发行并上市后适用)(2026年1月制定)",
+      "title_ch": "京新药业:董事会成员及雇员多元化政策(草案)(H股发行并上市后适用)(2026年1月制定)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952919",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:297",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于修订或制定公司于H股发行上市后适用的内部治理制度的公告",
+      "title_ch": "京新药业:关于修订或制定公司于H股发行上市后适用的内部治理制度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952933",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:304",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:信息披露管理办法(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_ch": "京新药业:信息披露管理办法(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952927",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:251",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事工作制度(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_ch": "京新药业:独立董事工作制度(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952939",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:291",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于聘请H股发行及上市的审计机构的公告",
+      "title_ch": "京新药业:关于聘请H股发行及上市的审计机构的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952936",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:277",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会战略与ESG委员会议事规则(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_ch": "京新药业:董事会战略与ESG委员会议事规则(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952922",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:257",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:股东会议事规则(草案)(H股发行上市后适用)(2026年1月制定)",
+      "title_ch": "京新药业:股东会议事规则(草案)(H股发行上市后适用)(2026年1月制定)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952929",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-12 20:50:13:159",
+      "eiTime": "2026-01-12 20:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:对外担保管理制度(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_ch": "京新药业:对外担保管理制度(草案)(H股发行上市后适用)(2026年1月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952887",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-01-12 20:48:09:332",
+      "eiTime": "2026-01-12 20:48:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于召开2026年第一次临时股东会的通知",
+      "title_ch": "京新药业:关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952886",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-01-12 20:48:09:311",
+      "eiTime": "2026-01-12 20:49:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事候选人声明与承诺(林倩丽)",
+      "title_ch": "京新药业:独立董事候选人声明与承诺(林倩丽)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952889",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-01-12 20:48:09:300",
+      "eiTime": "2026-01-12 20:49:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事提名人声明与承诺(林倩丽)",
+      "title_ch": "京新药业:独立董事提名人声明与承诺(林倩丽)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952888",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-01-12 20:48:09:295",
+      "eiTime": "2026-01-12 20:49:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于公司发行H股股票并在香港联合交易所有限公司上市的提示性公告",
+      "title_ch": "京新药业:关于公司发行H股股票并在香港联合交易所有限公司上市的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816952885",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-01-12 20:48:09:231",
+      "eiTime": "2026-01-12 20:48:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:公司第九届董事会第三次会议决议公告",
+      "title_ch": "京新药业:公司第九届董事会第三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601071816792815",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-01-07 17:35:10:674",
+      "eiTime": "2026-01-07 17:36:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-08 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:浙江京新药业股份有限公司关于回购公司股份期限届满暨回购实施完成的公告",
+      "title_ch": "京新药业:浙江京新药业股份有限公司关于回购公司股份期限届满暨回购实施完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601041814692796",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-01-04 15:32:07:140",
+      "eiTime": "2026-01-04 15:33:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-05 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:浙江京新药业股份有限公司关于股份回购进展公告",
+      "title_ch": "京新药业:浙江京新药业股份有限公司关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512011791934453",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-12-01 18:10:10:790",
+      "eiTime": "2025-12-01 18:10:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-02 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:浙江京新药业股份有限公司关于股份回购进展公告",
+      "title_ch": "京新药业:浙江京新药业股份有限公司关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510311772553700",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-10-31 16:17:10:513",
+      "eiTime": "2025-10-31 16:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-01 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:浙江京新药业股份有限公司关于股份回购进展公告",
+      "title_ch": "京新药业:浙江京新药业股份有限公司关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771332863",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-29 17:59:09:624",
+      "eiTime": "2025-10-29 18:00:12:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002020%26fn%3D%E4%BA%AC%E6%96%B0%E8%8D%AF%E4%B8%9A%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002020%26fn%3D%E4%BA%AC%E6%96%B0%E8%8D%AF%E4%B8%9A%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年三季度报告",
+      "title_ch": "京新药业:2025年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510201765727582",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-10-20 17:58:06:395",
+      "eiTime": "2025-10-20 17:58:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-21 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:上海市锦天城律师事务所关于浙江京新药业股份有限公司2025年第二次临时股东大会的法律意见书",
+      "title_ch": "京新药业:上海市锦天城律师事务所关于浙江京新药业股份有限公司2025年第二次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510201765727584",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-10-20 17:58:06:362",
+      "eiTime": "2025-10-20 17:59:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-21 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:浙江京新药业股份有限公司2025年第二次临时股东会决议公告",
+      "title_ch": "京新药业:浙江京新药业股份有限公司2025年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762024164",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-10-14 17:31:10:560",
+      "eiTime": "2025-10-14 17:31:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于浙江京新药业股份有限公司第四期员工持股计划的法律意见书",
+      "title_ch": "京新药业:关于浙江京新药业股份有限公司第四期员工持股计划的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510101759660756",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-10-10 20:59:14:302",
+      "eiTime": "2025-10-10 20:59:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-11 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年第一次临时股东大会决议公告",
+      "title_ch": "京新药业:2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510101759664959",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-10 20:59:14:360",
+      "eiTime": "2025-10-10 20:59:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-11 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第九届董事会第一次会议决议公告",
+      "title_ch": "京新药业:第九届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510101759664960",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-10-10 20:59:14:283",
+      "eiTime": "2025-10-10 21:00:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-11 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于选举产生第九届董事会职工代表董事的公告",
+      "title_ch": "京新药业:关于选举产生第九届董事会职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510101759664957",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-10-10 20:59:14:304",
+      "eiTime": "2025-10-10 20:59:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-11 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:上海市锦天城律师事务所关于浙江京新药业股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_ch": "京新药业:上海市锦天城律师事务所关于浙江京新药业股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510091758984956",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-10-09 18:33:14:462",
+      "eiTime": "2025-10-09 18:34:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-10 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于股份回购进展公告",
+      "title_ch": "京新药业:关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752913699",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-29 20:15:14:406",
+      "eiTime": "2025-09-29 20:16:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第八届监事会第十五次会议决议公告",
+      "title_ch": "京新药业:第八届监事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752913685",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2025-09-29 20:15:14:403",
+      "eiTime": "2025-09-29 20:16:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会薪酬与考核委员会关于公司第四期员工持股计划(草案)相关事项的意见",
+      "title_ch": "京新药业:董事会薪酬与考核委员会关于公司第四期员工持股计划(草案)相关事项的意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752913657",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2025-09-29 20:15:14:399",
+      "eiTime": "2025-09-29 20:15:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第四期员工持股计划(草案)",
+      "title_ch": "京新药业:第四期员工持股计划(草案)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752913718",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2025-09-29 20:15:14:323",
+      "eiTime": "2025-09-29 20:15:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第四期员工持股计划(草案)摘要",
+      "title_ch": "京新药业:第四期员工持股计划(草案)摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752913714",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-09-29 20:15:14:410",
+      "eiTime": "2025-09-29 20:16:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于召开2025年第二次临时股东会的通知",
+      "title_ch": "京新药业:关于召开2025年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752913671",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-29 20:15:14:396",
+      "eiTime": "2025-09-29 20:16:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第八届董事会第十八次会议决议公告",
+      "title_ch": "京新药业:第八届董事会第十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752913701",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        },
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-29 20:15:14:260",
+      "eiTime": "2025-09-29 20:16:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第四期员工持股计划管理办法",
+      "title_ch": "京新药业:第四期员工持股计划管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752910855",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2025-09-29 20:15:13:023",
+      "eiTime": "2025-09-29 20:15:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:上海荣正企业咨询服务(集团)股份有限公司关于浙江京新药业股份有限公司第四期员工持股计划(草案)之独立财务顾问报告",
+      "title_ch": "京新药业:上海荣正企业咨询服务(集团)股份有限公司关于浙江京新药业股份有限公司第四期员工持股计划(草案)之独立财务顾问报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817323",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:411",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会议事规则(2025年9月修订)",
+      "title_ch": "京新药业:董事会议事规则(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817315",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:370",
+      "eiTime": "2025-09-24 19:25:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事提名人声明与承诺(黄韬)",
+      "title_ch": "京新药业:独立董事提名人声明与承诺(黄韬)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817320",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:370",
+      "eiTime": "2025-09-24 19:25:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:对外担保管理制度(2025年9月修订)",
+      "title_ch": "京新药业:对外担保管理制度(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817310",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:368",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会提名委员会议事规则(2025年9月修订)",
+      "title_ch": "京新药业:董事会提名委员会议事规则(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817321",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:355",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:委托理财制度(2025年9月修订)",
+      "title_ch": "京新药业:委托理财制度(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817312",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:350",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会战略委员会议事规则(2025年9月修订)",
+      "title_ch": "京新药业:董事会战略委员会议事规则(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817325",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:345",
+      "eiTime": "2025-09-24 19:25:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:市值管理制度(2025年9月制定)",
+      "title_ch": "京新药业:市值管理制度(2025年9月制定)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817324",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:340",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第八届董事会第十七次会议决议公告",
+      "title_ch": "京新药业:第八届董事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817306",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:345",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会审计委员会议事规则(2025年9月修订)",
+      "title_ch": "京新药业:董事会审计委员会议事规则(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817318",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:348",
+      "eiTime": "2025-09-24 19:25:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事候选人声明与承诺(雷英)",
+      "title_ch": "京新药业:独立董事候选人声明与承诺(雷英)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817309",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:349",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事提名人声明与承诺(徐攀)",
+      "title_ch": "京新药业:独立董事提名人声明与承诺(徐攀)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817327",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:329",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关联交易管理办法(2025年9月修订)",
+      "title_ch": "京新药业:关联交易管理办法(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817311",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:329",
+      "eiTime": "2025-09-24 19:25:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:公司章程(2025年9月修订)",
+      "title_ch": "京新药业:公司章程(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817313",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:331",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于董事会换届选举的公告",
+      "title_ch": "京新药业:关于董事会换届选举的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817316",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:326",
+      "eiTime": "2025-09-24 19:25:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:募集资金管理办法(2025年9月修订)",
+      "title_ch": "京新药业:募集资金管理办法(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817307",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:317",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事、高级管理人员离职管理制度(2025年9月制定)",
+      "title_ch": "京新药业:董事、高级管理人员离职管理制度(2025年9月制定)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817329",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:305",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事津贴制度(2025年9月修订)",
+      "title_ch": "京新药业:独立董事津贴制度(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817314",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:296",
+      "eiTime": "2025-09-24 19:25:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事候选人声明与承诺(徐攀)",
+      "title_ch": "京新药业:独立董事候选人声明与承诺(徐攀)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817308",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:290",
+      "eiTime": "2025-09-24 19:25:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:薪酬与考核委员会议事规则(2025年9月修订)",
+      "title_ch": "京新药业:薪酬与考核委员会议事规则(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817319",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:300",
+      "eiTime": "2025-09-24 19:25:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事工作制度(2025年9月修订)",
+      "title_ch": "京新药业:独立董事工作制度(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817322",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:289",
+      "eiTime": "2025-09-24 19:25:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于修订《公司章程》的公告",
+      "title_ch": "京新药业:关于修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817305",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:279",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事提名人声明与承诺(雷英)",
+      "title_ch": "京新药业:独立董事提名人声明与承诺(雷英)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817328",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:266",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第八届监事会第十四次会议决议公告",
+      "title_ch": "京新药业:第八届监事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817317",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:13:201",
+      "eiTime": "2025-09-24 19:26:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:外汇套期保值业务管理制度(2025年9月修订)",
+      "title_ch": "京新药业:外汇套期保值业务管理制度(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817299",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:07:280",
+      "eiTime": "2025-09-24 19:26:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:投资者关系管理制度(2025年9月修订)",
+      "title_ch": "京新药业:投资者关系管理制度(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817303",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:07:271",
+      "eiTime": "2025-09-24 19:26:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于召开2025年第一次临时股东大会的通知",
+      "title_ch": "京新药业:关于召开2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817302",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:07:275",
+      "eiTime": "2025-09-24 19:25:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事候选人声明与承诺(黄韬)",
+      "title_ch": "京新药业:独立董事候选人声明与承诺(黄韬)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817300",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:07:276",
+      "eiTime": "2025-09-24 19:25:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:股东会议事规则(2025年9月修订)",
+      "title_ch": "京新药业:股东会议事规则(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817304",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:07:256",
+      "eiTime": "2025-09-24 19:26:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:内部审计制度(2025年9月修订)",
+      "title_ch": "京新药业:内部审计制度(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509241749817301",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-24 19:25:07:237",
+      "eiTime": "2025-09-24 19:25:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事专门会议工作制度(2025年9月修订)",
+      "title_ch": "京新药业:独立董事专门会议工作制度(2025年9月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509031738470232",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-09-03 17:44:08:377",
+      "eiTime": "2025-09-03 17:45:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-04 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于股份回购进展公告",
+      "title_ch": "京新药业:关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735447818",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-08-27 18:03:45:564",
+      "eiTime": "2025-08-27 18:03:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "324",
+      "title": "京新药业:002020京新药业投资者关系管理信息20250827",
+      "title_ch": "京新药业:002020京新药业投资者关系管理信息20250827",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734893125",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2025-08-26 19:57:12:561",
+      "eiTime": "2025-08-26 19:58:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年半年度募集资金存放与使用情况专项报告",
+      "title_ch": "京新药业:2025年半年度募集资金存放与使用情况专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734893861",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-26 19:57:12:498",
+      "eiTime": "2025-08-26 19:58:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:半年报监事会决议公告",
+      "title_ch": "京新药业:半年报监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734893880",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-26 19:57:12:481",
+      "eiTime": "2025-08-26 19:57:42:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002020%26fn%3D%E4%BA%AC%E6%96%B0%E8%8D%AF%E4%B8%9A%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002020%26fn%3D%E4%BA%AC%E6%96%B0%E8%8D%AF%E4%B8%9A%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年半年度报告",
+      "title_ch": "京新药业:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734893134",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2025-08-26 19:57:12:482",
+      "eiTime": "2025-08-26 19:58:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:平安证券股份有限公司关于浙江京新药业股份有限公司使用部分闲置募集资金暂时补充流动资金的核查意见",
+      "title_ch": "京新药业:平安证券股份有限公司关于浙江京新药业股份有限公司使用部分闲置募集资金暂时补充流动资金的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734893150",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2025-08-26 19:57:12:438",
+      "eiTime": "2025-08-26 19:58:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "京新药业:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734893149",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002005",
+          "column_name": "半年度财务报告"
+        }
+      ],
+      "display_time": "2025-08-26 19:57:12:380",
+      "eiTime": "2025-08-26 19:57:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年半年度财务报告",
+      "title_ch": "京新药业:2025年半年度财务报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734893154",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002004",
+          "column_name": "募集资金补充流动资金"
+        }
+      ],
+      "display_time": "2025-08-26 19:57:12:319",
+      "eiTime": "2025-08-26 19:58:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于使用部分闲置募集资金暂时补充流动资金的公告",
+      "title_ch": "京新药业:关于使用部分闲置募集资金暂时补充流动资金的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734893112",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-26 19:56:10:599",
+      "eiTime": "2025-08-26 19:57:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:半年报董事会决议公告",
+      "title_ch": "京新药业:半年报董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734893105",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-26 19:56:10:563",
+      "eiTime": "2025-08-26 19:57:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年半年度报告摘要",
+      "title_ch": "京新药业:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151727899167",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002005",
+          "column_name": "归还募集资金"
+        }
+      ],
+      "display_time": "2025-08-15 11:49:08:587",
+      "eiTime": "2025-08-15 11:50:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-15 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于归还募集资金的公告",
+      "title_ch": "京新药业:关于归还募集资金的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508071723199434",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        }
+      ],
+      "display_time": "2025-08-07 18:13:20:627",
+      "eiTime": "2025-08-07 18:13:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-08 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于与GedeonRichterPlc.签署专利许可协议的公告",
+      "title_ch": "京新药业:关于与GedeonRichterPlc.签署专利许可协议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508011719597322",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-08-01 16:54:12:317",
+      "eiTime": "2025-08-01 16:55:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-02 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于股份回购进展公告",
+      "title_ch": "京新药业:关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507011701008177",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-07-01 16:27:32:305",
+      "eiTime": "2025-07-01 16:28:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-02 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于股份回购进展公告",
+      "title_ch": "京新药业:关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506031684128933",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-03 16:25:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-04 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于股份回购进展公告",
+      "title_ch": "京新药业:关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505211676738071",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-21 21:59:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-22 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2024年年度权益分派实施公告",
+      "title_ch": "京新药业:2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505211676695576",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001002",
+          "column_name": "回购方案修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-21 20:13:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-22 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于调整回购股份价格上限的公告",
+      "title_ch": "京新药业:关于调整回购股份价格上限的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505071668962030",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-07 18:02:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-08 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于回购公司股份比例达到5%暨回购进展的公告",
+      "title_ch": "京新药业:关于回购公司股份比例达到5%暨回购进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504271663303752",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-27 15:35:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-28 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2025年一季度报告",
+      "title_ch": "京新药业:2025年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661715099",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 19:25:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:上海市锦天城律师事务所关于浙江京新药业股份有限公司2024年度股东大会的法律意见书",
+      "title_ch": "京新药业:上海市锦天城律师事务所关于浙江京新药业股份有限公司2024年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661715062",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 19:25:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2024年度股东大会决议公告",
+      "title_ch": "京新药业:2024年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504221660544741",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-22 17:52:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "324",
+      "title": "京新药业:002020京新药业投资者关系管理信息20250422",
+      "title_ch": "京新药业:002020京新药业投资者关系管理信息20250422",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654809606",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 17:12:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于举行2024年度网上业绩说明会的公告",
+      "title_ch": "京新药业:关于举行2024年度网上业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504081653285211",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-08 17:13:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-09 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于股份回购进展公告",
+      "title_ch": "京新药业:关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504031650873532",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-03 17:45:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "324",
+      "title": "京新药业:002020京新药业投资者关系管理信息20250403",
+      "title_ch": "京新药业:002020京新药业投资者关系管理信息20250403",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392221",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:监事会决议公告",
+      "title_ch": "京新药业:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392213",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于对全资子公司提供担保的公告",
+      "title_ch": "京新药业:关于对全资子公司提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392207",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会决议公告",
+      "title_ch": "京新药业:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392214",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会审计委员会对会计师事务所2024年度履职情况评估及履行监督职责情况的报告",
+      "title_ch": "京新药业:董事会审计委员会对会计师事务所2024年度履职情况评估及履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392240",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:年度关联方资金占用专项审计报告",
+      "title_ch": "京新药业:年度关联方资金占用专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392234",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:独立董事年度述职报告",
+      "title_ch": "京新药业:独立董事年度述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392205",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2024年年度审计报告",
+      "title_ch": "京新药业:2024年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392200",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:年度募集资金使用鉴证报告",
+      "title_ch": "京新药业:年度募集资金使用鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392233",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2024年年度报告摘要",
+      "title_ch": "京新药业:2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392196",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:董事会对独立董事独立性评估的专项意见",
+      "title_ch": "京新药业:董事会对独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392211",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:40:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002020%26fn%3D%E4%BA%AC%E6%96%B0%E8%8D%AF%E4%B8%9A%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002020%26fn%3D%E4%BA%AC%E6%96%B0%E8%8D%AF%E4%B8%9A%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2024年年度报告",
+      "title_ch": "京新药业:2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392232",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:内部控制审计报告",
+      "title_ch": "京新药业:内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392219",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于开展外汇套期保值业务的公告",
+      "title_ch": "京新药业:关于开展外汇套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392241",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于2024年度利润分配方案的公告",
+      "title_ch": "京新药业:关于2024年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392209",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:38:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2024年度监事会工作报告",
+      "title_ch": "京新药业:2024年度监事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392242",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:平安证券关于京新药业2024年募集资金存放与使用情况专项核查意见",
+      "title_ch": "京新药业:平安证券关于京新药业2024年募集资金存放与使用情况专项核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392224",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于变更证券事务代表的公告",
+      "title_ch": "京新药业:关于变更证券事务代表的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392218",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2024年社会责任报告",
+      "title_ch": "京新药业:2024年社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392228",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于续聘2025年度审计机构的公告",
+      "title_ch": "京新药业:关于续聘2025年度审计机构的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392236",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        },
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于使用闲置自有资金进行委托理财的公告",
+      "title_ch": "京新药业:关于使用闲置自有资金进行委托理财的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392202",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:内部控制自我评价报告",
+      "title_ch": "京新药业:内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392197",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        },
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:年度募集资金使用情况专项说明",
+      "title_ch": "京新药业:年度募集资金使用情况专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392223",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于会计政策变更的公告",
+      "title_ch": "京新药业:关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392226",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于2025年度日常关联交易预计的公告",
+      "title_ch": "京新药业:关于2025年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650392239",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:37:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:年度股东大会通知",
+      "title_ch": "京新药业:年度股东大会通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503311649614826",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-31 17:11:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-01 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于股份回购进展公告",
+      "title_ch": "京新药业:关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503211645574234",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-21 17:17:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-22 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于回购公司股份比例达到4%暨回购进展的公告",
+      "title_ch": "京新药业:关于回购公司股份比例达到4%暨回购进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503071644151984",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001002",
+          "column_name": "回购方案修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-07 17:35:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-08 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于调整回购股份方案的公告",
+      "title_ch": "京新药业:关于调整回购股份方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503071644151983",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-07 17:35:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-08 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第八届董事会第十三次会议决议公告",
+      "title_ch": "京新药业:第八届董事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503021643656322",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-02 15:32:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-03 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于回购公司股份比例达到3%暨回购进展的公告",
+      "title_ch": "京新药业:关于回购公司股份比例达到3%暨回购进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502131643051900",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-13 17:02:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-14 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于回购公司股份比例达到2%暨回购进展的公告",
+      "title_ch": "京新药业:关于回购公司股份比例达到2%暨回购进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502041642771218",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-04 16:17:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-05 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于股份回购进展公告",
+      "title_ch": "京新药业:关于股份回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501241642522515",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-24 17:08:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于回购公司股份比例达到1%暨回购进展的公告",
+      "title_ch": "京新药业:关于回购公司股份比例达到1%暨回购进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501171642207393",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-17 17:47:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-17 12:00:00",
+      "source_type": "324",
+      "title": "京新药业:002020京新药业投资者关系管理信息20250117",
+      "title_ch": "京新药业:002020京新药业投资者关系管理信息20250117",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501121641896359",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-12 15:32:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-13 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于首次回购公司股份的公告",
+      "title_ch": "京新药业:关于首次回购公司股份的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501091641873222",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-09 18:04:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-10 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
+      "title_ch": "京新药业:关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501091641873228",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009002001",
+          "column_name": "回购报告书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-09 18:04:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-10 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:回购报告书",
+      "title_ch": "京新药业:回购报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501081641855612",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001001",
+          "column_name": "回购预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-08 16:31:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-09 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于回购股份方案的公告",
+      "title_ch": "京新药业:关于回购股份方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501081641855614",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-08 16:32:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-09 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:第八届董事会第十二次会议决议公告",
+      "title_ch": "京新药业:第八届董事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411281641106558",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-28 18:13:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-29 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:关于地达西尼胶囊纳入国家医保目录的公告",
+      "title_ch": "京新药业:关于地达西尼胶囊纳入国家医保目录的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410241640462725",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "22181754018954",
+          "market_code": "0",
+          "short_name": "京新药业",
+          "stock_code": "002020"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-24 16:49:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-25 12:00:00",
+      "source_type": "331",
+      "title": "京新药业:2024年三季度报告",
+      "title_ch": "京新药业:2024年三季度报告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 216,
+  "last_query_fetched": 216
+}

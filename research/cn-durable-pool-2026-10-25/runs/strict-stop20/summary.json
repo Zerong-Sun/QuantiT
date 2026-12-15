@@ -1,0 +1,22 @@
+{
+  "total_return": -0.04890479296121364,
+  "cagr": -0.049068545924294216,
+  "max_drawdown": -0.11700849703407101,
+  "sharpe": -0.4001119702722307,
+  "annual_volatility": 0.11062285978913056,
+  "fills": 127,
+  "completed_cycles": 18,
+  "average_exposure": 0.45005358189317063,
+  "costs": 2555.906555074336,
+  "turnover_annual": 2.4872389069755743,
+  "begin": "2025-10-24",
+  "end": "2026-10-23",
+  "mode": "strict",
+  "case": "stop20",
+  "stop": 0.2,
+  "window": 252,
+  "cost": 1,
+  "traded_names": 34,
+  "worst_position_float": -0.21566161778062753,
+  "path": "research/cn-durable-pool-2026-10-25/runs/strict-stop20"
+}

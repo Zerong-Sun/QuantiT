@@ -428,12 +428,12 @@ def test_hk_quality_book_spec_is_promotable() -> None:
     assert len(spec.grid) == 6
 
 
-def test_cn_quality_book_spec_is_promotable() -> None:
+def test_cn_quality_book_requires_unbiased_evidence_before_auto_promotion() -> None:
     from quantit.research.specs import get_spec
 
     spec = get_spec("cn_quality_book")
     assert spec.kind == "multi"
-    assert spec.promote is True
+    assert spec.promote is False
     assert spec.extra_keys == ()
     assert len(spec.grid) == 6
 

@@ -1,0 +1,4762 @@
+{
+  "list": [
+    {
+      "art_code": "AN202609181829615421",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-09-18 15:55:00:705",
+      "eiTime": "2026-09-18 15:55:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-19 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2026年半年度权益分派实施公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2026年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828629756",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-28 17:10:29:297",
+      "eiTime": "2026-08-28 17:10:51:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603027%26fn%3D%E5%8D%83%E7%A6%BE%E5%91%B3%E4%B8%9A%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603027%26fn%3D%E5%8D%83%E7%A6%BE%E5%91%B3%E4%B8%9A%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2026年半年度报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828629750",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-28 17:10:28:299",
+      "eiTime": "2026-08-28 17:11:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2026年半年度报告摘要",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828629741",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-28 17:10:26:454",
+      "eiTime": "2026-08-28 17:11:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于会计政策变更的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828629745",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-08-28 17:10:26:458",
+      "eiTime": "2026-08-28 17:11:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司董事会秘书工作细则(2026年8月修订)",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司董事会秘书工作细则(2026年8月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828629747",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-08-28 17:10:26:427",
+      "eiTime": "2026-08-28 17:11:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买国债逆回购的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买国债逆回购的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828629744",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-08-28 17:10:26:411",
+      "eiTime": "2026-08-28 17:11:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于2026年半年度利润分配方案的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于2026年半年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828629748",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-28 17:10:26:412",
+      "eiTime": "2026-08-28 17:11:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于参加四川辖区2026年投资者网上集体接待日及半年度报告业绩说明会活动的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于参加四川辖区2026年投资者网上集体接待日及半年度报告业绩说明会活动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828629742",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-28 17:10:26:319",
+      "eiTime": "2026-08-28 17:11:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司第五届董事会第十四次会议决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司第五届董事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828629743",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-08-28 17:10:26:319",
+      "eiTime": "2026-08-28 17:11:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2026年半年度经营数据公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2026年半年度经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828629746",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-08-28 17:10:26:319",
+      "eiTime": "2026-08-28 17:11:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于增补董事会专门委员会委员的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于增补董事会专门委员会委员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607311827530147",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-07-31 17:13:32:379",
+      "eiTime": "2026-07-31 17:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-01 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于控股股东部分股份质押的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于控股股东部分股份质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607161827027951",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-07-16 18:07:19:365",
+      "eiTime": "2026-07-16 18:08:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-17 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年度权益分派实施公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607071826776667",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-07-07 18:28:51:349",
+      "eiTime": "2026-07-07 18:29:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-08 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于股权激励限制性股票回购注销实施公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于股权激励限制性股票回购注销实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607061826750674",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "2026-07-06 18:46:59:326",
+      "eiTime": "2026-07-06 18:47:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-07 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于向特定对象发行股票限售股上市流通公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于向特定对象发行股票限售股上市流通公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607061826750673",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-07-06 18:46:50:589",
+      "eiTime": "2026-07-06 18:47:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-07 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:招商证券股份有限公司关于千禾味业食品股份有限公司2022年度向特定对象发行股票限售股上市流通的核查意见",
+      "title_ch": "千禾味业:招商证券股份有限公司关于千禾味业食品股份有限公司2022年度向特定对象发行股票限售股上市流通的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606291826545566",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-29 18:35:54:375",
+      "eiTime": "2026-06-29 18:36:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年年度股东会决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606291826545564",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-29 18:35:45:497",
+      "eiTime": "2026-06-29 18:36:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:北京金杜(成都)律师事务所关于千禾味业食品股份有限公司2025年年度股东会的法律意见书",
+      "title_ch": "千禾味业:北京金杜(成都)律师事务所关于千禾味业食品股份有限公司2025年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606251823844941",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-06-25 15:33:33:444",
+      "eiTime": "2026-06-25 15:34:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-26 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于控股股东部分股份质押的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于控股股东部分股份质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606101823423043",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-06-10 16:48:43:509",
+      "eiTime": "2026-06-10 16:49:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-11 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年年度股东会会议资料",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年年度股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823289846",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-06-05 17:26:52:845",
+      "eiTime": "2026-06-05 15:42:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于召开2025年年度股东会的通知",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823289843",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-06-05 17:27:16:943",
+      "eiTime": "2026-06-05 15:43:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606011823125794",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-01 16:28:22:383",
+      "eiTime": "2026-06-01 16:29:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-02 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司第五届董事会第十三次会议决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司第五届董事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606011823125795",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-01 16:28:22:402",
+      "eiTime": "2026-06-01 16:29:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-02 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于未来三年(2026-2028年度)股东分红回报规划的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于未来三年(2026-2028年度)股东分红回报规划的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606011823125792",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-06-01 16:28:22:403",
+      "eiTime": "2026-06-01 16:29:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-02 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于提请股东会授权董事会制定并执行2026年度中期分红方案的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于提请股东会授权董事会制定并执行2026年度中期分红方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821840342",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-30 16:56:45:519",
+      "eiTime": "2026-04-30 16:57:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于召开2025年年度暨2026年第一季度业绩说明会的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于召开2025年年度暨2026年第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821840347",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-30 16:56:45:521",
+      "eiTime": "2026-04-30 16:57:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司第五届董事会第十二次会议决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司第五届董事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821840344",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-04-30 16:56:45:497",
+      "eiTime": "2026-04-30 16:57:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于公司董事、财务负责人离任暨补选非独立董事、调整董事会专门委员会委员、聘任财务负责人和证券事务代表的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于公司董事、财务负责人离任暨补选非独立董事、调整董事会专门委员会委员、聘任财务负责人和证券事务代表的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763362",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:55:585",
+      "eiTime": "2026-04-29 19:17:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于回购注销部分限制性股票减资通知债权人的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于回购注销部分限制性股票减资通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763367",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:55:469",
+      "eiTime": "2026-04-29 19:16:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于2025年度“提质增效重回报”行动方案评估报告暨2026年度“提质增效重回报”专项行动方案的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于2025年度“提质增效重回报”行动方案评估报告暨2026年度“提质增效重回报”专项行动方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763361",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:55:511",
+      "eiTime": "2026-04-29 19:16:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:北京市金杜(深圳)律师事务所关于千禾味业食品股份有限公司2022年限制性股票激励计划回购注销部分限制性股票的法律意见书",
+      "title_ch": "千禾味业:北京市金杜(深圳)律师事务所关于千禾味业食品股份有限公司2022年限制性股票激励计划回购注销部分限制性股票的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763359",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:55:480",
+      "eiTime": "2026-04-29 19:16:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司对会计师事务所2025年度履职情况评估报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司对会计师事务所2025年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763318",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:405",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司总裁工作制度(2026年4月修订)",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司总裁工作制度(2026年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763321",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001006",
+          "column_name": "股权激励行权价（数量）调整"
+        },
+        {
+          "column_code": "001002007003009001002",
+          "column_name": "回购方案修订"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:406",
+      "eiTime": "2026-04-29 19:16:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于调整2022年限制性股票激励计划限制性股票回购数量及价格并回购注销部分限制性股票的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于调整2022年限制性股票激励计划限制性股票回购数量及价格并回购注销部分限制性股票的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763335",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:443",
+      "eiTime": "2026-04-29 19:16:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年度内部控制评价报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763332",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:442",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:信永中和会计师事务所关于千禾味业食品股份有限公司2025年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_ch": "千禾味业:信永中和会计师事务所关于千禾味业食品股份有限公司2025年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763323",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:443",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于2025年度利润分配预案的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于2025年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763311",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:434",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于制定、修订部分管理制度的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于制定、修订部分管理制度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763306",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:443",
+      "eiTime": "2026-04-29 19:20:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年内控审计报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年内控审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763324",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:478",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司董事会审计委员会对会计师事务所2025年度履行监督职责情况报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司董事会审计委员会对会计师事务所2025年度履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763333",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:336",
+      "eiTime": "2026-04-29 19:20:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年度审计报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763317",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:434",
+      "eiTime": "2026-04-29 19:16:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司第五届董事会第十一次会议决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司第五届董事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763312",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:500",
+      "eiTime": "2026-04-29 19:16:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年年度报告摘要",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763316",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:336",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年度经营数据公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年度经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763337",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:407",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于调整闲置自有资金现金管理额度的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于调整闲置自有资金现金管理额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763322",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:407",
+      "eiTime": "2026-04-29 19:16:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2026年第一季度报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763334",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:357",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763308",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:327",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于2026年度董事、高级管理人员薪酬方案的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于2026年度董事、高级管理人员薪酬方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763309",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        },
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:327",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司董事会薪酬与考核委员会关于调整2022年限制性股票激励计划限制性股票回购数量及价格并回购注销部分限制性股票的核查意见",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司董事会薪酬与考核委员会关于调整2022年限制性股票激励计划限制性股票回购数量及价格并回购注销部分限制性股票的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763327",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:327",
+      "eiTime": "2026-04-29 19:16:19:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603027%26fn%3D%E5%8D%83%E7%A6%BE%E5%91%B3%E4%B8%9A%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603027%26fn%3D%E5%8D%83%E7%A6%BE%E5%91%B3%E4%B8%9A%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年年度报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763320",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:327",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2026年一季度经营数据公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2026年一季度经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763313",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:302",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司董事会关于2025年度募集资金存放与实际使用情况的专项报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司董事会关于2025年度募集资金存放与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763307",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:336",
+      "eiTime": "2026-04-29 19:16:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年度社会责任报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年度社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763326",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        },
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:335",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司董事会对公司独立董事独立性评估的专项意见",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司董事会对公司独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763328",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:357",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司董事、高级管理人员持股管理制度",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司董事、高级管理人员持股管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763325",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:356",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于变更注册资本并修订《公司章程》的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于变更注册资本并修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763315",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:302",
+      "eiTime": "2026-04-29 19:20:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:信永中和会计师事务所关于千禾味业食品股份有限公司2025年度募集资金存放、管理与实际使用情况的鉴证报告",
+      "title_ch": "千禾味业:信永中和会计师事务所关于千禾味业食品股份有限公司2025年度募集资金存放、管理与实际使用情况的鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763331",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006006",
+          "column_name": "借贷"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:356",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于申请银行授信额度的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于申请银行授信额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763314",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:336",
+      "eiTime": "2026-04-29 19:16:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司独立董事2025年度述职报告(何真、罗宏、唐小飞)",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司独立董事2025年度述职报告(何真、罗宏、唐小飞)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763319",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:336",
+      "eiTime": "2026-04-29 19:16:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于2025年度募集资金存放与实际使用情况的专项报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于2025年度募集资金存放与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763329",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:299",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:招商证券股份有限公司关于千禾味业食品股份有限公司2025年度募集资金存放与使用情况的专项核查报告",
+      "title_ch": "千禾味业:招商证券股份有限公司关于千禾味业食品股份有限公司2025年度募集资金存放与使用情况的专项核查报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763310",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:327",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763330",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:327",
+      "eiTime": "2026-04-29 19:16:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司章程(2026年4月修订)",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司章程(2026年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763336",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-04-29 19:15:47:302",
+      "eiTime": "2026-04-29 19:16:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司董事会议事规则(2026年4月修订)",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司董事会议事规则(2026年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821502299",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-04-23 17:58:14:725",
+      "eiTime": "2026-04-23 17:59:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821116508",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2026-04-10 16:28:45:512",
+      "eiTime": "2026-04-10 16:29:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于持股5%以上股东及其一致行动人权益变动触及1%刻度的提示性公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于持股5%以上股东及其一致行动人权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867658",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2026-03-30 19:16:26:392",
+      "eiTime": "2026-03-30 19:17:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业关于持股5%以上股东及其一致行动人权益变动触及1%及5%刻度的提示性公告",
+      "title_ch": "千禾味业:千禾味业关于持股5%以上股东及其一致行动人权益变动触及1%及5%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867656",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2026-03-30 19:16:07:262",
+      "eiTime": "2026-03-30 19:17:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业持股5%以上股东简式权益变动报告书",
+      "title_ch": "千禾味业:千禾味业持股5%以上股东简式权益变动报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820769341",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-03-26 17:42:39:325",
+      "eiTime": "2026-03-26 17:42:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603201820669801",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-20 17:22:08:305",
+      "eiTime": "2026-03-20 17:23:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-21 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司第五届董事会第十次会议决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司第五届董事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603201820669802",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-03-20 17:22:08:355",
+      "eiTime": "2026-03-20 17:23:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-21 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金进行现金管理的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金进行现金管理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603181820623824",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-03-18 17:50:16:312",
+      "eiTime": "2026-03-18 17:51:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-19 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601301818586704",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-01-30 17:42:55:349",
+      "eiTime": "2026-01-30 17:43:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-31 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601271818470119",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-01-27 18:13:38:299",
+      "eiTime": "2026-01-27 18:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-28 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601231818333828",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-01-23 17:51:26:344",
+      "eiTime": "2026-01-23 17:51:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-24 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816945627",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-01-12 16:58:27:376",
+      "eiTime": "2026-01-12 16:59:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司第五届董事会第九次会议决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司第五届董事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816945629",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-12 16:58:27:346",
+      "eiTime": "2026-01-12 16:59:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司董事、高级管理人员薪酬管理制度",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司董事、高级管理人员薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512291810621072",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-29 16:13:11:335",
+      "eiTime": "2025-12-29 16:14:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司第五届董事会第八次会议决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司第五届董事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512291810621070",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-29 16:13:11:329",
+      "eiTime": "2025-12-29 16:14:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于开展期货套期保值业务的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于开展期货套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512291810621073",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-29 16:13:11:336",
+      "eiTime": "2025-12-29 16:14:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于开展期货套期保值业务的可行性分析报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于开展期货套期保值业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512291810621074",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-29 16:13:11:289",
+      "eiTime": "2025-12-29 16:14:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司期货套期保值业务管理制度(2025年12月)",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司期货套期保值业务管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771927900",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-10-30 16:46:50:844",
+      "eiTime": "2025-10-30 16:47:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买国债逆回购的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买国债逆回购的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771927904",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-30 16:46:50:775",
+      "eiTime": "2025-10-30 16:47:36:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603027%26fn%3D%E5%8D%83%E7%A6%BE%E5%91%B3%E4%B8%9A%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603027%26fn%3D%E5%8D%83%E7%A6%BE%E5%91%B3%E4%B8%9A%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年第三季度报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771927897",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-30 16:46:50:776",
+      "eiTime": "2025-10-30 16:48:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司第五届董事会第七次会议决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司第五届董事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771927898",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-10-30 16:46:50:769",
+      "eiTime": "2025-10-30 16:48:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年三季度经营数据公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年三季度经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510151762680712",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-10-15 18:52:48:705",
+      "eiTime": "2025-10-15 18:53:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年半年度权益分派实施公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752852189",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-09-29 17:57:36:482",
+      "eiTime": "2025-09-29 17:58:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年第一次临时股东会决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752852186",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-29 17:57:36:485",
+      "eiTime": "2025-09-29 17:58:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:北京金杜(成都)律师事务所关于千禾味业食品股份有限公司2025年第一次临时股东会的法律意见书",
+      "title_ch": "千禾味业:北京金杜(成都)律师事务所关于千禾味业食品股份有限公司2025年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748486426",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-09-22 16:02:56:378",
+      "eiTime": "2025-09-22 16:03:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年第一次临时股东会会议资料",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509121742350774",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-09-12 15:32:37:297",
+      "eiTime": "2025-09-12 15:32:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-13 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于召开2025年第一次临时股东会的通知",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于召开2025年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509081740340623",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-08 15:32:14:546",
+      "eiTime": "2025-09-08 15:33:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-09 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于参加四川辖区2025年投资者网上集体接待日活动及2025年半年度报告业绩说明会的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于参加四川辖区2025年投资者网上集体接待日活动及2025年半年度报告业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735483933",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2025-08-27 19:26:07:430",
+      "eiTime": "2025-08-27 19:27:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于2025年半年度募集资金存放与实际使用情况的专项报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于2025年半年度募集资金存放与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735483936",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-27 19:26:07:413",
+      "eiTime": "2025-08-27 19:28:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司第五届董事会第六次会议决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司第五届董事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735483932",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2025-08-27 19:26:07:418",
+      "eiTime": "2025-08-27 19:30:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年半年度审计报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年半年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735483935",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-27 19:26:07:307",
+      "eiTime": "2025-08-27 19:27:32:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603027%26fn%3D%E5%8D%83%E7%A6%BE%E5%91%B3%E4%B8%9A%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603027%26fn%3D%E5%8D%83%E7%A6%BE%E5%91%B3%E4%B8%9A%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年半年度报告全文",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年半年度报告全文",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735483934",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-08-27 19:26:07:413",
+      "eiTime": "2025-08-27 19:28:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于董事、高级管理人员辞职暨选举职工代表董事的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于董事、高级管理人员辞职暨选举职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735483937",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-08-27 19:26:07:307",
+      "eiTime": "2025-08-27 19:28:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于2025年半年度利润分配及资本公积金转增股本预案的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于2025年半年度利润分配及资本公积金转增股本预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735483931",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-27 19:25:57:328",
+      "eiTime": "2025-08-27 19:27:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年半年度报告摘要",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735483930",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-08-27 19:25:57:247",
+      "eiTime": "2025-08-27 19:28:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2025年半年度经营数据公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2025年半年度经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508201731058780",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-08-20 15:31:38:373",
+      "eiTime": "2025-08-20 15:32:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-21 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业关于使用闲置自有资金购买国债逆回购的公告",
+      "title_ch": "千禾味业:千禾味业关于使用闲置自有资金购买国债逆回购的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507231714253824",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-07-23 18:17:47:161",
+      "eiTime": "2025-07-23 18:19:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-24 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2024年年度权益分派实施公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507141708759640",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2025-07-14 16:40:00:858",
+      "eiTime": "2025-07-14 16:41:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-15 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于部分股权激励限制性股票回购注销实施公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于部分股权激励限制性股票回购注销实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700441666",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-06-30 18:15:11:245",
+      "eiTime": "2025-06-30 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-01 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2024年年度股东会决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2024年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700441667",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-06-30 18:15:11:165",
+      "eiTime": "2025-06-30 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-01 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:北京金杜(成都)律师事务所关于千禾味业食品股份有限公司2024年年度股东大会的法律意见书",
+      "title_ch": "千禾味业:北京金杜(成都)律师事务所关于千禾味业食品股份有限公司2024年年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698589781",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-06-27 16:04:46:218",
+      "eiTime": "2025-06-27 16:06:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买国债逆回购的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买国债逆回购的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697355846",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 15:32:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于控股股东部分股份质押展期的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于控股股东部分股份质押展期的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506161692036112",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-16 17:28:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-17 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2024年年度股东大会会议资料",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2024年年度股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506061685940215",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-06 18:01:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-07 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于召开2024年年度股东大会的通知",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506061685940218",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-06 18:01:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-07 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664456092",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 15:47:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:招商证券股份有限公司关于千禾味业食品股份有限公司2022年度向特定对象发行股票之持续督导保荐总结报告书",
+      "title_ch": "千禾味业:招商证券股份有限公司关于千禾味业食品股份有限公司2022年度向特定对象发行股票之持续督导保荐总结报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658455041",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 17:23:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:招商证券股份有限公司关于千禾味业食品股份有限公司2024年度持续督导年度报告书",
+      "title_ch": "千禾味业:招商证券股份有限公司关于千禾味业食品股份有限公司2024年度持续督导年度报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976342",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业独立董事2024年度述职报告(罗宏、何真、唐小飞)",
+      "title_ch": "千禾味业:千禾味业独立董事2024年度述职报告(罗宏、何真、唐小飞)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976345",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业内部审计制度(2025年4月修订)",
+      "title_ch": "千禾味业:千禾味业内部审计制度(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976347",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:58:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业董事会审计委员会2024年度履职情况报告",
+      "title_ch": "千禾味业:千禾味业董事会审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976344",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:58:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:信永中和会计师事务所关于千禾味业2024年度募集资金年度存放与使用情况鉴证报告",
+      "title_ch": "千禾味业:信永中和会计师事务所关于千禾味业2024年度募集资金年度存放与使用情况鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976341",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:55:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:信永中和会计师事务所关于千禾味业2024年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_ch": "千禾味业:信永中和会计师事务所关于千禾味业2024年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976355",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:55:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业募集资金管理制度(2025年4月修订)",
+      "title_ch": "千禾味业:千禾味业募集资金管理制度(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976339",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002007001007003",
+          "column_name": "通知债权人公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业关于回购注销部分限制性股票减资通知债权人的公告",
+      "title_ch": "千禾味业:千禾味业关于回购注销部分限制性股票减资通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978458",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:55:29:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603027%26fn%3D%E5%8D%83%E7%A6%BE%E5%91%B3%E4%B8%9A%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603027%26fn%3D%E5%8D%83%E7%A6%BE%E5%91%B3%E4%B8%9A%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业2024年年度报告全文",
+      "title_ch": "千禾味业:千禾味业2024年年度报告全文",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976343",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:55:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业关于回购注销部分限制性股票的公告",
+      "title_ch": "千禾味业:千禾味业关于回购注销部分限制性股票的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976330",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业独立董事关于2024年度独立性自查情况的报告",
+      "title_ch": "千禾味业:千禾味业独立董事关于2024年度独立性自查情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976337",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:招商证券股份有限公司关于千禾味业2024年度募集资金存放与使用情况的专项核查报告",
+      "title_ch": "千禾味业:招商证券股份有限公司关于千禾味业2024年度募集资金存放与使用情况的专项核查报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976326",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006006",
+          "column_name": "借贷"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业关于申请银行贷款额度的公告",
+      "title_ch": "千禾味业:千禾味业关于申请银行贷款额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978459",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业关于修订部分管理制度的公告",
+      "title_ch": "千禾味业:千禾味业关于修订部分管理制度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976348",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:55:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业第五届董事会第五次会议决议公告",
+      "title_ch": "千禾味业:千禾味业第五届董事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978457",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业2024年度内部控制评价报告",
+      "title_ch": "千禾味业:千禾味业2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976338",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业关于续聘会计师事务所的公告",
+      "title_ch": "千禾味业:千禾味业关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978462",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业总裁工作制度(2025年4月修订)",
+      "title_ch": "千禾味业:千禾味业总裁工作制度(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976331",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业2024年度社会责任报告",
+      "title_ch": "千禾味业:千禾味业2024年度社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976356",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业股东会议事规则(2025年4月修订)",
+      "title_ch": "千禾味业:千禾味业股东会议事规则(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976333",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:58:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业2024年度审计报告",
+      "title_ch": "千禾味业:千禾味业2024年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976332",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:58:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业董事会对独立董事2024年度独立性评估的专项意见",
+      "title_ch": "千禾味业:千禾味业董事会对独立董事2024年度独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976340",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业2024年年度报告摘要",
+      "title_ch": "千禾味业:千禾味业2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976328",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:58:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业2024年度内部控制审计报告",
+      "title_ch": "千禾味业:千禾味业2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976346",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:55:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业2025年第一季度报告",
+      "title_ch": "千禾味业:千禾味业2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976334",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业2025年一季度经营数据公告",
+      "title_ch": "千禾味业:千禾味业2025年一季度经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978461",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业关于取消监事会的公告",
+      "title_ch": "千禾味业:千禾味业关于取消监事会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976350",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:55:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业关于2024年度募集资金存放与实际使用情况的专项报告",
+      "title_ch": "千禾味业:千禾味业关于2024年度募集资金存放与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976351",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:55:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业董事会议事规则(2025年4月修订)",
+      "title_ch": "千禾味业:千禾味业董事会议事规则(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976336",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业审计委员会实施细则(2025年4月修订)",
+      "title_ch": "千禾味业:千禾味业审计委员会实施细则(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976327",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业第五届监事会第五次会议决议公告",
+      "title_ch": "千禾味业:千禾味业第五届监事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976329",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:58:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业董事会审计委员会对会计师事务所2024年度履职情况评估及履行监督职责情况的报告",
+      "title_ch": "千禾味业:千禾味业董事会审计委员会对会计师事务所2024年度履职情况评估及履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976335",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业关于使用闲置自有资金进行现金管理的公告",
+      "title_ch": "千禾味业:千禾味业关于使用闲置自有资金进行现金管理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976352",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业关于修订《公司章程》的公告",
+      "title_ch": "千禾味业:千禾味业关于修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978460",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:55:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业关于2024年度利润分配方案的公告",
+      "title_ch": "千禾味业:千禾味业关于2024年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976354",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:北京市金杜(深圳)律师事务所关于千禾味业2022年限制性股票激励计划回购注销部分限制性股票的法律意见书",
+      "title_ch": "千禾味业:北京市金杜(深圳)律师事务所关于千禾味业2022年限制性股票激励计划回购注销部分限制性股票的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976349",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业2024年度经营数据公告",
+      "title_ch": "千禾味业:千禾味业2024年度经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976353",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:55:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司章程",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656976325",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业关联交易决策制度(2025年4月修订)",
+      "title_ch": "千禾味业:千禾味业关联交易决策制度(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646706967",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004010",
+          "column_name": "澄清公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 07:58:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-24 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于媒体报道的澄清公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于媒体报道的澄清公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644369499",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 15:45:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于注销募集资金专户的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于注销募集资金专户的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503121644300011",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-12 16:09:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-13 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买国债逆回购的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买国债逆回购的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502051642800691",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-05 15:32:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-06 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买国债逆回购的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买国债逆回购的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501241642521355",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-24 16:49:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-25 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:招商证券股份有限公司关于千禾味业食品股份有限公司2024年度持续督导工作现场检查报告",
+      "title_ch": "千禾味业:招商证券股份有限公司关于千禾味业食品股份有限公司2024年度持续督导工作现场检查报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501091641871663",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-09 16:56:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-10 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买国债逆回购的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置自有资金购买国债逆回购的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412051641190580",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-05 15:32:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-06 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于使用闲置募集资金购买现金管理产品收回的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于使用闲置募集资金购买现金管理产品收回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411121640830661",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-12 15:32:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-13 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640600587",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:06:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2024年第三季度报告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640600584",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:06:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司第五届监事会第四次会议决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司第五届监事会第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640600582",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:06:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司第五届董事会第四次会议决议公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司第五届董事会第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640600585",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "46972801577109",
+          "market_code": "1",
+          "short_name": "千禾味业",
+          "stock_code": "603027"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:06:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "千禾味业:千禾味业食品股份有限公司2024年第三季度经营数据公告",
+      "title_ch": "千禾味业:千禾味业食品股份有限公司2024年第三季度经营数据公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 161,
+  "last_query_fetched": 161
+}

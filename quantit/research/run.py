@@ -189,8 +189,19 @@ def run_research(
             ohlcv = _load_frames(names, start, end)
             label = "HK-QUALITY-BOOK"
         elif strategy_id == "cn_quality_book":
-            ohlcv = _load_frames(names, start, end)
-            label = "CN-QUALITY-BOOK"
+            from quantit.research.params import strategy_params
+            if strategy_params("cn_quality_book").get("strategy_mode")=="durable_range_v2":
+                raise SystemExit("The active CN book is durable_range_v2. Use scripts/research_cn_durable.py for the actual-fill, risk-evidence replay; the legacy valuation search cannot represent this mode.")
+            from quantit.data.cn_quality import load_panels
+            panels = load_panels()
+            if not panels:
+                raise SystemExit("Run python -m quantit.research.cn_quality --refresh first")
+            ohlcv = {s: f.loc[start:end] for s, f in panels.items() if s in names and not f.loc[start:end].empty}
+            availability = pd.concat({s: f.financial_fresh.astype(float) for s, f in ohlcv.items()}, axis=1).fillna(0).mean(axis=1)
+            if availability.empty or availability.mean() < .8:
+                raise SystemExit("Requested window lacks historical financial vintages; use python -m quantit.research.cn_quality to inspect coverage before interpreting returns")
+            extra_wf = {"panels": panels}
+            label = "CN-QUALITY-VALUE (current pool / vendor-vintage limitations)"
         else:
             ohlcv, scores = _load_hk(start, end)
             label = "HSTECH-ROTATION"

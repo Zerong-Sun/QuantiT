@@ -1,3 +1,4 @@
+import { CNQualityPool } from "./CNQualityPool";
 import type { Strategy } from "../types";
 import { instrumentLabel, usesNameCodeLabel } from "../markets/display";
 
@@ -93,7 +94,8 @@ export function StrategyDesk({
             </p>
           </>
         ) : null}
-        {selected.universe ? (
+        {selected.id === "cn_quality_book" ? <CNQualityPool /> : null}
+        {selected.universe && selected.id !== "cn_quality_book" ? (
           <>
             <h4>Universe</h4>
             <div className="universe">

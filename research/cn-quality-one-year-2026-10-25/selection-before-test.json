@@ -1,0 +1,136 @@
+{
+  "selected": "baseline",
+  "training": {
+    "baseline": {
+      "total_return": -0.0027018105307603513,
+      "cagr": -0.003960697211873976,
+      "max_drawdown": -0.027644484139997982,
+      "sharpe": -0.1878643361930831,
+      "annual_volatility": 0.02017394301696977,
+      "fills": 13,
+      "completed_cycles": 3,
+      "average_exposure": 0.11676984087645469,
+      "costs": 358.24315255619047,
+      "turnover_annual": 0.5377803518277904,
+      "begin": "2025-10-24",
+      "end": "2026-06-30"
+    },
+    "direct20": {
+      "total_return": -0.0061385755776628415,
+      "cagr": -0.00899155974661947,
+      "max_drawdown": -0.040314383092235784,
+      "sharpe": -0.23038344036395572,
+      "annual_volatility": 0.036556191129021455,
+      "fills": 29,
+      "completed_cycles": 4,
+      "average_exposure": 0.21219312043429442,
+      "costs": 699.2078218037796,
+      "turnover_annual": 1.076993959582035,
+      "begin": "2025-10-24",
+      "end": "2026-06-30"
+    },
+    "entry15": {
+      "total_return": -0.017027587307931302,
+      "cagr": -0.024877631753426388,
+      "max_drawdown": -0.04692783169041148,
+      "sharpe": -0.6708737809995698,
+      "annual_volatility": 0.03677116696965144,
+      "fills": 25,
+      "completed_cycles": 5,
+      "average_exposure": 0.2348992102017399,
+      "costs": 737.0154512725162,
+      "turnover_annual": 1.1238630029790084,
+      "begin": "2025-10-24",
+      "end": "2026-06-30"
+    },
+    "harvest20": {
+      "total_return": -0.004067413415210663,
+      "cagr": -0.005960687438800405,
+      "max_drawdown": -0.02496261376932618,
+      "sharpe": -0.31321836186421703,
+      "annual_volatility": 0.018649153504885035,
+      "fills": 15,
+      "completed_cycles": 3,
+      "average_exposure": 0.1084911708064002,
+      "costs": 357.84481248867024,
+      "turnover_annual": 0.5363753638345982,
+      "begin": "2025-10-24",
+      "end": "2026-06-30"
+    },
+    "harvest15": {
+      "total_return": -0.020382052785840377,
+      "cagr": -0.029755001524324753,
+      "max_drawdown": -0.04618938820318608,
+      "sharpe": -0.8468795095171358,
+      "annual_volatility": 0.035152926606060876,
+      "fills": 30,
+      "completed_cycles": 5,
+      "average_exposure": 0.22159544909080614,
+      "costs": 741.2794452642917,
+      "turnover_annual": 1.122644386061092,
+      "begin": "2025-10-24",
+      "end": "2026-06-30"
+    },
+    "harvest25": {
+      "total_return": -0.01353191702462242,
+      "cagr": -0.019786676510565093,
+      "max_drawdown": -0.016802254637026892,
+      "sharpe": -1.8356792433180706,
+      "annual_volatility": 0.010919158795007452,
+      "fills": 5,
+      "completed_cycles": 1,
+      "average_exposure": 0.05755832401221532,
+      "costs": 140.3492077279663,
+      "turnover_annual": 0.2308368436437646,
+      "begin": "2025-10-24",
+      "end": "2026-06-30"
+    }
+  },
+  "contract": {
+    "start": "2025-10-24",
+    "split": "2026-07-01",
+    "end": "2026-10-23",
+    "initial_cash": 1000000,
+    "experiments": {
+      "baseline": {
+        "harvest": false,
+        "params": {}
+      },
+      "direct20": {
+        "harvest": false,
+        "params": {
+          "entry_mode": "direct"
+        }
+      },
+      "entry15": {
+        "harvest": false,
+        "params": {
+          "entry_discount": 0.15,
+          "min_upside": 0.15
+        }
+      },
+      "harvest20": {
+        "harvest": true,
+        "params": {}
+      },
+      "harvest15": {
+        "harvest": true,
+        "params": {
+          "entry_discount": 0.15,
+          "min_upside": 0.15
+        }
+      },
+      "harvest25": {
+        "harvest": true,
+        "params": {
+          "entry_discount": 0.25
+        }
+      }
+    },
+    "objective": "train return - 0.5 * absolute drawdown; >=5 fills; drawdown<=12%; improvement>=0.2pp",
+    "selection_data": "announcement_approximate through day before split only",
+    "test_status": "chronologically withheld from parameter selection, previously observed historical market; not prospective/unseen data",
+    "active_parameters_modified": false,
+    "source_snapshot": "20261024T152126415988Z"
+  }
+}

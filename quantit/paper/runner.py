@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import json
 import math
 import threading
 from collections.abc import Callable
@@ -17,7 +18,7 @@ from quantit.markets.hk import HSTECH_THEMES, all_hstech_symbols
 from quantit.markets.cn import CN_ETF_FALLBACK, CN_ETF_THEMES, all_cn_etf_symbols
 from quantit.paper.books import AUTO_DESK_BOOK_IDS, DESK_BOOK_IDS
 from quantit.paper.broker import PaperBroker
-from quantit.paper.models import RecoveryDay, RunnerMark
+from quantit.paper.models import RecoveryDay, RunnerMark, StrategyState
 from quantit.markets.assets import multiplier
 from quantit.paper.books import venue_of
 from quantit.paper.capital import (
@@ -239,7 +240,7 @@ class PaperRunner:
                 "hk": list(HK_QUALITY),
                 "hk_theme": list(all_hstech_symbols()) + list(self.hk_etfs),
                 "hk_warrants": list(self.hk_warrants),
-                "cn": list(CN_QUALITY),
+                "cn": list(self._cn_active_universe()),
                 "cn_etf": list(all_cn_etf_symbols()) + [CN_ETF_FALLBACK],
             },
             "actions": list(reversed(self.actions[-40:])),
@@ -327,6 +328,7 @@ class PaperRunner:
                     except Exception as exc:
                         errors.append(str(exc))
                 self.book_status[book] = {
+                    **self.book_status.get(book, {}),
                     "state": "error" if errors else "evaluated",
                     "last_tick": self.broker.now().isoformat(),
                     "orders": len(rows), "error": "; ".join(errors) or None,
@@ -954,61 +956,131 @@ class PaperRunner:
         return orders
 
     def _tick_cn_quality(self, force: bool = False) -> list[dict[str, Any]]:
-        if not force and self._already("cn", "CN-QUALITY-BOOK"):
+        if strategy_params("cn_quality_book").get("strategy_mode")=="durable_range_v2":
+            return self._tick_cn_durable(force)
+        from quantit.data.cn_quality import load_panels, data_root, refresh
+        from quantit.strategy.cn_book import VERSION, config_params
+        from zoneinfo import ZoneInfo
+
+        marker = "CN-QUALITY-VALUE-V1"
+        if not force and self._already("cn", marker):
             return []
-        now = self.broker.now()
-        if not self._due("cn", "CN-QUALITY-BOOK", now, force):
+        if not force and not self._due("cn", marker, self.broker.now(), force):
             return []
-        self._note_eval("cn", "CN-QUALITY-BOOK", now)
+        self._note_eval("cn", marker, self.broker.now())
+        panels = load_panels()
+        now = pd.Timestamp(self.broker.now())
+        local = now.tz_localize("UTC") if now.tzinfo is None else now
+        local = local.tz_convert("Asia/Shanghai")
+        cutoff = local.tz_localize(None).normalize()
+        if local.hour < 15:
+            cutoff -= pd.Timedelta(days=1)
+        # Historical replay is offline; live refresh only on current wall-clock day.
+        today = pd.Timestamp.now(tz="Asia/Shanghai").date()
+        if local.date() == today:
+            root = data_root()
+            pointer = root / "current.json"
+            info = json.loads(pointer.read_text()) if pointer.exists() else {}
+            attempted = root / "refresh-attempt.json"
+            last_attempt = json.loads(attempted.read_text()).get("day") if attempted.exists() else None
+            if info.get("fetched_at", "")[:10] != str(today) and last_attempt != str(today):
+                from quantit.data.cn_quality import atomic_json
+                atomic_json(attempted, {"day": str(today)})
+                refresh(end=str(cutoff.date()))
+                panels = load_panels()
+        session = max((f.index[f.index <= cutoff].max() for f in panels.values()
+                       if len(f.index[f.index <= cutoff])), default=None)
+        if session is None or (cutoff - session).days > 7:
+            raise ValueError("CN quality value: missing/stale financial-price snapshot; run python -m quantit.research.cn_quality --refresh")
+        if not force and self._marked_on("cn", marker, session.date()):
+            return []
+        cfg = config_params(strategy_params("cn_quality_book"))
+        strategy = CNQualityBookStrategy(**cfg)
         adapter = self.broker.adapter_for("cn")
-        end = pd.Timestamp(self.broker.now())
-        start = end - pd.Timedelta(days=500)
-        ohlcv = self._bars_map(adapter, CN_QUALITY, start, end)
-        calendar = None
-        for bars in ohlcv.values():
-            calendar = bars.index if calendar is None else calendar.union(bars.index)
-        if not ohlcv or calendar is None:
-            return []
-        calendar = pd.DatetimeIndex(calendar).normalize().sort_values().unique()
-        ts = pd.Timestamp(self.broker.now()).normalize()
-        asof = calendar[calendar <= ts]
-        if asof.empty:
-            return []
-        session = asof[-1]
-        if not force and self._marked_on("cn", "CN-QUALITY-BOOK", session.date()):
-            return []
-        cfg = strategy_params("cn_quality_book")
-        defaults = CNQualityBookStrategy()
-        frac, mom_val = self._quality_sleeve(ohlcv, cfg, defaults, session)
         prices = self._book_prices(adapter, CN_QUALITY, "cn")
-        quoted = [s for s in CN_QUALITY if s in prices]
-        target = self._quality_targets(ohlcv, quoted, frac, cfg, defaults, session)
         account = self.broker.get_account("cn")
-        equity = account.cash
-        for pos in self.broker.list_positions("cn"):
-            px = prices.get(pos.symbol)
-            if px:
-                equity += px * pos.quantity
-        lot_sizes = {sym: adapter.lot_size(sym) for sym in set(prices) | set(target)}
-        target = feasible_hk_weights(target, prices, equity, lot_sizes, fallback="")
-        if mom_val is None:
-            why = f"CN quality basket TSMOM rebalance {session.date()} (momentum unavailable)"
-        else:
-            why = (
-                f"CN quality basket TSMOM rebalance {session.date()} "
-                f"(mom={mom_val:.2%} invested={frac:.0%})"
-            )
-        orders = self._rebalance_hk(
-            target,
-            prices,
-            session,
-            turnover_band=float(cfg.get("turnover_band", defaults.turnover_band)),
-            force=force,
-            market_id="cn",
-            why=why,
+        positions = self.broker.list_positions("cn")
+        missing = {p.symbol for p in positions if p.quantity > 0} - set(prices)
+        if missing:
+            raise ValueError(f"Cannot value CN held positions: {sorted(missing)}")
+        equity = account.cash + sum(p.quantity * prices.get(p.symbol, 0) for p in positions)
+        held = {p.symbol: p.quantity * prices[p.symbol] / equity for p in positions if p.quantity > 0} if equity > 0 else {}
+        row = self.broker.session.get(StrategyState, ("cn", VERSION))
+        state = json.loads(row.payload) if row else {}
+        target, state, diagnostics = strategy.evaluate(panels, session, held, state)
+        # Quote gaps cannot force implicit sells or allocate a missing name's weight elsewhere.
+        for symbol in set(target) - set(prices):
+            target.pop(symbol)
+        changes = "; ".join(f"{s}: {d['reason']}" for s, d in diagnostics.items() if d["action"] in {"add", "reduce", "exit"})
+        orders = self._rebalance_hk(target, prices, session, turnover_band=strategy.turnover_band,
+            force=force, market_id="cn", why=f"CN quality value v1 {session.date()}; {changes or 'hold/cash'}",
             allow_buys=not self._drawdown_breached("cn"),
-        )
-        self._mark("cn", "CN-QUALITY-BOOK", session.date())
+            trade_symbols={s for s, d in diagnostics.items() if d["action"] in {"add", "reduce", "exit"}})
+        self.broker.session.merge(StrategyState(market_id="cn", strategy_id=VERSION,
+            payload=json.dumps(state, ensure_ascii=False, allow_nan=False)))
+        self.broker.session.commit()
+        self._mark("cn", marker, session.date())
+        self.book_status.setdefault("cn", {})["quality_diagnostics"] = diagnostics
+        return orders
+
+    @staticmethod
+    def _cn_active_universe():
+        if strategy_params("cn_quality_book").get("strategy_mode")=="durable_range_v2":
+            from quantit.data.cn_durable_pool import DURABLE_CANDIDATES
+            return tuple(DURABLE_CANDIDATES)
+        return CN_QUALITY
+
+    def _tick_cn_durable(self, force=False):
+        from quantit.data.cn_durable import VERSION, load_snapshot, request_refresh
+        from quantit.strategy.cn_durable import CNDurableSwingStrategy, live_execution_context
+        marker="CN-DURABLE-RANGE-V2"
+        if not force and not self._due("cn",marker,self.broker.now(),force):return []
+        self._note_eval("cn",marker,self.broker.now())
+        local=pd.Timestamp(self.broker.now())
+        local=(local.tz_localize("UTC") if local.tzinfo is None else local).tz_convert("Asia/Shanghai")
+        cutoff=local.tz_localize(None).normalize()-pd.Timedelta(days=int(local.hour<15))
+        today=pd.Timestamp.now(tz="Asia/Shanghai").date()
+        if local.date()==today:request_refresh(cutoff,today)
+        panels,manifest=load_snapshot()
+        session=max((f.index[f.index<=cutoff].max() for f in panels.values() if len(f.index[f.index<=cutoff])),default=None)
+        if session is None or (cutoff-session).days>7:
+            raise ValueError("经营韧性池行情快照缺失或过期；检查 cn_durable/refresh.log")
+        strategy=CNDurableSwingStrategy(**strategy_params("cn_quality_book"))
+        strategy.set_execution_context({"equity":1_000_000.,"positions":{}})
+        _,_,preview=strategy.evaluate(panels,session,{})
+        candidates=[s for s,d in preview.items() if d["action"]=="add"]
+        prices=self._book_prices(self.broker.adapter_for("cn"),candidates,"cn")
+        positions=self.broker.list_positions("cn")
+        equity=self.broker.get_account("cn").cash+sum(p.quantity*prices[p.symbol] for p in positions if p.quantity>0)
+        if equity<=0:return []
+        held={p.symbol:p.quantity*prices[p.symbol]/equity for p in positions if p.quantity>0}
+        context=live_execution_context(positions,self.broker.list_trades("cn"),prices,equity)
+        strategy.set_execution_context(context)
+        saved=self.broker.session.get(StrategyState,("cn",VERSION))
+        target,state,diagnostics=strategy.evaluate(panels,session,held,json.loads(saved.payload) if saved else {})
+        already=self._marked_on("cn",marker,session.date())
+        fetched=pd.Timestamp(manifest.get("fetched_at","1900-01-01"))
+        evidence_stale=(local.tz_localize(None)-fetched.tz_localize(None)).days>3
+        for symbol,detail in diagnostics.items():
+            # Repeated ticks may reduce risk, but never repeat a session's additions.
+            if target.get(symbol,0)>held.get(symbol,0) and (already or evidence_stale):
+                target[symbol]=held.get(symbol,0)
+                detail.update(action="blocked",reason="本交易日已评估新增仓位" if already else "披露证据刷新过期，暂停新增")
+            pos=context["positions"].get(symbol)
+            if pos and prices[symbol]/pos["average_cost"]-1<=-strategy.stop_loss:
+                target[symbol]=0.
+                state.setdefault("names",{}).setdefault(symbol,{})["exit"]=True
+                detail.update(action="exit",reason="最新报价触及平均成本止损")
+        target={s:w for s,w in target.items() if s in prices}
+        changes="; ".join(f"{s}: {d['reason']}" for s,d in diagnostics.items() if d["action"] in {"add","reduce","exit"})
+        orders=self._rebalance_hk(target,prices,session,turnover_band=strategy.turnover_band,force=force,
+            market_id="cn",why=f"CN durable range v2 {session.date()}; {changes or 'hold/cash'}",
+            allow_buys=not self._drawdown_breached("cn") and not evidence_stale and not already,
+            trade_symbols={s for s,d in diagnostics.items() if d["action"] in {"add","reduce","exit"}})
+        self.broker.session.merge(StrategyState(market_id="cn",strategy_id=VERSION,payload=json.dumps(state,ensure_ascii=False,allow_nan=False)))
+        self.broker.session.commit()
+        self._mark("cn",marker,session.date())
+        self.book_status.setdefault("cn",{})["quality_diagnostics"]=diagnostics
         return orders
 
     def _quality_sleeve(
@@ -1078,6 +1150,7 @@ class PaperRunner:
         market_id: str = "hk",
         why: str | None = None,
         allow_buys: bool = True,
+        trade_symbols: set[str] | None = None,
     ) -> list[dict[str, Any]]:
         account = self.broker.get_account(market_id)
         equity = account.cash
@@ -1097,6 +1170,8 @@ class PaperRunner:
         if missing:
             raise ValueError(f"Cannot value held positions: {sorted(missing)}")
         for symbol in sorted(set(prices) | set(held)):
+            if trade_symbols is not None and symbol not in trade_symbols:
+                continue
             px = prices.get(symbol)
             if px is None or px <= 0:
                 continue

@@ -21,7 +21,7 @@ const descriptions: Record<string, string> = {
   us_book: "均线 / RSI · 期权附加模块",
   hk: "港股质量组合 · 趋势配置",
   hk_theme: "恒生科技主题 · 行业轮动",
-  cn: "A 股质量组合 · 趋势配置",
+  cn: "A 股经营韧性 · 区间波段",
   cn_etf: "行业 ETF · 主题轮动",
 };
 

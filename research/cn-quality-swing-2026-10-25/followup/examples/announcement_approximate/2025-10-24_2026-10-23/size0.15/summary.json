@@ -1,0 +1,33 @@
+{
+  "universe": "examples",
+  "mode": "announcement_approximate",
+  "case": "size0.15",
+  "start": "2025-10-24",
+  "end": "2026-10-23",
+  "params": {
+    "universe": [
+      "000756.SZ",
+      "002241.SZ",
+      "603000.SS",
+      "603888.SS"
+    ],
+    "require_quality": true,
+    "stop_loss": 0.15,
+    "max_name_weight": 0.15,
+    "max_sector_weight": 0.5,
+    "max_gross": 0.9
+  },
+  "total_return": 0.017132095056096697,
+  "cagr": 0.017191430641242844,
+  "max_drawdown": -0.019984780961897708,
+  "sharpe": 0.4428036837795498,
+  "annual_volatility": 0.04035186593184797,
+  "fills": 9,
+  "completed_cycles": 2,
+  "average_exposure": 0.04115457141828673,
+  "costs": 469.90037771064283,
+  "turnover_annual": 0.4368109010248116,
+  "begin": "2025-10-24",
+  "path": "examples/announcement_approximate/2025-10-24_2026-10-23/size0.15",
+  "worst_position_float": -0.127870114785265
+}

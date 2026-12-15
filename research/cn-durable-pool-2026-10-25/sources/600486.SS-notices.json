@@ -1,0 +1,4836 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610121830362063",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-10-12 16:02:34:248",
+      "eiTime": "2026-10-12 16:03:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-13 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于公司董事离任的公告",
+      "title_ch": "扬农化工:关于公司董事离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609211829723054",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-09-21 17:07:17:164",
+      "eiTime": "2026-09-21 17:08:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2026年半年度权益分派实施公告",
+      "title_ch": "扬农化工:2026年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828616226",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-28 15:33:03:745",
+      "eiTime": "2026-08-28 15:32:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "311",
+      "title": "扬农化工:2026年8月27日扬农化工投资者关系活动记录表",
+      "title_ch": "扬农化工:2026年8月27日扬农化工投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828364313",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-24 17:10:13:332",
+      "eiTime": "2026-08-24 17:10:41:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600486%26fn%3D%E6%89%AC%E5%86%9C%E5%8C%96%E5%B7%A5%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600486%26fn%3D%E6%89%AC%E5%86%9C%E5%8C%96%E5%B7%A5%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2026年半年度报告",
+      "title_ch": "扬农化工:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828364307",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        }
+      ],
+      "display_time": "2026-08-24 17:10:13:319",
+      "eiTime": "2026-08-24 17:10:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于与中化集团财务有限责任公司签订《金融服务框架协议之补充协议二》暨关联交易的公告",
+      "title_ch": "扬农化工:关于与中化集团财务有限责任公司签订《金融服务框架协议之补充协议二》暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828364319",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-24 17:10:13:303",
+      "eiTime": "2026-08-24 17:11:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2026年半年度报告摘要",
+      "title_ch": "扬农化工:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828364317",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-08-24 17:10:13:297",
+      "eiTime": "2026-08-24 17:11:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2026年半年度主要经营数据公告",
+      "title_ch": "扬农化工:2026年半年度主要经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828364312",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-24 17:10:13:293",
+      "eiTime": "2026-08-24 17:11:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2026年度“提质增效重回报”行动方案半年度评估报告",
+      "title_ch": "扬农化工:2026年度“提质增效重回报”行动方案半年度评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828364315",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-24 17:10:13:286",
+      "eiTime": "2026-08-24 17:10:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于中化集团财务有限责任公司2026年半年度风险评估报告的公告",
+      "title_ch": "扬农化工:关于中化集团财务有限责任公司2026年半年度风险评估报告的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828364309",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-24 17:10:13:272",
+      "eiTime": "2026-08-24 17:11:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第九届董事会第九次会议决议公告",
+      "title_ch": "扬农化工:第九届董事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828364318",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-08-24 17:10:13:169",
+      "eiTime": "2026-08-24 17:11:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2026年半年度利润分配方案公告",
+      "title_ch": "扬农化工:2026年半年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608191828153028",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-19 15:45:51:235",
+      "eiTime": "2026-08-19 15:46:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-20 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于召开2026年半年度业绩暨现金分红说明会的公告",
+      "title_ch": "扬农化工:关于召开2026年半年度业绩暨现金分红说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824695564",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-26 18:13:21:012",
+      "eiTime": "2026-06-26 18:13:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2022年限制性股票激励计划预留授予限制性股票第一个解除限售期解除限售条件成就相关事项的法律意见书",
+      "title_ch": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2022年限制性股票激励计划预留授予限制性股票第一个解除限售期解除限售条件成就相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824695562",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "2026-06-26 18:13:20:991",
+      "eiTime": "2026-06-26 18:13:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于2022年限制性股票激励计划预留授予限制性股票第一个解除限售期解锁暨股票上市公告",
+      "title_ch": "扬农化工:关于2022年限制性股票激励计划预留授予限制性股票第一个解除限售期解锁暨股票上市公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606171823635149",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-06-17 17:24:45:374",
+      "eiTime": "2026-06-17 17:25:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-18 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年年度权益分派实施公告",
+      "title_ch": "扬农化工:2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822690818",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-22 18:43:59:225",
+      "eiTime": "2026-05-22 18:45:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-23 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年年度股东会决议公告",
+      "title_ch": "扬农化工:2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822690819",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-22 18:43:59:222",
+      "eiTime": "2026-05-22 18:44:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-23 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2025年年度股东会的法律意见书",
+      "title_ch": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2025年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822648568",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-05-21 17:49:10:537",
+      "eiTime": "2026-05-21 17:50:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:股权激励限制性股票回购注销实施公告",
+      "title_ch": "扬农化工:股权激励限制性股票回购注销实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605141822314965",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-05-14 16:24:29:296",
+      "eiTime": "2026-05-14 16:25:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-15 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年年度股东会会议资料",
+      "title_ch": "扬农化工:2025年年度股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821610333",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-27 16:43:36:487",
+      "eiTime": "2026-04-27 16:43:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于召开2025年年度股东会的通知",
+      "title_ch": "扬农化工:关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821610339",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-27 16:43:36:269",
+      "eiTime": "2026-04-27 16:43:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年度环境、社会和公司治理报告",
+      "title_ch": "扬农化工:2025年度环境、社会和公司治理报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821610338",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 16:43:36:200",
+      "eiTime": "2026-04-27 16:44:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2026年度“提质增效重回报”行动方案",
+      "title_ch": "扬农化工:2026年度“提质增效重回报”行动方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821610337",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-27 16:43:28:326",
+      "eiTime": "2026-04-27 16:44:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2026年第一季度报告",
+      "title_ch": "扬农化工:2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821610336",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-27 16:43:28:302",
+      "eiTime": "2026-04-27 16:44:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年度环境、社会和公司治理报告摘要",
+      "title_ch": "扬农化工:2025年度环境、社会和公司治理报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821610334",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-27 16:43:28:291",
+      "eiTime": "2026-04-27 16:44:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第九届董事会第六次会议决议公告",
+      "title_ch": "扬农化工:第九届董事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821610335",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-04-27 16:43:28:261",
+      "eiTime": "2026-04-27 16:44:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2026年第一季度主要经营数据公告",
+      "title_ch": "扬农化工:2026年第一季度主要经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821499203",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-23 17:15:06:781",
+      "eiTime": "2026-04-23 17:14:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "311",
+      "title": "扬农化工:2026年4月22日扬农化工投资者关系活动记录表",
+      "title_ch": "扬农化工:2026年4月22日扬农化工投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604141821177454",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-14 15:32:50:598",
+      "eiTime": "2026-04-14 15:33:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-15 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于召开2025年年度业绩暨现金分红说明会的公告",
+      "title_ch": "扬农化工:关于召开2025年年度业绩暨现金分红说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867080",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-03-30 19:10:02:965",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于公司2022年限制性股票激励计划第三个解除限售期解除限售条件未成就暨回购注销部分限制性股票的公告",
+      "title_ch": "扬农化工:关于公司2022年限制性股票激励计划第三个解除限售期解除限售条件未成就暨回购注销部分限制性股票的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867071",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-03-30 19:10:02:966",
+      "eiTime": "2026-03-30 19:10:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2022年限制性股票激励计划第三个解除限售期解除限售条件未成就暨回购注销部分限制性股票的法律意见书",
+      "title_ch": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2022年限制性股票激励计划第三个解除限售期解除限售条件未成就暨回购注销部分限制性股票的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867084",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-03-30 19:10:02:956",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于预计2026年度日常关联交易金额的公告",
+      "title_ch": "扬农化工:关于预计2026年度日常关联交易金额的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867081",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2026-03-30 19:10:02:986",
+      "eiTime": "2026-03-30 19:10:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:江苏扬农化工股份有限公司章程",
+      "title_ch": "扬农化工:江苏扬农化工股份有限公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867072",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-30 19:10:02:952",
+      "eiTime": "2026-03-30 19:10:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年度内部控制评价报告",
+      "title_ch": "扬农化工:2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867067",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-30 19:10:02:913",
+      "eiTime": "2026-03-30 19:10:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年年度报告摘要",
+      "title_ch": "扬农化工:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867079",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-30 19:10:02:936",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年度涉及财务公司关联交易的存款、贷款等金融业务汇总表的专项说明",
+      "title_ch": "扬农化工:2025年度涉及财务公司关联交易的存款、贷款等金融业务汇总表的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867086",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-03-30 19:10:02:910",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:总经理工作细则",
+      "title_ch": "扬农化工:总经理工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867062",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-30 19:10:02:889",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于独立董事独立性情况的专项报告",
+      "title_ch": "扬农化工:关于独立董事独立性情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867068",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:371",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于与中化集团财务有限责任公司的关联交易公告",
+      "title_ch": "扬农化工:关于与中化集团财务有限责任公司的关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867089",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:341",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:审计委员会2025年度履职情况报告",
+      "title_ch": "扬农化工:审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867074",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:335",
+      "eiTime": "2026-03-30 19:10:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:审计报告",
+      "title_ch": "扬农化工:审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867063",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:338",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年年度主要经营数据公告",
+      "title_ch": "扬农化工:2025年年度主要经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867090",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:337",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:独立董事2025年度述职报告(任永平)",
+      "title_ch": "扬农化工:独立董事2025年度述职报告(任永平)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867088",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:351",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于为控股子公司提供担保的公告",
+      "title_ch": "扬农化工:关于为控股子公司提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867085",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001004",
+          "column_name": "公司经营范围变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:350",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于增加经营范围并修改公司章程的公告",
+      "title_ch": "扬农化工:关于增加经营范围并修改公司章程的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867061",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:318",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:独立董事2025年度述职报告(李晨)",
+      "title_ch": "扬农化工:独立董事2025年度述职报告(李晨)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867065",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:309",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年度利润分配方案公告",
+      "title_ch": "扬农化工:2025年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867070",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:336",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于续聘会计师事务所的公告",
+      "title_ch": "扬农化工:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867083",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:326",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:独立董事2025年度述职报告(李钟华)",
+      "title_ch": "扬农化工:独立董事2025年度述职报告(李钟华)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867069",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:302",
+      "eiTime": "2026-03-30 19:10:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第九届董事会第五次会议决议公告",
+      "title_ch": "扬农化工:第九届董事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867066",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-31 07:48:45:637",
+      "eiTime": "2026-03-30 19:10:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:中化集团财务有限责任公司风险评估报告",
+      "title_ch": "扬农化工:中化集团财务有限责任公司风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867077",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:288",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年度内部控制审计报告",
+      "title_ch": "扬农化工:2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867073",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:282",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于回购注销部分限制性股票减少注册资本暨通知债权人的公告",
+      "title_ch": "扬农化工:关于回购注销部分限制性股票减少注册资本暨通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867075",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:303",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:董事、高级管理人员薪酬管理制度",
+      "title_ch": "扬农化工:董事、高级管理人员薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867076",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:338",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:董事会审计委员会对会计师事务所2025年度履职情况评估及履行监督职责情况的报告",
+      "title_ch": "扬农化工:董事会审计委员会对会计师事务所2025年度履职情况评估及履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867082",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:267",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:外部董事管理办法",
+      "title_ch": "扬农化工:外部董事管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867091",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:330",
+      "eiTime": "2026-03-30 19:12:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "扬农化工:2025年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867064",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:258",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于“提质增效重回报”行动方案2025年度评估报告",
+      "title_ch": "扬农化工:关于“提质增效重回报”行动方案2025年度评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867078",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:248",
+      "eiTime": "2026-03-30 19:10:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于授权开展外汇远期业务的公告",
+      "title_ch": "扬农化工:关于授权开展外汇远期业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820867087",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-03-30 19:09:53:201",
+      "eiTime": "2026-03-30 19:10:10:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600486%26fn%3D%E6%89%AC%E5%86%9C%E5%8C%96%E5%B7%A5%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600486%26fn%3D%E6%89%AC%E5%86%9C%E5%8C%96%E5%B7%A5%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年年度报告",
+      "title_ch": "扬农化工:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512291810668130",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2025-12-29 17:44:13:381",
+      "eiTime": "2025-12-29 17:45:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-30 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:股权激励限制性股票回购注销实施公告",
+      "title_ch": "扬农化工:股权激励限制性股票回购注销实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512161801672204",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-12-16 15:32:39:647",
+      "eiTime": "2025-12-16 15:32:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "311",
+      "title": "扬农化工:2025年12月12日扬农化工投资者关系活动记录表",
+      "title_ch": "扬农化工:2025年12月12日扬农化工投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787444309",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-11-24 15:49:09:254",
+      "eiTime": "2025-11-24 15:50:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于增加2025年度日常关联交易预计金额的公告",
+      "title_ch": "扬农化工:关于增加2025年度日常关联交易预计金额的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787444308",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-11-24 15:49:09:187",
+      "eiTime": "2025-11-24 15:50:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第九届董事会第三次会议决议公告",
+      "title_ch": "扬农化工:第九届董事会第三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041774996565",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-04 15:33:48:420",
+      "eiTime": "2025-11-04 15:35:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "扬农化工:关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770003070",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-27 16:10:19:859",
+      "eiTime": "2025-10-27 16:10:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第九届董事会第二次会议决议公告",
+      "title_ch": "扬农化工:第九届董事会第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770003068",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-10-27 16:10:19:858",
+      "eiTime": "2025-10-27 16:11:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年第三季度主要经营数据公告",
+      "title_ch": "扬农化工:2025年第三季度主要经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770003067",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-27 16:10:19:274",
+      "eiTime": "2025-10-27 16:10:55:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600486%26fn%3D%E6%89%AC%E5%86%9C%E5%8C%96%E5%B7%A5%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600486%26fn%3D%E6%89%AC%E5%86%9C%E5%8C%96%E5%B7%A5%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年第三季度报告",
+      "title_ch": "扬农化工:2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770003069",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-10-27 16:10:19:444",
+      "eiTime": "2025-10-27 16:10:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于回购注销部分激励对象已获授但尚未解除限售的限制性股票的公告",
+      "title_ch": "扬农化工:关于回购注销部分激励对象已获授但尚未解除限售的限制性股票的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770003071",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-10-27 16:10:19:251",
+      "eiTime": "2025-10-27 16:10:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2022年限制性股票激励计划回购注销部分已授予限制性股票的法律意见书",
+      "title_ch": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2022年限制性股票激励计划回购注销部分已授予限制性股票的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770003066",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "2025-10-27 16:10:19:193",
+      "eiTime": "2025-10-27 16:11:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于回购注销部分限制性股票减少注册资本暨通知债权人的公告",
+      "title_ch": "扬农化工:关于回购注销部分限制性股票减少注册资本暨通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748604549",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-22 20:34:40:526",
+      "eiTime": "2025-09-22 20:35:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于选举第九届董事会职工董事的公告",
+      "title_ch": "扬农化工:关于选举第九届董事会职工董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748604551",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-22 20:34:40:538",
+      "eiTime": "2025-09-22 20:35:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_ch": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748604550",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-22 20:34:40:523",
+      "eiTime": "2025-09-22 20:35:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年第一次临时股东大会决议公告",
+      "title_ch": "扬农化工:2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748604548",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-22 20:34:40:481",
+      "eiTime": "2025-09-22 20:35:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第九届董事会第一次会议决议公告",
+      "title_ch": "扬农化工:第九届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748575651",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-09-22 19:24:33:258",
+      "eiTime": "2025-09-22 19:26:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年半年度权益分派实施公告",
+      "title_ch": "扬农化工:2025年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509121742361344",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-09-12 16:03:22:230",
+      "eiTime": "2025-09-12 16:04:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-13 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年第一次临时股东大会会议资料",
+      "title_ch": "扬农化工:2025年第一次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509091740730096",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-09 15:31:54:667",
+      "eiTime": "2025-09-09 15:32:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-10 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于召开2025年半年度业绩暨现金分红说明会的公告",
+      "title_ch": "扬农化工:关于召开2025年半年度业绩暨现金分红说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713433",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:479",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于“提质增效重回报”行动方案2025年半年度评估报告",
+      "title_ch": "扬农化工:关于“提质增效重回报”行动方案2025年半年度评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713422",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:444",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:董事、高级管理人员持有及买卖本公司股票管理制度",
+      "title_ch": "扬农化工:董事、高级管理人员持有及买卖本公司股票管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713416",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:427",
+      "eiTime": "2025-08-21 16:37:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:中化集团财务有限责任公司风险评估报告",
+      "title_ch": "扬农化工:中化集团财务有限责任公司风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713429",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:427",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:累积投票制实施细则",
+      "title_ch": "扬农化工:累积投票制实施细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713409",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:428",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:董事工作津贴与报酬制度",
+      "title_ch": "扬农化工:董事工作津贴与报酬制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713412",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:396",
+      "eiTime": "2025-08-21 16:37:00:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600486%26fn%3D%E6%89%AC%E5%86%9C%E5%8C%96%E5%B7%A5%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600486%26fn%3D%E6%89%AC%E5%86%9C%E5%8C%96%E5%B7%A5%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年半年度报告",
+      "title_ch": "扬农化工:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713411",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:423",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于召开2025年第一次临时股东大会的通知",
+      "title_ch": "扬农化工:关于召开2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713432",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:413",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:股东会议事规则",
+      "title_ch": "扬农化工:股东会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713424",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:413",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:独立董事候选人声明(李钟华)",
+      "title_ch": "扬农化工:独立董事候选人声明(李钟华)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713420",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:415",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:募集资金管理办法",
+      "title_ch": "扬农化工:募集资金管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713426",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:402",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:总经理工作细则",
+      "title_ch": "扬农化工:总经理工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713427",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:403",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年半年度主要经营数据公告",
+      "title_ch": "扬农化工:2025年半年度主要经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713419",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:433",
+      "eiTime": "2025-08-21 16:37:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:江苏扬农化工股份有限公司章程(草案)",
+      "title_ch": "扬农化工:江苏扬农化工股份有限公司章程(草案)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713431",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:356",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:信息披露事务管理制度",
+      "title_ch": "扬农化工:信息披露事务管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713435",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:344",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:独立董事提名人声明",
+      "title_ch": "扬农化工:独立董事提名人声明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713410",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:423",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第八届董事会第二十八次会议决议公告",
+      "title_ch": "扬农化工:第八届董事会第二十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713434",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:423",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:董事会议事规则",
+      "title_ch": "扬农化工:董事会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713413",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:337",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:独立董事候选人声明(李晨)",
+      "title_ch": "扬农化工:独立董事候选人声明(李晨)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713414",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:338",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:董事离职管理制度",
+      "title_ch": "扬农化工:董事离职管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713423",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:342",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年半年度报告摘要",
+      "title_ch": "扬农化工:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713418",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        },
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:319",
+      "eiTime": "2025-08-21 16:37:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于取消监事会并修订《公司章程》及修订或制订部分公司治理制度的公告",
+      "title_ch": "扬农化工:关于取消监事会并修订《公司章程》及修订或制订部分公司治理制度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713425",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:331",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第八届监事会第二十次会议决议公告",
+      "title_ch": "扬农化工:第八届监事会第二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713415",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:314",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:独立董事候选人声明(任永平)",
+      "title_ch": "扬农化工:独立董事候选人声明(任永平)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713421",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:408",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年半年度利润分配方案公告",
+      "title_ch": "扬农化工:2025年半年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713430",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:408",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关联交易规则",
+      "title_ch": "扬农化工:关联交易规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713428",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:352",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:独立董事制度",
+      "title_ch": "扬农化工:独立董事制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731713417",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:46:352",
+      "eiTime": "2025-08-21 16:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:内部审计管理规定",
+      "title_ch": "扬农化工:内部审计管理规定",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710617214",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-07-17 16:54:52:351",
+      "eiTime": "2025-07-17 16:56:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年年度权益分派实施公告",
+      "title_ch": "扬农化工:2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507011701023242",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-07-01 17:04:26:554",
+      "eiTime": "2025-07-01 17:05:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-02 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2022年限制性股票激励计划第一个解除限售期解除限售条件成就相关事项的法律意见书",
+      "title_ch": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2022年限制性股票激励计划第一个解除限售期解除限售条件成就相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507011701023243",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "2025-07-01 17:04:26:561",
+      "eiTime": "2025-07-01 17:05:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-02 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于2022年限制性股票激励计划首次授予限制性股票第一个解除限售期解锁暨上市公告",
+      "title_ch": "扬农化工:关于2022年限制性股票激励计划首次授予限制性股票第一个解除限售期解锁暨上市公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507011701023241",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2025-07-01 17:04:26:482",
+      "eiTime": "2025-07-01 17:05:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-02 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:监事会关于2022年限制性股票激励计划首次授予限制性股票第一个解锁期解除限售条件成就相关事项的核查意见",
+      "title_ch": "扬农化工:监事会关于2022年限制性股票激励计划首次授予限制性股票第一个解锁期解除限售条件成就相关事项的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506241696795455",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-24 16:55:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:股权激励限制性股票回购注销实施公告",
+      "title_ch": "扬农化工:股权激励限制性股票回购注销实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505261679542318",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-26 18:18:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-27 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年年度股东大会决议公告",
+      "title_ch": "扬农化工:2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505261679542319",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-26 18:18:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-27 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2024年年度股东大会的法律意见书",
+      "title_ch": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2024年年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505221677202019",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-22 17:03:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-23 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2022年限制性股票激励计划回购注销部分已授予限制性股票的法律意见书",
+      "title_ch": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2022年限制性股票激励计划回购注销部分已授予限制性股票的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505221677202018",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-22 17:03:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-23 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:股权激励限制性股票回购注销实施公告",
+      "title_ch": "扬农化工:股权激励限制性股票回购注销实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673866298",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 17:24:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年年度股东大会会议资料",
+      "title_ch": "扬农化工:2024年年度股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663857762",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 15:44:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年环境、社会和公司治理报告",
+      "title_ch": "扬农化工:2024年环境、社会和公司治理报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663857764",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 15:44:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2022年限制性股票激励计划第二个解除限售期解除限售条件未成就暨回购注销部分限制性股票的法律意见书",
+      "title_ch": "扬农化工:国浩律师(南京)事务所关于江苏扬农化工股份有限公司2022年限制性股票激励计划第二个解除限售期解除限售条件未成就暨回购注销部分限制性股票的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663857759",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 15:44:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于召开2024年年度股东大会的通知",
+      "title_ch": "扬农化工:关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663857766",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 15:44:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于回购注销部分限制性股票减少注册资本暨通知债权人的公告",
+      "title_ch": "扬农化工:关于回购注销部分限制性股票减少注册资本暨通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663857760",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 15:44:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年第一季度报告",
+      "title_ch": "扬农化工:2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663857767",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 15:44:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2025年第一季度主要经营数据公告",
+      "title_ch": "扬农化工:2025年第一季度主要经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663857765",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011099",
+          "column_name": "其他担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 15:44:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于担保的公告",
+      "title_ch": "扬农化工:关于担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663857761",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 15:44:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于公司2022年限制性股票激励计划第二个解除限售期解除限售条件未成就暨回购注销部分限制性股票的公告",
+      "title_ch": "扬农化工:关于公司2022年限制性股票激励计划第二个解除限售期解除限售条件未成就暨回购注销部分限制性股票的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663857768",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 15:45:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第八届董事会第二十六次会议决议公告",
+      "title_ch": "扬农化工:第八届董事会第二十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663857763",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 15:45:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第八届监事会第十八次会议决议公告",
+      "title_ch": "扬农化工:第八届监事会第十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504221660482251",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-22 15:32:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-23 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于召开2024年度业绩暨现金分红说明会的公告",
+      "title_ch": "扬农化工:关于召开2024年度业绩暨现金分红说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943297",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年度内部控制评价报告",
+      "title_ch": "扬农化工:2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943307",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:中化集团财务有限责任公司风险评估报告",
+      "title_ch": "扬农化工:中化集团财务有限责任公司风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943299",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于与中化集团财务有限责任公司的关联交易公告",
+      "title_ch": "扬农化工:关于与中化集团财务有限责任公司的关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943292",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年度涉及财务公司关联交易的存款、贷款等金融业务汇总表的专项说明",
+      "title_ch": "扬农化工:2024年度涉及财务公司关联交易的存款、贷款等金融业务汇总表的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943314",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于续聘会计师事务所的公告",
+      "title_ch": "扬农化工:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943294",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:市值管理制度",
+      "title_ch": "扬农化工:市值管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943302",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年度内部控制审计报告",
+      "title_ch": "扬农化工:2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943301",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第八届董事会第二十五次会议决议公告",
+      "title_ch": "扬农化工:第八届董事会第二十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943303",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600486%26fn%3D%E6%89%AC%E5%86%9C%E5%8C%96%E5%B7%A5%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600486%26fn%3D%E6%89%AC%E5%86%9C%E5%8C%96%E5%B7%A5%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年年度报告",
+      "title_ch": "扬农化工:2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943311",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第八届监事会第十七次会议决议公告",
+      "title_ch": "扬农化工:第八届监事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943310",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于会计师事务所2024年度履职情况评估及履行监督职责情况的报告",
+      "title_ch": "扬农化工:关于会计师事务所2024年度履职情况评估及履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943298",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于回购注销部分限制性股票减少注册资本暨通知债权人的公告",
+      "title_ch": "扬农化工:关于回购注销部分限制性股票减少注册资本暨通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943317",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:审计委员会2024年度履职情况报告",
+      "title_ch": "扬农化工:审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943295",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年年度主要经营数据公告",
+      "title_ch": "扬农化工:2024年年度主要经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943312",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:审计报告",
+      "title_ch": "扬农化工:审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943300",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:独立董事2024年度述职报告(李钟华)",
+      "title_ch": "扬农化工:独立董事2024年度述职报告(李钟华)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943296",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于回购注销部分激励对象已获授但尚未解除限售的限制性股票的公告",
+      "title_ch": "扬农化工:关于回购注销部分激励对象已获授但尚未解除限售的限制性股票的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943305",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年度利润分配方案公告",
+      "title_ch": "扬农化工:2024年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943313",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于独立董事独立性情况的专项报告",
+      "title_ch": "扬农化工:关于独立董事独立性情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943318",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于预计2025年度日常关联交易金额公告",
+      "title_ch": "扬农化工:关于预计2025年度日常关联交易金额公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943304",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年年度报告摘要",
+      "title_ch": "扬农化工:2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943315",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:独立董事2024年度述职报告(任永平)",
+      "title_ch": "扬农化工:独立董事2024年度述职报告(任永平)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943316",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001004",
+          "column_name": "公司经营范围变更"
+        },
+        {
+          "column_code": "001002005001005",
+          "column_name": "公司注册地址变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于变更注册地址及经营范围并修改《公司章程》的公告",
+      "title_ch": "扬农化工:关于变更注册地址及经营范围并修改《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943293",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:公司章程",
+      "title_ch": "扬农化工:公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943308",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "扬农化工:2024年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943319",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于2024年度“提质增效重回报”行动方案的年度评估报告",
+      "title_ch": "扬农化工:关于2024年度“提质增效重回报”行动方案的年度评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943309",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:独立董事2024年度述职报告(李晨)",
+      "title_ch": "扬农化工:独立董事2024年度述职报告(李晨)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646943306",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于授权开展外汇远期业务的公告",
+      "title_ch": "扬农化工:关于授权开展外汇远期业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501011641501536",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-01 15:32:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-02 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于与安道麦委托管理协议部分条款变更的关联交易公告",
+      "title_ch": "扬农化工:关于与安道麦委托管理协议部分条款变更的关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412161641313058",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-16 15:57:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-17 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于对全资子公司增资的公告",
+      "title_ch": "扬农化工:关于对全资子公司增资的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411191640961398",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-19 17:00:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-20 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "扬农化工:关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411061640747833",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-06 18:35:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-07 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于与安道麦签署委托管理协议的关联交易公告",
+      "title_ch": "扬农化工:关于与安道麦签署委托管理协议的关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410311640642197",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-31 16:43:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-01 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:股权激励限制性股票回购注销实施公告",
+      "title_ch": "扬农化工:股权激励限制性股票回购注销实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640545355",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 18:26:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年第三季度主要经营数据公告",
+      "title_ch": "扬农化工:2024年第三季度主要经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640545354",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 18:27:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第八届监事会第十六次会议决议公告",
+      "title_ch": "扬农化工:第八届监事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640545357",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 18:26:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:2024年第三季度报告",
+      "title_ch": "扬农化工:2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640545352",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 18:26:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:第八届董事会第二十一次会议决议公告",
+      "title_ch": "扬农化工:第八届董事会第二十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640545356",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30879754958475",
+          "market_code": "1",
+          "short_name": "扬农化工",
+          "stock_code": "600486"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 18:27:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "扬农化工:关于变更董事会秘书的公告",
+      "title_ch": "扬农化工:关于变更董事会秘书的公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 163,
+  "last_query_fetched": 163
+}

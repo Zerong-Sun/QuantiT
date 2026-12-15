@@ -1,0 +1,59 @@
+{
+  "data": {
+    "art_code": "AN202604141821196750",
+    "attach_list": [
+      {
+        "attach_size": 527,
+        "attach_type": "0",
+        "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821196750_1.pdf?1776199707000.pdf",
+        "seq": 1
+      }
+    ],
+    "attach_list_ch": [
+      {
+        "attach_size": 527,
+        "attach_type": "0",
+        "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821196750_1.pdf?1776199707000.pdf",
+        "seq": 1
+      }
+    ],
+    "attach_list_en": [],
+    "attach_size": "527",
+    "attach_type": "0",
+    "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821196750_1.pdf?1776199707000.pdf",
+    "attach_url_web": "https://pdf.dfcfw.com/pdf/H2_AN202604141821196750_1.pdf?1776199707000.pdf",
+    "eitime": "2026-04-14 20:10:16",
+    "extend": {},
+    "is_ai_summary": 0,
+    "is_rich": 0,
+    "is_rich2": 0,
+    "language": "0",
+    "notice_content": "\n  证券代码：002126                  证券简称：银轮股份                公告编号：2026-018\n\n  债券代码：127037                  债券简称：银轮转债\n\n    浙江银轮机械股份有限公司 2025 年年度报告摘要\n\n一、重要提示\n\n  本年度报告摘要来自年度报告全文，为全面了解本公司的经营成果、财务状况及未来发展规划，投资者应当到证监\n会指定媒体仔细阅读年度报告全文。\n\n  所有董事均已出席了审议本报告的董事会会议。\n\n  非标准审计意见提示\n\n  □适用 不适用\n\n  董事会审议的报告期利润分配预案或公积金转增股本预案\n\n  适用 □不适用\n\n  是否以公积金转增股本\n\n  □是 否\n\n  公司经本次董事会审议通过的利润分配预案为：以公司权益分派实施时股权登记日总股本扣除公司已回购股份后的\n\n股本为基数，向全体股东每 10 股派发现金红利 1.2 元（含税），送红股 0 股（含税），不以公积金转增股本。\n\n  董事会决议通过的本报告期优先股利润分配预案\n\n  □适用 不适用\n二、公司基本情况\n1、公司简介\n\n股票简称                            银轮股份                          股票代码        002126\n\n股票上市交易所                      深圳证券交易所\n\n变更前的股票简称（如有）            不适用\n\n        联系人和联系方式                      董事会秘书                      证券事务代表\n\n姓名                                陈敏                              徐丽芬\n\n办公地址                            浙江省天台县福溪街道始丰东路 8 号  浙江省天台县福溪街道始丰东路 8 号\n\n传真                                0576-83938806                      0576-83938806\n\n电话                                0576-83938250                      0576-83938250\n\n\n电子信箱                            002126@yinlun.cn                  002126@yinlun.cn\n\n2、报告期主要业务或产品简介\n\n    （一）主营业务及主要产品\n\n    1．公司主营业务\n\n    公司围绕“节能、减排、智能、安全”产品发展主线，专注于油、水、气、冷媒间的热交换器、汽车空调等热管理产品的研发、制造和销售，产品主要应用于新能源车、燃油车、非道路机械、数据中心、储能、超充、热泵空调、电力能源等领域。\n\n    2．公司主要产品\n\n    （1）商用车产品系列\n……\n",
+    "notice_date": "2026-04-15 00:00:00",
+    "notice_title": "银轮股份:2025年年度报告摘要",
+    "page_size": 1,
+    "page_size_ch": 0,
+    "page_size_cht": 0,
+    "page_size_en": 0,
+    "security": [
+      {
+        "market_uni": "0",
+        "short_name": "银轮转债",
+        "short_name_ch": "银轮转债",
+        "short_name_cht": "銀輪轉債",
+        "short_name_en": "Silver revolving convertible bond",
+        "stock": "127037"
+      },
+      {
+        "market_uni": "0",
+        "short_name": "银轮股份",
+        "short_name_ch": "银轮股份",
+        "short_name_cht": "銀輪股份",
+        "short_name_en": "YINLUN",
+        "stock": "002126"
+      }
+    ],
+    "short_name": "银轮转债"
+  },
+  "success": 1
+}

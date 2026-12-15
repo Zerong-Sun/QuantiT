@@ -1,0 +1,6719 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610231830844392",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006004",
+          "column_name": "重大合同"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-10-23 17:07:03:765",
+      "eiTime": "2026-10-23 17:06:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-24 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于项目中标暨关联交易的公告",
+      "title_ch": "皖通高速:皖通高速关于项目中标暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830719303",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-20 16:58:36:850",
+      "eiTime": "2026-10-20 16:58:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:董事会召开日期",
+      "title_ch": "皖通高速:董事会召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830270509",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-10-09 18:53:18:612",
+      "eiTime": "2026-10-09 18:52:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2026年第二次临时股东会决议公告",
+      "title_ch": "皖通高速:皖通高速2026年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830270508",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-10-09 18:53:18:614",
+      "eiTime": "2026-10-09 18:52:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集皖通高速投票权的法律意见书",
+      "title_ch": "皖通高速:北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集皖通高速投票权的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830270507",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-10-09 18:53:18:595",
+      "eiTime": "2026-10-09 18:52:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2026年第二次临时股东会之法律意见书",
+      "title_ch": "皖通高速:皖通高速2026年第二次临时股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830270506",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-10-09 18:53:18:595",
+      "eiTime": "2026-10-09 18:52:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于选举第十届董事会专门委员会成员的公告",
+      "title_ch": "皖通高速:皖通高速关于选举第十届董事会专门委员会成员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609301830048851",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-30 17:07:27:672",
+      "eiTime": "2026-09-30 17:07:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-01 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:持续关连交易:服务区经营权租赁协议",
+      "title_ch": "皖通高速:持续关连交易:服务区经营权租赁协议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609221829759641",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-09-22 16:57:57:695",
+      "eiTime": "2026-09-22 16:57:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-23 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2026年第二次临时股东会会议资料",
+      "title_ch": "皖通高速:皖通高速2026年第二次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609181829616889",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-18 16:37:01:662",
+      "eiTime": "2026-09-18 16:36:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-19 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于中证中小投资者服务中心有限责任公司公开征集投票权的公告",
+      "title_ch": "皖通高速:皖通高速关于中证中小投资者服务中心有限责任公司公开征集投票权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609171829522688",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-17 18:20:30:559",
+      "eiTime": "2026-09-17 18:19:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-18 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于2026年安徽上市公司投资者网上集体接待日活动暨半年度业绩说明会召开情况的公告",
+      "title_ch": "皖通高速:皖通高速关于2026年安徽上市公司投资者网上集体接待日活动暨半年度业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609171829522689",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-09-17 18:20:00:572",
+      "eiTime": "2026-09-17 18:19:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-18 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开2026年第二次临时股东会的通知",
+      "title_ch": "皖通高速:皖通高速关于召开2026年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609081829133393",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-09-08 17:13:36:684",
+      "eiTime": "2026-09-08 17:13:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-09 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第二十九次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第二十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609081829133390",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        },
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-09-08 17:13:36:644",
+      "eiTime": "2026-09-08 17:13:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-09 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速独立董事提名人和候选人声明与承诺公告",
+      "title_ch": "皖通高速:皖通高速独立董事提名人和候选人声明与承诺公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609081829133391",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-08 17:13:36:683",
+      "eiTime": "2026-09-08 17:13:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-09 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于参加2026年安徽上市公司投资者网上集体接待日活动暨半年度业绩说明会的公告",
+      "title_ch": "皖通高速:皖通高速关于参加2026年安徽上市公司投资者网上集体接待日活动暨半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828548946",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-27 18:09:42:652",
+      "eiTime": "2026-08-27 18:09:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第二十八次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第二十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828548945",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005004",
+          "column_name": "公司关联方基本资料变更"
+        }
+      ],
+      "display_time": "2026-08-27 18:08:57:642",
+      "eiTime": "2026-08-27 18:08:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于确定2026年度核数师费用及变更签字注册会计师的公告",
+      "title_ch": "皖通高速:皖通高速关于确定2026年度核数师费用及变更签字注册会计师的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828548941",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-27 18:08:57:636",
+      "eiTime": "2026-08-27 18:08:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2026年半年度报告摘要",
+      "title_ch": "皖通高速:皖通高速2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828548942",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-27 18:08:57:635",
+      "eiTime": "2026-08-27 18:08:26:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600012%26fn%3D%E7%9A%96%E9%80%9A%E9%AB%98%E9%80%9F%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600012%26fn%3D%E7%9A%96%E9%80%9A%E9%AB%98%E9%80%9F%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2026年半年度报告",
+      "title_ch": "皖通高速:皖通高速2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828548944",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-27 18:08:57:642",
+      "eiTime": "2026-08-27 18:08:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于安徽交控集团财务有限公司2026年半年度的风险评估报告",
+      "title_ch": "皖通高速:皖通高速关于安徽交控集团财务有限公司2026年半年度的风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828422012",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-08-25 18:24:19:321",
+      "eiTime": "2026-08-25 18:23:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2026年第一次临时股东会决议公告",
+      "title_ch": "皖通高速:皖通高速2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828421994",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-08-25 18:24:09:801",
+      "eiTime": "2026-08-25 18:23:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2026年第一次临时股东会之法律意见书",
+      "title_ch": "皖通高速:皖通高速2026年第一次临时股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828421995",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-08-25 18:24:09:793",
+      "eiTime": "2026-08-25 18:23:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于选举第十届董事会审计委员会委员的公告",
+      "title_ch": "皖通高速:皖通高速关于选举第十届董事会审计委员会委员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828054831",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-08-17 17:53:36:554",
+      "eiTime": "2026-08-17 17:53:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:变更董事会召开日期",
+      "title_ch": "皖通高速:变更董事会召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828054833",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-08-17 17:53:00:653",
+      "eiTime": "2026-08-17 17:52:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2026年第一次临时股东会会议资料",
+      "title_ch": "皖通高速:皖通高速2026年第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827986710",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-08-14 16:43:30:650",
+      "eiTime": "2026-08-14 16:43:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于公司独立董事任期届满辞任的公告",
+      "title_ch": "皖通高速:皖通高速关于公司独立董事任期届满辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608121827905420",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-12 16:55:21:617",
+      "eiTime": "2026-08-12 16:54:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-13 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:董事会召开日期",
+      "title_ch": "皖通高速:董事会召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608051827669952",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-05 16:37:06:751",
+      "eiTime": "2026-08-05 16:36:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-06 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:2026年第一次临时股东会通函",
+      "title_ch": "皖通高速:2026年第一次临时股东会通函",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608051827669062",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-08-05 16:20:27:590",
+      "eiTime": "2026-08-05 16:20:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-06 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开2026年第一次临时股东会的通知",
+      "title_ch": "皖通高速:皖通高速关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607231827291043",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-07-23 17:47:27:697",
+      "eiTime": "2026-07-23 17:47:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-24 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年年度权益分派实施公告",
+      "title_ch": "皖通高速:皖通高速2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607231827289578",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-23 17:06:57:630",
+      "eiTime": "2026-07-23 17:06:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-24 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:持续关连交易:2026年ETC分摊协议",
+      "title_ch": "皖通高速:持续关连交易:2026年ETC分摊协议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826819132",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-07-08 18:15:00:633",
+      "eiTime": "2026-07-08 18:14:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第二十六次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第二十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826819131",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        }
+      ],
+      "display_time": "2026-07-08 18:15:00:632",
+      "eiTime": "2026-07-08 18:14:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于签订《施工工程及相关服务关联交易(关连交易)框架协议》暨日常关联交易公告",
+      "title_ch": "皖通高速:皖通高速关于签订《施工工程及相关服务关联交易(关连交易)框架协议》暨日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826819133",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-07-08 18:15:00:640",
+      "eiTime": "2026-07-08 18:14:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于董事离任的公告",
+      "title_ch": "皖通高速:皖通高速关于董事离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824713268",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-26 18:26:57:749",
+      "eiTime": "2026-06-26 18:26:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年年度股东会之法律意见书",
+      "title_ch": "皖通高速:皖通高速2025年年度股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824713269",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-06-26 18:23:48:738",
+      "eiTime": "2026-06-26 18:23:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年年度股东会决议公告",
+      "title_ch": "皖通高速:皖通高速2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606171823634839",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-06-17 17:18:12:813",
+      "eiTime": "2026-06-17 17:17:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-18 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年年度股东会会议资料",
+      "title_ch": "皖通高速:皖通高速2025年年度股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823209550",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-06-03 18:01:33:700",
+      "eiTime": "2026-06-03 18:01:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于2025年年度暨2026年第一季度业绩说明会召开情况的公告",
+      "title_ch": "皖通高速:皖通高速关于2025年年度暨2026年第一季度业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605261822880731",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-26 16:25:09:671",
+      "eiTime": "2026-05-26 16:24:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开2025年年度暨2026年第一季度业绩说明会的公告",
+      "title_ch": "皖通高速:皖通高速关于召开2025年年度暨2026年第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822645396",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-21 16:58:30:796",
+      "eiTime": "2026-05-21 16:57:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:年度股东会通函",
+      "title_ch": "皖通高速:年度股东会通函",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822645339",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-05-21 16:57:57:790",
+      "eiTime": "2026-05-21 16:57:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开2025年年度股东会的通知",
+      "title_ch": "皖通高速:皖通高速关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821840781",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-30 17:01:22:778",
+      "eiTime": "2026-04-30 17:00:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:持续关连交易:经营权租赁协议",
+      "title_ch": "皖通高速:持续关连交易:经营权租赁协议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821676698",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-28 17:43:01:600",
+      "eiTime": "2026-04-28 17:42:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第二十五次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第二十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821676699",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 17:43:01:519",
+      "eiTime": "2026-04-28 17:42:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于推动公司2026年度“提质增效重回报”的公告",
+      "title_ch": "皖通高速:皖通高速关于推动公司2026年度“提质增效重回报”的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821676700",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-28 17:43:01:511",
+      "eiTime": "2026-04-28 17:42:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速董事、高级管理人员薪酬管理办法",
+      "title_ch": "皖通高速:皖通高速董事、高级管理人员薪酬管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821676703",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-28 17:42:34:843",
+      "eiTime": "2026-04-28 17:41:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2026年第一季度报告",
+      "title_ch": "皖通高速:皖通高速2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821548403",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-24 17:31:12:894",
+      "eiTime": "2026-04-24 17:30:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:持续关连交易:G50沪渝高速公路鸽子墩枢纽至皖鄂界段改扩建工程钢筋水泥采购及监理检测服务",
+      "title_ch": "皖通高速:持续关连交易:G50沪渝高速公路鸽子墩枢纽至皖鄂界段改扩建工程钢筋水泥采购及监理检测服务",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821381913",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-21 17:04:34:096",
+      "eiTime": "2026-04-21 17:04:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:持续关连交易:养护工程合同",
+      "title_ch": "皖通高速:持续关连交易:养护工程合同",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821239551",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-15 17:41:00:915",
+      "eiTime": "2026-04-15 17:40:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:董事会召开日期",
+      "title_ch": "皖通高速:董事会召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820863619",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 18:32:45:433",
+      "eiTime": "2026-03-30 18:32:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:须予披露交易-购入深高速股份",
+      "title_ch": "皖通高速:须予披露交易-购入深高速股份",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818289",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-27 22:56:54:745",
+      "eiTime": "2026-03-27 22:56:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年度审计报告",
+      "title_ch": "皖通高速:皖通高速2025年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818286",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-27 22:56:54:745",
+      "eiTime": "2026-03-27 22:56:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年度内部控制审计报告",
+      "title_ch": "皖通高速:皖通高速2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818294",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:39:719",
+      "eiTime": "2026-03-27 22:53:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速对会计师事务所2025年度履职情况的评估报告",
+      "title_ch": "皖通高速:皖通高速对会计师事务所2025年度履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818291",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:39:838",
+      "eiTime": "2026-03-27 22:53:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速审计委员会对境内审计师2025年度履职情况的监督报告",
+      "title_ch": "皖通高速:皖通高速审计委员会对境内审计师2025年度履职情况的监督报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818287",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:39:718",
+      "eiTime": "2026-03-27 22:53:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于与安徽交控集团财务有限公司签订《金融服务协议》暨关联交易的公告",
+      "title_ch": "皖通高速:皖通高速关于与安徽交控集团财务有限公司签订《金融服务协议》暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818292",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:39:721",
+      "eiTime": "2026-03-27 22:53:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于续聘2026年度境内审计师的公告",
+      "title_ch": "皖通高速:皖通高速关于续聘2026年度境内审计师的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818298",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:39:721",
+      "eiTime": "2026-03-27 22:53:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年年度利润分配方案公告",
+      "title_ch": "皖通高速:皖通高速2025年年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818304",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:12:818",
+      "eiTime": "2026-03-27 22:52:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通公司第十届董事会第二十四次会议决议公告",
+      "title_ch": "皖通高速:皖通公司第十届董事会第二十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818307",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:12:829",
+      "eiTime": "2026-03-27 22:52:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年度环境、社会和公司治理报告",
+      "title_ch": "皖通高速:皖通高速2025年度环境、社会和公司治理报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818305",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:12:707",
+      "eiTime": "2026-03-27 22:52:31:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600012%26fn%3D%E7%9A%96%E9%80%9A%E9%AB%98%E9%80%9F%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600012%26fn%3D%E7%9A%96%E9%80%9A%E9%AB%98%E9%80%9F%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年年度报告",
+      "title_ch": "皖通高速:皖通高速2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818293",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:00:709",
+      "eiTime": "2026-03-27 22:52:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于预计2026年度日常关联交易的公告",
+      "title_ch": "皖通高速:皖通高速关于预计2026年度日常关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818290",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:00:738",
+      "eiTime": "2026-03-27 22:52:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速董事会关于独立董事独立性自查情况的专项意见",
+      "title_ch": "皖通高速:皖通高速董事会关于独立董事独立性自查情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818299",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:00:745",
+      "eiTime": "2026-03-27 22:52:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年度独立董事述职报告(卢太平)",
+      "title_ch": "皖通高速:皖通高速2025年度独立董事述职报告(卢太平)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818297",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:01:056",
+      "eiTime": "2026-03-27 22:52:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年度环境、社会和公司治理报告摘要",
+      "title_ch": "皖通高速:皖通高速2025年度环境、社会和公司治理报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818296",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:01:055",
+      "eiTime": "2026-03-27 22:52:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年度内部控制评价报告",
+      "title_ch": "皖通高速:皖通高速2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818288",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:00:710",
+      "eiTime": "2026-03-27 22:52:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速审计委员会2025年度履职情况报告",
+      "title_ch": "皖通高速:皖通高速审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818295",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:00:738",
+      "eiTime": "2026-03-27 22:52:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速在安徽交控集团财务有限公司开展金融业务的风险处置预案",
+      "title_ch": "皖通高速:皖通高速在安徽交控集团财务有限公司开展金融业务的风险处置预案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818303",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:00:745",
+      "eiTime": "2026-03-27 22:52:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年年度报告摘要",
+      "title_ch": "皖通高速:皖通高速2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818301",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:01:056",
+      "eiTime": "2026-03-27 22:52:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年度独立董事述职报告(章剑平)",
+      "title_ch": "皖通高速:皖通高速2025年度独立董事述职报告(章剑平)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818302",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:00:993",
+      "eiTime": "2026-03-27 22:52:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年度独立董事述职报告(赵建莉)",
+      "title_ch": "皖通高速:皖通高速2025年度独立董事述职报告(赵建莉)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818306",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:01:055",
+      "eiTime": "2026-03-27 22:52:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于对安徽交控集团财务有限公司风险评估报告的公告",
+      "title_ch": "皖通高速:皖通高速关于对安徽交控集团财务有限公司风险评估报告的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820818300",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-27 22:53:00:738",
+      "eiTime": "2026-03-27 22:52:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "皖通高速:皖通高速2025年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603131820547078",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-13 17:28:21:663",
+      "eiTime": "2026-03-13 17:27:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-14 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:董事会召开日期",
+      "title_ch": "皖通高速:董事会召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602061819809916",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-02-06 16:55:27:575",
+      "eiTime": "2026-02-06 16:55:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-07 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第二十三次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第二十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602061819809917",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "2026-02-06 16:55:27:574",
+      "eiTime": "2026-02-06 16:55:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-07 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于投资G30连霍高速公路安徽段改扩建工程的公告",
+      "title_ch": "皖通高速:皖通高速关于投资G30连霍高速公路安徽段改扩建工程的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602041819768165",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        }
+      ],
+      "display_time": "2026-02-04 15:53:15:576",
+      "eiTime": "2026-02-04 15:52:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-05 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于收购山东高速部分股份完成过户登记的公告",
+      "title_ch": "皖通高速:皖通高速关于收购山东高速部分股份完成过户登记的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601271818467259",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-01-27 17:06:45:526",
+      "eiTime": "2026-01-27 17:06:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于与关联人共同设立项目公司暨关联交易进展公告",
+      "title_ch": "皖通高速:皖通高速关于与关联人共同设立项目公司暨关联交易进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601131816983261",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006004",
+          "column_name": "重大合同"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-01-13 17:43:06:649",
+      "eiTime": "2026-01-13 17:42:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-14 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于项目中标暨关联交易的公告",
+      "title_ch": "皖通高速:皖通高速关于项目中标暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811359533",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-30 17:40:21:630",
+      "eiTime": "2025-12-30 17:39:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第五次临时股东会决议公告",
+      "title_ch": "皖通高速:皖通高速2025年第五次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811359532",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-30 17:40:21:594",
+      "eiTime": "2025-12-30 17:39:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第五次临时股东会之法律意见书",
+      "title_ch": "皖通高速:皖通高速2025年第五次临时股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811359534",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "2025-12-30 17:40:21:592",
+      "eiTime": "2025-12-30 17:39:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于完成注册资本变更登记并换发营业执照的公告",
+      "title_ch": "皖通高速:皖通高速关于完成注册资本变更登记并换发营业执照的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811358032",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-30 17:37:18:569",
+      "eiTime": "2025-12-30 17:36:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:进一步公告-持续关连交易:路网运行服务协议",
+      "title_ch": "皖通高速:进一步公告-持续关连交易:路网运行服务协议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512291810656059",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-29 17:21:51:406",
+      "eiTime": "2025-12-29 17:21:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-30 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:持续关连交易:加油站经营权租赁",
+      "title_ch": "皖通高速:持续关连交易:加油站经营权租赁",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602095",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:24:658",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速董事会审计委员会年报工作制度(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速董事会审计委员会年报工作制度(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602080",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:623",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第二十次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602079",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:623",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速信息披露暂缓与豁免管理制度(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速信息披露暂缓与豁免管理制度(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602081",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:584",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速董事会战略发展及投资委员会工作细则(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速董事会战略发展及投资委员会工作细则(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602078",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:622",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速内幕信息及知情人管理制度(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速内幕信息及知情人管理制度(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602094",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:583",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速外部信息使用人管理制度(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速外部信息使用人管理制度(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602092",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:584",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速年报信息披露重大差错责任追究制度(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速年报信息披露重大差错责任追究制度(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602083",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:584",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于公司董事、高级管理人员离任及选举职工董事、聘任总工程师的公告",
+      "title_ch": "皖通高速:皖通高速关于公司董事、高级管理人员离任及选举职工董事、聘任总工程师的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602093",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:596",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速董事会人力资源及薪酬委员会工作细则(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速董事会人力资源及薪酬委员会工作细则(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602089",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:583",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速接待特定对象调研采访等相关活动管理办法(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速接待特定对象调研采访等相关活动管理办法(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602085",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:584",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速投资者关系管理办法(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速投资者关系管理办法(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602082",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:595",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速独立董事年报工作制度(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速独立董事年报工作制度(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602087",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:584",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速董事会审计委员会工作细则(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速董事会审计委员会工作细则(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602088",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:595",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速董事会秘书工作细则(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速董事会秘书工作细则(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602086",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-26 16:49:21:595",
+      "eiTime": "2025-12-26 16:48:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速募集资金管理制度(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速募集资金管理制度(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602136",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-26 16:48:45:800",
+      "eiTime": "2025-12-26 16:48:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速信息披露管理制度(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速信息披露管理制度(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602084",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-26 16:48:45:737",
+      "eiTime": "2025-12-26 16:48:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速重大事项内部报告制度(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速重大事项内部报告制度(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602091",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-26 16:48:45:747",
+      "eiTime": "2025-12-26 16:48:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速总经理工作条例(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速总经理工作条例(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808602090",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-26 16:48:45:656",
+      "eiTime": "2025-12-26 16:48:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关联交易管理制度(2025年12月修订)",
+      "title_ch": "皖通高速:皖通高速关联交易管理制度(2025年12月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512221805870021",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2025-12-22 17:33:42:839",
+      "eiTime": "2025-12-22 17:33:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-23 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于持股5%以上股东减持股份结果公告",
+      "title_ch": "皖通高速:皖通高速关于持股5%以上股东减持股份结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512181803104835",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-12-18 16:55:00:510",
+      "eiTime": "2025-12-18 16:54:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-19 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第五次临时股东会会议资料",
+      "title_ch": "皖通高速:皖通高速2025年第五次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512161801728844",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-16 17:23:51:745",
+      "eiTime": "2025-12-16 17:23:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-17 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:持续关连交易:路网运行服务协议",
+      "title_ch": "皖通高速:持续关连交易:路网运行服务协议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799050930",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-12 18:34:24:600",
+      "eiTime": "2025-12-12 18:33:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第十九次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799050931",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-12-12 18:34:24:694",
+      "eiTime": "2025-12-12 18:33:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于向安徽交控信息产业有限公司增资暨关联交易的公告",
+      "title_ch": "皖通高速:皖通高速关于向安徽交控信息产业有限公司增资暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796370634",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-08 17:34:51:539",
+      "eiTime": "2025-12-08 17:34:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:临时股东会通函",
+      "title_ch": "皖通高速:临时股东会通函",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796366716",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-12-08 17:26:33:557",
+      "eiTime": "2025-12-08 17:26:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开2025年第五次临时股东会的通知",
+      "title_ch": "皖通高速:皖通高速关于召开2025年第五次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511281790012742",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-11-28 17:37:12:642",
+      "eiTime": "2025-11-28 17:36:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第四次临时股东大会决议公告",
+      "title_ch": "皖通高速:皖通高速2025年第四次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511281790012741",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2025-11-28 17:37:12:604",
+      "eiTime": "2025-11-28 17:36:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年度第一期超短期融资券发行结果公告",
+      "title_ch": "皖通高速:皖通高速2025年度第一期超短期融资券发行结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511281790012740",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-11-28 17:36:39:641",
+      "eiTime": "2025-11-28 17:36:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第四次临时股东大会之法律意见书",
+      "title_ch": "皖通高速:皖通高速2025年第四次临时股东大会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511191784361119",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-11-19 17:37:48:584",
+      "eiTime": "2025-11-19 17:37:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-20 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第四次临时股东大会会议资料",
+      "title_ch": "皖通高速:皖通高速2025年第四次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511171783102045",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-17 17:42:21:457",
+      "eiTime": "2025-11-17 17:41:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-18 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于收到中国银行间市场交易商协会《接受注册通知书》的公告",
+      "title_ch": "皖通高速:皖通高速关于收到中国银行间市场交易商协会《接受注册通知书》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511121779987381",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-12 17:39:24:634",
+      "eiTime": "2025-11-12 17:39:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-13 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于2025年第三季度业绩说明会召开情况的公告",
+      "title_ch": "皖通高速:皖通高速关于2025年第三季度业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511101778734718",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-10 17:16:39:582",
+      "eiTime": "2025-11-10 17:16:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-11 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:临时股东大会通函",
+      "title_ch": "皖通高速:临时股东大会通函",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511101778734662",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-11-10 17:13:06:619",
+      "eiTime": "2025-11-10 17:12:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-11 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开2025年第四次临时股东大会的通知",
+      "title_ch": "皖通高速:皖通高速关于召开2025年第四次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511051775664497",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-11-05 17:18:03:538",
+      "eiTime": "2025-11-05 17:17:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-06 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_ch": "皖通高速:皖通高速关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775049692",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-04 17:31:00:906",
+      "eiTime": "2025-11-04 17:30:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:持续关连交易:安徽省高速公路联网收费管理平台异地双系统灾备中心建设等项目费用分摊协议",
+      "title_ch": "皖通高速:持续关连交易:安徽省高速公路联网收费管理平台异地双系统灾备中心建设等项目费用分摊协议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775049674",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-04 17:30:54:693",
+      "eiTime": "2025-11-04 17:30:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "皖通高速:皖通高速关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770725407",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-28 18:50:57:980",
+      "eiTime": "2025-10-28 18:50:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第十八次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770725410",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-28 18:50:57:978",
+      "eiTime": "2025-10-28 18:50:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届监事会第十一次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届监事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770725409",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-10-28 18:50:31:013",
+      "eiTime": "2025-10-28 18:50:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于取消监事会、变更公司注册资本并修订《公司章程》的公告",
+      "title_ch": "皖通高速:皖通高速关于取消监事会、变更公司注册资本并修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770725406",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-10-28 18:50:31:013",
+      "eiTime": "2025-10-28 18:50:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速公司章程(2025年10月修订)",
+      "title_ch": "皖通高速:皖通高速公司章程(2025年10月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770725408",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-28 18:50:31:044",
+      "eiTime": "2025-10-28 18:50:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速董事会工作条例(2025年10月修订)",
+      "title_ch": "皖通高速:皖通高速董事会工作条例(2025年10月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770725411",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-28 18:50:31:036",
+      "eiTime": "2025-10-28 18:50:19:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600012%26fn%3D%E7%9A%96%E9%80%9A%E9%AB%98%E9%80%9F%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600012%26fn%3D%E7%9A%96%E9%80%9A%E9%AB%98%E9%80%9F%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第三季度报告",
+      "title_ch": "皖通高速:皖通高速2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770725413",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-28 18:50:31:072",
+      "eiTime": "2025-10-28 18:50:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速股东会议事规则(2025年10月修订)",
+      "title_ch": "皖通高速:皖通高速股东会议事规则(2025年10月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770725412",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-28 18:50:31:013",
+      "eiTime": "2025-10-28 18:50:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速独立董事工作制度(2025年10月修订)",
+      "title_ch": "皖通高速:皖通高速独立董事工作制度(2025年10月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510211766393670",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-21 19:56:54:827",
+      "eiTime": "2025-10-21 19:56:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-22 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届监事会第十次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届监事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510211766393674",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-21 19:56:54:822",
+      "eiTime": "2025-10-21 19:56:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-22 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第十七次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510211766393671",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        }
+      ],
+      "display_time": "2025-10-21 19:56:21:861",
+      "eiTime": "2025-10-21 19:55:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-22 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于收购山东高速部分股份的公告",
+      "title_ch": "皖通高速:皖通高速关于收购山东高速部分股份的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762021059",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-14 17:25:45:648",
+      "eiTime": "2025-10-14 17:25:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:董事会召开日期",
+      "title_ch": "皖通高速:董事会召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510101759574450",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-10 17:32:54:651",
+      "eiTime": "2025-10-10 17:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-11 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:持续关连交易:机电专项改造设计施工总承包合同及机电系统维护维修总承包合同",
+      "title_ch": "皖通高速:持续关连交易:机电专项改造设计施工总承包合同及机电系统维护维修总承包合同",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509251750408288",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-25 18:22:31:660",
+      "eiTime": "2025-09-25 18:22:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-26 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于选举第十届董事会审核委员会委员的公告",
+      "title_ch": "皖通高速:皖通高速关于选举第十届董事会审核委员会委员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509251750408289",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-25 18:22:01:527",
+      "eiTime": "2025-09-25 18:21:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-26 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第三次临时股东大会决议公告",
+      "title_ch": "皖通高速:皖通高速2025年第三次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509251750408290",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-25 18:22:01:463",
+      "eiTime": "2025-09-25 18:21:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-26 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第三次临时股东大会之法律意见书",
+      "title_ch": "皖通高速:皖通高速2025年第三次临时股东大会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509171745454999",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-09-17 17:24:06:488",
+      "eiTime": "2025-09-17 17:23:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-18 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第三次临时股东大会会议资料",
+      "title_ch": "皖通高速:皖通高速2025年第三次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509101741172505",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-10 17:49:24:527",
+      "eiTime": "2025-09-10 17:48:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-11 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于业绩说明会召开情况的公告",
+      "title_ch": "皖通高速:皖通高速关于业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509051739245354",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-05 17:37:27:465",
+      "eiTime": "2025-09-05 17:37:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-06 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:临时股东大会通函",
+      "title_ch": "皖通高速:临时股东大会通函",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509051739238971",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-09-05 17:13:54:683",
+      "eiTime": "2025-09-05 17:13:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-06 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开2025年第三次临时股东大会的通知",
+      "title_ch": "皖通高速:皖通高速关于召开2025年第三次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509021738090048",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-02 19:15:39:081",
+      "eiTime": "2025-09-02 18:04:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-03 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开业绩说明会的公告",
+      "title_ch": "皖通高速:皖通高速关于召开业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736067094",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2025-08-28 19:06:42:515",
+      "eiTime": "2025-08-28 19:06:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于持股5%以上股东减持股份计划公告",
+      "title_ch": "皖通高速:皖通高速关于持股5%以上股东减持股份计划公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736064886",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-08-28 19:00:01:630",
+      "eiTime": "2025-08-28 18:59:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于董事离任及选举新任董事的公告",
+      "title_ch": "皖通高速:皖通高速关于董事离任及选举新任董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736064885",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-08-28 19:00:01:632",
+      "eiTime": "2025-08-28 18:59:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于聘任首席合规官的公告",
+      "title_ch": "皖通高速:皖通高速关于聘任首席合规官的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736064881",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-28 19:00:01:611",
+      "eiTime": "2025-08-28 18:59:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于申请注册发行非金融企业债务融资工具的公告",
+      "title_ch": "皖通高速:皖通高速关于申请注册发行非金融企业债务融资工具的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736064880",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-28 19:00:01:592",
+      "eiTime": "2025-08-28 18:59:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第十五次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736064883",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-28 19:00:01:630",
+      "eiTime": "2025-08-28 18:59:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届监事会第九次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届监事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736064884",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-28 18:59:21:500",
+      "eiTime": "2025-08-28 18:58:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年半年度报告摘要",
+      "title_ch": "皖通高速:皖通高速2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736064882",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-28 18:59:24:634",
+      "eiTime": "2025-08-28 18:58:57:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600012%26fn%3D%E7%9A%96%E9%80%9A%E9%AB%98%E9%80%9F%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600012%26fn%3D%E7%9A%96%E9%80%9A%E9%AB%98%E9%80%9F%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年半年度报告",
+      "title_ch": "皖通高速:皖通高速2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731714194",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-21 16:40:42:535",
+      "eiTime": "2025-08-21 16:40:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:持续关连交易:经营权租赁协议",
+      "title_ch": "皖通高速:持续关连交易:经营权租赁协议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508201731148193",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-08-20 18:41:12:488",
+      "eiTime": "2025-08-20 18:40:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-21 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于参与设立项目公司的关联交易公告",
+      "title_ch": "皖通高速:皖通高速关于参与设立项目公司的关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508141727415994",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-14 17:12:21:431",
+      "eiTime": "2025-08-14 17:11:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-15 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:董事会召开日期",
+      "title_ch": "皖通高速:董事会召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507281717192871",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-28 17:01:24:593",
+      "eiTime": "2025-07-28 17:00:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:持续关连交易:委托代管协议",
+      "title_ch": "皖通高速:持续关连交易:委托代管协议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507221713630028",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006004",
+          "column_name": "重大合同"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-07-22 17:21:15:607",
+      "eiTime": "2025-07-22 17:20:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-23 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于项目中标暨关联交易的公告",
+      "title_ch": "皖通高速:皖通高速关于项目中标暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507211713033046",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-07-21 17:31:39:514",
+      "eiTime": "2025-07-21 17:31:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-22 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年年度权益分派实施公告",
+      "title_ch": "皖通高速:皖通高速2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507111706989972",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-11 16:41:27:422",
+      "eiTime": "2025-07-11 16:41:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-12 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:关连交易:隧道应急管理站施工工程总承包协议",
+      "title_ch": "皖通高速:关连交易:隧道应急管理站施工工程总承包协议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700441743",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-06-30 18:20:42:462",
+      "eiTime": "2025-06-30 18:20:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-01 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:关连交易:交安设施改造提升设计施工总承包协议",
+      "title_ch": "皖通高速:关连交易:交安设施改造提升设计施工总承包协议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700441744",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-06-30 18:18:57:590",
+      "eiTime": "2025-06-30 18:18:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-01 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:持续关连交易:G50沪渝高速公路安庆鸽子墩至宿松段及G30连霍高速公路安徽段改扩建工程服务合同",
+      "title_ch": "皖通高速:持续关连交易:G50沪渝高速公路安庆鸽子墩至宿松段及G30连霍高速公路安徽段改扩建工程服务合同",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698670180",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-06-27 19:01:58:415",
+      "eiTime": "2025-06-27 19:01:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于公司秘书离任及聘任的公告",
+      "title_ch": "皖通高速:皖通高速关于公司秘书离任及聘任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698670183",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-06-27 19:01:58:417",
+      "eiTime": "2025-06-27 19:01:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第十三次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698639494",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-06-27 17:55:49:456",
+      "eiTime": "2025-06-27 17:55:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:持续关连交易:2025年ETC分摊协议",
+      "title_ch": "皖通高速:持续关连交易:2025年ETC分摊协议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506241696854519",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-24 19:09:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-25 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年年度股东大会决议公告",
+      "title_ch": "皖通高速:皖通高速2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506241696854520",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-24 19:09:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-25 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年年度股东大会之法律意见书",
+      "title_ch": "皖通高速:皖通高速2024年年度股东大会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506171692653574",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-17 18:07:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-18 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年年度股东大会会议资料",
+      "title_ch": "皖通高速:皖通高速2024年年度股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506091687727599",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-09 18:36:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-10 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:国浩律师(合肥)事务所关于安徽皖通高速公路股份有限公司投资者权益变动及非公开发行股份免于发出要约事宜之法律意见书",
+      "title_ch": "皖通高速:国浩律师(合肥)事务所关于安徽皖通高速公路股份有限公司投资者权益变动及非公开发行股份免于发出要约事宜之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506091687727598",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-09 18:36:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-10 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于增发H股股份暨关联交易的进展公告",
+      "title_ch": "皖通高速:皖通高速关于增发H股股份暨关联交易的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506091687704933",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-09 17:48:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-10 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:翌日披露报表",
+      "title_ch": "皖通高速:翌日披露报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681905541",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 19:24:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开2024年年度股东大会的通知",
+      "title_ch": "皖通高速:皖通高速关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505231677811498",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-23 18:03:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-24 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第二次临时股东大会决议公告",
+      "title_ch": "皖通高速:皖通高速2025年第二次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505231677811497",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-23 18:03:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-24 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第二次临时股东大会之法律意见书",
+      "title_ch": "皖通高速:皖通高速2025年第二次临时股东大会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505151673323436",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-15 17:42:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-16 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第二次临时股东大会会议资料",
+      "title_ch": "皖通高速:皖通高速2025年第二次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504301665174386",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-30 20:12:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-01 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于与关联方共同设立项目公司的关联交易公告",
+      "title_ch": "皖通高速:皖通高速关于与关联方共同设立项目公司的关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504301665174371",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-30 20:12:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-01 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开2025年第二次临时股东大会的通知",
+      "title_ch": "皖通高速:皖通高速关于召开2025年第二次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664501355",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:27:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于业绩说明会召开情况的公告",
+      "title_ch": "皖通高速:皖通高速关于业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663970242",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第一季度报告",
+      "title_ch": "皖通高速:皖通高速2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504221660532358",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-22 17:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-23 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开业绩说明会的公告",
+      "title_ch": "皖通高速:皖通高速关于召开业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654866325",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 19:13:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于增发H股股份暨关联交易的公告",
+      "title_ch": "皖通高速:皖通高速关于增发H股股份暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654866326",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 19:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第十一次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654866327",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 19:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于股东回报规划(2025-2027年)的公告",
+      "title_ch": "皖通高速:皖通高速关于股东回报规划(2025-2027年)的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145177",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:34:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年度内部控制审计报告",
+      "title_ch": "皖通高速:皖通高速2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145062",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:34:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年度审计报告",
+      "title_ch": "皖通高速:皖通高速2024年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145095",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:32:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于续聘2025年度境内审计师的公告",
+      "title_ch": "皖通高速:皖通高速关于续聘2025年度境内审计师的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145123",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:32:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年度独立董事述职报告(卢太平)",
+      "title_ch": "皖通高速:皖通高速2024年度独立董事述职报告(卢太平)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145130",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:32:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届监事会第六次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届监事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145106",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:32:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年度独立董事述职报告(方芳)",
+      "title_ch": "皖通高速:皖通高速2024年度独立董事述职报告(方芳)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145117",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:32:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于推动公司“提质增效重回报”的公告",
+      "title_ch": "皖通高速:皖通高速关于推动公司“提质增效重回报”的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145087",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速审核委员会2024年度履职情况报告",
+      "title_ch": "皖通高速:皖通高速审核委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145139",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第十次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145113",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年环境、社会及管治报告",
+      "title_ch": "皖通高速:皖通高速2024年环境、社会及管治报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145151",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年度独立董事述职报告(章剑平)",
+      "title_ch": "皖通高速:皖通高速2024年度独立董事述职报告(章剑平)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145158",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年度独立董事述职报告(刘浩)",
+      "title_ch": "皖通高速:皖通高速2024年度独立董事述职报告(刘浩)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145176",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年度内部控制评价报告",
+      "title_ch": "皖通高速:皖通高速2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145133",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:52:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600012%26fn%3D%E7%9A%96%E9%80%9A%E9%AB%98%E9%80%9F%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600012%26fn%3D%E7%9A%96%E9%80%9A%E9%AB%98%E9%80%9F%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年年度报告",
+      "title_ch": "皖通高速:皖通高速2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145153",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于2024年年度利润分配方案的公告",
+      "title_ch": "皖通高速:皖通高速关于2024年年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145122",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年年度报告摘要",
+      "title_ch": "皖通高速:皖通高速2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145155",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速对会计师事务所2024年度履职情况的评估报告",
+      "title_ch": "皖通高速:皖通高速对会计师事务所2024年度履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145127",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速审核委员会对会计师事务所2024年度履行监督职责情况的报告",
+      "title_ch": "皖通高速:皖通高速审核委员会对会计师事务所2024年度履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145175",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年度独立董事述职报告(赵建莉)",
+      "title_ch": "皖通高速:皖通高速2024年度独立董事述职报告(赵建莉)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145083",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于预计2025年度日常关联交易的公告",
+      "title_ch": "皖通高速:皖通高速关于预计2025年度日常关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145101",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于购买安徽省阜周高速公路有限公司100%股权和安徽省泗许高速公路有限公司100%股权暨关联交易的进展公告",
+      "title_ch": "皖通高速:皖通高速关于购买安徽省阜周高速公路有限公司100%股权和安徽省泗许高速公路有限公司100%股权暨关联交易的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145128",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速董事会关于独立董事独立性自查情况的专项意见",
+      "title_ch": "皖通高速:皖通高速董事会关于独立董事独立性自查情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649145061",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:31:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "皖通高速:皖通高速2024年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648234903",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006004",
+          "column_name": "重大合同"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 17:43:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于项目中标暨关联交易的公告",
+      "title_ch": "皖通高速:皖通高速关于项目中标暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644492389",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002001002007002",
+          "column_name": "其他增发事项公告"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 18:21:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于参与深圳高速公路集团股份有限公司向特定对象发行A股股票认购结果暨关联交易的公告",
+      "title_ch": "皖通高速:皖通高速关于参与深圳高速公路集团股份有限公司向特定对象发行A股股票认购结果暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502271643566550",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-27 17:50:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第一次临时股东大会之法律意见书",
+      "title_ch": "皖通高速:皖通高速2025年第一次临时股东大会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502271643566551",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-27 17:50:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-28 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第一次临时股东大会决议公告",
+      "title_ch": "皖通高速:皖通高速2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502201643327105",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-20 17:14:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-21 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2025年第一次临时股东大会会议资料",
+      "title_ch": "皖通高速:皖通高速2025年第一次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502101642940160",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-10 17:17:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-11 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开2025年第一次临时股东大会的通知",
+      "title_ch": "皖通高速:皖通高速关于召开2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501241642523455",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-24 17:28:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-25 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第七次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501241642523453",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-24 17:28:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-25 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于投资G50沪渝高速公路鸽子墩枢纽至皖鄂界段改扩建工程的公告",
+      "title_ch": "皖通高速:皖通高速关于投资G50沪渝高速公路鸽子墩枢纽至皖鄂界段改扩建工程的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501091641873814",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002013002",
+          "column_name": "监管工作函回复公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-09 18:40:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-10 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:安徽中联国信资产评估有限责任公司对《关于对安徽皖通高速公路股份有限公司购买关联方资产事项的监管工作函》(上证公函【2025】0004号)涉及评估机构问询的回复",
+      "title_ch": "皖通高速:安徽中联国信资产评估有限责任公司对《关于对安徽皖通高速公路股份有限公司购买关联方资产事项的监管工作函》(上证公函【2025】0004号)涉及评估机构问询的回复",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501091641873813",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-09 18:40:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-10 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会2024年第四次独立董事专门会议决议",
+      "title_ch": "皖通高速:皖通高速第十届董事会2024年第四次独立董事专门会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501091641873812",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002011001004001",
+          "column_name": "会计师事务所问询函回复公告"
+        },
+        {
+          "column_code": "001002011002004001",
+          "column_name": "会计师事务所关注函回复公告"
+        },
+        {
+          "column_code": "001002013002",
+          "column_name": "监管工作函回复公告"
+        },
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-09 18:39:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-10 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:安永华明会计师事务所(特殊普通合伙)关于对安徽皖通高速公路股份有限公司购买关联方资产事项的监管工作函回复的专项说明",
+      "title_ch": "皖通高速:安永华明会计师事务所(特殊普通合伙)关于对安徽皖通高速公路股份有限公司购买关联方资产事项的监管工作函回复的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501091641873809",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002013002",
+          "column_name": "监管工作函回复公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-09 18:39:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-10 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于上海证券交易所对公司购买关联方资产事项的监管工作函回复的公告",
+      "title_ch": "皖通高速:皖通高速关于上海证券交易所对公司购买关联方资产事项的监管工作函回复的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501011641501482",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-01 15:38:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-02 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:安徽皖通高速公路股份有限公司拟收购安徽省泗许高速公路有限公司股权涉及的安徽省泗许高速公路有限公司股东全部权益价值资产评估报告",
+      "title_ch": "皖通高速:安徽皖通高速公路股份有限公司拟收购安徽省泗许高速公路有限公司股权涉及的安徽省泗许高速公路有限公司股东全部权益价值资产评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501011641501519",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-01 15:36:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-02 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:安徽皖通高速公路股份有限公司拟收购安徽省阜周高速公路有限公司股权涉及的安徽省阜周高速公路有限公司股东全部权益价值资产评估报告",
+      "title_ch": "皖通高速:安徽皖通高速公路股份有限公司拟收购安徽省阜周高速公路有限公司股权涉及的安徽省阜周高速公路有限公司股东全部权益价值资产评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501011641501453",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-01 15:33:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-02 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第六次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501011641501436",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-01 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-02 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:安徽省阜周高速公路有限公司2023年度及截至2024年10月31日止十个月期间已审备考财务报表",
+      "title_ch": "皖通高速:安徽省阜周高速公路有限公司2023年度及截至2024年10月31日止十个月期间已审备考财务报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501011641501443",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-01 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-02 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:安徽省泗许高速公路有限公司2023年度及截至2024年10月31日止十个月期间已审备考财务报表",
+      "title_ch": "皖通高速:安徽省泗许高速公路有限公司2023年度及截至2024年10月31日止十个月期间已审备考财务报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501011641501491",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-01 15:32:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-02 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届监事会第五次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届监事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501011641501480",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-01 15:32:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-02 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于购买安徽省阜周高速公路有限公司100%股权和安徽省泗许高速公路有限公司100%股权暨关联交易的公告",
+      "title_ch": "皖通高速:皖通高速关于购买安徽省阜周高速公路有限公司100%股权和安徽省泗许高速公路有限公司100%股权暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641208915",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 16:51:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-07 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第五次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411071640767151",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-07 17:37:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-08 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于向专业投资者公开发行公司债券获得中国证监会注册批复的公告",
+      "title_ch": "皖通高速:皖通高速关于向专业投资者公开发行公司债券获得中国证监会注册批复的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640609603",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 19:06:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于业绩说明会召开情况的公告",
+      "title_ch": "皖通高速:皖通高速关于业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640542612",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 17:29:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速第十届董事会第四次会议决议公告",
+      "title_ch": "皖通高速:皖通高速第十届董事会第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640542613",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 17:29:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速2024年第三季度报告",
+      "title_ch": "皖通高速:皖通高速2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410231640435178",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "32047638858437",
+          "market_code": "1",
+          "short_name": "皖通高速",
+          "stock_code": "600012"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-23 15:48:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-24 12:00:00",
+      "source_type": "31",
+      "title": "皖通高速:皖通高速关于召开业绩说明会的公告",
+      "title_ch": "皖通高速:皖通高速关于召开业绩说明会的公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 226,
+  "last_query_fetched": 226
+}

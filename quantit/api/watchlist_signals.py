@@ -1,0 +1,442 @@
+"""Observation-watchlist day signals for poly60 + causal SG41 full-position rule."""
+
+from __future__ import annotations
+
+import json
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
+from typing import Any, List, Optional
+
+import pandas as pd
+from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel, Field
+
+from quantit.analysis.trendlines import polynomial_regression, savitzky_golay
+from quantit.paper.books import venue_of
+
+RULE_ID = "poly60_sg41_full_position_v1"
+DEFAULT_ENTRY = 0.015
+DEFAULT_SELL = 0.05
+CACHE_DIR = Path.home() / ".quantit" / "cache" / "watchlist_signals"
+CACHE_TTL_SEC = 30 * 60
+
+
+class WatchItem(BaseModel):
+    market: str
+    symbol: str
+
+
+class WatchSignalsIn(BaseModel):
+    items: List[WatchItem] = Field(default_factory=list)
+    entry: float = DEFAULT_ENTRY
+    sell: float = DEFAULT_SELL
+
+
+def _rule_meta(entry: float, sell: float) -> dict[str, Any]:
+    return {
+        "id": RULE_ID,
+        "combo_label": "多项式 60/阶2 + 因果 SG 41/阶2",
+        "rule_label": "低点买入、高点卖出（交叉不平仓）",
+        "entry": entry,
+        "sell": sell,
+        "entry_label": f"{entry * 100:.2f}%",
+        "sell_label": f"{sell * 100:.2f}%",
+        "gap_definition": "gap = (因果SG − 多项式) / 收盘价",
+        "direction_note": (
+            "观察股单标注的全仓规则：多项式相对更低（因果 SG 更高）且 gap≥入场距离时买入；"
+            "因果 SG 相对更低且 gap≤−卖出距离时卖出；交叉本身不平仓。"
+            "信号看最新已有日线收盘，下一开盘才成交。"
+        ),
+        "not_batch_rule": (
+            "不含后来讨论的分批规则（因果更低时买入、分段卖出）；"
+            "股单筛选与当日建议均按本条全仓规则。"
+        ),
+    }
+
+
+def _cache_key(market: str, symbol: str, entry: float, sell: float, asof: str) -> str:
+    return f"{market}|{symbol}|{entry:.6f}|{sell:.6f}|{asof}"
+
+
+def _cache_path(key: str) -> Path:
+    safe = "".join(ch if ch.isalnum() or ch in "._-" else "_" for ch in key)
+    return CACHE_DIR / f"{safe}.json"
+
+
+def _read_cache(key: str) -> dict[str, Any] | None:
+    path = _cache_path(key)
+    if not path.is_file():
+        return None
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+    if time.time() - float(payload.get("_cached_at", 0)) > CACHE_TTL_SEC:
+        return None
+    return payload.get("data")
+
+
+def _write_cache(key: str, data: dict[str, Any]) -> None:
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    _cache_path(key).write_text(
+        json.dumps({"_cached_at": time.time(), "data": data}, ensure_ascii=False),
+        encoding="utf-8",
+    )
+
+
+def _bar_date(index_value) -> str:
+    return pd.Timestamp(index_value).strftime("%Y-%m-%d")
+
+
+def _load_cached_bars(symbol: str) -> tuple[pd.DataFrame | None, str]:
+    """Fall back to ~/.quantit/cache/{symbol}_1d.parquet when live fetch fails."""
+    from quantit.utils.config import get_config
+
+    path = get_config().cache_dir / f"{symbol}_1d.parquet"
+    if not path.is_file():
+        return None, f"本地缓存不存在：{path.name}"
+    try:
+        df = pd.read_parquet(path)
+    except Exception as exc:  # noqa: BLE001
+        return None, f"本地缓存读取失败：{type(exc).__name__}"
+    if df is None or df.empty or "close" not in df.columns:
+        return None, f"本地缓存为空或缺 close：{path.name}"
+    df = df.copy()
+    df.index = pd.to_datetime(df.index).tz_localize(None)
+    return df, f"本地缓存 {path.name}"
+
+
+MIN_WINDOW = 60
+HISTORY_ROOT = Path.home() / ".quantit" / "history"
+_AK_US_CACHE: dict[str, tuple[float, pd.DataFrame]] = {}
+_AK_US_TTL_SEC = 30 * 60
+_AK_US_LOCK = threading.Lock()
+
+
+def _normalize_bars(df: pd.DataFrame) -> pd.DataFrame:
+    df = df.copy()
+    if not isinstance(df.index, pd.DatetimeIndex):
+        if "date" in df.columns:
+            df.index = pd.to_datetime(df["date"])
+        else:
+            df.index = pd.to_datetime(df.index)
+    if getattr(df.index, "tz", None) is not None:
+        df.index = df.index.tz_localize(None)
+    df.index = pd.DatetimeIndex(df.index).normalize()
+    df = df[~df.index.duplicated(keep="last")].sort_index()
+    return df
+
+
+def _valid_close_count(df: pd.DataFrame | None) -> int:
+    if df is None or df.empty or "close" not in df.columns:
+        return 0
+    return int(pd.to_numeric(df["close"], errors="coerce").notna().sum())
+
+
+def _last_day(df: pd.DataFrame | None) -> pd.Timestamp | None:
+    if df is None or df.empty:
+        return None
+    close = pd.to_numeric(df["close"], errors="coerce").dropna() if "close" in df.columns else df.iloc[:, 0]
+    if close.empty:
+        return None
+    return pd.Timestamp(close.index[-1]).normalize()
+
+
+def _drop_unfinished(adapter, df: pd.DataFrame) -> pd.DataFrame:
+    """Same rule as MarketAdapter.fetch_bars: daily signals skip an unfinished session."""
+    from datetime import datetime, time as dtime, timedelta
+    from zoneinfo import ZoneInfo
+
+    if df is None or df.empty:
+        return df
+    local = datetime.now(ZoneInfo(adapter.timezone))
+    close_hour = 15 if adapter.market_id in {"cn", "cl"} else 16
+    cutoff = local.date() if local.time() >= dtime(close_hour, 5) else local.date() - timedelta(days=1)
+    return df.loc[df.index <= pd.Timestamp(cutoff)]
+
+
+def _load_history_bars(symbol: str) -> tuple[pd.DataFrame | None, str]:
+    """Newest local history feed for this symbol under ~/.quantit/history (read-only)."""
+    if not HISTORY_ROOT.is_dir():
+        return None, "本地历史目录不存在"
+    best: tuple[pd.Timestamp, int, pd.DataFrame, Path] | None = None
+    for path in HISTORY_ROOT.glob(f"*/feeds/*/{symbol}.parquet"):
+        try:
+            df = _normalize_bars(pd.read_parquet(path))
+        except Exception:  # noqa: BLE001
+            continue
+        last = _last_day(df)
+        if last is None:
+            continue
+        n = _valid_close_count(df)
+        if best is None or (last, n) > (best[0], best[1]):
+            best = (last, n, df, path)
+    if best is None:
+        return None, f"本地历史无 {symbol}"
+    rel = best[3].relative_to(HISTORY_ROOT)
+    return best[2], f"本地历史 {rel}"
+
+
+def _load_akshare_us_daily(symbol: str) -> tuple[pd.DataFrame | None, str]:
+    """US daily bars from akshare.stock_us_daily, kept in memory only."""
+    now = time.time()
+    with _AK_US_LOCK:
+        hit = _AK_US_CACHE.get(symbol)
+        if hit and now - hit[0] < _AK_US_TTL_SEC:
+            return hit[1].copy(), "akshare.stock_us_daily"
+    try:
+        import akshare as ak
+
+        raw = ak.stock_us_daily(symbol=symbol)
+    except Exception as exc:  # noqa: BLE001
+        return None, f"akshare.stock_us_daily 失败：{type(exc).__name__}"
+    if raw is None or raw.empty or "close" not in raw.columns:
+        return None, "akshare.stock_us_daily 无数据"
+    df = _normalize_bars(raw)
+    with _AK_US_LOCK:
+        _AK_US_CACHE[symbol] = (now, df)
+    return df.copy(), "akshare.stock_us_daily"
+
+
+def _choose_bars(adapter, venue: str, canonical: str, live_df, live_error):
+    """Pick bars for the signal.
+
+    Live bars win when they cover the indicator window and are not clearly older
+    than another readable source. Otherwise use the readable source with the
+    newest last bar (ties: local history before akshare before
+    the short quote cache). Nothing is written back to the quote cache.
+    """
+    notes: list[str] = []
+    live_ok = live_df is not None and not live_df.empty
+    if live_ok:
+        live_df = _normalize_bars(live_df)
+    live_n = _valid_close_count(live_df) if live_ok else 0
+    live_last = _last_day(live_df) if live_ok else None
+
+    if live_ok and live_n >= MIN_WINDOW and live_last is not None:
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+
+        today = pd.Timestamp(datetime.now(ZoneInfo(adapter.timezone)).date())
+        if (today - live_last).days <= 5:
+            return live_df, "live", notes
+
+    candidates: list[tuple[pd.Timestamp, int, int, pd.DataFrame, str]] = []
+    if live_ok and live_last is not None:
+        candidates.append((live_last, live_n, 3, live_df, "live"))
+    cached, cached_label = _load_cached_bars(canonical)
+    if cached is not None:
+        cached = _drop_unfinished(adapter, _normalize_bars(cached))
+        last = _last_day(cached)
+        if last is not None:
+            candidates.append((last, _valid_close_count(cached), 0, cached, cached_label))
+    hist, hist_label = _load_history_bars(canonical)
+    if hist is not None:
+        hist = _drop_unfinished(adapter, hist)
+        last = _last_day(hist)
+        if last is not None:
+            candidates.append((last, _valid_close_count(hist), 2, hist, hist_label))
+    if venue == "us":
+        ak_df, ak_label = _load_akshare_us_daily(canonical)
+        if ak_df is not None:
+            ak_df = _drop_unfinished(adapter, ak_df)
+            last = _last_day(ak_df)
+            if last is not None:
+                candidates.append((last, _valid_close_count(ak_df), 1, ak_df, ak_label))
+        elif ak_label:
+            notes.append(ak_label)
+
+    if live_error is not None:
+        notes.append(f"实时拉取失败：{type(live_error).__name__}")
+
+    if not candidates:
+        return None, "无可用日线", notes
+
+    newest = max(c[0] for c in candidates)
+    if (
+        live_ok
+        and live_n >= MIN_WINDOW
+        and live_last is not None
+        and (newest - live_last).days <= 4
+    ):
+        return live_df, "live", notes
+
+    adequate = [c for c in candidates if c[1] >= MIN_WINDOW]
+    pool = adequate or candidates
+    pool.sort(key=lambda c: (c[0], c[2], c[1]), reverse=True)
+    chosen = pool[0]
+    if live_ok and chosen[4] != "live":
+        if live_n < MIN_WINDOW:
+            notes.append(f"实时日线仅 {live_n} 根，不足 {MIN_WINDOW} 根窗口")
+        elif live_last is not None and (chosen[0] - live_last).days > 4:
+            notes.append(f"实时日线最后一天 {live_last.date()} 早于 {chosen[0].date()}")
+    return chosen[3], chosen[4], notes
+
+
+
+def compute_one(registry, market: str, symbol: str, entry: float, sell: float) -> dict[str, Any]:
+    rule = _rule_meta(entry, sell)
+    base: dict[str, Any] = {
+        "market": market,
+        "symbol": symbol,
+        "rule_id": RULE_ID,
+        "asof": None,
+        "action": "none",
+        "action_label": "无建议",
+        "gap": None,
+        "gap_label": None,
+        "poly": None,
+        "sg": None,
+        "close": None,
+        "basis": "",
+        "error": None,
+        "bars_source": None,
+    }
+    try:
+        adapter = registry.get(venue_of(market))
+        canonical = adapter.normalize_symbol(symbol)
+        base["symbol"] = canonical
+        end_ts = pd.Timestamp.utcnow()
+        start_ts = end_ts - pd.Timedelta(days=365 * 4)
+        live_df: pd.DataFrame | None = None
+        live_error: Exception | None = None
+        try:
+            live_df = adapter.fetch_bars(canonical, "1d", start_ts, end_ts)
+        except Exception as exc:  # noqa: BLE001
+            live_error = exc
+        df, bars_source, source_notes = _choose_bars(
+            adapter, venue_of(market), canonical, live_df, live_error
+        )
+        if df is None or df.empty:
+            base["error"] = "无日线"
+            base["basis"] = (
+                f"规则：{rule['combo_label']}，{rule['rule_label']}；"
+                f"入场 {rule['entry_label']} / 卖出 {rule['sell_label']}。"
+                "实时日线与本地历史、缓存都不可用，无法计算当日建议。"
+                + (" " + "；".join(source_notes) if source_notes else "")
+            )
+            return base
+        base["bars_source"] = bars_source
+        close = df["close"].astype(float)
+        poly = polynomial_regression(close, 60, 2)
+        sg = savitzky_golay(close, 41, 2, causal=True)
+        gap = (sg - poly) / close.replace(0, pd.NA)
+        valid = gap.dropna()
+        if valid.empty:
+            base["error"] = "指标不足"
+            base["asof"] = _bar_date(df.index[-1])
+            base["basis"] = (
+                f"规则：{rule['combo_label']}，{rule['rule_label']}；"
+                f"入场 {rule['entry_label']} / 卖出 {rule['sell_label']}。"
+                f"最新日线 {_bar_date(df.index[-1])}（来源 {bars_source}），但窗口不足，无法得到 gap。"
+            )
+            return base
+        idx = valid.index[-1]
+        gap_v = float(valid.iloc[-1])
+        close_v = float(close.loc[idx])
+        poly_v = float(poly.loc[idx])
+        sg_v = float(sg.loc[idx])
+        asof = _bar_date(idx)
+        cache_hit = _read_cache(_cache_key(market, canonical, entry, sell, asof))
+        if cache_hit is not None:
+            cache_hit = dict(cache_hit)
+            cache_hit["cached"] = True
+            return cache_hit
+
+        if gap_v >= entry:
+            action, action_label = "buy", "买入"
+            why = (
+                f"信号日 {asof} 收盘 gap={gap_v*100:+.2f}% ≥ 入场 {entry*100:.2f}% "
+                f"（因果SG {sg_v:.4f} 高于多项式 {poly_v:.4f}，多项式相对更低）。"
+                "按股单标注全仓规则给出买入建议；交叉本身不平仓；下一开盘才成交。"
+            )
+        elif gap_v <= -sell:
+            action, action_label = "sell", "卖出"
+            why = (
+                f"信号日 {asof} 收盘 gap={gap_v*100:+.2f}% ≤ −卖出 {sell*100:.2f}% "
+                f"（因果SG {sg_v:.4f} 低于多项式 {poly_v:.4f}）。"
+                "按股单标注全仓规则给出卖出建议；交叉本身不平仓；下一开盘才成交。"
+            )
+        else:
+            action, action_label = "none", "无建议"
+            why = (
+                f"信号日 {asof} 收盘 gap={gap_v*100:+.2f}%，"
+                f"未达买入阈值（≥{entry*100:.2f}%）也未达卖出阈值（≤−{sell*100:.2f}%），"
+                "故无建议。交叉本身不平仓。"
+            )
+        source_note = f" 日线来源：{bars_source}。"
+        if bars_source != "live":
+            source_note += f" 这是已存日线截至 {asof} 的信号，不是当前可交易实时行情。"
+        if source_notes:
+            source_note += " " + "；".join(source_notes) + "。"
+        lag_days = (pd.Timestamp.now(tz=adapter.timezone).tz_localize(None).normalize() - pd.Timestamp(asof)).days
+        if lag_days > 5:
+            source_note += f" 注意：信号日 {asof} 距今 {lag_days} 天，可能不是最近交易日。"
+        out = {
+            "market": market,
+            "symbol": canonical,
+            "rule_id": RULE_ID,
+            "asof": asof,
+            "action": action,
+            "action_label": action_label,
+            "gap": gap_v,
+            "gap_label": f"{gap_v * 100:+.2f}%",
+            "poly": poly_v,
+            "sg": sg_v,
+            "close": close_v,
+            "bars_source": bars_source,
+            "basis": (
+                f"依据：{rule['combo_label']} · {rule['rule_label']}；"
+                f"gap=(SG−poly)/close；入场 {rule['entry_label']} / 卖出 {rule['sell_label']}。"
+                + why
+                + source_note
+                + " 非分批规则。"
+            ),
+            "error": None,
+            "cached": False,
+        }
+        _write_cache(_cache_key(market, canonical, entry, sell, asof), out)
+        return out
+    except Exception as exc:
+        base["error"] = f"{type(exc).__name__}: {exc}"
+        base["basis"] = (
+            f"规则：{rule['combo_label']}，{rule['rule_label']}；"
+            f"入场 {rule['entry_label']} / 卖出 {rule['sell_label']}。"
+            f"计算失败：{type(exc).__name__}。"
+        )
+        return base
+
+
+def attach_watchlist_signal_routes(app: FastAPI, registry) -> None:
+    @app.post("/api/v1/watchlist/signals")
+    def watchlist_signals(body: WatchSignalsIn):
+        if not body.items:
+            return {"rule": _rule_meta(body.entry, body.sell), "items": []}
+        if len(body.items) > 300:
+            raise HTTPException(status_code=400, detail="一次最多 300 个标的")
+        entry = float(body.entry)
+        sell = float(body.sell)
+        results: List[Optional[dict]] = [None] * len(body.items)
+
+        def job(i: int, item: WatchItem):
+            return i, compute_one(registry, item.market, item.symbol, entry, sell)
+
+        workers = min(3, max(1, len(body.items)))
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            futs = [pool.submit(job, i, item) for i, item in enumerate(body.items)]
+            for fut in as_completed(futs):
+                i, row = fut.result()
+                results[i] = row
+        return {"rule": _rule_meta(entry, sell), "items": results}
+
+    @app.get("/api/v1/watchlist/signals")
+    def watchlist_signal_one(
+        market: str,
+        symbol: str,
+        entry: float = DEFAULT_ENTRY,
+        sell: float = DEFAULT_SELL,
+    ):
+        row = compute_one(registry, market, symbol, float(entry), float(sell))
+        return {"rule": _rule_meta(entry, sell), "item": row}

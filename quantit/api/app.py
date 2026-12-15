@@ -14,6 +14,9 @@ from quantit.api.closeloop_bridge import LoopWorker, attach_closeloop_routes, ma
 from quantit.api.frontend import mount_frontend
 from quantit.api.history import attach_history_routes
 from quantit.api.observatory import attach_observatory_routes
+from quantit.api.trendlines import attach_trendline_routes
+from quantit.api.instrument_profile import attach_instrument_profile_routes
+from quantit.api.watchlist_signals import attach_watchlist_signal_routes
 from quantit.observatory.service import ObservatoryWorker
 from quantit.api.schemas import (
     AccountOut,
@@ -139,6 +142,9 @@ def create_app(
     attach_closeloop_routes(app, broker, closeloop_worker)
     attach_history_routes(app)
     attach_observatory_routes(app, observatory)
+    attach_trendline_routes(app, registry)
+    attach_instrument_profile_routes(app, registry)
+    attach_watchlist_signal_routes(app, registry)
 
     def _adapter(market_id: str):
         try:
@@ -201,13 +207,23 @@ def create_app(
     ) -> List[BarOut]:
         adapter = _adapter(market)
         end_ts = pd.Timestamp(end) if end else pd.Timestamp.utcnow()
-        start_ts = pd.Timestamp(start) if start else end_ts - pd.Timedelta(days=365)
+        if start:
+            start_ts = pd.Timestamp(start)
+        elif interval == "1d":
+            # Desk daily chart defaults to 2000-01-01; instruments listed later start at their first real bar.
+            start_ts = pd.Timestamp("2000-01-01")
+        else:
+            start_ts = end_ts - pd.Timedelta(days=365)
         try:
             df = adapter.fetch_bars(symbol, interval, start_ts, end_ts)
         except ValueError as exc:
             raise HTTPException(status_code=400, detail=str(exc)) from exc
         out: List[BarOut] = []
         for idx, row in df.iterrows():
+            prices = [row["open"], row["high"], row["low"], row["close"]]
+            if any(pd.isna(v) for v in prices):
+                # Source returned a bar without prices; skip it rather than invent or fail the chart.
+                continue
             out.append(
                 BarOut(
                     time=_bar_time(idx, interval),
@@ -219,6 +235,9 @@ def create_app(
                 )
             )
         return out
+
+    from quantit.api.cn_quality import attach_cn_quality_routes
+    attach_cn_quality_routes(app)
 
     @app.get("/api/v1/strategies", response_model=List[StrategyOut])
     def strategies(market: Optional[str] = None) -> List[StrategyOut]:

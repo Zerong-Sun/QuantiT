@@ -1,0 +1,122 @@
+[
+  {
+    "date": "2025-01-17",
+    "signal_day": "2025-01-16",
+    "symbol": "002372.SZ",
+    "side": "buy",
+    "quantity": 4900,
+    "closed_cycle": false,
+    "price": 12.226110267162323,
+    "fee": 17.972382092728612,
+    "notional": 59907.94030909538,
+    "slippage": 29.93900065422058
+  },
+  {
+    "date": "2025-03-03",
+    "signal_day": "2025-02-28",
+    "symbol": "600886.SS",
+    "side": "buy",
+    "quantity": 4100,
+    "closed_cycle": false,
+    "price": 14.32715969467163,
+    "fee": 17.622406424446105,
+    "notional": 58741.35474815369,
+    "slippage": 29.35599937438965
+  },
+  {
+    "date": "2025-03-17",
+    "signal_day": "2025-03-14",
+    "symbol": "600406.SS",
+    "side": "buy",
+    "quantity": 2600,
+    "closed_cycle": false,
+    "price": 22.621305610656737,
+    "fee": 17.644618376312252,
+    "notional": 58815.39458770752,
+    "slippage": 29.39300079345703
+  },
+  {
+    "date": "2025-04-08",
+    "signal_day": "2025-04-07",
+    "symbol": "002372.SZ",
+    "side": "buy",
+    "quantity": 4600,
+    "closed_cycle": false,
+    "price": 11.205599809169769,
+    "fee": 15.46372773665428,
+    "notional": 51545.759122180934,
+    "slippage": 25.759999561309815
+  },
+  {
+    "date": "2025-04-14",
+    "signal_day": "2025-04-11",
+    "symbol": "600690.SS",
+    "side": "buy",
+    "quantity": 2300,
+    "closed_cycle": false,
+    "price": 25.162574618339537,
+    "fee": 17.362176486654278,
+    "notional": 57873.92162218093,
+    "slippage": 28.922499561309817
+  },
+  {
+    "date": "2025-06-24",
+    "signal_day": "2025-06-23",
+    "symbol": "002372.SZ",
+    "side": "buy",
+    "quantity": 3500,
+    "closed_cycle": false,
+    "price": 10.295144961833953,
+    "fee": 10.809902209925651,
+    "notional": 36033.00736641884,
+    "slippage": 18.007499933242798
+  },
+  {
+    "date": "2025-08-20",
+    "signal_day": "2025-08-19",
+    "symbol": "600025.SS",
+    "side": "buy",
+    "quantity": 6500,
+    "closed_cycle": false,
+    "price": 9.164579847335816,
+    "fee": 17.87093070230484,
+    "notional": 59569.7690076828,
+    "slippage": 29.769999504089355
+  },
+  {
+    "date": "2025-09-23",
+    "signal_day": "2025-09-22",
+    "symbol": "600886.SS",
+    "side": "buy",
+    "quantity": 3900,
+    "closed_cycle": false,
+    "price": 13.046519961833953,
+    "fee": 15.264428355345723,
+    "notional": 50881.42785115242,
+    "slippage": 25.427999925613403
+  },
+  {
+    "date": "2025-10-10",
+    "signal_day": "2025-10-09",
+    "symbol": "000651.SZ",
+    "side": "buy",
+    "quantity": 1400,
+    "closed_cycle": false,
+    "price": 40.20009030532837,
+    "fee": 16.884037928237912,
+    "notional": 56280.12642745971,
+    "slippage": 28.126000213623048
+  },
+  {
+    "date": "2025-10-23",
+    "signal_day": "2025-10-22",
+    "symbol": "600025.SS",
+    "side": "sell",
+    "quantity": 2200,
+    "closed_cycle": false,
+    "price": 10.004995228767395,
+    "fee": 17.608791602630617,
+    "notional": 22010.98950328827,
+    "slippage": 11.01100025177002
+  }
+]

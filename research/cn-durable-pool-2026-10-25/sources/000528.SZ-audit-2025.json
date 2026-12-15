@@ -1,0 +1,59 @@
+{
+  "data": {
+    "art_code": "AN202604241821559851",
+    "attach_list": [
+      {
+        "attach_size": 226,
+        "attach_type": "0",
+        "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821559851_1.pdf?1779463606000.pdf",
+        "seq": 1
+      }
+    ],
+    "attach_list_ch": [
+      {
+        "attach_size": 226,
+        "attach_type": "0",
+        "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821559851_1.pdf?1779463606000.pdf",
+        "seq": 1
+      }
+    ],
+    "attach_list_en": [],
+    "attach_size": "226",
+    "attach_type": "0",
+    "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821559851_1.pdf?1779463606000.pdf",
+    "attach_url_web": "https://pdf.dfcfw.com/pdf/H2_AN202604241821559851_1.pdf?1779463606000.pdf",
+    "eitime": "2026-04-24 19:20:17",
+    "extend": {},
+    "is_ai_summary": 0,
+    "is_rich": 0,
+    "is_rich2": 0,
+    "language": "0",
+    "notice_content": "\n 证券代码：000528                证券简称：柳  工              公告编号：\n                                  2026-23\n\n  债券代码：127084                债券简称：柳工转 2\n\n              广西柳工机械股份有限公司\n\n                2025 年度报告摘要\n\n  本公司及董事会全体成员保证信息披露内容的真实、准确、完整，没有虚假记载、误导性陈述或重大遗漏。\n一、重要提示\n\n  本年度报告摘要来自年度报告全文，为全面了解本公司的经营成果、财务状况及未来发展规划，投资者应当到证监会指定媒体仔细阅读年度报告全文。\n\n  所有董事均已出席了审议本报告的董事会会议。\n\n  非标准审计意见提示\n\n  □适用 不适用\n\n  董事会审议的报告期利润分配预案或公积金转增股本预案\n\n  适用 □不适用\n\n  是否以公积金转增股本\n\n  □是 否\n\n  公司经本次董事会审议通过的利润分配预案为：以截至 2026 年 4 月 23 日公司总股本\n2,036,846,067 股 扣 除 回 购 专 用 证 券 账 户 上 的 股 份 55,230,950 股 后 的 股 本 总 额\n1,981,615,117 股为基数，向全体股东每 10 股派发现金红利 3.25 元（含税），送红股 0\n股（含税），不以公积金转增股本。\n\n  董事会决议通过的本报告期优先股利润分配预案\n\n  □适用 不适用\n\n二、公司基本情况\n1、公司简介\n\n股票简称                  柳工                            股票代码          000528\n\n股票上市交易所            深圳证券交易所\n\n变更前的股票简称（如有）  无\n\n    联系人和联系方式                董事会秘书                    证券事务代表\n\n姓名                      黄华琳                          邓旋\n……\n",
+    "notice_date": "2026-04-25 00:00:00",
+    "notice_title": "柳工:2025年年度报告摘要",
+    "page_size": 1,
+    "page_size_ch": 0,
+    "page_size_cht": 0,
+    "page_size_en": 0,
+    "security": [
+      {
+        "market_uni": "0",
+        "short_name": "柳工转2",
+        "short_name_ch": "柳工转2",
+        "short_name_cht": "柳工轉2",
+        "short_name_en": "Liu Gong Zhuan2",
+        "stock": "127084"
+      },
+      {
+        "market_uni": "0",
+        "short_name": "柳工",
+        "short_name_ch": "柳工",
+        "short_name_cht": "柳工",
+        "short_name_en": "LIUGONG",
+        "stock": "000528"
+      }
+    ],
+    "short_name": "柳工转2"
+  },
+  "success": 1
+}

@@ -1,0 +1,10 @@
+{
+  "verified_company_annual_periods": 2,
+  "companies": [
+    "000333.SZ",
+    "600900.SS"
+  ],
+  "remaining_pool_companies_without_manual_original_recovery": 22,
+  "annual_valuation_coverage": 0.6105371900826446,
+  "status": "Partial archival recovery only; not a complete point-in-time database. Other financial periods keep conservative vendor dates."
+}

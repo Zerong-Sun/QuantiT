@@ -1,0 +1,102 @@
+[
+  {
+    "id": "us",
+    "state": "evaluated",
+    "auto": true,
+    "cash": 11994.791294504343,
+    "last_action": "2026-10-23T20:15:19.659170",
+    "rationale": "US quality basket TSMOM rebalance 2026-10-23 (mom=19.76% invested=90%)",
+    "recovery": {
+      "day": "2026-10-19",
+      "status": "complete",
+      "detail": "{\"orders\": 6, \"reconstruction\": true}",
+      "equity": 109316.04841527384
+    },
+    "recent_rejected": 0
+  },
+  {
+    "id": "us_book",
+    "state": "未自动运行",
+    "auto": false,
+    "cash": 17523.789122656814,
+    "last_action": null,
+    "rationale": null,
+    "recovery": {
+      "day": "2026-09-14",
+      "status": "blocked",
+      "detail": "No historical data: CVX261002C00210000",
+      "equity": null
+    },
+    "recent_rejected": 0
+  },
+  {
+    "id": "hk",
+    "state": "blocked",
+    "auto": true,
+    "cash": 37084.65667926544,
+    "last_action": null,
+    "rationale": null,
+    "recovery": {
+      "day": "2026-09-18",
+      "status": "blocked",
+      "detail": "No exact-session quote: 14567.HK on 2026-09-18",
+      "equity": null
+    },
+    "recent_rejected": 0
+  },
+  {
+    "id": "hk_theme",
+    "state": "evaluated",
+    "auto": true,
+    "cash": 9610.081423298641,
+    "last_action": "2026-10-23T04:42:07.399007",
+    "rationale": "HK tech theme rotation rebalance 2026-10-22",
+    "recovery": {
+      "day": "2026-10-20",
+      "status": "complete",
+      "detail": "{\"orders\": 27, \"reconstruction\": true}",
+      "equity": 877138.148757782
+    },
+    "recent_rejected": 0
+  },
+  {
+    "id": "cn",
+    "state": "evaluated",
+    "auto": true,
+    "cash": 103661.94677277202,
+    "last_action": "2026-10-23T07:10:54.264761",
+    "rationale": "CN quality basket TSMOM rebalance 2026-10-23 (mom=0.75% invested=90%)",
+    "recovery": {
+      "day": "2026-10-20",
+      "status": "complete",
+      "detail": "{\"orders\": 4, \"reconstruction\": true}",
+      "equity": 982043.7767918148
+    },
+    "recent_rejected": 0
+  },
+  {
+    "id": "cn_etf",
+    "state": "evaluated",
+    "auto": true,
+    "cash": 1137.9383645556154,
+    "last_action": "2026-10-23T09:11:31.776645",
+    "rationale": "CN ETF theme rotation rebalance 2026-10-23",
+    "recovery": {
+      "day": "2026-10-20",
+      "status": "complete",
+      "detail": "{\"orders\": 11, \"reconstruction\": true}",
+      "equity": 920837.2661250387
+    },
+    "recent_rejected": 4
+  },
+  {
+    "id": "cl",
+    "state": "未自动运行",
+    "auto": false,
+    "cash": 1000000.0,
+    "last_action": null,
+    "rationale": null,
+    "recovery": {},
+    "recent_rejected": 0
+  }
+]

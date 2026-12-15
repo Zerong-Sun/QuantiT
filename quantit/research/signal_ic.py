@@ -177,9 +177,30 @@ def diagnose_cached_quality(
         defaults = TSMOMStrategy()
         cfg = strategy_params("tsmom")
     elif key == "cn":
-        names = CN_QUALITY
-        defaults = CNQualityBookStrategy()
-        cfg = strategy_params("cn_quality_book")
+        from quantit.data.cn_quality import load_panels
+        panels = load_panels()
+        observations = []
+        for symbol, frame in panels.items():
+            f = frame.loc[start:end]
+            if f.empty or "discount" not in f:
+                continue
+            signal = f.discount.where(f.quality_ok & f.financial_fresh)
+            forward = f.signal_close.shift(-horizon) / f.signal_close - 1
+            observations.append(pd.DataFrame({"signal": signal, "fwd": forward}))
+        aligned = pd.concat(observations).dropna() if observations else pd.DataFrame(columns=["signal", "fwd"])
+        report = _empty_report(market="cn", lookback=None, skip=None, horizon=horizon,
+            n_names=len(panels), missing=[s for s in CN_QUALITY if s not in panels],
+            signal_kind="quality_conditioned_valuation_discount", limitations="Pooled exploratory IC; overlapping labels and current-pool selection")
+        if not aligned.empty:
+            on = aligned.signal >= CNQualityBookStrategy().entry_discount
+            qmeans = quantile_mean_returns(aligned.signal, aligned.fwd)
+            report.update(n=len(aligned), ic=spearman_ic(aligned.signal, aligned.fwd),
+                on_mean=float(aligned.loc[on, "fwd"].mean()), off_mean=float(aligned.loc[~on, "fwd"].mean()),
+                on_share=float(on.mean()), quantiles=qmeans)
+            if qmeans:
+                keys = sorted(map(int, qmeans))
+                report["quantile_spread"] = qmeans[str(keys[-1])] - qmeans[str(keys[0])]
+        return report
     else:
         raise ValueError(f"unknown quality market {market!r}")
     lb = defaults.lookback if lookback is None else lookback

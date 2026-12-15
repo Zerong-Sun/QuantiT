@@ -108,8 +108,9 @@ repair checklist, reconstruction results and training recommendations.
 ### News setup
 
 The **宏观与事件** navigation item opens `/observatory`. Its economic/factor worker
-checks sources every six hours; its public RSS news section checks every fifteen
-minutes, independently of the optional Finnhub CLI below. It starts with the
+checks sources every six hours; its public news section checks RSS feeds and the
+Hong Kong Monetary Authority API every fifteen minutes, independently of the
+optional Finnhub CLI below. It starts with the
 owned API server and keeps atomic caches and source snapshots under
 `~/.quantit/observatory`. Set `QUANTIT_OBSERVATORY_ROOT` to relocate the cache or
 `QUANTIT_OBSERVATORY=0` to disable collection while retaining read access.
@@ -119,6 +120,10 @@ local IC series are labelled unavailable; other sources continue updating.
 These are observation tools: current revised macro values are not historical
 release vintages, keyword news tags are not verified risk judgements, and
 neither changes strategy parameters nor submits orders.
+Japan, the European Union and Hong Kong have separate annual World Bank GDP
+growth, consumer inflation and modeled unemployment histories; annual values are not mixed with the
+US and China monthly or quarterly indicators. Their event sources are the Bank
+of Japan, European Central Bank and Hong Kong Monetary Authority respectively.
 
 1. Register a free key at [finnhub.io/register](https://finnhub.io/register)
 2. Copy `.env.example` to `.env` and set `FINNHUB_API_KEY` (`.env` is gitignored). You can also `export FINNHUB_API_KEY=...`.
@@ -145,6 +150,29 @@ quantit brief --llm
 ```
 
 `--llm` writes `~/.quantit/research/policy_proposals/` only. Merge into `quantit/policy/data/hstech_regimes.yaml` by hand. The paper runner never reads that folder.
+
+## A-share quality value strategy
+
+The active CN paper book now uses `durable_range_v2`: 172 research candidates,
+dated operating-resilience and disclosure-risk gates, three actual-fill tranches,
+and a 15% weighted-cost stop trigger per position. The current snapshot admits 75
+names; missing evidence blocks additions. Healthcare businesses share a 25% risk
+budget. The user-requested replacement preserves balances and historical ledgers,
+with a version boundary on 2026-10-26. It is a paper experiment, not a proven
+profitable strategy: the final strict one-year replay returns -6.57%, and all 17
+reported variants lose money. Historical financial vintages remain incomplete.
+
+See the [full pool, operating rules and tests](research/cn-durable-pool-2026-10-25/REPORT.md).
+Rebuild evidence with `PYTHONPATH=. .venv311/bin/python scripts/build_cn_durable_pool.py`;
+run the constrained replay with `scripts/research_cn_durable.py`, then the separately
+declared refinement/final studies. The generic valuation search cannot represent
+this new actual-fill mode, and automatic CN promotion remains disabled.
+The previous [24-name valuation study](research/cn-quality-one-year-2026-10-25/REPORT.md)
+and [implementation note](research/CN_QUALITY_VALUE.md) remain archived baselines.
+
+## Analysis reports
+
+Market, factor and strategy reviews are archived under [`reports/`](reports/README.md). Open [`reports/index.html`](reports/index.html) for the dated HTML report index. Each report preserves its evidence cutoff, rolling-period definitions, source snapshots and the distinction between simulated histories and running paper accounts.
 
 ## Project structure
 

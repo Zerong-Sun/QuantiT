@@ -1,0 +1,4 @@
+# Compiled report runtime is reproducible; portable report remains tracked.
+**/app/dist/
+**/app/.data-app-offline/
+**/app/node_modules/

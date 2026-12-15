@@ -1,0 +1,92 @@
+{
+  "attribution": [
+    {
+      "symbol": "000756.SZ",
+      "name": "新华制药",
+      "pnl": -45336.20018418666,
+      "closed_cycles": 0,
+      "ending_value": 189528.00397872925
+    },
+    {
+      "symbol": "002241.SZ",
+      "name": "歌尔股份",
+      "pnl": -73465.75459823641,
+      "closed_cycles": 0,
+      "ending_value": 159459.00421142578
+    },
+    {
+      "symbol": "603000.SS",
+      "name": "人民网",
+      "pnl": -32055.836706393107,
+      "closed_cycles": 0,
+      "ending_value": 203400.99353790283
+    },
+    {
+      "symbol": "603888.SS",
+      "name": "新华网",
+      "pnl": -4675.079407861194,
+      "closed_cycles": 0,
+      "ending_value": 231226.59385681152
+    }
+  ],
+  "cycles": [
+    {
+      "symbol": "000756.SZ",
+      "name": "新华制药",
+      "entry": "2025-10-27",
+      "exit": null,
+      "buy_cost": 236652.2041629159,
+      "sell_cash": 0.0,
+      "dividends": 1788.0,
+      "buys": 1,
+      "sells": 0,
+      "ending_value": 189528.00397872925,
+      "pnl": -45336.20018418666,
+      "pnl_over_total_buy_cost": -0.1915731161032261
+    },
+    {
+      "symbol": "002241.SZ",
+      "name": "歌尔股份",
+      "entry": "2025-10-27",
+      "exit": null,
+      "buy_cost": 234856.7588096622,
+      "sell_cash": 0.0,
+      "dividends": 1932.0,
+      "buys": 1,
+      "sells": 0,
+      "ending_value": 159459.00421142578,
+      "pnl": -73465.75459823641,
+      "pnl_over_total_buy_cost": -0.3128109021455761
+    },
+    {
+      "symbol": "603000.SS",
+      "name": "人民网",
+      "entry": "2025-10-27",
+      "exit": null,
+      "buy_cost": 236744.27024429594,
+      "sell_cash": 0.0,
+      "dividends": 1287.4400000000003,
+      "buys": 1,
+      "sells": 0,
+      "ending_value": 203400.99353790283,
+      "pnl": -32055.836706393107,
+      "pnl_over_total_buy_cost": -0.1354027984428715
+    },
+    {
+      "symbol": "603888.SS",
+      "name": "新华网",
+      "entry": "2025-10-27",
+      "exit": null,
+      "buy_cost": 237479.86526467273,
+      "sell_cash": 0.0,
+      "dividends": 1578.192,
+      "buys": 1,
+      "sells": 0,
+      "ending_value": 231226.59385681152,
+      "pnl": -4675.079407861194,
+      "pnl_over_total_buy_cost": -0.019686213829752643
+    }
+  ],
+  "pnl_reconciled": -155532.87089667737,
+  "worst_sell_fill_vs_average_cost": null
+}

@@ -1,0 +1,5976 @@
+{
+  "list": [
+    {
+      "art_code": "AN202609101829230997",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-10 17:40:00:593",
+      "eiTime": "2026-09-10 17:39:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-10 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年9月9日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年9月9日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609091829185307",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-09 23:55:00:672",
+      "eiTime": "2026-09-09 23:54:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-09 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年9月7日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年9月7日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609041829015725",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-09-04 16:43:13:888",
+      "eiTime": "2026-09-04 16:11:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-05 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_ch": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608151828020688",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-15 17:28:03:611",
+      "eiTime": "2026-08-15 17:27:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年8月13日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年8月13日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827988572",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-14 17:33:57:715",
+      "eiTime": "2026-08-14 17:33:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-14 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年8月11日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年8月11日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608111827864498",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005004",
+          "column_name": "公司关联方基本资料变更"
+        },
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        }
+      ],
+      "display_time": "2026-08-11 19:07:15:507",
+      "eiTime": "2026-08-11 19:08:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-12 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于收购控股子公司少数股东股权暨完成工商变更登记的公告",
+      "title_ch": "伟星新材:关于收购控股子公司少数股东股权暨完成工商变更登记的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608111827867351",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-11 21:33:03:757",
+      "eiTime": "2026-08-11 21:32:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-11 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年8月10日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年8月10日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608111827867350",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-11 21:33:03:766",
+      "eiTime": "2026-08-11 21:32:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-11 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年8月7日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年8月7日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608061827720174",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-06 19:41:15:581",
+      "eiTime": "2026-08-06 19:42:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-07 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "伟星新材:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608061827720189",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-08-06 19:41:15:628",
+      "eiTime": "2026-08-06 19:42:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-07 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "伟星新材:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608061827720201",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-06 19:41:15:586",
+      "eiTime": "2026-08-06 19:41:40:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002372%26fn%3D%E4%BC%9F%E6%98%9F%E6%96%B0%E6%9D%90%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002372%26fn%3D%E4%BC%9F%E6%98%9F%E6%96%B0%E6%9D%90%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-07 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2026年半年度报告",
+      "title_ch": "伟星新材:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608061827720179",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-06 19:41:15:581",
+      "eiTime": "2026-08-06 19:42:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-07 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司会计政策变更公告",
+      "title_ch": "伟星新材:公司会计政策变更公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608061827720195",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-06 19:41:15:523",
+      "eiTime": "2026-08-06 19:42:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-07 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于举办2026年半年度投资者接待日活动的通知",
+      "title_ch": "伟星新材:关于举办2026年半年度投资者接待日活动的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608061827720173",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-06 19:41:15:515",
+      "eiTime": "2026-08-06 19:42:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-07 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2026年半年度报告摘要",
+      "title_ch": "伟星新材:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608061827720168",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-06 19:41:10:625",
+      "eiTime": "2026-08-06 19:42:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-07 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:第七届董事会第四次会议决议公告",
+      "title_ch": "伟星新材:第七届董事会第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606241823809749",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2026-06-24 16:29:18:339",
+      "eiTime": "2026-06-24 16:30:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-25 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于董事长增持公司股份的公告",
+      "title_ch": "伟星新材:关于董事长增持公司股份的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823017257",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-05-29 17:01:07:368",
+      "eiTime": "2026-05-29 17:02:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_ch": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605121822225399",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-12 20:55:06:680",
+      "eiTime": "2026-05-12 20:54:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-12 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年5月11日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年5月11日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821753482",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-29 17:54:04:189",
+      "eiTime": "2026-04-29 17:53:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年4月28日投资者关系活动记录表（一）",
+      "title_ch": "伟星新材:2026年4月28日投资者关系活动记录表（一）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821753483",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-29 17:54:04:210",
+      "eiTime": "2026-04-29 17:53:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年4月28日投资者关系活动记录表（二）",
+      "title_ch": "伟星新材:2026年4月28日投资者关系活动记录表（二）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619360",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-04-27 18:12:16:421",
+      "eiTime": "2026-04-27 18:13:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2025年度权益分派实施公告",
+      "title_ch": "伟星新材:2025年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619361",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-27 18:12:16:380",
+      "eiTime": "2026-04-27 18:12:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2026年一季度报告",
+      "title_ch": "伟星新材:2026年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821556819",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-04-24 18:51:17:512",
+      "eiTime": "2026-04-24 18:52:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2025年度股东会决议公告",
+      "title_ch": "伟星新材:公司2025年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821556828",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-04-24 18:51:17:423",
+      "eiTime": "2026-04-24 18:52:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于浙江伟星新型建材股份有限公司2025年度股东会之法律意见书",
+      "title_ch": "伟星新材:关于浙江伟星新型建材股份有限公司2025年度股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821338156",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-04-20 17:04:07:336",
+      "eiTime": "2026-04-20 17:05:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_ch": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604131821161523",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-13 21:26:48:451",
+      "eiTime": "2026-04-13 21:26:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-13 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年4月10日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年4月10日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604091821100834",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-09 21:08:48:614",
+      "eiTime": "2026-04-09 21:08:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-09 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年4月8日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年4月8日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604071821037880",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-07 10:58:34:171",
+      "eiTime": "2026-04-07 10:57:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-07 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年4月3日投资者关系活动记录表（二）",
+      "title_ch": "伟星新材:2026年4月3日投资者关系活动记录表（二）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604071821037878",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-07 10:52:00:404",
+      "eiTime": "2026-04-07 10:51:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-07 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年4月3日投资者关系活动记录表（一）",
+      "title_ch": "伟星新材:2026年4月3日投资者关系活动记录表（一）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988211",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:656",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2025年年度报告摘要",
+      "title_ch": "伟星新材:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988208",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:590",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "伟星新材:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988189",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:633",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事2025年度述职报告(郑丽君)",
+      "title_ch": "伟星新材:独立董事2025年度述职报告(郑丽君)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988194",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:657",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事2025年度述职报告(祝卸和)",
+      "title_ch": "伟星新材:独立董事2025年度述职报告(祝卸和)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988192",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:548",
+      "eiTime": "2026-04-02 19:30:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2025年度社会责任报告",
+      "title_ch": "伟星新材:公司2025年度社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988179",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:655",
+      "eiTime": "2026-04-02 19:27:41:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002372%26fn%3D%E4%BC%9F%E6%98%9F%E6%96%B0%E6%9D%90%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002372%26fn%3D%E4%BC%9F%E6%98%9F%E6%96%B0%E6%9D%90%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2025年年度报告",
+      "title_ch": "伟星新材:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988181",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:634",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于举办2025年度业绩说明会及投资者接待日活动的通知",
+      "title_ch": "伟星新材:关于举办2025年度业绩说明会及投资者接待日活动的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988210",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:550",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:拟续聘会计师事务所的公告",
+      "title_ch": "伟星新材:拟续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988200",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:550",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事2025年度述职报告(沈婉萍)",
+      "title_ch": "伟星新材:独立董事2025年度述职报告(沈婉萍)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988195",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:505",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司会计政策变更公告",
+      "title_ch": "伟星新材:公司会计政策变更公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988190",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:496",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司董事会审计委员会对2025年度会计师事务所履行监督职责情况报告",
+      "title_ch": "伟星新材:公司董事会审计委员会对2025年度会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988207",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:590",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司董事、高级管理人员薪酬管理制度》",
+      "title_ch": "伟星新材:《公司董事、高级管理人员薪酬管理制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988187",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:506",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2025年度内部控制评价报告",
+      "title_ch": "伟星新材:公司2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988209",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:550",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司对会计师事务所2025年度履职情况的评估报告",
+      "title_ch": "伟星新材:公司对会计师事务所2025年度履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988203",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:496",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事2025年度述职报告(宋义虎)",
+      "title_ch": "伟星新材:独立董事2025年度述职报告(宋义虎)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988183",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:496",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于召开2025年度股东会的通知",
+      "title_ch": "伟星新材:关于召开2025年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988191",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:496",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2026年度董事、高级管理人员薪酬方案",
+      "title_ch": "伟星新材:公司2026年度董事、高级管理人员薪酬方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988201",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:506",
+      "eiTime": "2026-04-02 19:27:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2025年度董事会工作报告",
+      "title_ch": "伟星新材:公司2025年度董事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988178",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:550",
+      "eiTime": "2026-04-02 19:27:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司章程》",
+      "title_ch": "伟星新材:《公司章程》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988212",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:496",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2025年内部控制审计报告",
+      "title_ch": "伟星新材:2025年内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988204",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:496",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2025年度非经营性资金占用及其他关联资金往来情况的专项审计说明",
+      "title_ch": "伟星新材:2025年度非经营性资金占用及其他关联资金往来情况的专项审计说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988184",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:480",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事2025年度述职报告(左敏)",
+      "title_ch": "伟星新材:独立董事2025年度述职报告(左敏)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988202",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:495",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司董事会对独立董事2025年度独立性自查情况的专项报告",
+      "title_ch": "伟星新材:公司董事会对独立董事2025年度独立性自查情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988197",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:496",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事2025年度述职报告(何伟挺)",
+      "title_ch": "伟星新材:独立董事2025年度述职报告(何伟挺)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988198",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:506",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:日常关联交易预计公告",
+      "title_ch": "伟星新材:日常关联交易预计公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988196",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:505",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2025年度利润分配预案",
+      "title_ch": "伟星新材:公司2025年度利润分配预案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988182",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:392",
+      "eiTime": "2026-04-02 19:27:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2025年年度审计报告",
+      "title_ch": "伟星新材:2025年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988188",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:481",
+      "eiTime": "2026-04-02 19:28:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:第七届董事会第二次会议决议公告",
+      "title_ch": "伟星新材:第七届董事会第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820988205",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-04-02 19:27:08:392",
+      "eiTime": "2026-04-02 19:28:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于使用闲置自有资金开展投资理财业务的公告",
+      "title_ch": "伟星新材:关于使用闲置自有资金开展投资理财业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820721012",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-03-24 16:34:13:289",
+      "eiTime": "2026-03-24 16:35:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_ch": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603031820233301",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-03-03 20:51:00:737",
+      "eiTime": "2026-03-03 20:50:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-03 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年2月28日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年2月28日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603031820233398",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-03-03 20:48:00:640",
+      "eiTime": "2026-03-03 20:47:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-03 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年3月2日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年3月2日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602031819614317",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        }
+      ],
+      "display_time": "2026-02-03 16:15:11:461",
+      "eiTime": "2026-02-03 16:16:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-04 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于收购北京松田程科技有限公司控股权进展暨完成工商变更登记的公告",
+      "title_ch": "伟星新材:关于收购北京松田程科技有限公司控股权进展暨完成工商变更登记的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602011819151676",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-02-01 23:28:09:301",
+      "eiTime": "2026-02-01 23:27:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-01 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年1月27日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年1月27日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601231818336588",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        }
+      ],
+      "display_time": "2026-01-23 18:59:08:318",
+      "eiTime": "2026-01-23 19:00:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-24 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于收购北京松田程科技有限公司控股权的公告",
+      "title_ch": "伟星新材:关于收购北京松田程科技有限公司控股权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601181818077547",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-01-19 09:11:36:581",
+      "eiTime": "2026-01-19 09:10:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-18 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年1月16日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年1月16日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601091816879092",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-01-09 16:05:45:573",
+      "eiTime": "2026-01-09 16:05:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2026年1月7日投资者关系活动记录表",
+      "title_ch": "伟星新材:2026年1月7日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601071816748710",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-01-07 16:06:10:669",
+      "eiTime": "2026-01-07 16:07:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-08 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于控股股东部分股份解除质押的公告",
+      "title_ch": "伟星新材:关于控股股东部分股份解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512281810127730",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-12-28 23:02:00:250",
+      "eiTime": "2025-12-28 23:01:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-28 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年12月25日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年12月25日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808714869",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-26 20:43:05:665",
+      "eiTime": "2025-12-26 20:45:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于选举职工代表董事的公告",
+      "title_ch": "伟星新材:关于选举职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808714865",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-26 20:43:05:687",
+      "eiTime": "2025-12-26 20:45:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于董事会完成换届选举及聘任高级管理人员等相关事宜的公告",
+      "title_ch": "伟星新材:关于董事会完成换届选举及聘任高级管理人员等相关事宜的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808714867",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-26 20:43:05:666",
+      "eiTime": "2025-12-26 20:45:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于浙江伟星新型建材股份有限公司2025年第二次临时股东会之法律意见书",
+      "title_ch": "伟星新材:关于浙江伟星新型建材股份有限公司2025年第二次临时股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808714868",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-12-26 20:43:05:657",
+      "eiTime": "2025-12-26 20:45:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_ch": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808714866",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-26 20:43:05:586",
+      "eiTime": "2025-12-26 20:45:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:第七届董事会第一次会议决议公告",
+      "title_ch": "伟星新材:第七届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808714864",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-26 20:43:05:586",
+      "eiTime": "2025-12-26 20:45:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2025年第二次临时股东会决议公告",
+      "title_ch": "伟星新材:公司2025年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512181803323841",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-12-18 23:57:18:602",
+      "eiTime": "2025-12-18 23:57:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-18 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年12月17日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年12月17日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799010120",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-12-12 17:13:06:364",
+      "eiTime": "2025-12-12 17:13:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于控股股东部分股份解除质押及再质押的公告",
+      "title_ch": "伟星新材:关于控股股东部分股份解除质押及再质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719245",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:525",
+      "eiTime": "2025-12-10 18:41:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司内幕信息知情人管理制度》",
+      "title_ch": "伟星新材:《公司内幕信息知情人管理制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719253",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:511",
+      "eiTime": "2025-12-10 18:42:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事提名人声明与承诺(何伟挺)",
+      "title_ch": "伟星新材:独立董事提名人声明与承诺(何伟挺)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719257",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:585",
+      "eiTime": "2025-12-10 18:41:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于召开2025年第二次临时股东会的通知",
+      "title_ch": "伟星新材:关于召开2025年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719237",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:683",
+      "eiTime": "2025-12-10 18:41:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司董事和高级管理人员所持公司股份及其变动管理制度》",
+      "title_ch": "伟星新材:《公司董事和高级管理人员所持公司股份及其变动管理制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719242",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:511",
+      "eiTime": "2025-12-10 18:42:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事候选人声明与承诺(沈婉萍)",
+      "title_ch": "伟星新材:独立董事候选人声明与承诺(沈婉萍)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719249",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:628",
+      "eiTime": "2025-12-10 18:42:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事提名人声明与承诺(左敏)",
+      "title_ch": "伟星新材:独立董事提名人声明与承诺(左敏)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719241",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:584",
+      "eiTime": "2025-12-10 18:41:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司董事会议事规则》",
+      "title_ch": "伟星新材:《公司董事会议事规则》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719228",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:628",
+      "eiTime": "2025-12-10 18:42:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司董事会薪酬与考核委员会议事规则》",
+      "title_ch": "伟星新材:《公司董事会薪酬与考核委员会议事规则》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719235",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:665",
+      "eiTime": "2025-12-10 18:41:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事候选人声明与承诺(左敏)",
+      "title_ch": "伟星新材:独立董事候选人声明与承诺(左敏)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719230",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:666",
+      "eiTime": "2025-12-10 18:41:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事提名人声明与承诺(沈婉萍)",
+      "title_ch": "伟星新材:独立董事提名人声明与承诺(沈婉萍)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719254",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:627",
+      "eiTime": "2025-12-10 18:41:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司章程》",
+      "title_ch": "伟星新材:《公司章程》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719229",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:664",
+      "eiTime": "2025-12-10 18:42:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司董事会审计委员会议事规则》",
+      "title_ch": "伟星新材:《公司董事会审计委员会议事规则》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719258",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:628",
+      "eiTime": "2025-12-10 18:42:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司董事会提名委员会议事规则》",
+      "title_ch": "伟星新材:《公司董事会提名委员会议事规则》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719259",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:437",
+      "eiTime": "2025-12-10 18:41:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司信息披露管理制度》",
+      "title_ch": "伟星新材:《公司信息披露管理制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719234",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:324",
+      "eiTime": "2025-12-10 18:42:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事候选人声明与承诺(何伟挺)",
+      "title_ch": "伟星新材:独立董事候选人声明与承诺(何伟挺)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719239",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:664",
+      "eiTime": "2025-12-10 18:42:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司未来三年(2025-2027年)股东回报规划》",
+      "title_ch": "伟星新材:《公司未来三年(2025-2027年)股东回报规划》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719244",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:324",
+      "eiTime": "2025-12-10 18:42:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:第六届董事会第十八次(临时)会议决议公告",
+      "title_ch": "伟星新材:第六届董事会第十八次(临时)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719232",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:664",
+      "eiTime": "2025-12-10 18:41:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:提名委员会关于董事候选人任职资格的审核意见",
+      "title_ch": "伟星新材:提名委员会关于董事候选人任职资格的审核意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797719240",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-10 18:41:19:311",
+      "eiTime": "2025-12-10 18:41:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司股东会议事规则》",
+      "title_ch": "伟星新材:《公司股东会议事规则》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512061795177836",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-12-06 20:32:30:651",
+      "eiTime": "2025-12-06 20:32:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-06 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年12月2日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年12月2日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511281789993536",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-28 16:53:09:665",
+      "eiTime": "2025-11-28 16:53:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-28 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年11月25日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年11月25日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511031774256582",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-03 11:01:48:446",
+      "eiTime": "2025-11-03 11:01:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-03 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年10月31日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年10月31日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510311772440087",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-31 12:00:40:963",
+      "eiTime": "2025-10-31 12:00:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年10月28日投资者关系活动记录表（二）",
+      "title_ch": "伟星新材:2025年10月28日投资者关系活动记录表（二）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510311772440086",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-31 12:00:40:945",
+      "eiTime": "2025-10-31 12:00:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年10月28日投资者关系活动记录表（一）",
+      "title_ch": "伟星新材:2025年10月28日投资者关系活动记录表（一）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064518",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-27 18:21:10:575",
+      "eiTime": "2025-10-27 18:21:41:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002372%26fn%3D%E4%BC%9F%E6%98%9F%E6%96%B0%E6%9D%90%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002372%26fn%3D%E4%BC%9F%E6%98%9F%E6%96%B0%E6%9D%90%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2025年三季度报告",
+      "title_ch": "伟星新材:2025年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510231767543813",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-10-23 16:27:07:632",
+      "eiTime": "2025-10-23 16:28:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-24 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_ch": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510221766950592",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-10-22 17:27:08:312",
+      "eiTime": "2025-10-22 17:28:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-23 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2025年半年度权益分派实施公告",
+      "title_ch": "伟星新材:2025年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763278559",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-10-16 18:01:06:377",
+      "eiTime": "2025-10-16 18:02:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2025年第一次临时股东大会决议公告",
+      "title_ch": "伟星新材:公司2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763278564",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-10-16 18:01:06:331",
+      "eiTime": "2025-10-16 18:01:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于浙江伟星新型建材股份有限公司2025年第一次临时股东大会之法律意见书",
+      "title_ch": "伟星新材:关于浙江伟星新型建材股份有限公司2025年第一次临时股东大会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752894947",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-29 19:33:19:913",
+      "eiTime": "2025-09-29 19:33:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司对外投资管理制度》",
+      "title_ch": "伟星新材:《公司对外投资管理制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752894955",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-29 19:33:19:723",
+      "eiTime": "2025-09-29 19:33:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司募集资金管理制度》",
+      "title_ch": "伟星新材:《公司募集资金管理制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752895473",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-09-29 19:33:19:921",
+      "eiTime": "2025-09-29 19:33:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司累积投票制实施细则》",
+      "title_ch": "伟星新材:《公司累积投票制实施细则》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752895472",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-29 19:33:19:278",
+      "eiTime": "2025-09-29 19:34:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:第六届董事会第十六次(临时)会议决议公告",
+      "title_ch": "伟星新材:第六届董事会第十六次(临时)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752895483",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-09-29 19:33:19:273",
+      "eiTime": "2025-09-29 19:33:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于召开2025年第一次临时股东大会的通知",
+      "title_ch": "伟星新材:关于召开2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752895502",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-29 19:33:19:270",
+      "eiTime": "2025-09-29 19:34:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司筹资管理制度》",
+      "title_ch": "伟星新材:《公司筹资管理制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752894938",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-29 19:33:19:220",
+      "eiTime": "2025-09-29 19:33:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司独立董事工作制度》",
+      "title_ch": "伟星新材:《公司独立董事工作制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261750989272",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-09-26 16:50:07:438",
+      "eiTime": "2025-09-26 16:51:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于股东部分股份质押及解除质押的公告",
+      "title_ch": "伟星新材:关于股东部分股份质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509181746051186",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-09-18 16:33:09:213",
+      "eiTime": "2025-09-18 16:34:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-19 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_ch": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509181746069597",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-18 17:14:06:404",
+      "eiTime": "2025-09-18 17:13:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-18 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年9月17日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年9月17日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734022616",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-08-25 10:52:57:342",
+      "eiTime": "2025-08-25 10:52:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-25 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年8月21日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年8月21日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508141727425362",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-08-14 17:32:42:413",
+      "eiTime": "2025-08-14 17:32:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-14 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年8月13日投资者关系活动记录表（二）",
+      "title_ch": "伟星新材:2025年8月13日投资者关系活动记录表（二）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508141727425361",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-08-14 17:32:42:416",
+      "eiTime": "2025-08-14 17:32:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-14 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年8月13日投资者关系活动记录表（一）",
+      "title_ch": "伟星新材:2025年8月13日投资者关系活动记录表（一）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726260978",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002005",
+          "column_name": "半年度财务报告"
+        }
+      ],
+      "display_time": "2025-08-12 20:23:05:375",
+      "eiTime": "2025-08-12 20:23:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2025年半年度财务报告",
+      "title_ch": "伟星新材:2025年半年度财务报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726260970",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-12 20:23:05:385",
+      "eiTime": "2025-08-12 20:23:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司内部审计制度",
+      "title_ch": "伟星新材:公司内部审计制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726260966",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-12 20:23:05:365",
+      "eiTime": "2025-08-12 20:23:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司投资者关系管理制度",
+      "title_ch": "伟星新材:公司投资者关系管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726260973",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-08-12 20:23:05:369",
+      "eiTime": "2025-08-12 20:23:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_ch": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726255253",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-12 20:22:08:433",
+      "eiTime": "2025-08-12 20:22:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:半年报监事会决议公告",
+      "title_ch": "伟星新材:半年报监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726255251",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-12 20:22:08:419",
+      "eiTime": "2025-08-12 20:22:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司董事会秘书工作细则",
+      "title_ch": "伟星新材:公司董事会秘书工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726255248",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-12 20:22:08:422",
+      "eiTime": "2025-08-12 20:22:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2025年半年度报告摘要",
+      "title_ch": "伟星新材:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726255249",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-12 20:22:08:412",
+      "eiTime": "2025-08-12 20:22:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于举办2025年半年度投资者接待日活动的通知",
+      "title_ch": "伟星新材:关于举办2025年半年度投资者接待日活动的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726255250",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-12 20:22:08:396",
+      "eiTime": "2025-08-12 20:22:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司信息披露暂缓与豁免管理制度",
+      "title_ch": "伟星新材:公司信息披露暂缓与豁免管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726255252",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-12 20:22:08:338",
+      "eiTime": "2025-08-12 20:22:34:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002372%26fn%3D%E4%BC%9F%E6%98%9F%E6%96%B0%E6%9D%90%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002372%26fn%3D%E4%BC%9F%E6%98%9F%E6%96%B0%E6%9D%90%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2025年半年度报告",
+      "title_ch": "伟星新材:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726255224",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-12 20:21:15:513",
+      "eiTime": "2025-08-12 20:21:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:半年报董事会决议公告",
+      "title_ch": "伟星新材:半年报董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726255228",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-08-12 20:21:15:458",
+      "eiTime": "2025-08-12 20:21:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2025年半年度利润分配预案",
+      "title_ch": "伟星新材:公司2025年半年度利润分配预案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726255243",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2025-08-12 20:21:15:415",
+      "eiTime": "2025-08-12 20:21:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "伟星新材:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508071723161327",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-08-07 16:42:08:426",
+      "eiTime": "2025-08-07 16:42:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-08 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于股东部分股份解除质押及再质押的公告",
+      "title_ch": "伟星新材:关于股东部分股份解除质押及再质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507311718991756",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-07-31 16:55:09:451",
+      "eiTime": "2025-07-31 16:56:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-01 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于公司副总经理退休离任的公告",
+      "title_ch": "伟星新材:关于公司副总经理退休离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507111707029893",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-07-11 18:13:45:630",
+      "eiTime": "2025-07-11 18:13:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-11 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年7月10日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年7月10日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507021701636857",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-07-02 17:27:02:290",
+      "eiTime": "2025-07-02 17:26:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-02 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年7月1日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年7月1日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690215298",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 16:01:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_ch": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684568520",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 10:31:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-04 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年6月3日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年6月3日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505201676059877",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-20 18:09:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-21 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2024年度权益分派实施公告",
+      "title_ch": "伟星新材:2024年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505201675889109",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-20 11:12:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-20 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年5月19日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年5月19日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505131672196597",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-13 16:33:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-14 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于控股股东部分股份解除质押及再质押的公告",
+      "title_ch": "伟星新材:关于控股股东部分股份解除质押及再质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505071668968130",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-07 18:16:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-08 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:北京雍行律师事务所关于浙江伟星新型建材股份有限公司2024年度股东大会的法律意见书",
+      "title_ch": "伟星新材:北京雍行律师事务所关于浙江伟星新型建材股份有限公司2024年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505071668968114",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-07 18:16:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-08 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2024年度股东大会决议公告",
+      "title_ch": "伟星新材:公司2024年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504301665162399",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-30 19:45:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年4月30日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年4月30日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504301665161223",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-30 19:41:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年4月29日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年4月29日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504301665161053",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-30 19:41:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年4月28日投资者关系活动记录表（二）",
+      "title_ch": "伟星新材:2025年4月28日投资者关系活动记录表（二）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504301665158494",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-30 19:35:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年4月28日投资者关系活动记录表（一）",
+      "title_ch": "伟星新材:2025年4月28日投资者关系活动记录表（一）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504301665156294",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-30 19:30:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年4月27日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年4月27日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662307704",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 19:53:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2025年一季度报告",
+      "title_ch": "伟星新材:2025年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658086786",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 00:20:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年4月16日投资者关系活动记录表（二）",
+      "title_ch": "伟星新材:2025年4月16日投资者关系活动记录表（二）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658085799",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 00:17:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年4月16日投资者关系活动记录表（一）",
+      "title_ch": "伟星新材:2025年4月16日投资者关系活动记录表（一）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978504",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 21:00:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2024年度社会责任报告",
+      "title_ch": "伟星新材:公司2024年度社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978505",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司对外担保管理制度",
+      "title_ch": "伟星新材:公司对外担保管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978535",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司关联交易管理制度",
+      "title_ch": "伟星新材:公司关联交易管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978494",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事2024年度述职报告(郑丽君)",
+      "title_ch": "伟星新材:独立董事2024年度述职报告(郑丽君)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978476",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事2024年度述职报告(祝卸和)",
+      "title_ch": "伟星新材:独立董事2024年度述职报告(祝卸和)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978487",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:独立董事年度述职报告",
+      "title_ch": "伟星新材:独立董事年度述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978511",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:57:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:内部控制审计报告",
+      "title_ch": "伟星新材:内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978528",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2024年年度审计报告",
+      "title_ch": "伟星新材:2024年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978495",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:年度关联方资金占用专项审计报告",
+      "title_ch": "伟星新材:年度关联方资金占用专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978483",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司董事会审计委员会对2024年度会计师事务所履行监督职责情况报告",
+      "title_ch": "伟星新材:公司董事会审计委员会对2024年度会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978478",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2024年度董事会工作报告",
+      "title_ch": "伟星新材:公司2024年度董事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978502",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:57:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2024年度监事会工作报告",
+      "title_ch": "伟星新材:公司2024年度监事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978509",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:内部控制自我评价报告",
+      "title_ch": "伟星新材:内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978480",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:57:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2024年度财务决算方案",
+      "title_ch": "伟星新材:公司2024年度财务决算方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978493",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:董事会对独立董事独立性评估的专项意见",
+      "title_ch": "伟星新材:董事会对独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978530",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:57:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司对会计师事务所2024年度履职情况的评估报告",
+      "title_ch": "伟星新材:公司对会计师事务所2024年度履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978513",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002372%26fn%3D%E4%BC%9F%E6%98%9F%E6%96%B0%E6%9D%90%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002372%26fn%3D%E4%BC%9F%E6%98%9F%E6%96%B0%E6%9D%90%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2024年年度报告",
+      "title_ch": "伟星新材:2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978521",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:57:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于举办2024年度业绩说明会及投资者接待日活动的通知",
+      "title_ch": "伟星新材:关于举办2024年度业绩说明会及投资者接待日活动的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978490",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:57:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:拟续聘会计师事务所的公告",
+      "title_ch": "伟星新材:拟续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978486",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:监事会决议公告",
+      "title_ch": "伟星新材:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978518",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于使用闲置自有资金开展投资理财业务的公告",
+      "title_ch": "伟星新材:关于使用闲置自有资金开展投资理财业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978469",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司会计政策变更公告",
+      "title_ch": "伟星新材:公司会计政策变更公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978525",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:日常关联交易预计公告",
+      "title_ch": "伟星新材:日常关联交易预计公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978524",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:董事会决议公告",
+      "title_ch": "伟星新材:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978510",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:年度股东大会通知",
+      "title_ch": "伟星新材:年度股东大会通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978498",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:57:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2024年度利润分配预案",
+      "title_ch": "伟星新材:公司2024年度利润分配预案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656978517",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 20:56:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2024年年度报告摘要",
+      "title_ch": "伟星新材:2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504071652858142",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-07 20:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司市值管理制度》",
+      "title_ch": "伟星新材:《公司市值管理制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504071652858137",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-07 20:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司会计师事务所选聘制度》",
+      "title_ch": "伟星新材:《公司会计师事务所选聘制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504071652858140",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-07 20:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司年报信息披露重大差错责任追究制度》",
+      "title_ch": "伟星新材:《公司年报信息披露重大差错责任追究制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504071652858136",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-07 20:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司突发事件管理制度》",
+      "title_ch": "伟星新材:《公司突发事件管理制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504071652858143",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-07 20:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司总经理工作细则》",
+      "title_ch": "伟星新材:《公司总经理工作细则》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504071652858138",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-07 20:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司子(分)公司管理制度》",
+      "title_ch": "伟星新材:《公司子(分)公司管理制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504071652858139",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-07 20:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:《公司董事、监事和高级管理人员所持公司股份及其变动管理制度》",
+      "title_ch": "伟星新材:《公司董事、监事和高级管理人员所持公司股份及其变动管理制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504071652858141",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-07 20:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司第六届董事会第十二次(临时)会议决议公告",
+      "title_ch": "伟星新材:公司第六届董事会第十二次(临时)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503101644221904",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-10 09:05:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-10 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年3月6日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年3月6日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503051644062231",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-05 08:18:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-05 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年3月3日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年3月3日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502261643526288",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-26 18:07:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-27 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:公司2024年度业绩快报",
+      "title_ch": "伟星新材:公司2024年度业绩快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502141643088291",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-14 17:01:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-15 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于股东部分股份质押及解除质押的公告",
+      "title_ch": "伟星新材:关于股东部分股份质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502131643052030",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-13 17:05:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-13 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年2月12日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年2月12日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502101642937000",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-10 15:56:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-11 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_ch": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501231642483478",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-23 16:00:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-23 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年1月22日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年1月22日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501181642319797",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-18 15:08:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-18 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年1月15日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年1月15日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501181642319796",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-18 15:08:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-18 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2025年1月17日投资者关系活动记录表",
+      "title_ch": "伟星新材:2025年1月17日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412211641387605",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-21 08:44:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-21 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2024年12月16日投资者关系活动记录表",
+      "title_ch": "伟星新材:2024年12月16日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412051641192546",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-05 16:42:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-05 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2024年12月4日投资者关系活动记录表",
+      "title_ch": "伟星新材:2024年12月4日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412011641129779",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-01 19:17:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-01 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2024年11月28日投资者关系活动记录表",
+      "title_ch": "伟星新材:2024年11月28日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411271641086080",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-27 13:53:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-27 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2024年11月25日投资者关系活动记录表",
+      "title_ch": "伟星新材:2024年11月25日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411221641028063",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-22 17:03:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-22 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2024年11月21日投资者关系活动记录表",
+      "title_ch": "伟星新材:2024年11月21日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411021640685112",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-02 11:27:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-02 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2024年10月30日投资者关系活动记录表（二）",
+      "title_ch": "伟星新材:2024年10月30日投资者关系活动记录表（二）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411021640685111",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-02 11:27:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-02 12:00:00",
+      "source_type": "324",
+      "title": "伟星新材:2024年10月30日投资者关系活动记录表（一）",
+      "title_ch": "伟星新材:2024年10月30日投资者关系活动记录表（一）",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640574910",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:53:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:2024年三季度报告",
+      "title_ch": "伟星新材:2024年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410231640436227",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "13951789390486",
+          "market_code": "0",
+          "short_name": "伟星新材",
+          "stock_code": "002372"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-23 16:36:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-24 12:00:00",
+      "source_type": "331",
+      "title": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_ch": "伟星新材:关于购买银行理财产品的进展公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 203,
+  "last_query_fetched": 203
+}

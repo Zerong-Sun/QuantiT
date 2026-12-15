@@ -1,0 +1,4635 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610201830723567",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2026-10-20 18:49:55:510",
+      "eiTime": "2026-10-20 18:50:53:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600941%26fn%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%26reportDate%3D2026-09-30%26reportType%3D2026%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600941%26fn%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%26reportDate%3D2026-09-30%26reportType%3D2026%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2026年第三季度报告",
+      "title_ch": "中国移动:2026年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830723568",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-10-20 18:49:55:498",
+      "eiTime": "2026-10-20 18:50:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2026年第三季度客户数据公告",
+      "title_ch": "中国移动:2026年第三季度客户数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610071830186438",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-07 16:44:41:269",
+      "eiTime": "2026-10-07 16:45:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-08 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609201829667502",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-09-20 15:30:44:370",
+      "eiTime": "2026-09-20 15:31:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2026年中期利润分派A股实施公告",
+      "title_ch": "中国移动:2026年中期利润分派A股实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609021828927611",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-02 16:55:10:751",
+      "eiTime": "2026-09-02 16:55:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-03 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608131827943228",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-08-13 17:58:33:388",
+      "eiTime": "2026-08-13 17:59:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-14 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2026年中期利润分配方案的公告",
+      "title_ch": "中国移动:2026年中期利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608131827943229",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-13 17:58:33:388",
+      "eiTime": "2026-08-13 17:58:51:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600941%26fn%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600941%26fn%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-14 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2026年半年度报告",
+      "title_ch": "中国移动:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608131827943227",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-13 17:58:33:387",
+      "eiTime": "2026-08-13 17:59:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-14 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于中国移动通信集团财务有限公司的风险持续评估报告",
+      "title_ch": "中国移动:关于中国移动通信集团财务有限公司的风险持续评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608131827943232",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-13 17:58:33:360",
+      "eiTime": "2026-08-13 17:59:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-14 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2026年半年度报告摘要",
+      "title_ch": "中国移动:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608131827943231",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-13 17:58:33:371",
+      "eiTime": "2026-08-13 17:59:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-14 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2026年第五次董事会决议公告",
+      "title_ch": "中国移动:2026年第五次董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608131827943230",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-08-13 17:58:33:361",
+      "eiTime": "2026-08-13 17:59:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-14 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2026年第二季度客户数据公告",
+      "title_ch": "中国移动:2026年第二季度客户数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608041827623034",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-04 17:05:57:385",
+      "eiTime": "2026-08-04 17:06:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-05 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608031827586188",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-03 16:34:41:291",
+      "eiTime": "2026-08-03 16:35:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-04 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:董事会会议召开日期",
+      "title_ch": "中国移动:港股公告:董事会会议召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608031827585715",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-03 16:25:55:403",
+      "eiTime": "2026-08-03 16:26:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-04 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "中国移动:关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607031826699552",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-03 17:37:47:308",
+      "eiTime": "2026-07-03 17:38:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-04 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606241823813986",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-24 17:55:48:305",
+      "eiTime": "2026-06-24 17:56:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-25 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:董事名单与其角色和职能",
+      "title_ch": "中国移动:港股公告:董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606241823810696",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-24 16:51:46:394",
+      "eiTime": "2026-06-24 16:52:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-25 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于执行董事辞任的公告",
+      "title_ch": "中国移动:关于执行董事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606161823604643",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-16 17:11:53:291",
+      "eiTime": "2026-06-16 17:12:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-17 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于委任执行董事兼首席执行官的公告",
+      "title_ch": "中国移动:关于委任执行董事兼首席执行官的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606161823604640",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-16 17:11:52:378",
+      "eiTime": "2026-06-16 17:12:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-17 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:董事名单与其角色和职能",
+      "title_ch": "中国移动:港股公告:董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606041823248741",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-04 16:44:26:307",
+      "eiTime": "2026-06-04 16:44:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-05 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605281822951440",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-05-28 18:40:55:455",
+      "eiTime": "2026-05-28 18:41:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年末期利润分派A股实施公告",
+      "title_ch": "中国移动:2025年末期利润分派A股实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822651805",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-21 18:59:43:841",
+      "eiTime": "2026-05-21 19:00:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于中国移动有限公司2026年股东周年大会法律意见书",
+      "title_ch": "中国移动:关于中国移动有限公司2026年股东周年大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822651806",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-05-21 18:59:43:723",
+      "eiTime": "2026-05-21 19:00:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2026年股东周年大会决议公告",
+      "title_ch": "中国移动:2026年股东周年大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605201822495865",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-05-20 17:54:19:564",
+      "eiTime": "2026-05-20 17:55:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年末期利润分配方案的进展公告",
+      "title_ch": "中国移动:2025年末期利润分配方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605181822397926",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-18 17:07:42:351",
+      "eiTime": "2026-05-18 17:07:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-18 12:00:00",
+      "source_type": "311",
+      "title": "中国移动:(600941)-投资者关系活动记录表2026中国移动:云大会",
+      "title_ch": "中国移动:(600941)-投资者关系活动记录表2026中国移动:云大会",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605061821987882",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-06 16:43:02:420",
+      "eiTime": "2026-05-06 16:43:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-07 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821496598",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-04-23 16:44:20:614",
+      "eiTime": "2026-04-23 16:44:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2026年股东周年大会会议资料",
+      "title_ch": "中国移动:2026年股东周年大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821496597",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-23 16:44:20:578",
+      "eiTime": "2026-04-23 16:45:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于召开2026年股东周年大会的通知",
+      "title_ch": "中国移动:关于召开2026年股东周年大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821349146",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-20 20:00:02:239",
+      "eiTime": "2026-04-20 20:00:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2026年第一季度报告",
+      "title_ch": "中国移动:2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821349147",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-04-20 20:00:02:171",
+      "eiTime": "2026-04-20 20:00:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2026年第一季度客户数据公告",
+      "title_ch": "中国移动:2026年第一季度客户数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604081821065308",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-08 17:08:52:370",
+      "eiTime": "2026-04-08 17:09:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-09 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773219",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:20:591",
+      "eiTime": "2026-03-26 19:19:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年度审计报告",
+      "title_ch": "中国移动:2025年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773212",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:516",
+      "eiTime": "2026-03-26 19:19:39:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600941%26fn%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600941%26fn%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年年度报告",
+      "title_ch": "中国移动:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773184",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:407",
+      "eiTime": "2026-03-26 19:20:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:董事会审核委员会2025年度对会计师事务所履行监督职责情况的报告",
+      "title_ch": "中国移动:董事会审核委员会2025年度对会计师事务所履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773177",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:408",
+      "eiTime": "2026-03-26 19:20:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于中国移动通信集团财务有限公司的风险持续评估报告",
+      "title_ch": "中国移动:关于中国移动通信集团财务有限公司的风险持续评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773187",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:464",
+      "eiTime": "2026-03-26 19:20:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于会计师事务所履职情况的评估报告",
+      "title_ch": "中国移动:关于会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773191",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:462",
+      "eiTime": "2026-03-26 19:20:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于续聘会计师事务所的公告",
+      "title_ch": "中国移动:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773190",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:371",
+      "eiTime": "2026-03-26 19:20:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年年度报告摘要",
+      "title_ch": "中国移动:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773209",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:413",
+      "eiTime": "2026-03-26 19:19:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年度内部控制评价报告",
+      "title_ch": "中国移动:2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773176",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:407",
+      "eiTime": "2026-03-26 19:20:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年度内部控制审计报告",
+      "title_ch": "中国移动:2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773198",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:400",
+      "eiTime": "2026-03-26 19:20:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年末期利润分配方案的公告",
+      "title_ch": "中国移动:2025年末期利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773182",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:408",
+      "eiTime": "2026-03-26 19:20:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2026年第一次董事会决议公告",
+      "title_ch": "中国移动:2026年第一次董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773185",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:408",
+      "eiTime": "2026-03-26 19:20:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "中国移动:2025年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773186",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:371",
+      "eiTime": "2026-03-26 19:20:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年度可持续发展报告摘要",
+      "title_ch": "中国移动:2025年度可持续发展报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773222",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:371",
+      "eiTime": "2026-03-26 19:20:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年第四季度客户数据公告",
+      "title_ch": "中国移动:2025年第四季度客户数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773205",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:292",
+      "eiTime": "2026-03-26 19:20:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_ch": "中国移动:2025年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820773183",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-26 19:19:13:370",
+      "eiTime": "2026-03-26 19:19:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年度可持续发展报告",
+      "title_ch": "中国移动:2025年度可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603181820621855",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-18 16:47:08:318",
+      "eiTime": "2026-03-18 16:48:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-19 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于召开2025年度业绩说明会的公告",
+      "title_ch": "中国移动:关于召开2025年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603161820580463",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-16 18:07:59:319",
+      "eiTime": "2026-03-16 18:08:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-17 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:董事会会议召开日期",
+      "title_ch": "中国移动:港股公告:董事会会议召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603041820267469",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-04 17:28:15:456",
+      "eiTime": "2026-03-04 17:28:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-05 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602121819901765",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-02-12 17:24:33:341",
+      "eiTime": "2026-02-12 17:25:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-13 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:董事名单与其角色和职能",
+      "title_ch": "中国移动:港股公告:董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602121819900488",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-02-12 16:51:36:365",
+      "eiTime": "2026-02-12 16:52:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-13 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于执行董事兼首席执行官辞任的公告",
+      "title_ch": "中国移动:关于执行董事兼首席执行官辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602041819769574",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-02-04 16:46:07:362",
+      "eiTime": "2026-02-04 16:46:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-05 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602011819073733",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-02-01 16:12:54:428",
+      "eiTime": "2026-02-01 16:14:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-02 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于电信服务增值税税目适用范围调整的公告",
+      "title_ch": "中国移动:关于电信服务增值税税目适用范围调整的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601071816774744",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-01-07 16:58:29:305",
+      "eiTime": "2026-01-07 16:59:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-08 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601041814695864",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-01-04 15:38:44:453",
+      "eiTime": "2026-01-04 15:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-05 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于日常关联交易的进展公告",
+      "title_ch": "中国移动:关于日常关联交易的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512221805916434",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-22 19:07:52:360",
+      "eiTime": "2025-12-22 19:08:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-23 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "中国移动:关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512221805916435",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-22 19:07:52:360",
+      "eiTime": "2025-12-22 19:08:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-23 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:董事名单与其角色和职能",
+      "title_ch": "中国移动:港股公告:董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512221805916436",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-22 19:07:52:328",
+      "eiTime": "2025-12-22 19:08:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-23 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于董事长变更的公告",
+      "title_ch": "中国移动:关于董事长变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512191803830731",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003005",
+          "column_name": "股权转让"
+        }
+      ],
+      "display_time": "2025-12-19 17:23:40:665",
+      "eiTime": "2025-12-19 17:24:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-20 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于国有股份划转完成过户登记的公告",
+      "title_ch": "中国移动:关于国有股份划转完成过户登记的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512091797055460",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-12-09 18:52:29:317",
+      "eiTime": "2025-12-09 18:53:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-10 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于股东权益变动触及1%刻度的提示性公告",
+      "title_ch": "中国移动:关于股东权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512031793214610",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-03 17:33:21:601",
+      "eiTime": "2025-12-03 17:32:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-04 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512011791941945",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003005",
+          "column_name": "股权转让"
+        }
+      ],
+      "display_time": "2025-12-01 18:28:51:427",
+      "eiTime": "2025-12-01 18:28:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-02 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于国有股份划转的进展公告",
+      "title_ch": "中国移动:关于国有股份划转的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201784958093",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-11-20 16:43:39:621",
+      "eiTime": "2025-11-20 16:43:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年第九次董事会决议公告",
+      "title_ch": "中国移动:2025年第九次董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201784958095",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2025-11-20 16:43:39:649",
+      "eiTime": "2025-11-20 16:43:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:独立非执行董事的独立意见",
+      "title_ch": "中国移动:独立非执行董事的独立意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201784958094",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-11-20 16:43:39:622",
+      "eiTime": "2025-11-20 16:43:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于日常关联交易的公告",
+      "title_ch": "中国移动:关于日常关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511061776274066",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-06 16:55:00:870",
+      "eiTime": "2025-11-06 16:54:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-07 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511031774431420",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003005",
+          "column_name": "股权转让"
+        }
+      ],
+      "display_time": "2025-11-03 17:37:09:556",
+      "eiTime": "2025-11-03 17:36:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-04 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于国有股份划转的提示性公告",
+      "title_ch": "中国移动:关于国有股份划转的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771338282",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-10-29 18:13:58:012",
+      "eiTime": "2025-10-29 18:11:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于中国移动通信集团有限公司董事长变更的公告",
+      "title_ch": "中国移动:关于中国移动通信集团有限公司董事长变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770076886",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-27 18:46:48:611",
+      "eiTime": "2025-10-27 18:46:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:须予披露的交易进一步转换浦发银行A股可转债",
+      "title_ch": "中国移动:港股公告:须予披露的交易进一步转换浦发银行A股可转债",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768227575",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-24 18:42:57:755",
+      "eiTime": "2025-10-24 18:42:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:须予披露的交易进一步转换浦发银行A股可转债",
+      "title_ch": "中国移动:港股公告:须予披露的交易进一步转换浦发银行A股可转债",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510201765755682",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-10-20 19:02:18:609",
+      "eiTime": "2025-10-20 19:02:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年第三季度客户数据公告",
+      "title_ch": "中国移动:2025年第三季度客户数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510201765755683",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-20 19:01:39:774",
+      "eiTime": "2025-10-20 19:01:18:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600941%26fn%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600941%26fn%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年第三季度报告",
+      "title_ch": "中国移动:2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510171763922355",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-17 19:03:06:641",
+      "eiTime": "2025-10-17 19:02:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-18 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:须予披露的交易进一步转换浦发银行A股可转债",
+      "title_ch": "中国移动:港股公告:须予披露的交易进一步转换浦发银行A股可转债",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510131761515360",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-13 21:42:12:529",
+      "eiTime": "2025-10-13 21:41:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-14 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:须予披露的交易转换浦发银行A股可转债",
+      "title_ch": "中国移动:港股公告:须予披露的交易转换浦发银行A股可转债",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510081758323462",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-08 16:41:42:327",
+      "eiTime": "2025-10-08 16:41:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-09 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509051739238801",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-05 17:12:45:666",
+      "eiTime": "2025-09-05 17:12:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-05 12:00:00",
+      "source_type": "311",
+      "title": "中国移动:(600941)-投资者关系活动记录表-2025年中期业绩说明会-媒体会",
+      "title_ch": "中国移动:(600941)-投资者关系活动记录表-2025年中期业绩说明会-媒体会",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509051739238912",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-05 17:12:31:361",
+      "eiTime": "2025-09-05 17:12:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-05 12:00:00",
+      "source_type": "311",
+      "title": "中国移动:(600941)-投资者关系活动记录表-2025年中期业绩说明会-投资者及分析师会",
+      "title_ch": "中国移动:(600941)-投资者关系活动记录表-2025年中期业绩说明会-投资者及分析师会",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509041738845681",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-04 16:50:57:418",
+      "eiTime": "2025-09-04 16:50:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-05 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734179523",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-08-25 16:52:57:418",
+      "eiTime": "2025-08-25 16:52:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年中期利润分派A股实施公告",
+      "title_ch": "中国移动:2025年中期利润分派A股实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508071723161339",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-07 16:45:06:509",
+      "eiTime": "2025-08-07 16:44:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-08 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于中国移动通信集团财务有限公司的风险持续评估报告",
+      "title_ch": "中国移动:关于中国移动通信集团财务有限公司的风险持续评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508071723161341",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-08-07 16:44:15:636",
+      "eiTime": "2025-08-07 16:43:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-08 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年第二季度客户数据公告",
+      "title_ch": "中国移动:2025年第二季度客户数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508071723161343",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-07 16:43:48:493",
+      "eiTime": "2025-08-07 16:43:16:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600941%26fn%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600941%26fn%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-08 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年半年度报告",
+      "title_ch": "中国移动:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508071723161338",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-07 16:43:36:514",
+      "eiTime": "2025-08-07 16:43:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-08 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年半年度报告摘要",
+      "title_ch": "中国移动:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508071723161337",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-07 16:43:36:513",
+      "eiTime": "2025-08-07 16:43:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-08 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年第七次董事会决议公告",
+      "title_ch": "中国移动:2025年第七次董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508071723161342",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-08-07 16:43:36:514",
+      "eiTime": "2025-08-07 16:43:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-08 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年中期利润分配方案的公告",
+      "title_ch": "中国移动:2025年中期利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508051721977592",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-05 17:24:09:482",
+      "eiTime": "2025-08-05 17:23:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-06 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507301718375394",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-30 16:26:42:526",
+      "eiTime": "2025-07-30 16:26:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-31 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "中国移动:关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507281717185273",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-28 16:45:42:503",
+      "eiTime": "2025-07-28 16:45:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-29 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股:董事会会议召开日期",
+      "title_ch": "中国移动:港股:董事会会议召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507071704602522",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-07 16:55:06:484",
+      "eiTime": "2025-07-07 16:54:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-08 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506051685317993",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-05 17:02:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-06 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681300915",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 18:41:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年末期利润分派A股实施公告",
+      "title_ch": "中国移动:2024年末期利润分派A股实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505221677247083",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-22 18:51:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-23 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年股东周年大会决议公告",
+      "title_ch": "中国移动:2025年股东周年大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505221677247081",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-22 18:51:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-23 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于中国移动有限公司2025年股东周年大会法律意见书",
+      "title_ch": "中国移动:关于中国移动有限公司2025年股东周年大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505221677239503",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-22 18:34:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-23 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:提名委员会职权范围书",
+      "title_ch": "中国移动:提名委员会职权范围书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505211676613641",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-21 16:55:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-22 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年末期利润分配方案的进展公告",
+      "title_ch": "中国移动:2024年末期利润分配方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505071668932686",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-07 16:48:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-08 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504221660555817",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-22 18:22:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年第一季度报告",
+      "title_ch": "中国移动:2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504221660555816",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-22 18:22:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年第一季度客户数据公告",
+      "title_ch": "中国移动:2025年第一季度客户数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658441133",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 16:46:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "311",
+      "title": "中国移动:(600941)-投资者关系活动记录表_2025中国移动:云智算大会",
+      "title_ch": "中国移动:(600941)-投资者关系活动记录表_2025中国移动:云智算大会",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658438341",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 16:39:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "311",
+      "title": "中国移动:(600941)-投资者关系活动记录表-2024年年度业绩说明会-投资者及分析师会",
+      "title_ch": "中国移动:(600941)-投资者关系活动记录表-2024年年度业绩说明会-投资者及分析师会",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658438342",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 16:39:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "311",
+      "title": "中国移动:(600941)-投资者关系活动记录表-2024年年度业绩说明会-媒体会",
+      "title_ch": "中国移动:(600941)-投资者关系活动记录表-2024年年度业绩说明会-媒体会",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654805165",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 17:01:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年股东周年大会会议资料",
+      "title_ch": "中国移动:2025年股东周年大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654805164",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 17:01:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于召开2025年股东周年大会的通知",
+      "title_ch": "中国移动:关于召开2025年股东周年大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504081653180558",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-08 12:12:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于持续提升上市公司价值的公告",
+      "title_ch": "中国移动:关于持续提升上市公司价值的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504071652792361",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-07 17:06:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504011649909990",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-01 16:26:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-02 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动有限公司首次公开发行A股股票并上市之保荐总结报告书",
+      "title_ch": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动有限公司首次公开发行A股股票并上市之保荐总结报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648210579",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 16:28:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动有限公司2024年度持续督导情况报告",
+      "title_ch": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动有限公司2024年度持续督导情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128672",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:中国移动有限公司2024募集资金存放与实际使用情况专项报告的鉴证报告",
+      "title_ch": "中国移动:中国移动有限公司2024募集资金存放与实际使用情况专项报告的鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128669",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年可持续发展报告",
+      "title_ch": "中国移动:2024年可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128683",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年末期利润分配方案的公告",
+      "title_ch": "中国移动:2024年末期利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128684",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_ch": "中国移动:2024年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128678",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年度审计报告",
+      "title_ch": "中国移动:2024年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128685",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动有限公司2024年度募集资金存放与实际使用情况的专项核查意见",
+      "title_ch": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动有限公司2024年度募集资金存放与实际使用情况的专项核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128673",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年度内部控制评价报告",
+      "title_ch": "中国移动:2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128671",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "中国移动:2024年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128680",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年年度报告摘要",
+      "title_ch": "中国移动:2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128682",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年度内部控制审计报告",
+      "title_ch": "中国移动:2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128670",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600941%26fn%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600941%26fn%3D%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年年度报告",
+      "title_ch": "中国移动:2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128667",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动财务公司关联交易有关事项的核查意见",
+      "title_ch": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动财务公司关联交易有关事项的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128681",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年度募集资金存放与实际使用情况专项报告",
+      "title_ch": "中国移动:2024年度募集资金存放与实际使用情况专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128665",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于续聘会计师事务所的公告",
+      "title_ch": "中国移动:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128668",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于继续履行与中国铁塔股份有限公司关联交易协议的公告",
+      "title_ch": "中国移动:关于继续履行与中国铁塔股份有限公司关联交易协议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128677",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年第四次董事会决议公告",
+      "title_ch": "中国移动:2025年第四次董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128676",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:审核委员会2024年度对会计师事务所履行监督职责情况的报告",
+      "title_ch": "中国移动:审核委员会2024年度对会计师事务所履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128679",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于中国移动通信集团财务有限公司的风险持续评估报告",
+      "title_ch": "中国移动:关于中国移动通信集团财务有限公司的风险持续评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128666",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于计提资产减值准备的公告",
+      "title_ch": "中国移动:关于计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128675",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于会计师事务所所履职情况的评估报告",
+      "title_ch": "中国移动:关于会计师事务所所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645128674",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:11:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:独立非执行董事的独立意见",
+      "title_ch": "中国移动:独立非执行董事的独立意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503191644724733",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-19 16:45:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-20 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动有限公司2024年持续督导工作现场检查报告",
+      "title_ch": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动有限公司2024年持续督导工作现场检查报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503121644301432",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-12 16:50:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-13 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于召开2024年度业绩说明会的公告",
+      "title_ch": "中国移动:关于召开2024年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503101644237578",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-10 18:31:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-11 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:董事会会议召开日期",
+      "title_ch": "中国移动:港股公告:董事会会议召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503061644113711",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-06 17:12:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-07 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502061642840341",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-06 18:36:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-07 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501241642519753",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005004",
+          "column_name": "公司关联方基本资料变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-24 16:16:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-25 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于变更签字注册会计师的公告",
+      "title_ch": "中国移动:关于变更签字注册会计师的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501201642367008",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-20 17:09:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年12月客户数据公告",
+      "title_ch": "中国移动:2024年12月客户数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501081641862028",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-08 21:06:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-09 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:董事名单与其角色和职能",
+      "title_ch": "中国移动:董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501081641858522",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-08 18:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-09 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2025年第二次董事会决议公告",
+      "title_ch": "中国移动:2025年第二次董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501081641858527",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-08 18:18:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-09 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动通信集团财务有限公司签订《金融服务协议》暨关联交易的核查意见",
+      "title_ch": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动通信集团财务有限公司签订《金融服务协议》暨关联交易的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501081641858524",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-08 18:18:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-09 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动有限公司日常关联交易事项的核查意见",
+      "title_ch": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动有限公司日常关联交易事项的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501081641858521",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-08 18:18:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-09 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:独立非执行董事的独立意见",
+      "title_ch": "中国移动:独立非执行董事的独立意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501081641858523",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-08 18:18:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-09 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于执行董事变更的公告",
+      "title_ch": "中国移动:关于执行董事变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501081641858519",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-08 18:18:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-09 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于日常关联交易的公告",
+      "title_ch": "中国移动:关于日常关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501081641858520",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-08 18:18:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-09 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于中国移动通信集团财务有限公司签订《金融服务协议》暨关联交易的公告",
+      "title_ch": "中国移动:关于中国移动通信集团财务有限公司签订《金融服务协议》暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501061641821116",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-06 17:02:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-07 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412301641473407",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-30 17:34:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动有限公司首次公开发行部分限售股上市流通的核查意见",
+      "title_ch": "中国移动:中国国际金融股份有限公司、中信证券股份有限公司关于中国移动有限公司首次公开发行部分限售股上市流通的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412301641473406",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-30 17:30:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于首次公开发行部分限售股上市流通的公告",
+      "title_ch": "中国移动:关于首次公开发行部分限售股上市流通的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412271641453748",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-27 18:26:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-28 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:翌日披露报表",
+      "title_ch": "中国移动:港股公告:翌日披露报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412201641377813",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-20 16:54:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "中国移动:关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412201641377814",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-20 16:54:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年11月客户数据公告",
+      "title_ch": "中国移动:2024年11月客户数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412051641193902",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-05 17:11:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-06 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411251641052271",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-25 16:38:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-26 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:关于香港股份过户登记处的公告",
+      "title_ch": "中国移动:港股公告:关于香港股份过户登记处的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411201640983112",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-20 16:45:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-21 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:2024年10月客户数据公告",
+      "title_ch": "中国移动:2024年10月客户数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411141640887255",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-14 17:54:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-15 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:翌日披露报表",
+      "title_ch": "中国移动:港股公告:翌日披露报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411131640861847",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-13 18:21:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-14 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:翌日披露报表",
+      "title_ch": "中国移动:港股公告:翌日披露报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411121640836535",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-12 18:57:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-13 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:港股公告:翌日披露报表",
+      "title_ch": "中国移动:港股公告:翌日披露报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411051640723797",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13982784543643",
+          "market_code": "1",
+          "short_name": "中国移动",
+          "stock_code": "600941"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-05 17:01:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-06 12:00:00",
+      "source_type": "31",
+      "title": "中国移动:月报表",
+      "title_ch": "中国移动:月报表",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 157,
+  "last_query_fetched": 157
+}

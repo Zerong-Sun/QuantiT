@@ -18,7 +18,7 @@ type Tab = "macro" | "factors" | "news";
 type View = "level" | "change" | "volatility";
 
 const format = (x: number | null | undefined, digits = 2) => x == null ? "—" : x.toLocaleString("zh-CN", { maximumFractionDigits: digits });
-const stamp = (date: string | null | undefined) => date ? new Date(date).toLocaleString("zh-CN", { hour12: false }) : "尚未获取";
+const stamp = (date: string | null | undefined) => date ? /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : new Date(date).toLocaleString("zh-CN", { hour12: false }) : "尚未获取";
 const period = (date: string | null | undefined, frequency: string) => !date ? "—" : frequency === "M" ? date.slice(0, 7) :
   frequency === "Y" ? date.slice(0, 4) : frequency === "Q" ? `${date.slice(0, 4)} Q${Math.ceil(Number(date.slice(5, 7)) / 3)}` : date;
 const frequencyName = (x: string) => ({ M: "月度", Q: "季度", Y: "年度", D: "交易日" }[x] ?? x);
@@ -130,10 +130,10 @@ function NewsPanel() {
   const { data, error } = useData<News>(`/api/v1/observatory/news?${params}`);
   useEffect(() => setPage(0), [region, tag, query, days]);
   return <section className="observatory-panel">
-    <div className="observatory-chart-heading"><div><h2>新闻与事件观察</h2><p className="hint">每 15 分钟检查公开订阅源 · 按来源发布时间排序</p></div>
+    <div className="observatory-chart-heading"><div><h2>新闻与事件观察</h2><p className="hint">每 15 分钟检查公开订阅源与新闻接口 · 按来源发布时间排序</p></div>
       <span className="status-pill neutral">{data?.matched_count ?? 0} 条匹配</span></div>
     <div className="observatory-news-filters">
-      <label>地区<select aria-label="新闻地区" value={region} onChange={e => setRegion(e.target.value)}><option value="ALL">全部地区</option><option value="CN">中国</option><option value="US">美国</option><option value="GLOBAL">全球</option></select></label>
+      <label>地区<select aria-label="新闻地区" value={region} onChange={e => setRegion(e.target.value)}><option value="ALL">全部地区</option><option value="CN">中国</option><option value="US">美国</option><option value="JP">日本</option><option value="EU">欧盟</option><option value="HK">香港</option><option value="GLOBAL">全球</option></select></label>
       <label>类型<select aria-label="新闻类型" value={tag} onChange={e => setTag(e.target.value)}><option value="">全部类型</option>{["突发风险线索", "政策与利率", "经济数据", "市场动态"].map(x => <option key={x}>{x}</option>)}</select></label>
       <label>范围<select aria-label="新闻日期范围" value={days} onChange={e => setDays(Number(e.target.value))}><option value={7}>最近 7 天</option><option value={30}>最近 30 天</option><option value={0}>全部已存档</option></select></label>
       <label className="observatory-search">关键词<input aria-label="新闻关键词" placeholder="例如：关税、利率、inflation" value={query} onChange={e => setQuery(e.target.value)} /></label>
@@ -160,13 +160,16 @@ export function ObservatoryPage() {
   const [years, setYears] = useState(5);
   const [view, setView] = useState<View>("level");
   const matching = catalog?.series.filter(s => (tab === "macro" ? s.kind === "macro" : s.kind !== "macro") && s.region === region) ?? [];
+  const selectedId = matching.some(s => s.id === selected) ? selected : matching[0]?.id;
   function changeTab(next: Tab) {
     setTab(next); setView("level");
-    setSelected(next === "macro" ? (region === "US" ? "us_payroll" : "cn_cpi") : (region === "US" ? "ff_market" : "local_alpha158_lgbm_h1"));
+    const nextRegion = next === "factors" && !["US", "CN"].includes(region) ? "US" : region;
+    setRegion(nextRegion);
+    setSelected(catalog?.series.find(s => (next === "macro" ? s.kind === "macro" : s.kind !== "macro") && s.region === nextRegion)?.id ?? "");
   }
   function changeRegion(next: string) {
     setRegion(next); setView("level");
-    setSelected(tab === "macro" ? (next === "US" ? "us_payroll" : "cn_cpi") : (next === "US" ? "ff_market" : "local_alpha158_lgbm_h1"));
+    setSelected(catalog?.series.find(s => (tab === "macro" ? s.kind === "macro" : s.kind !== "macro") && s.region === next)?.id ?? "");
   }
   const online = catalog?.service.fresh && ["waiting", "refreshing"].includes(catalog.service.state);
   return <main className="overview-page observatory-page">
@@ -178,17 +181,17 @@ export function ObservatoryPage() {
     </div>
     {error ? <p role="alert" className="history-notice">{error}</p> : null}
     {tab === "news" ? <NewsPanel /> : <>
-      <div className="observatory-regionbar"><div role="group" aria-label="数据地区">{[["US", "美国"], ["CN", "中国"]].map(([id, label]) =>
+      <div className="observatory-regionbar"><div role="group" aria-label="数据地区">{(tab === "macro" ? [["US", "美国"], ["CN", "中国"], ["JP", "日本"], ["EU", "欧盟"], ["HK", "香港"]] : [["US", "美国"], ["CN", "中国"]]).map(([id, label]) =>
         <button aria-pressed={region === id} key={id} onClick={() => changeRegion(id)}>{label}</button>)}</div>
         <p>{tab === "macro" ? "按原始月度、季度或年度频率逐期查看" : region === "US" ? "Fama–French 五因子 · 可查 50 年月度历史" : "本项目样本外预测效果 · 历史长度以真实研究记录为准"}</p></div>
       <div className="observatory-layout"><aside className="observatory-panel observatory-picker" aria-label="指标列表">
         <h2>{tab === "macro" ? "关键经济指标" : "选择因子"}</h2>
-        {matching.map(s => <button key={s.id} aria-pressed={selected === s.id} onClick={() => { setSelected(s.id); setView("level"); }}>
+        {matching.map(s => <button key={s.id} aria-pressed={selectedId === s.id} onClick={() => { setSelected(s.id); setView("level"); }}>
           <span className="observatory-indicator-name">{s.name}</span><span className="observatory-indicator-value">{format(s.latest?.value, s.unit === "IC" ? 3 : 2)} <small>{s.unit}</small></span>
           <small>{period(s.latest?.date, s.frequency)} · {frequencyName(s.frequency)}{s.state !== "ready" ? " · " + (s.count ? "缓存" : "待获取") : ""}</small>
         </button>)}
         {!catalog ? <p role="status">正在加载指标…</p> : null}
-      </aside><SeriesPanel selected={selected} years={years} view={view} setYears={setYears} setView={setView} /></div>
+      </aside>{selectedId ? <SeriesPanel selected={selectedId} years={years} view={view} setYears={setYears} setView={setView} /> : <div className="observatory-panel observatory-empty">暂无可用指标。</div>}</div>
       <details className="observatory-method"><summary>数据口径、更新频率与历史边界</summary>
         <p>{catalog?.revision_note} 未接入市场一致预期、首次公布值及完整经济日历，因此不显示“超预期”评分。</p>
         <p>经济与因子数据每 6 小时检查一次；新闻每 15 分钟检查。数据源失败时保留上次成功缓存并显示状态。图表范围按今天向前计算，50 年按钮不会补造缺失历史。日历缺期保留空值，图表不把空值当作零。</p>

@@ -442,7 +442,7 @@ def test_walk_forward_defaults_hk_cash_to_paper_size(monkeypatch: pytest.MonkeyP
 def test_catalog_exposes_quality_vol_params() -> None:
     from quantit.strategy.catalog import get_strategy
 
-    for strategy_id in ("hk_quality_book", "cn_quality_book"):
+    for strategy_id in ("hk_quality_book",):
         entry = get_strategy(strategy_id)
         assert entry is not None
         names = {p["name"] for p in entry["parameters"]}

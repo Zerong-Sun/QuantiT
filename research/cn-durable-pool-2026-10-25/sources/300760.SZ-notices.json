@@ -1,0 +1,6974 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610121830362429",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-10-12 16:16:03:249",
+      "eiTime": "2026-10-12 16:17:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-12 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608311828825172",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-31 19:05:36:591",
+      "eiTime": "2026-08-31 19:05:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-31 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2026年8月31日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2026年8月31日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608311828816590",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-08-31 17:23:05:389",
+      "eiTime": "2026-08-31 17:24:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2026年第二次中期权益分派实施公告",
+      "title_ch": "迈瑞医疗:2026年第二次中期权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828639161",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-08-28 18:26:12:321",
+      "eiTime": "2026-08-28 18:27:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于2026年第二次中期利润分配方案公告",
+      "title_ch": "迈瑞医疗:关于2026年第二次中期利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828639160",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-28 18:26:12:311",
+      "eiTime": "2026-08-28 18:27:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:第九届董事会第二次会议决议公告",
+      "title_ch": "迈瑞医疗:第九届董事会第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828639152",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-28 18:26:12:300",
+      "eiTime": "2026-08-28 18:27:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于开展外汇套期保值业务的公告",
+      "title_ch": "迈瑞医疗:关于开展外汇套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828639157",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-08-28 18:26:12:279",
+      "eiTime": "2026-08-28 18:27:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "迈瑞医疗:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608280006758189",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-28 18:25:42:413",
+      "eiTime": "2026-08-28 18:26:11:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D300760%26fn%3D%E8%BF%88%E7%91%9E%E5%8C%BB%E7%96%97%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D300760%26fn%3D%E8%BF%88%E7%91%9E%E5%8C%BB%E7%96%97%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2026年半年度报告",
+      "title_ch": "迈瑞医疗:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828638933",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-28 18:25:14:397",
+      "eiTime": "2026-08-28 18:26:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于开展外汇套期保值类衍生品交易业务的可行性分析报告",
+      "title_ch": "迈瑞医疗:关于开展外汇套期保值类衍生品交易业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608280006758184",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-28 18:24:42:243",
+      "eiTime": "2026-08-28 18:25:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2026年半年度报告摘要",
+      "title_ch": "迈瑞医疗:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828652764",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050005",
+          "column_name": "其他投资者关系"
+        }
+      ],
+      "display_time": "2026-08-28 21:26:27:733",
+      "eiTime": "2026-08-28 21:25:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:一图读懂迈瑞医疗2026年半年度报告",
+      "title_ch": "迈瑞医疗:一图读懂迈瑞医疗2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608101827814281",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-08-10 18:52:08:435",
+      "eiTime": "2026-08-10 18:52:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-11 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于2022年员工持股计划处置完毕暨终止公告",
+      "title_ch": "迈瑞医疗:关于2022年员工持股计划处置完毕暨终止公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608101827814221",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        }
+      ],
+      "display_time": "2026-08-10 18:51:09:296",
+      "eiTime": "2026-08-10 18:52:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-11 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于库存股注销完成暨股份变动的公告",
+      "title_ch": "迈瑞医疗:关于库存股注销完成暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607131826932362",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-07-13 18:14:06:358",
+      "eiTime": "2026-07-13 18:15:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-13 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607021826660721",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-07-02 16:41:08:303",
+      "eiTime": "2026-07-02 16:41:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-02 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606241823813291",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-06-24 17:39:09:217",
+      "eiTime": "2026-06-24 17:40:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-24 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823014274",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-05-29 16:39:09:190",
+      "eiTime": "2026-05-29 16:40:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822685964",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-05-22 16:59:11:277",
+      "eiTime": "2026-05-22 17:00:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605201822498699",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-05-20 18:41:18:275",
+      "eiTime": "2026-05-20 18:42:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-20 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度及2026年第一次中期权益分派实施公告",
+      "title_ch": "迈瑞医疗:2025年度及2026年第一次中期权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605191822454824",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-05-19 20:47:07:717",
+      "eiTime": "2026-05-19 20:48:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-19 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于公司董事会完成换届选举及聘任高级管理人员的公告",
+      "title_ch": "迈瑞医疗:关于公司董事会完成换届选举及聘任高级管理人员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605191822454820",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-19 20:47:07:707",
+      "eiTime": "2026-05-19 20:47:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-19 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:第九届董事会第一次会议决议公告",
+      "title_ch": "迈瑞医疗:第九届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605191822454815",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-19 20:47:07:691",
+      "eiTime": "2026-05-19 20:47:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-19 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年年度股东会法律意见书",
+      "title_ch": "迈瑞医疗:2025年年度股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605191822454814",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-05-19 20:47:07:678",
+      "eiTime": "2026-05-19 20:48:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-19 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于选举产生第九届董事会职工代表董事的公告",
+      "title_ch": "迈瑞医疗:关于选举产生第九届董事会职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605191822454822",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-19 20:47:07:279",
+      "eiTime": "2026-05-19 20:48:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-19 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于注销库存股通知债权人的公告",
+      "title_ch": "迈瑞医疗:关于注销库存股通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605191822454817",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-05-19 20:47:07:275",
+      "eiTime": "2026-05-19 20:47:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-19 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年年度股东会决议公告",
+      "title_ch": "迈瑞医疗:2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605111822170830",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-11 20:38:04:275",
+      "eiTime": "2026-05-11 20:39:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-11 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于发行H股并上市的进展公告",
+      "title_ch": "迈瑞医疗:关于发行H股并上市的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821761514",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-29 21:34:01:788",
+      "eiTime": "2026-04-29 19:00:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2026年4月29日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2026年4月29日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683297",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:47:173",
+      "eiTime": "2026-04-28 18:34:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事候选人声明与承诺(孔昱)",
+      "title_ch": "迈瑞医疗:独立董事候选人声明与承诺(孔昱)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683235",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:47:142",
+      "eiTime": "2026-04-28 18:34:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事候选人声明与承诺(许静)",
+      "title_ch": "迈瑞医疗:独立董事候选人声明与承诺(许静)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683263",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:47:131",
+      "eiTime": "2026-04-28 18:34:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:第八届董事会第十七次会议决议公告",
+      "title_ch": "迈瑞医疗:第八届董事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683298",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:47:069",
+      "eiTime": "2026-04-28 18:34:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事候选人声明与承诺(周先意)",
+      "title_ch": "迈瑞医疗:独立董事候选人声明与承诺(周先意)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683120",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:47:046",
+      "eiTime": "2026-04-28 18:34:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于公司董事会换届选举的公告",
+      "title_ch": "迈瑞医疗:关于公司董事会换届选举的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683314",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:997",
+      "eiTime": "2026-04-28 18:34:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于2026年第一次中期利润分配预案及提请股东会授权董事会制定2026年其他中期分红方案的公告",
+      "title_ch": "迈瑞医疗:关于2026年第一次中期利润分配预案及提请股东会授权董事会制定2026年其他中期分红方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683203",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:892",
+      "eiTime": "2026-04-28 18:34:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事候选人声明与承诺(胡善荣)",
+      "title_ch": "迈瑞医疗:独立董事候选人声明与承诺(胡善荣)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683221",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:866",
+      "eiTime": "2026-04-28 18:34:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于召开2025年年度股东会的通知",
+      "title_ch": "迈瑞医疗:关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683168",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:842",
+      "eiTime": "2026-04-28 18:34:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事提名人声明与承诺(梁沪明)",
+      "title_ch": "迈瑞医疗:独立董事提名人声明与承诺(梁沪明)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683239",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:823",
+      "eiTime": "2026-04-28 18:34:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事提名人声明与承诺(周先意)",
+      "title_ch": "迈瑞医疗:独立董事提名人声明与承诺(周先意)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683304",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:826",
+      "eiTime": "2026-04-28 18:34:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事提名人声明与承诺(胡善荣)",
+      "title_ch": "迈瑞医疗:独立董事提名人声明与承诺(胡善荣)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683207",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:692",
+      "eiTime": "2026-04-28 18:34:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事提名人声明与承诺(许静)",
+      "title_ch": "迈瑞医疗:独立董事提名人声明与承诺(许静)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683198",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:675",
+      "eiTime": "2026-04-28 18:34:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2026年一季度报告",
+      "title_ch": "迈瑞医疗:2026年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683177",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:640",
+      "eiTime": "2026-04-28 18:34:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事候选人声明与承诺(梁沪明)",
+      "title_ch": "迈瑞医疗:独立董事候选人声明与承诺(梁沪明)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683257",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:583",
+      "eiTime": "2026-04-28 18:34:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事提名人声明与承诺(孔昱)",
+      "title_ch": "迈瑞医疗:独立董事提名人声明与承诺(孔昱)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683144",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:537",
+      "eiTime": "2026-04-28 18:34:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事候选人声明与承诺(顾敏康)",
+      "title_ch": "迈瑞医疗:独立董事候选人声明与承诺(顾敏康)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683146",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:482",
+      "eiTime": "2026-04-28 18:34:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事候选人声明与承诺(高圣平)",
+      "title_ch": "迈瑞医疗:独立董事候选人声明与承诺(高圣平)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683240",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:430",
+      "eiTime": "2026-04-28 18:34:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事提名人声明与承诺(高圣平)",
+      "title_ch": "迈瑞医疗:独立董事提名人声明与承诺(高圣平)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683134",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-04-28 18:33:46:233",
+      "eiTime": "2026-04-28 18:34:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事提名人声明与承诺(顾敏康)",
+      "title_ch": "迈瑞医疗:独立董事提名人声明与承诺(顾敏康)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821711241",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050005",
+          "column_name": "其他投资者关系"
+        }
+      ],
+      "display_time": "2026-04-28 23:29:25:147",
+      "eiTime": "2026-04-28 23:28:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:一图读懂迈瑞医疗2026年一季度报告",
+      "title_ch": "迈瑞医疗:一图读懂迈瑞医疗2026年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451087",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-04-22 17:47:32:307",
+      "eiTime": "2026-04-22 17:48:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821306802",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-17 21:04:00:655",
+      "eiTime": "2026-04-17 21:03:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-17 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2026年4月17日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2026年4月17日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821296280",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-17 17:29:16:304",
+      "eiTime": "2026-04-17 17:30:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-17 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于增加投资者热线的公告",
+      "title_ch": "迈瑞医疗:关于增加投资者热线的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821296279",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-04-17 17:29:16:198",
+      "eiTime": "2026-04-17 17:30:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-17 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604031821013945",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-04-03 17:20:11:211",
+      "eiTime": "2026-04-03 17:21:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603311820924379",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050005",
+          "column_name": "其他投资者关系"
+        }
+      ],
+      "display_time": "2026-03-31 20:50:03:905",
+      "eiTime": "2026-03-31 20:49:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:迈瑞医疗2025年度可持续发展报告亮点",
+      "title_ch": "迈瑞医疗:迈瑞医疗2025年度可持续发展报告亮点",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603311820924361",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050005",
+          "column_name": "其他投资者关系"
+        }
+      ],
+      "display_time": "2026-03-31 20:48:39:931",
+      "eiTime": "2026-03-31 20:48:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:一图读懂迈瑞医疗2025年度报告",
+      "title_ch": "迈瑞医疗:一图读懂迈瑞医疗2025年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603311820910927",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-03-31 14:37:12:781",
+      "eiTime": "2026-03-31 14:36:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2026年3月31日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2026年3月31日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872296",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:486",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度募集资金存放、管理与使用情况鉴证报告",
+      "title_ch": "迈瑞医疗:2025年度募集资金存放、管理与使用情况鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872271",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:485",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度内部控制评价报告",
+      "title_ch": "迈瑞医疗:2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872272",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:485",
+      "eiTime": "2026-03-30 20:23:54:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D300760%26fn%3D%E8%BF%88%E7%91%9E%E5%8C%BB%E7%96%97%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D300760%26fn%3D%E8%BF%88%E7%91%9E%E5%8C%BB%E7%96%97%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年年度报告",
+      "title_ch": "迈瑞医疗:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872269",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:484",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年年度报告摘要",
+      "title_ch": "迈瑞医疗:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872280",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:484",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于2025年度利润分配预案公告",
+      "title_ch": "迈瑞医疗:关于2025年度利润分配预案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872266",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:484",
+      "eiTime": "2026-03-30 20:23:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度独立董事述职报告(孔昱)",
+      "title_ch": "迈瑞医疗:2025年度独立董事述职报告(孔昱)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872285",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:455",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "迈瑞医疗:2025年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872284",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:482",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于注销股份、减少注册资本及修订公司章程的公告",
+      "title_ch": "迈瑞医疗:关于注销股份、减少注册资本及修订公司章程的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872275",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:453",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度内部控制审计报告",
+      "title_ch": "迈瑞医疗:2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872290",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:455",
+      "eiTime": "2026-03-30 20:23:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度独立董事述职报告(梁沪明)",
+      "title_ch": "迈瑞医疗:2025年度独立董事述职报告(梁沪明)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872293",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:454",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:董事会审计委员会对会计师事务所2025年度履职情况评估及履行监督职责情况的报告",
+      "title_ch": "迈瑞医疗:董事会审计委员会对会计师事务所2025年度履职情况评估及履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872279",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:452",
+      "eiTime": "2026-03-30 20:24:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年年度审计报告",
+      "title_ch": "迈瑞医疗:2025年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872270",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:451",
+      "eiTime": "2026-03-30 20:23:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度独立董事述职报告(许静)",
+      "title_ch": "迈瑞医疗:2025年度独立董事述职报告(许静)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872288",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:415",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "迈瑞医疗:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872291",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:451",
+      "eiTime": "2026-03-30 20:24:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度可持续发展报告",
+      "title_ch": "迈瑞医疗:2025年度可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872282",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:384",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:董事会关于独立董事独立性自查情况的专项意见",
+      "title_ch": "迈瑞医疗:董事会关于独立董事独立性自查情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872283",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:451",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于董事、高级管理人员2025年度薪酬确认及2026年度薪酬方案的公告",
+      "title_ch": "迈瑞医疗:关于董事、高级管理人员2025年度薪酬确认及2026年度薪酬方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872276",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:362",
+      "eiTime": "2026-03-30 20:24:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:第八届董事会第十六次会议决议公告",
+      "title_ch": "迈瑞医疗:第八届董事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872292",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:363",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《董事及高级管理人员薪酬管理制度》(2026年3月)",
+      "title_ch": "迈瑞医疗:《董事及高级管理人员薪酬管理制度》(2026年3月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872287",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:345",
+      "eiTime": "2026-03-30 20:23:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度董事会工作报告",
+      "title_ch": "迈瑞医疗:2025年度董事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872268",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:340",
+      "eiTime": "2026-03-30 20:23:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度募集资金存放、管理与使用情况的专项报告",
+      "title_ch": "迈瑞医疗:2025年度募集资金存放、管理与使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872281",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:335",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度独立董事述职报告(高圣平)",
+      "title_ch": "迈瑞医疗:2025年度独立董事述职报告(高圣平)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872277",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:331",
+      "eiTime": "2026-03-30 20:23:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度独立董事述职报告(胡善荣)",
+      "title_ch": "迈瑞医疗:2025年度独立董事述职报告(胡善荣)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872295",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:331",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于举办2025年年度网上业绩说明会的公告",
+      "title_ch": "迈瑞医疗:关于举办2025年年度网上业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872286",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:331",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于续聘会计师事务所的公告",
+      "title_ch": "迈瑞医疗:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872265",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:332",
+      "eiTime": "2026-03-30 20:23:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《公司章程》(2026年3月)",
+      "title_ch": "迈瑞医疗:《公司章程》(2026年3月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872289",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:290",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "迈瑞医疗:2025年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820872294",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 20:23:22:332",
+      "eiTime": "2026-03-30 20:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年度独立董事述职报告(周先意)",
+      "title_ch": "迈瑞医疗:2025年度独立董事述职报告(周先意)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820458793",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-03-10 17:29:06:436",
+      "eiTime": "2026-03-10 17:30:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-10 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512311811969200",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-12-31 14:51:36:607",
+      "eiTime": "2025-12-31 14:51:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2025年10月31日-12月31日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2025年10月31日-12月31日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801074686",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2025-12-15 18:31:15:635",
+      "eiTime": "2025-12-15 18:31:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于实际控制人之一、董事长增持计划实施完成的公告",
+      "title_ch": "迈瑞医疗:关于实际控制人之一、董事长增持计划实施完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801074674",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-15 18:31:15:527",
+      "eiTime": "2025-12-15 18:31:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:上海市方达(深圳)律师事务所关于实际控制人增持迈瑞医疗股份的法律意见书",
+      "title_ch": "迈瑞医疗:上海市方达(深圳)律师事务所关于实际控制人增持迈瑞医疗股份的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511271789398858",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2025-11-27 18:14:04:333",
+      "eiTime": "2025-11-27 18:15:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-27 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于实际控制人之一、董事长首次增持公司股份及后续增持计划的公告",
+      "title_ch": "迈瑞医疗:关于实际控制人之一、董事长首次增持公司股份及后续增持计划的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511101778793673",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-10 19:26:04:232",
+      "eiTime": "2025-11-10 19:27:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-10 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于向香港联交所递交境外上市外资股(H股)发行并上市的申请并刊发申请资料的公告",
+      "title_ch": "迈瑞医疗:关于向香港联交所递交境外上市外资股(H股)发行并上市的申请并刊发申请资料的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775077463",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-11-04 18:33:06:296",
+      "eiTime": "2025-11-04 18:34:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-04 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年第三次中期权益分派实施公告",
+      "title_ch": "迈瑞医疗:2025年第三次中期权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301772093399",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050005",
+          "column_name": "其他投资者关系"
+        }
+      ],
+      "display_time": "2025-10-30 22:42:59:576",
+      "eiTime": "2025-10-30 22:42:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:一图读懂迈瑞医疗2025年三季度报告",
+      "title_ch": "迈瑞医疗:一图读懂迈瑞医疗2025年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301772015153",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-10-30 19:41:07:206",
+      "eiTime": "2025-10-30 19:41:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年第一次临时股东会决议公告",
+      "title_ch": "迈瑞医疗:2025年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301772015151",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-10-30 19:41:05:540",
+      "eiTime": "2025-10-30 19:41:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年第一次临时股东会法律意见书",
+      "title_ch": "迈瑞医疗:2025年第一次临时股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771724786",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-30 09:09:08:285",
+      "eiTime": "2025-10-30 09:08:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2025年10月30日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2025年10月30日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771376809",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-10-29 19:33:12:671",
+      "eiTime": "2025-10-29 19:34:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于2025年第三次中期利润分配方案公告",
+      "title_ch": "迈瑞医疗:关于2025年第三次中期利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771376787",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-29 19:33:12:582",
+      "eiTime": "2025-10-29 19:34:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:第八届董事会第十五次会议决议公告",
+      "title_ch": "迈瑞医疗:第八届董事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771376831",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-29 19:33:12:552",
+      "eiTime": "2025-10-29 19:34:06:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D300760%26fn%3D%E8%BF%88%E7%91%9E%E5%8C%BB%E7%96%97%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D300760%26fn%3D%E8%BF%88%E7%91%9E%E5%8C%BB%E7%96%97%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年三季度报告",
+      "title_ch": "迈瑞医疗:2025年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510211766316776",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-10-21 16:53:08:274",
+      "eiTime": "2025-10-21 16:53:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-21 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押和解除质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押和解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069559",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:467",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《信息披露制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《信息披露制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069575",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:471",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《董事会审计委员会工作细则(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《董事会审计委员会工作细则(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069561",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:486",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《市值管理制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《市值管理制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069565",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:537",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《对外投资决策制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《对外投资决策制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069578",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:486",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《信息披露暂缓和豁免管理制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《信息披露暂缓和豁免管理制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069572",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:537",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《独立董事工作制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《独立董事工作制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069567",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:539",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《董事和高级管理人员所持公司股份及其变动管理制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《董事和高级管理人员所持公司股份及其变动管理制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069579",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:541",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《股东会议事规则(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《股东会议事规则(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069574",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:525",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于修订H股发行上市后适用的《公司章程》及其附件的公告",
+      "title_ch": "迈瑞医疗:关于修订H股发行上市后适用的《公司章程》及其附件的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069560",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:537",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《重大信息内部报告制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《重大信息内部报告制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762067452",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:537",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《投资者关系管理制度》(2025年10月)",
+      "title_ch": "迈瑞医疗:《投资者关系管理制度》(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069569",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:525",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事候选人声明与承诺(顾敏康)",
+      "title_ch": "迈瑞医疗:独立董事候选人声明与承诺(顾敏康)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069577",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:421",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《公司章程(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《公司章程(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762067448",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:421",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《金融衍生品交易管理制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《金融衍生品交易管理制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762067456",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:486",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762067454",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:412",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《年报信息披露重大差错责任追究制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《年报信息披露重大差错责任追究制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762067453",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:412",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于聘请H股发行并上市审计机构的公告",
+      "title_ch": "迈瑞医疗:关于聘请H股发行并上市审计机构的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069571",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:422",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《董事会议事规则(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《董事会议事规则(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069568",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:420",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《募集资金管理办法(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《募集资金管理办法(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069564",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:421",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《内幕信息知情人登记管理制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《内幕信息知情人登记管理制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762067450",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:485",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《股东建议推选本公司董事的程序(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《股东建议推选本公司董事的程序(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069576",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:486",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《关联(连)交易决策制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《关联(连)交易决策制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069563",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:412",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《会计师事务所选聘制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《会计师事务所选聘制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069570",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:486",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025-038关于筹划发行H股股票并上市相关事项的提示性公告",
+      "title_ch": "迈瑞医疗:2025-038关于筹划发行H股股票并上市相关事项的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069562",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:412",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于增选公司第八届董事会独立董事和调整公司董事设置及董事会部分专门委员会成员的公告",
+      "title_ch": "迈瑞医疗:关于增选公司第八届董事会独立董事和调整公司董事设置及董事会部分专门委员会成员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069557",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:412",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《董事会提名委员会工作细则(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《董事会提名委员会工作细则(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762067451",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:420",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《对外担保制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《对外担保制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762067449",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:421",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于召开2025年第一次临时股东会的通知",
+      "title_ch": "迈瑞医疗:关于召开2025年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069573",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:412",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《董事会薪酬与考核委员会工作细则(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《董事会薪酬与考核委员会工作细则(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069580",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:335",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《可持续发展管理制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_ch": "迈瑞医疗:《可持续发展管理制度(草案)》(H股发行并上市后适用)(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762067455",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:411",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《境外发行证券与上市相关保密和档案管理工作制度》(2025年10月)",
+      "title_ch": "迈瑞医疗:《境外发行证券与上市相关保密和档案管理工作制度》(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069566",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:411",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:第八届董事会第十四次会议决议公告",
+      "title_ch": "迈瑞医疗:第八届董事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762069581",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-10-14 19:13:08:335",
+      "eiTime": "2025-10-14 19:15:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:独立董事提名人声明与承诺(顾敏康)",
+      "title_ch": "迈瑞医疗:独立董事提名人声明与承诺(顾敏康)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762136764",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-14 21:54:00:919",
+      "eiTime": "2025-10-14 21:53:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-14 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2025年9月1日-10月14日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2025年9月1日-10月14日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509301753436790",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-09-30 16:23:09:357",
+      "eiTime": "2025-09-30 16:23:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509121742374029",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-09-12 16:27:10:753",
+      "eiTime": "2025-09-12 16:28:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-12 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押和解除质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押和解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736318673",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-08-29 09:29:54:500",
+      "eiTime": "2025-08-29 09:29:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2025年8月28日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2025年8月28日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736021893",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-08-28 16:58:06:463",
+      "eiTime": "2025-08-28 16:58:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年第二次中期权益分派实施公告",
+      "title_ch": "迈瑞医疗:2025年第二次中期权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735508225",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2025-08-27 20:23:08:570",
+      "eiTime": "2025-08-27 20:24:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "迈瑞医疗:2025年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735508230",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2025-08-27 20:23:08:431",
+      "eiTime": "2025-08-27 20:23:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年半年度募集资金存放、管理与使用情况的专项报告",
+      "title_ch": "迈瑞医疗:2025年半年度募集资金存放、管理与使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735508234",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-27 20:23:08:508",
+      "eiTime": "2025-08-27 20:24:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《信息披露暂缓和豁免管理制度》(2025年8月)",
+      "title_ch": "迈瑞医疗:《信息披露暂缓和豁免管理制度》(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735508227",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-27 20:23:08:466",
+      "eiTime": "2025-08-27 20:24:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年半年度报告摘要",
+      "title_ch": "迈瑞医疗:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735508237",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-08-27 20:23:08:504",
+      "eiTime": "2025-08-27 20:24:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于2025年第二次中期利润分配方案公告",
+      "title_ch": "迈瑞医疗:关于2025年第二次中期利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735508222",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-08-27 20:23:08:484",
+      "eiTime": "2025-08-27 20:24:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年第三季度主要经营情况公告",
+      "title_ch": "迈瑞医疗:2025年第三季度主要经营情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735508224",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-27 20:23:08:483",
+      "eiTime": "2025-08-27 20:24:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:董事会决议公告",
+      "title_ch": "迈瑞医疗:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735508232",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-27 20:23:08:395",
+      "eiTime": "2025-08-27 20:23:36:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D300760%26fn%3D%E8%BF%88%E7%91%9E%E5%8C%BB%E7%96%97%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D300760%26fn%3D%E8%BF%88%E7%91%9E%E5%8C%BB%E7%96%97%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年半年度报告",
+      "title_ch": "迈瑞医疗:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508081723801124",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-08 17:57:10:734",
+      "eiTime": "2025-08-08 17:57:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-08 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:第八届董事会第十二次会议决议公告",
+      "title_ch": "迈瑞医疗:第八届董事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508011719625981",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-08-01 17:57:59:146",
+      "eiTime": "2025-08-01 17:59:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-01 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507061703964443",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2025-07-06 15:31:41:577",
+      "eiTime": "2025-07-06 15:32:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-07 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于股东股份减持计划实施完成的公告",
+      "title_ch": "迈瑞医疗:关于股东股份减持计划实施完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506291699769979",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2025-06-29 15:31:38:355",
+      "eiTime": "2025-06-29 15:32:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于股东股份减持计划的预披露公告",
+      "title_ch": "迈瑞医疗:关于股东股份减持计划的预披露公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506291699793770",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-06-29 16:31:06:567",
+      "eiTime": "2025-06-29 16:30:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-29 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2025年5月19日-6月27日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2025年5月19日-6月27日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690245450",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 17:08:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-13 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于注销部分募集资金专户的公告",
+      "title_ch": "迈瑞医疗:关于注销部分募集资金专户的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506061685926205",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-06 17:27:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-06 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份解除质押及质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份解除质押及质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681869344",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:56:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份解除质押及质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份解除质押及质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505261679513332",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-26 17:07:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-26 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于2022年员工持股计划第三批股份锁定期届满的提示性公告",
+      "title_ch": "迈瑞医疗:关于2022年员工持股计划第三批股份锁定期届满的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505211676642912",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-21 18:03:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-22 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度及2025年第一次中期权益分派实施公告",
+      "title_ch": "迈瑞医疗:2024年度及2025年第一次中期权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505201676096264",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-20 19:37:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-20 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年年度股东大会决议公告",
+      "title_ch": "迈瑞医疗:2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505201676096262",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-20 19:38:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-20 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于选举产生第八届董事会职工代表董事的公告",
+      "title_ch": "迈瑞医疗:关于选举产生第八届董事会职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505201676094154",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-20 19:37:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-20 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年年度股东大会法律意见书",
+      "title_ch": "迈瑞医疗:2024年年度股东大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505191675278707",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-19 08:42:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-19 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2025年5月16日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2025年5月16日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664300615",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 09:20:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2025年4月29日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2025年4月29日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022619",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《董事会秘书工作细则》(2025年4月)",
+      "title_ch": "迈瑞医疗:《董事会秘书工作细则》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022610",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《投资者关系管理制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《投资者关系管理制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022592",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《子公司管理制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《子公司管理制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022630",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:华泰联合证券有限责任公司关于公司部分募集资金投资项目结项并将节余募集资金永久补充流动资金的核查意见",
+      "title_ch": "迈瑞医疗:华泰联合证券有限责任公司关于公司部分募集资金投资项目结项并将节余募集资金永久补充流动资金的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022585",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:未来三年(2025—2027年)股东回报规划",
+      "title_ch": "迈瑞医疗:未来三年(2025—2027年)股东回报规划",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022625",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度监事会工作报告",
+      "title_ch": "迈瑞医疗:2024年度监事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022584",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《董事会议事规则》(2025年4月)",
+      "title_ch": "迈瑞医疗:《董事会议事规则》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022617",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《金融衍生品交易管理制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《金融衍生品交易管理制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022590",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:37:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于修订公司章程的公告",
+      "title_ch": "迈瑞医疗:关于修订公司章程的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022620",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:37:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度可持续发展报告",
+      "title_ch": "迈瑞医疗:2024年度可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022623",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于举办2024年年度网上业绩说明会的公告",
+      "title_ch": "迈瑞医疗:关于举办2024年年度网上业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022593",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度内部控制审计报告",
+      "title_ch": "迈瑞医疗:2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022614",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《董事和高级管理人员所持公司股份及其变动管理制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《董事和高级管理人员所持公司股份及其变动管理制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022598",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《可持续发展管理制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《可持续发展管理制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022622",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于续聘会计师事务所的公告",
+      "title_ch": "迈瑞医疗:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022581",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度独立董事述职报告(孔昱)",
+      "title_ch": "迈瑞医疗:2024年度独立董事述职报告(孔昱)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022627",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002004",
+          "column_name": "募集资金补充流动资金"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于部分募集资金投资项目结项并将节余募集资金永久补充流动资金的公告",
+      "title_ch": "迈瑞医疗:关于部分募集资金投资项目结项并将节余募集资金永久补充流动资金的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022587",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《董事会薪酬与考核委员会工作细则》(2025年4月)",
+      "title_ch": "迈瑞医疗:《董事会薪酬与考核委员会工作细则》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022606",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度内部控制自我评价报告",
+      "title_ch": "迈瑞医疗:2024年度内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022595",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《对外担保制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《对外担保制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022616",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《董事会审计委员会工作细则》(2025年4月)",
+      "title_ch": "迈瑞医疗:《董事会审计委员会工作细则》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022580",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《独立董事工作制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《独立董事工作制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022600",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度独立董事述职报告(周先意)",
+      "title_ch": "迈瑞医疗:2024年度独立董事述职报告(周先意)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022588",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《董事会战略与可持续发展委员会工作细则》(2025年4月)",
+      "title_ch": "迈瑞医疗:《董事会战略与可持续发展委员会工作细则》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022611",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《重大信息内部报告制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《重大信息内部报告制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022583",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度独立董事述职报告(梁沪明)",
+      "title_ch": "迈瑞医疗:2024年度独立董事述职报告(梁沪明)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022626",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《总经理工作细则》(2025年4月)",
+      "title_ch": "迈瑞医疗:《总经理工作细则》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022575",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2025年一季度报告",
+      "title_ch": "迈瑞医疗:2025年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022574",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《会计师事务所选聘制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《会计师事务所选聘制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022597",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《防范控股股东、实际控制人及其他关联方占用公司资金管理制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《防范控股股东、实际控制人及其他关联方占用公司资金管理制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022605",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于修订公司部分治理制度相关情况说明的公告",
+      "title_ch": "迈瑞医疗:关于修订公司部分治理制度相关情况说明的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022615",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "迈瑞医疗:2024年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022570",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "迈瑞医疗:2024年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022604",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:37:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度独立董事述职报告(高圣平)",
+      "title_ch": "迈瑞医疗:2024年度独立董事述职报告(高圣平)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022576",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:37:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《防止内幕交易管理办法》(2025年4月)",
+      "title_ch": "迈瑞医疗:《防止内幕交易管理办法》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022586",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《年报信息披露重大差错责任追究制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《年报信息披露重大差错责任追究制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022577",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《关联交易决策制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《关联交易决策制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022582",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "迈瑞医疗:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022624",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:37:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:董事会对独董独立性评估的专项意见",
+      "title_ch": "迈瑞医疗:董事会对独董独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022578",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:董事会决议公告",
+      "title_ch": "迈瑞医疗:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022571",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:37:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度募集资金存放与实际使用情况的专项报告",
+      "title_ch": "迈瑞医疗:2024年度募集资金存放与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022596",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《对外投资决策制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《对外投资决策制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022607",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度募集资金存放与实际使用情况鉴证报告",
+      "title_ch": "迈瑞医疗:2024年度募集资金存放与实际使用情况鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022602",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:37:01:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D300760%26fn%3D%E8%BF%88%E7%91%9E%E5%8C%BB%E7%96%97%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D300760%26fn%3D%E8%BF%88%E7%91%9E%E5%8C%BB%E7%96%97%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年年度报告",
+      "title_ch": "迈瑞医疗:2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022613",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:监事会决议公告",
+      "title_ch": "迈瑞医疗:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022591",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《董事及高级管理人员薪酬管理制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《董事及高级管理人员薪酬管理制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022599",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:37:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年年度审计报告",
+      "title_ch": "迈瑞医疗:2024年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022629",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《募集资金管理办法》(2025年4月)",
+      "title_ch": "迈瑞医疗:《募集资金管理办法》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022573",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度董事会工作报告",
+      "title_ch": "迈瑞医疗:2024年度董事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022628",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《信息披露制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《信息披露制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022612",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度独立董事述职报告(胡善荣)",
+      "title_ch": "迈瑞医疗:2024年度独立董事述职报告(胡善荣)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022589",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:董事会审计委员会对会计师事务所2024年度履职情况评估及履行监督职责情况的报告",
+      "title_ch": "迈瑞医疗:董事会审计委员会对会计师事务所2024年度履职情况评估及履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022608",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于召开2024年年度股东大会的通知",
+      "title_ch": "迈瑞医疗:关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022618",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《公司章程》(2025年4月)",
+      "title_ch": "迈瑞医疗:《公司章程》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022594",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:37:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《股东会议事规则》(2025年4月)",
+      "title_ch": "迈瑞医疗:《股东会议事规则》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022601",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《内部审计制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《内部审计制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022621",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:华泰联合证券有限责任公司关于公司2024年度募集资金存放和实际使用情况的专项核查报告",
+      "title_ch": "迈瑞医疗:华泰联合证券有限责任公司关于公司2024年度募集资金存放和实际使用情况的专项核查报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022579",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年度独立董事述职报告(许静)",
+      "title_ch": "迈瑞医疗:2024年度独立董事述职报告(许静)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022572",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:《内幕信息知情人登记管理制度》(2025年4月)",
+      "title_ch": "迈瑞医疗:《内幕信息知情人登记管理制度》(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022603",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年年度报告摘要",
+      "title_ch": "迈瑞医疗:2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664022609",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:36:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于2024年度、2025年第一次中期利润分配预案及提请股东大会授权董事会制定2025年其他中期分红方案的公告",
+      "title_ch": "迈瑞医疗:关于2024年度、2025年第一次中期利润分配预案及提请股东大会授权董事会制定2025年其他中期分红方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649144962",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:29:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2025年1月1日-3月28日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2025年1月1日-3月28日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503121644301676",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-12 16:51:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-12 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502171643169976",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-17 17:39:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-17 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501241642525787",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-24 18:19:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-24 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501161641952434",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-16 17:25:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-16 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412311641485148",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-31 09:18:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2024年10月31日-12月30日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2024年10月31日-12月30日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411261641075425",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-26 18:23:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-26 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押和解除质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押和解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411061640747449",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-06 18:13:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-06 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于控股股东部分股份质押和解除质押的公告",
+      "title_ch": "迈瑞医疗:关于控股股东部分股份质押和解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410311640628454",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-31 08:29:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "324",
+      "title": "迈瑞医疗:2024年10月30日投资者关系活动记录表",
+      "title_ch": "迈瑞医疗:2024年10月30日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640602304",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:33:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年第二次中期权益分派实施公告",
+      "title_ch": "迈瑞医疗:2024年第二次中期权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640574916",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:54:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于2024年第二次中期利润分配方案公告",
+      "title_ch": "迈瑞医疗:关于2024年第二次中期利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640574802",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:52:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:华泰联合证券有限责任公司关于公司继续使用部分闲置募集资金进行现金管理的核查意见",
+      "title_ch": "迈瑞医疗:华泰联合证券有限责任公司关于公司继续使用部分闲置募集资金进行现金管理的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640574779",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:52:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:第八届监事会第八次会议决议公告",
+      "title_ch": "迈瑞医疗:第八届监事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640574826",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:52:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:第八届董事会第十次会议决议公告",
+      "title_ch": "迈瑞医疗:第八届董事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640574780",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:52:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于会计政策变更的公告",
+      "title_ch": "迈瑞医疗:关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640574805",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:52:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:关于继续使用部分闲置募集资金进行现金管理的公告",
+      "title_ch": "迈瑞医疗:关于继续使用部分闲置募集资金进行现金管理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640574790",
+      "codes": [
+        {
+          "ann_type": "A,CYB",
+          "inner_code": "36443142646090",
+          "market_code": "0",
+          "short_name": "迈瑞医疗",
+          "stock_code": "300760"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:52:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "333",
+      "title": "迈瑞医疗:2024年三季度报告",
+      "title_ch": "迈瑞医疗:2024年三季度报告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 237,
+  "last_query_fetched": 237
+}

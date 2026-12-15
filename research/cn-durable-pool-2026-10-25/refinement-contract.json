@@ -1,0 +1,42 @@
+{
+  "cases": [
+    [
+      "strict",
+      "stable_floor",
+      {
+        "aggregate_healthcare": false,
+        "regime_guard": true
+      },
+      252,
+      1
+    ],
+    [
+      "strict",
+      "deeper_entry",
+      {
+        "aggregate_healthcare": false,
+        "minimum_amplitude": 0.4,
+        "minimum_drop": 0.25,
+        "entry_position": 0.15
+      },
+      252,
+      1
+    ],
+    [
+      "strict",
+      "robust_channel",
+      {
+        "aggregate_healthcare": false
+      },
+      252,
+      1
+    ]
+  ],
+  "observed_before_design": "Strict base return -7.44%, max drawdown 11.54%",
+  "hypotheses": [
+    "Avoid persistently declining floors",
+    "Match requested 40%-50% swing amplitude with deeper entry",
+    "Avoid a one-off peak defining cheapness"
+  ],
+  "status": "Post-baseline exploratory; same year reused, no OOS claim, no automatic winning-parameter promotion"
+}

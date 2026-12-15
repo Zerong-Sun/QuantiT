@@ -328,6 +328,11 @@ def run_book(root, strategy, book, raw, signal_frames, calendar, config, scores,
     path = root / "books" / f"{strategy}.db"
     path.parent.mkdir(parents=True, exist_ok=True)
     previous = read_days(path)
+    transition_file = root / "strategy-transitions.json"
+    transitions = json.loads(transition_file.read_text()) if transition_file.exists() else []
+    cutoff = max((x["effective_from"] for x in transitions if x["book"] == strategy), default=None)
+    if cutoff:
+        calendar = calendar[calendar >= pd.Timestamp(cutoff)]
     done = {row["day"] for row in previous}
     initial = get_book(book).cash
     errors = []
@@ -416,6 +421,30 @@ def run(root: Path, feed: Path, signals: Path, start: str, end: str) -> dict:
             clear_params_cache()
 
 
+def history_contract(root: Path, start: str, signal_strategies: dict, frozen: Path) -> dict:
+    contract = {"version": VERSION, "start": start, "signal_strategies": signal_strategies,
+                "parameters_sha256": digest(frozen),
+                "rule_source": {str(p): digest(p) for p in sorted((Path(__file__).parents[1] / "strategy").glob("*.py"))},
+                "engine_sha256": digest(Path(__file__)),
+                "execution_sources": {p.name: digest(p) for p in [
+                    Path(__file__).with_name("broker.py"), Path(__file__).with_name("runner.py"),
+                    Path(__file__).with_name("history_data.py"), Path(__file__).with_name("history_hk_lots.json"),
+                    Path(__file__).with_name("history_actions.json")]},
+                "initial_cash": {"us": 100000, "hk": 1000000, "cn": 1000000},
+                "fill": "previous closed session signals / next open; 1% prior-volume participation",
+                "minimum_commission": {"us": 0, "hk": 18, "cn": 5},
+                "profiles": {cls.market_id: asdict(cls().profile) for cls in (USAdapter, HKAdapter, CNAdapter)},
+                "limitations": LIMITATIONS}
+    contract["cn_durable_sources"] = {str(p):digest(p) for p in [
+        Path(__file__).parents[1]/"data/cn_durable.py",
+        Path(__file__).parents[1]/"data/cn_durable_pool.py",
+        Path(__file__).parents[1]/"research/cn_quality_swing.py"]}
+    transition = root / "strategy-transitions.json"
+    if transition.exists():
+        contract["strategy_transitions"] = json.loads(transition.read_text())
+    return contract
+
+
 def _run(root: Path, feed: Path, signals: Path, start: str, end: str) -> dict:
     root.mkdir(parents=True, exist_ok=True)
     feed_manifest, frames = load_bundle(feed)
@@ -435,19 +464,7 @@ def _run(root: Path, feed: Path, signals: Path, start: str, end: str) -> dict:
     from quantit.research.params import clear_params_cache
     os.environ["QUANTIT_ACTIVE_PARAMS"] = str(frozen)
     clear_params_cache()
-    contract = {"version": VERSION, "start": start, "signal_strategies": signal_manifest["strategies"],
-                "parameters_sha256": digest(frozen),
-                "rule_source": {str(p): digest(p) for p in sorted((Path(__file__).parents[1] / "strategy").glob("*.py"))},
-                "engine_sha256": digest(Path(__file__)),
-                "execution_sources": {p.name: digest(p) for p in [
-                    Path(__file__).with_name("broker.py"), Path(__file__).with_name("runner.py"),
-                    Path(__file__).with_name("history_data.py"), Path(__file__).with_name("history_hk_lots.json"),
-                    Path(__file__).with_name("history_actions.json")]},
-                "initial_cash": {"us": 100000, "hk": 1000000, "cn": 1000000},
-                "fill": "previous closed session signals / next open; 1% prior-volume participation",
-                "minimum_commission": {"us": 0, "hk": 18, "cn": 5},
-                "profiles": {cls.market_id: asdict(cls().profile) for cls in (USAdapter, HKAdapter, CNAdapter)},
-                "limitations": LIMITATIONS}
+    contract = history_contract(root, start, signal_manifest["strategies"], frozen)
     protocol = root / "protocol.json"
     if protocol.exists() and json.loads(protocol.read_text()) != contract:
         raise ValueError("Frozen history contract changed; create a separate history instead")
@@ -495,11 +512,16 @@ def _run(root: Path, feed: Path, signals: Path, start: str, end: str) -> dict:
                   "stale_days": sum(bool(d["stale_symbols"]) for d in ledger),
                   "sessions": len(ledger), "model": model_config.get("model") if model_config else None,
                   "days": [{k: v for k, v in d.items() if k not in {"orders", "positions", "corporate_actions"}} for d in ledger]}
+        transitions = contract.get("strategy_transitions", [])
+        record["strategy_transitions"] = [x for x in transitions if x["book"] == strategy]
+        if record["strategy_transitions"]:
+            record["name"] += "（含策略版本切换）"
         atomic_json(root / f"{strategy}.json", record)
         rows.append(record)
         print(strategy, len(ledger), record["equity"], errors, flush=True)
     report = {"start": start, "requested_end": end, "updated_at": datetime.now(timezone.utc).isoformat(),
-              "mode": "isolated daily paper history", "limitations": LIMITATIONS, "strategies": rows,
+              "mode": "isolated daily paper history", "limitations": LIMITATIONS + (["A股质量含策略版本切换：旧动量历史不能作为新估值修复规则的收益证据"] if contract.get("strategy_transitions") else []), "strategies": rows,
+              "strategy_transitions": contract.get("strategy_transitions", []),
               "feed": {"downloaded_at": feed_manifest["downloaded_at"],
                        "missing": {s: x["error"] for s, x in feed_manifest["symbols"].items() if "error" in x},
                        "corrections": {s: x["correction"] for s, x in feed_manifest["symbols"].items() if x.get("correction")},

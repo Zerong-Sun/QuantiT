@@ -24,7 +24,7 @@ PAPER_BOOKS: tuple[PaperBook, ...] = (
     PaperBook("us_book", "us", "us_book", 100_000.0, "US MA/RSI", "USD"),
     PaperBook("hk", "hk", "hk_quality_book", 1_000_000.0, "HK quality TSMOM", "HKD"),
     PaperBook("hk_theme", "hk", "theme_rotation", 1_000_000.0, "HK HSTECH rotation", "HKD"),
-    PaperBook("cn", "cn", "cn_quality_book", 1_000_000.0, "CN quality TSMOM", "CNY"),
+    PaperBook("cn", "cn", "cn_quality_book", 1_000_000.0, "CN quality value swing", "CNY"),
     PaperBook("cn_etf", "cn", "cn_etf_rotation", 1_000_000.0, "CN industry ETF", "CNY"),
     PaperBook("cl", "cl", "closeloop", 1_000_000.0, "Closeloop CSI300", "CNY"),
 )

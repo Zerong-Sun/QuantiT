@@ -1,0 +1,4633 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610151830514861",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-10-15 17:19:37:399",
+      "eiTime": "2026-10-15 17:20:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-16 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于召开2026年第二次临时股东会的通知",
+      "title_ch": "人民网:人民网股份有限公司关于召开2026年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610151830514862",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-10-15 17:19:37:392",
+      "eiTime": "2026-10-15 17:20:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-16 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第六届董事会第八次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第六届董事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610151830514860",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-10-15 17:19:37:324",
+      "eiTime": "2026-10-15 17:20:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-16 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于公司董事、高级管理人员离任的公告",
+      "title_ch": "人民网:人民网股份有限公司关于公司董事、高级管理人员离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609171829508490",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-09-17 15:46:43:297",
+      "eiTime": "2026-09-17 15:47:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-18 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828625245",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-28 16:38:33:413",
+      "eiTime": "2026-08-28 16:39:06:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603000%26fn%3D%E4%BA%BA%E6%B0%91%E7%BD%91%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603000%26fn%3D%E4%BA%BA%E6%B0%91%E7%BD%91%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2026年半年度报告",
+      "title_ch": "人民网:人民网股份有限公司2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828625244",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-28 16:38:33:413",
+      "eiTime": "2026-08-28 16:39:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司“提质增效重回报”行动方案2026年半年度评估报告",
+      "title_ch": "人民网:人民网股份有限公司“提质增效重回报”行动方案2026年半年度评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828625246",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-28 16:38:33:433",
+      "eiTime": "2026-08-28 16:39:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2026年半年度报告摘要",
+      "title_ch": "人民网:人民网股份有限公司2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828625247",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-28 16:38:33:414",
+      "eiTime": "2026-08-28 16:39:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第六届董事会第七次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第六届董事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828625243",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2026-08-28 16:38:31:647",
+      "eiTime": "2026-08-28 16:39:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于2026年半年度募集资金存放、管理与实际使用情况的专项报告",
+      "title_ch": "人民网:人民网股份有限公司关于2026年半年度募集资金存放、管理与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828625237",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-28 16:38:30:702",
+      "eiTime": "2026-08-28 16:39:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于会计政策变更的公告",
+      "title_ch": "人民网:人民网股份有限公司关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828403506",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-25 15:32:47:384",
+      "eiTime": "2026-08-25 15:33:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "人民网:人民网股份有限公司关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828047536",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-08-17 15:32:51:614",
+      "eiTime": "2026-08-17 15:33:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于公司财务总监退休离任暨新聘财务总监的公告",
+      "title_ch": "人民网:人民网股份有限公司关于公司财务总监退休离任暨新聘财务总监的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607131826930211",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "2026-07-13 17:31:52:333",
+      "eiTime": "2026-07-13 17:32:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-14 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2026年半年度业绩预告",
+      "title_ch": "人民网:人民网股份有限公司2026年半年度业绩预告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607101826877138",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-07-10 17:46:38:360",
+      "eiTime": "2026-07-10 17:47:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-11 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年年度权益分派实施公告",
+      "title_ch": "人民网:人民网股份有限公司2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606291826552077",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-29 21:33:03:961",
+      "eiTime": "2026-06-29 21:36:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-30 12:00:00",
+      "source_type": "31",
+      "title": "人民网:北京市嘉源律师事务所关于人民网股份有限公司2025年年度股东会的法律意见书",
+      "title_ch": "人民网:北京市嘉源律师事务所关于人民网股份有限公司2025年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606291826552076",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-06-29 21:33:03:890",
+      "eiTime": "2026-06-29 21:33:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-30 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年年度股东会决议公告",
+      "title_ch": "人民网:人民网股份有限公司2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606171823644386",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-06-17 22:36:47:362",
+      "eiTime": "2026-06-17 22:37:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-18 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年年度股东会会议资料",
+      "title_ch": "人民网:人民网股份有限公司2025年年度股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823295899",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-06-05 17:34:56:391",
+      "eiTime": "2026-06-05 17:36:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823295897",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-06-05 17:34:56:355",
+      "eiTime": "2026-06-05 17:36:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司董事、高级管理人员薪酬制度",
+      "title_ch": "人民网:人民网股份有限公司董事、高级管理人员薪酬制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823295900",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-06-05 17:34:56:356",
+      "eiTime": "2026-06-05 17:36:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于召开2025年年度股东会的通知",
+      "title_ch": "人民网:人民网股份有限公司关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823295892",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-06-05 17:34:56:356",
+      "eiTime": "2026-06-05 17:36:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "人民网:中信证券股份有限公司关于人民网股份有限公司使用部分闲置募集资金进行现金管理的核查意见",
+      "title_ch": "人民网:中信证券股份有限公司关于人民网股份有限公司使用部分闲置募集资金进行现金管理的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823295898",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        },
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-06-05 17:34:56:357",
+      "eiTime": "2026-06-05 17:36:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置自有资金进行委托理财的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置自有资金进行委托理财的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823295893",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-05 17:34:56:357",
+      "eiTime": "2026-06-05 17:36:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第六届董事会第五次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第六届董事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823295896",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-06-05 17:34:56:327",
+      "eiTime": "2026-06-05 17:36:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605061821986747",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-06 16:02:37:328",
+      "eiTime": "2026-05-06 16:03:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-07 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第六届董事会第四次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第六届董事会第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821749371",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-29 17:17:45:807",
+      "eiTime": "2026-04-29 17:18:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2026年第一季度报告",
+      "title_ch": "人民网:人民网股份有限公司2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547510",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:168",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第六届董事会第二次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第六届董事会第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547495",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:138",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于召开2025年度暨2026年第一季度业绩说明会的公告",
+      "title_ch": "人民网:人民网股份有限公司关于召开2025年度暨2026年第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547509",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:038",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于2025年度募集资金存放与实际使用情况的专项报告",
+      "title_ch": "人民网:人民网股份有限公司关于2025年度募集资金存放与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547506",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:038",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司董事会关于独立董事独立性自查情况的专项评估意见",
+      "title_ch": "人民网:人民网股份有限公司董事会关于独立董事独立性自查情况的专项评估意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547508",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:009",
+      "eiTime": "2026-04-24 17:26:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年度募集资金年度存放与使用情况鉴证报告",
+      "title_ch": "人民网:人民网股份有限公司2025年度募集资金年度存放与使用情况鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547501",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:093",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年度“提质增效重回报”行动方案评估报告暨2026年度“提质增效重回报”行动方案",
+      "title_ch": "人民网:人民网股份有限公司2025年度“提质增效重回报”行动方案评估报告暨2026年度“提质增效重回报”行动方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547491",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:116",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年度独立董事述职报告(李建伟)",
+      "title_ch": "人民网:人民网股份有限公司2025年度独立董事述职报告(李建伟)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547503",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:061",
+      "eiTime": "2026-04-24 17:26:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年度审计报告",
+      "title_ch": "人民网:人民网股份有限公司2025年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547499",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:017",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年度独立董事述职报告(李红薇)",
+      "title_ch": "人民网:人民网股份有限公司2025年度独立董事述职报告(李红薇)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547511",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:093",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于会计师事务所2025年度履职情况评估报告",
+      "title_ch": "人民网:人民网股份有限公司关于会计师事务所2025年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547497",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:011",
+      "eiTime": "2026-04-24 17:22:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司董事会审计委员会2025年度履职报告",
+      "title_ch": "人民网:人民网股份有限公司董事会审计委员会2025年度履职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547498",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:010",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年度独立董事述职报告(梅涛)",
+      "title_ch": "人民网:人民网股份有限公司2025年度独立董事述职报告(梅涛)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547489",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:011",
+      "eiTime": "2026-04-24 17:26:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年度内部控制审计报告",
+      "title_ch": "人民网:人民网股份有限公司2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547492",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:061",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于2025年度利润分配方案的公告",
+      "title_ch": "人民网:人民网股份有限公司关于2025年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547493",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:25:990",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年度独立董事述职报告(钱明星)",
+      "title_ch": "人民网:人民网股份有限公司2025年度独立董事述职报告(钱明星)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547505",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:038",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年社会责任报告",
+      "title_ch": "人民网:人民网股份有限公司2025年社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547500",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:010",
+      "eiTime": "2026-04-24 17:22:30:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603000%26fn%3D%E4%BA%BA%E6%B0%91%E7%BD%91%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603000%26fn%3D%E4%BA%BA%E6%B0%91%E7%BD%91%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年年度报告",
+      "title_ch": "人民网:人民网股份有限公司2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547490",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:011",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "人民网:人民网股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547488",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:25:989",
+      "eiTime": "2026-04-24 17:22:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年年度报告摘要",
+      "title_ch": "人民网:人民网股份有限公司2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547487",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:009",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:中信证券关于人民网股份有限公司2025年度募集资金存放与使用情况之专项核查意见",
+      "title_ch": "人民网:中信证券关于人民网股份有限公司2025年度募集资金存放与使用情况之专项核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547496",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:017",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于2025年度计提资产减值准备的公告",
+      "title_ch": "人民网:人民网股份有限公司关于2025年度计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547507",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:25:989",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司董事会审计委员会对会计师事务所2025年度履行监督职责情况的报告",
+      "title_ch": "人民网:人民网股份有限公司董事会审计委员会对会计师事务所2025年度履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547504",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:25:989",
+      "eiTime": "2026-04-24 17:26:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_ch": "人民网:人民网股份有限公司2025年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547494",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:26:011",
+      "eiTime": "2026-04-24 17:22:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年内部控制评价报告",
+      "title_ch": "人民网:人民网股份有限公司2025年内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821547502",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-24 17:22:25:990",
+      "eiTime": "2026-04-24 17:23:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于2026年度日常关联交易预计的公告",
+      "title_ch": "人民网:人民网股份有限公司关于2026年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604141821180364",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-04-14 16:24:02:510",
+      "eiTime": "2026-04-14 16:25:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-15 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602061819812493",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-02-06 18:22:59:380",
+      "eiTime": "2026-02-06 18:23:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-07 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于董事会换届选举及聘任高级管理人员的公告",
+      "title_ch": "人民网:人民网股份有限公司关于董事会换届选举及聘任高级管理人员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602061819812494",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-02-06 18:22:59:352",
+      "eiTime": "2026-02-06 18:23:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-07 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2026年第一次临时股东会决议公告",
+      "title_ch": "人民网:人民网股份有限公司2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602061819812490",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-02-06 18:22:49:347",
+      "eiTime": "2026-02-06 18:23:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-07 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于选举第六届董事会职工董事的公告",
+      "title_ch": "人民网:人民网股份有限公司关于选举第六届董事会职工董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602061819812492",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-02-06 18:22:49:442",
+      "eiTime": "2026-02-06 18:23:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-07 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第六届董事会第一次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第六届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602061819812491",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-02-06 18:22:49:347",
+      "eiTime": "2026-02-06 18:26:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-07 12:00:00",
+      "source_type": "31",
+      "title": "人民网:北京市嘉源律师事务所关于人民网股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_ch": "人民网:北京市嘉源律师事务所关于人民网股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601231818321735",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-01-23 15:33:13:768",
+      "eiTime": "2026-01-23 15:33:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-24 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2026年第一次临时股东会会议资料",
+      "title_ch": "人民网:人民网股份有限公司2026年第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601211818210266",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-01-21 17:30:37:619",
+      "eiTime": "2026-01-21 17:31:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-22 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于召开2026年第一次临时股东会的通知",
+      "title_ch": "人民网:人民网股份有限公司关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601211818210279",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-01-21 17:30:37:422",
+      "eiTime": "2026-01-21 17:31:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-22 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于修订《公司章程》的公告",
+      "title_ch": "人民网:人民网股份有限公司关于修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601211818210272",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-01-21 17:30:37:433",
+      "eiTime": "2026-01-21 17:31:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-22 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司独立董事候选人声明(李建伟)",
+      "title_ch": "人民网:人民网股份有限公司独立董事候选人声明(李建伟)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601211818210274",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-01-21 17:30:37:434",
+      "eiTime": "2026-01-21 17:31:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-22 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司独立董事候选人声明(李红薇)",
+      "title_ch": "人民网:人民网股份有限公司独立董事候选人声明(李红薇)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601211818210267",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-01-21 17:30:37:483",
+      "eiTime": "2026-01-21 17:31:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-22 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司独立董事候选人声明(钱明星)",
+      "title_ch": "人民网:人民网股份有限公司独立董事候选人声明(钱明星)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601211818210269",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-01-21 17:30:37:474",
+      "eiTime": "2026-01-21 17:31:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-22 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第五届董事会第二十四次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第五届董事会第二十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601211818210278",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-01-21 17:30:37:483",
+      "eiTime": "2026-01-21 17:31:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-22 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司独立董事提名人声明",
+      "title_ch": "人民网:人民网股份有限公司独立董事提名人声明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601211818210270",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2026-01-21 17:30:37:433",
+      "eiTime": "2026-01-21 17:31:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-22 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司章程",
+      "title_ch": "人民网:人民网股份有限公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601211818210275",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-01-21 17:30:37:298",
+      "eiTime": "2026-01-21 17:31:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-22 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司独立董事候选人声明(梅涛)",
+      "title_ch": "人民网:人民网股份有限公司独立董事候选人声明(梅涛)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601201818159046",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "2026-01-20 18:07:13:273",
+      "eiTime": "2026-01-20 18:08:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-21 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司股票交易异常波动公告",
+      "title_ch": "人民网:人民网股份有限公司股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601151817053041",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "2026-01-15 17:58:02:327",
+      "eiTime": "2026-01-15 17:59:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-16 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司股票交易异常波动暨风险提示公告",
+      "title_ch": "人民网:人民网股份有限公司股票交易异常波动暨风险提示公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601141817016261",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002001004006006",
+          "column_name": "风险提示性公告"
+        }
+      ],
+      "display_time": "2026-01-14 17:31:07:332",
+      "eiTime": "2026-01-14 17:31:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-15 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司股票交易风险提示性公告",
+      "title_ch": "人民网:人民网股份有限公司股票交易风险提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601131816984041",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "2026-01-13 18:01:28:341",
+      "eiTime": "2026-01-13 18:02:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-14 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司股票交易异常波动公告",
+      "title_ch": "人民网:人民网股份有限公司股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512311811991253",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-31 15:32:39:402",
+      "eiTime": "2025-12-31 15:33:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-01 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第五届董事会第二十三次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第五届董事会第二十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811367303",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-12-30 17:54:41:266",
+      "eiTime": "2025-12-30 17:54:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512291810648389",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-29 17:06:19:392",
+      "eiTime": "2025-12-29 17:07:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-30 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年第一次临时股东大会决议公告",
+      "title_ch": "人民网:人民网股份有限公司2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512291810648388",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-29 17:06:19:322",
+      "eiTime": "2025-12-29 17:10:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-30 12:00:00",
+      "source_type": "31",
+      "title": "人民网:北京市嘉源律师事务所关于人民网股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_ch": "人民网:北京市嘉源律师事务所关于人民网股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512221805872620",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-12-22 17:38:01:473",
+      "eiTime": "2025-12-22 17:38:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-23 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512171802461681",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-12-17 18:47:37:285",
+      "eiTime": "2025-12-17 18:48:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-18 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年第一次临时股东大会会议资料",
+      "title_ch": "人民网:人民网股份有限公司2025年第一次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799024476",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        },
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-12 17:41:22:329",
+      "eiTime": "2025-12-12 17:41:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于取消监事会、修订《公司章程》及部分治理制度的公告",
+      "title_ch": "人民网:人民网股份有限公司关于取消监事会、修订《公司章程》及部分治理制度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799024481",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-12 17:41:22:362",
+      "eiTime": "2025-12-12 17:41:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关联交易管理制度",
+      "title_ch": "人民网:人民网股份有限公司关联交易管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799024479",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-12 17:41:22:363",
+      "eiTime": "2025-12-12 17:41:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司对外担保管理制度",
+      "title_ch": "人民网:人民网股份有限公司对外担保管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799024486",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-12 17:41:22:363",
+      "eiTime": "2025-12-12 17:42:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第五届董事会第二十二次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第五届董事会第二十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799024483",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-12-12 17:41:22:330",
+      "eiTime": "2025-12-12 17:41:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年第一次临时股东大会的通知",
+      "title_ch": "人民网:人民网股份有限公司2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799024484",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-12 17:41:22:344",
+      "eiTime": "2025-12-12 17:41:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司独立董事制度",
+      "title_ch": "人民网:人民网股份有限公司独立董事制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799024480",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-12 17:41:22:329",
+      "eiTime": "2025-12-12 17:42:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司董事、高级管理人员薪酬制度",
+      "title_ch": "人民网:人民网股份有限公司董事、高级管理人员薪酬制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799024478",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008001",
+          "column_name": "保荐代表人（机构）变更"
+        }
+      ],
+      "display_time": "2025-12-12 17:41:22:330",
+      "eiTime": "2025-12-12 17:42:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于更换持续督导保荐代表人的公告",
+      "title_ch": "人民网:人民网股份有限公司关于更换持续督导保荐代表人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799024482",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-12 17:41:22:344",
+      "eiTime": "2025-12-12 17:41:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第五届监事会第十七次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第五届监事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799024485",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-12 17:41:22:329",
+      "eiTime": "2025-12-12 17:41:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司股东会议事规则",
+      "title_ch": "人民网:人民网股份有限公司股东会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799024477",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-12 17:41:22:316",
+      "eiTime": "2025-12-12 17:41:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司董事会议事规则",
+      "title_ch": "人民网:人民网股份有限公司董事会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799024381",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-12-12 17:41:14:409",
+      "eiTime": "2025-12-12 17:41:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司章程",
+      "title_ch": "人民网:人民网股份有限公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512031793157702",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-03 15:34:02:625",
+      "eiTime": "2025-12-03 15:35:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-04 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于公司法定代表人、总裁离任的公告",
+      "title_ch": "人民网:人民网股份有限公司关于公司法定代表人、总裁离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511071776858740",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-07 15:34:19:565",
+      "eiTime": "2025-11-07 15:35:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-08 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "人民网:人民网股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771923724",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-30 16:38:27:407",
+      "eiTime": "2025-10-30 16:39:14:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603000%26fn%3D%E4%BA%BA%E6%B0%91%E7%BD%91%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603000%26fn%3D%E4%BA%BA%E6%B0%91%E7%BD%91%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年第三季度报告",
+      "title_ch": "人民网:人民网股份有限公司2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510201765720940",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-10-20 17:45:23:298",
+      "eiTime": "2025-10-20 17:47:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-21 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510151762607124",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-15 16:13:59:291",
+      "eiTime": "2025-10-15 16:15:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-16 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第五届董事会第二十次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第五届董事会第二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510091758977351",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-09 18:10:40:630",
+      "eiTime": "2025-10-09 18:11:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-10 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第五届董事会第十九次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第五届董事会第十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510091758977352",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-10-09 18:10:40:630",
+      "eiTime": "2025-10-09 18:12:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-10 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509191746643901",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-19 15:32:20:979",
+      "eiTime": "2025-09-19 15:32:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-20 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于公司董事、副总编辑杨义先生离任的公告",
+      "title_ch": "人民网:人民网股份有限公司关于公司董事、副总编辑杨义先生离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734871833",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-26 19:09:05:391",
+      "eiTime": "2025-08-26 19:10:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第五届董事会第十八次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第五届董事会第十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734871835",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-26 19:09:05:389",
+      "eiTime": "2025-08-26 19:09:38:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603000%26fn%3D%E4%BA%BA%E6%B0%91%E7%BD%91%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603000%26fn%3D%E4%BA%BA%E6%B0%91%E7%BD%91%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年半年度报告",
+      "title_ch": "人民网:人民网股份有限公司2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734871831",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2025-08-26 19:09:05:421",
+      "eiTime": "2025-08-26 19:09:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于2025年上半年募集资金存放与实际使用情况的专项报告",
+      "title_ch": "人民网:人民网股份有限公司关于2025年上半年募集资金存放与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734871834",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-26 19:09:05:388",
+      "eiTime": "2025-08-26 19:10:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第五届监事会第十五次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第五届监事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734871832",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-26 19:09:05:421",
+      "eiTime": "2025-08-26 19:10:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年半年度报告摘要",
+      "title_ch": "人民网:人民网股份有限公司2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732307294",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-22 15:31:38:557",
+      "eiTime": "2025-08-22 15:32:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "人民网:人民网股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710640188",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-07-17 17:47:50:654",
+      "eiTime": "2025-07-17 17:48:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于开立募集资金现金管理产品专用结算账户的公告",
+      "title_ch": "人民网:人民网股份有限公司关于开立募集资金现金管理产品专用结算账户的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507111707077803",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-07-11 20:09:46:329",
+      "eiTime": "2025-07-11 20:10:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-12 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年年度权益分派实施公告",
+      "title_ch": "人民网:人民网股份有限公司2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507111706977681",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "2025-07-11 16:13:33:294",
+      "eiTime": "2025-07-11 16:14:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-12 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年半年度业绩预告",
+      "title_ch": "人民网:人民网股份有限公司2025年半年度业绩预告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698646563",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-06-27 18:07:55:456",
+      "eiTime": "2025-06-27 18:09:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年年度股东大会决议公告",
+      "title_ch": "人民网:人民网股份有限公司2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698646561",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-06-27 18:07:55:459",
+      "eiTime": "2025-06-27 18:09:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于开立募集资金现金管理产品专用结算账户的公告",
+      "title_ch": "人民网:人民网股份有限公司关于开立募集资金现金管理产品专用结算账户的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698646562",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-06-27 18:07:55:456",
+      "eiTime": "2025-06-27 18:10:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "人民网:北京市嘉源律师事务所关于人民网股份有限公司2024年年度股东大会的法律意见书",
+      "title_ch": "人民网:北京市嘉源律师事务所关于人民网股份有限公司2024年年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506241696761849",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-24 15:45:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于募集资金现金管理产品专用结算账户的公告",
+      "title_ch": "人民网:人民网股份有限公司关于募集资金现金管理产品专用结算账户的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506181693219841",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-18 16:51:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-19 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于公司董事离任暨增补董事的公告",
+      "title_ch": "人民网:人民网股份有限公司关于公司董事离任暨增补董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506181693219843",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003002001",
+          "column_name": "增加股东大会议案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-18 16:51:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-19 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于2024年年度股东大会增加临时提案的公告",
+      "title_ch": "人民网:人民网股份有限公司关于2024年年度股东大会增加临时提案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506181693219842",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-18 16:51:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-19 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年年度股东大会会议资料",
+      "title_ch": "人民网:人民网股份有限公司2024年年度股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506061685938144",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-06 17:58:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-07 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于召开2024年年度股东大会的通知",
+      "title_ch": "人民网:人民网股份有限公司关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506051685358138",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-05 18:38:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-06 12:00:00",
+      "source_type": "31",
+      "title": "人民网:中信证券股份有限公司关于人民网股份有限公司使用部分闲置募集资金进行现金管理的核查意见",
+      "title_ch": "人民网:中信证券股份有限公司关于人民网股份有限公司使用部分闲置募集资金进行现金管理的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506051685358135",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        },
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-05 18:40:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-06 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置自有资金进行委托理财的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置自有资金进行委托理财的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506051685358139",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-05 18:39:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-06 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第五届监事会第十四次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第五届监事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506051685358133",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-05 18:39:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-06 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506051685358136",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-05 18:38:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-06 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506051685358137",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-05 18:38:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-06 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第五届董事会第十六次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第五届董事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664546636",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:04:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_ch": "人民网:人民网股份有限公司关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664546644",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:04:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2025年第一季度报告",
+      "title_ch": "人民网:人民网股份有限公司2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191975",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年度内部控制审计报告",
+      "title_ch": "人民网:人民网股份有限公司2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191968",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:37:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年内部控制评价报告",
+      "title_ch": "人民网:人民网股份有限公司2024年内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191554",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年度审计报告",
+      "title_ch": "人民网:人民网股份有限公司2024年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191959",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:38:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于2024年度利润分配方案的公告",
+      "title_ch": "人民网:人民网股份有限公司关于2024年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191964",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:38:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:中信证券股份有限公司关于人民网股份有限公司2024年度募集资金存放与使用情况之专项核查意见",
+      "title_ch": "人民网:中信证券股份有限公司关于人民网股份有限公司2024年度募集资金存放与使用情况之专项核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191961",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:38:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司未来三年(2025年-2027年)股东回报规划",
+      "title_ch": "人民网:人民网股份有限公司未来三年(2025年-2027年)股东回报规划",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191552",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:38:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司提质增效重回报行动方案进展报告",
+      "title_ch": "人民网:人民网股份有限公司提质增效重回报行动方案进展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191973",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:38:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司董事会关于独立董事独立性自查情况的专项评估意见",
+      "title_ch": "人民网:人民网股份有限公司董事会关于独立董事独立性自查情况的专项评估意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191958",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:37:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于公司董事、副总裁宋丽云女士辞职的公告",
+      "title_ch": "人民网:人民网股份有限公司关于公司董事、副总裁宋丽云女士辞职的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191972",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:38:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年度独立董事述职报告(梅涛)",
+      "title_ch": "人民网:人民网股份有限公司2024年度独立董事述职报告(梅涛)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191556",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:37:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于2025年度日常关联交易预计的公告",
+      "title_ch": "人民网:人民网股份有限公司关于2025年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191555",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:37:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于2024年度募集资金存放与实际使用情况的专项报告",
+      "title_ch": "人民网:人民网股份有限公司关于2024年度募集资金存放与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191965",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年度募集资金年度存放与使用情况鉴证报告",
+      "title_ch": "人民网:人民网股份有限公司2024年度募集资金年度存放与使用情况鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191974",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:37:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司对会计师事务所2024年度履职情况评估报告",
+      "title_ch": "人民网:人民网股份有限公司对会计师事务所2024年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191549",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:37:15:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603000%26fn%3D%E4%BA%BA%E6%B0%91%E7%BD%91%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603000%26fn%3D%E4%BA%BA%E6%B0%91%E7%BD%91%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年年度报告",
+      "title_ch": "人民网:人民网股份有限公司2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191553",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:38:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于2024年度计提资产减值准备的公告",
+      "title_ch": "人民网:人民网股份有限公司关于2024年度计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191957",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:38:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年度独立董事述职报告(李红薇)",
+      "title_ch": "人民网:人民网股份有限公司2024年度独立董事述职报告(李红薇)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191963",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:37:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年年度报告摘要",
+      "title_ch": "人民网:人民网股份有限公司2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191962",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:38:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:董事会审计委员会对会计师事务所2024年度履行监督职责情况的报告",
+      "title_ch": "人民网:董事会审计委员会对会计师事务所2024年度履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191551",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:37:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "人民网:人民网股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191970",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_ch": "人民网:人民网股份有限公司2024年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191550",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:37:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年度独立董事述职报告(钱明星)",
+      "title_ch": "人民网:人民网股份有限公司2024年度独立董事述职报告(钱明星)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191960",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:37:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第五届董事会第十四次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第五届董事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191969",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:38:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司董事会审计委员会2024年度履职报告",
+      "title_ch": "人民网:人民网股份有限公司董事会审计委员会2024年度履职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191971",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:38:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年社会责任报告",
+      "title_ch": "人民网:人民网股份有限公司2024年社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191967",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:38:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司第五届监事会第十二次会议决议公告",
+      "title_ch": "人民网:人民网股份有限公司第五届监事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662191966",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 15:37:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年度独立董事述职报告(李建伟)",
+      "title_ch": "人民网:人民网股份有限公司2024年度独立董事述职报告(李建伟)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648205172",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 16:10:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502171643169964",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-17 17:39:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-18 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412241641415092",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-24 17:04:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412231641399951",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-23 17:59:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-24 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412161641318513",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-16 19:11:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-17 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "人民网:人民网股份有限公司关于使用部分闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640599334",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 16:47:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司2024年第三季度报告",
+      "title_ch": "人民网:人民网股份有限公司2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410241640459826",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "42964712525509",
+          "market_code": "1",
+          "short_name": "人民网",
+          "stock_code": "603000"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-24 15:31:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-25 12:00:00",
+      "source_type": "31",
+      "title": "人民网:人民网股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "人民网:人民网股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 156,
+  "last_query_fetched": 156
+}

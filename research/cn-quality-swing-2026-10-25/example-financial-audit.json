@@ -1,0 +1,66 @@
+[
+  {
+    "symbol": "000756.SZ",
+    "mode": "strict",
+    "sessions": 242,
+    "quality_fraction": 0.48760330578512395,
+    "fresh_fraction": 0.9958677685950413,
+    "last_reason": "五年盈利/现金流及行业财务门槛通过"
+  },
+  {
+    "symbol": "000756.SZ",
+    "mode": "announcement_approximate",
+    "sessions": 242,
+    "quality_fraction": 0.9132231404958677,
+    "fresh_fraction": 1.0,
+    "last_reason": "五年盈利/现金流及行业财务门槛通过"
+  },
+  {
+    "symbol": "002241.SZ",
+    "mode": "strict",
+    "sessions": 242,
+    "quality_fraction": 0.0,
+    "fresh_fraction": 0.49586776859504134,
+    "last_reason": "长期资本回报不足；资本回报波动过大；五年内多次扣非盈利大幅收缩"
+  },
+  {
+    "symbol": "002241.SZ",
+    "mode": "announcement_approximate",
+    "sessions": 242,
+    "quality_fraction": 0.0,
+    "fresh_fraction": 1.0,
+    "last_reason": "长期资本回报不足；资本回报波动过大；五年内多次扣非盈利大幅收缩"
+  },
+  {
+    "symbol": "603000.SS",
+    "mode": "strict",
+    "sessions": 242,
+    "quality_fraction": 0.0,
+    "fresh_fraction": 0.9752066115702479,
+    "last_reason": "长期资本回报不足"
+  },
+  {
+    "symbol": "603000.SS",
+    "mode": "announcement_approximate",
+    "sessions": 242,
+    "quality_fraction": 0.0,
+    "fresh_fraction": 1.0,
+    "last_reason": "长期资本回报不足"
+  },
+  {
+    "symbol": "603888.SS",
+    "mode": "strict",
+    "sessions": 242,
+    "quality_fraction": 0.0,
+    "fresh_fraction": 0.987603305785124,
+    "last_reason": "长期资本回报不足"
+  },
+  {
+    "symbol": "603888.SS",
+    "mode": "announcement_approximate",
+    "sessions": 242,
+    "quality_fraction": 0.0,
+    "fresh_fraction": 1.0,
+    "last_reason": "长期资本回报不足"
+  }
+]

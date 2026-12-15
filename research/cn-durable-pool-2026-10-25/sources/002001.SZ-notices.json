@@ -1,0 +1,6692 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610081830215734",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-10-08 18:47:10:559",
+      "eiTime": "2026-10-08 18:48:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-09 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购公司股份进展的公告",
+      "title_ch": "新和成:关于回购公司股份进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609041828995064",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-04 16:33:27:300",
+      "eiTime": "2026-09-04 11:08:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-04 12:00:00",
+      "source_type": "324",
+      "title": "新和成:2026年9月3日投资者关系活动记录表",
+      "title_ch": "新和成:2026年9月3日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609021828909068",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-02 11:43:08:467",
+      "eiTime": "2026-09-02 11:44:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-02 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2026年度第二期科技创新债券发行结果公告",
+      "title_ch": "新和成:2026年度第二期科技创新债券发行结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609011828881207",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-09-01 16:39:06:395",
+      "eiTime": "2026-09-01 16:40:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-02 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购公司股份进展的公告",
+      "title_ch": "新和成:关于回购公司股份进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828551509",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002003001",
+          "column_name": "半年度报告全文(英文)"
+        }
+      ],
+      "display_time": "2026-08-27 18:37:47:481",
+      "eiTime": "2026-08-27 18:38:27:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2026年半年度报告(英文版)",
+      "title_ch": "",
+      "title_en": "新和成:2026年半年度报告(英文版)"
+    },
+    {
+      "art_code": "AN202608191828161770",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-19 19:06:08:046",
+      "eiTime": "2026-08-19 19:07:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-20 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2026年半年度报告摘要",
+      "title_ch": "新和成:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608191828161784",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-19 19:06:08:036",
+      "eiTime": "2026-08-19 19:06:34:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002001%26fn%3D%E6%96%B0%E5%92%8C%E6%88%90%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002001%26fn%3D%E6%96%B0%E5%92%8C%E6%88%90%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-20 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2026年半年度报告",
+      "title_ch": "新和成:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608191828161763",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-08-19 19:06:07:890",
+      "eiTime": "2026-08-19 19:07:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-20 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于2026年半年度利润分配预案的公告",
+      "title_ch": "新和成:关于2026年半年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608191828161722",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-19 19:06:07:759",
+      "eiTime": "2026-08-19 19:07:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-20 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "新和成:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608191828161728",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-08-19 19:06:07:759",
+      "eiTime": "2026-08-19 19:06:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-20 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "新和成:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608191828161507",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-19 19:03:10:796",
+      "eiTime": "2026-08-19 19:04:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-20 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第九届董事会第二十一次会议决议公告",
+      "title_ch": "新和成:第九届董事会第二十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608041827629014",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-08-04 19:37:10:983",
+      "eiTime": "2026-08-04 19:38:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-05 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购公司股份进展的公告",
+      "title_ch": "新和成:关于回购公司股份进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607201827148935",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-07-20 17:49:06:282",
+      "eiTime": "2026-07-20 17:50:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-21 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于公司实际控制人、董事长提议实施2026年中期利润分配方案的提示性公告",
+      "title_ch": "新和成:关于公司实际控制人、董事长提议实施2026年中期利润分配方案的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607011826635509",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-07-01 18:13:13:276",
+      "eiTime": "2026-07-01 18:14:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-02 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购公司股份进展暨首次回购公司股份的公告",
+      "title_ch": "新和成:关于回购公司股份进展暨首次回购公司股份的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606251823857004",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-06-25 19:11:22:294",
+      "eiTime": "2026-06-25 19:11:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-26 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购股份事项前十名股东持股信息的公告",
+      "title_ch": "新和成:关于回购股份事项前十名股东持股信息的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606251823856909",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009002001",
+          "column_name": "回购报告书"
+        }
+      ],
+      "display_time": "2026-06-25 19:09:12:216",
+      "eiTime": "2026-06-25 19:09:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-26 12:00:00",
+      "source_type": "331",
+      "title": "新和成:回购股份报告书",
+      "title_ch": "新和成:回购股份报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606231823775139",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-23 18:04:06:407",
+      "eiTime": "2026-06-23 18:05:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-24 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第九届董事会第二十次会议决议公告",
+      "title_ch": "新和成:第九届董事会第二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606231823775136",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001001",
+          "column_name": "回购预案"
+        }
+      ],
+      "display_time": "2026-06-23 18:04:06:401",
+      "eiTime": "2026-06-23 18:04:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-24 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购公司股份方案的公告",
+      "title_ch": "新和成:关于回购公司股份方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606231823775138",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-06-23 18:04:06:321",
+      "eiTime": "2026-06-23 18:05:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-24 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于调整第五期员工持股计划管理委员会委员的公告",
+      "title_ch": "新和成:关于调整第五期员工持股计划管理委员会委员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606161823604169",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001001",
+          "column_name": "回购预案"
+        }
+      ],
+      "display_time": "2026-06-16 17:00:08:395",
+      "eiTime": "2026-06-16 17:01:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-17 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于实际控制人、董事长提议回购公司部分股份的提示性公告",
+      "title_ch": "新和成:关于实际控制人、董事长提议回购公司部分股份的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605201822498860",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-05-20 18:45:11:374",
+      "eiTime": "2026-05-20 18:46:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-21 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年年度权益分派实施公告",
+      "title_ch": "新和成:2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605151822354734",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-15 20:04:09:397",
+      "eiTime": "2026-05-15 20:04:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年年度股东会决议公告",
+      "title_ch": "新和成:2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605151822354733",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-15 20:04:09:196",
+      "eiTime": "2026-05-15 20:04:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司2025年年度股东会的法律意见书",
+      "title_ch": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司2025年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605181822388634",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-18 08:41:18:209",
+      "eiTime": "2026-05-18 08:40:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-15 12:00:00",
+      "source_type": "324",
+      "title": "新和成:2026年5月15日投资者关系活动记录表",
+      "title_ch": "新和成:2026年5月15日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821752094",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-29 22:57:43:095",
+      "eiTime": "2026-04-29 22:57:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "324",
+      "title": "新和成:2026年4月29日投资者关系活动记录表",
+      "title_ch": "新和成:2026年4月29日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679357",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:366",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于开展原材料期货套期保值业务的公告",
+      "title_ch": "新和成:关于开展原材料期货套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679386",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002004001",
+          "column_name": "一季度报告全文(英文)"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:365",
+      "eiTime": "2026-04-28 18:06:14:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2026年第一季度报告(英文版)",
+      "title_ch": "",
+      "title_en": "新和成:2026年第一季度报告(英文版)"
+    },
+    {
+      "art_code": "AN202604281821679362",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:365",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第九届董事会第十九次会议决议公告",
+      "title_ch": "新和成:第九届董事会第十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679381",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:311",
+      "eiTime": "2026-04-28 18:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于开展原材料期货套期保值业务的可行性分析报告",
+      "title_ch": "新和成:关于开展原材料期货套期保值业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679374",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:310",
+      "eiTime": "2026-04-28 18:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "新和成:原材料期货套期保值业务管理制度(2026年4月)",
+      "title_ch": "新和成:原材料期货套期保值业务管理制度(2026年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679387",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:206",
+      "eiTime": "2026-04-28 18:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2026年一季度报告",
+      "title_ch": "新和成:2026年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821551608",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002002001",
+          "column_name": "年度报告全文(英文)"
+        }
+      ],
+      "display_time": "2026-04-24 18:04:14:506",
+      "eiTime": "2026-04-24 18:04:39:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年年度报告(英文版)",
+      "title_ch": "",
+      "title_en": "新和成:2025年年度报告(英文版)"
+    },
+    {
+      "art_code": "AN202604241821551618",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-24 18:04:14:439",
+      "eiTime": "2026-04-24 18:04:39:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年度环境、社会及治理(ESG)报告(英文版)",
+      "title_ch": "",
+      "title_en": "新和成:2025年度环境、社会及治理(ESG)报告(英文版)"
+    },
+    {
+      "art_code": "AN202604151821241495",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:882",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于购买董事、高级管理人员责任险的公告",
+      "title_ch": "新和成:关于购买董事、高级管理人员责任险的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241540",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:868",
+      "eiTime": "2026-04-15 18:23:48:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002001%26fn%3D%E6%96%B0%E5%92%8C%E6%88%90%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002001%26fn%3D%E6%96%B0%E5%92%8C%E6%88%90%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年年度报告",
+      "title_ch": "新和成:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241528",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:848",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:董事会对独立董事独立性的专项意见",
+      "title_ch": "新和成:董事会对独立董事独立性的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241512",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:832",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于续聘会计师事务所的公告",
+      "title_ch": "新和成:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241527",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:832",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于举行2025年度网上业绩说明会的通知",
+      "title_ch": "新和成:关于举行2025年度网上业绩说明会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241499",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:823",
+      "eiTime": "2026-04-15 18:24:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:审计委员会关于对会计师事务所2025年度履行监督职责情况的报告",
+      "title_ch": "新和成:审计委员会关于对会计师事务所2025年度履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241531",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:823",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年度内部控制审计报告",
+      "title_ch": "新和成:2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241510",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:806",
+      "eiTime": "2026-04-15 18:24:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年环境、社会及治理(ESG)报告",
+      "title_ch": "新和成:2025年环境、社会及治理(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241522",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:808",
+      "eiTime": "2026-04-15 18:23:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于2026年度日常关联交易预计的公告",
+      "title_ch": "新和成:关于2026年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241560",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:797",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "新和成:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241557",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:803",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于董事和高级管理人员2026年度薪酬方案的公告",
+      "title_ch": "新和成:关于董事和高级管理人员2026年度薪酬方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241554",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:780",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于开展外汇套期保值业务的公告",
+      "title_ch": "新和成:关于开展外汇套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241516",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:768",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年年度报告摘要",
+      "title_ch": "新和成:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241542",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:761",
+      "eiTime": "2026-04-15 18:23:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年度独立董事述职报告(季建阳)",
+      "title_ch": "新和成:2025年度独立董事述职报告(季建阳)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241562",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:758",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年度独立董事述职报告(沈玉平)",
+      "title_ch": "新和成:2025年度独立董事述职报告(沈玉平)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241492",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:752",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于召开2025年年度股东会的通知",
+      "title_ch": "新和成:关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241561",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:735",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于浙江新和成股份有限公司非经营性资金占用及其他关联资金往来的专项说明",
+      "title_ch": "新和成:关于浙江新和成股份有限公司非经营性资金占用及其他关联资金往来的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241548",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:697",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "新和成:非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241513",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:677",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于2025年度利润分配预案的公告",
+      "title_ch": "新和成:关于2025年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241525",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:670",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:浙江新和成股份有限公司对会计师事务所履职情况评估报告",
+      "title_ch": "新和成:浙江新和成股份有限公司对会计师事务所履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241538",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:664",
+      "eiTime": "2026-04-15 18:23:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于为控股子公司提供担保的公告",
+      "title_ch": "新和成:关于为控股子公司提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241504",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:662",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于以自有资金购买理财产品的公告",
+      "title_ch": "新和成:关于以自有资金购买理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241507",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:665",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年度独立董事述职报告(万峰)",
+      "title_ch": "新和成:2025年度独立董事述职报告(万峰)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241506",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:650",
+      "eiTime": "2026-04-15 18:23:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年度内部控制自我评价报告",
+      "title_ch": "新和成:2025年度内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241546",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:649",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于会计政策变更的公告",
+      "title_ch": "新和成:关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241526",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:610",
+      "eiTime": "2026-04-15 18:23:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年度独立董事述职报告(王洋)",
+      "title_ch": "新和成:2025年度独立董事述职报告(王洋)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241534",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:606",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:董事和高级管理人员薪酬管理制度(2026年4月)",
+      "title_ch": "新和成:董事和高级管理人员薪酬管理制度(2026年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241518",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:594",
+      "eiTime": "2026-04-15 18:24:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于开展票据池业务的公告",
+      "title_ch": "新和成:关于开展票据池业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241532",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:556",
+      "eiTime": "2026-04-15 18:24:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第九届董事会第十八次会议决议公告",
+      "title_ch": "新和成:第九届董事会第十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821241493",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-15 18:23:20:528",
+      "eiTime": "2026-04-15 18:23:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年年度审计报告",
+      "title_ch": "新和成:2025年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603201820659263",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-03-20 09:17:45:570",
+      "eiTime": "2026-03-20 09:17:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-20 12:00:00",
+      "source_type": "324",
+      "title": "新和成:2026年3月18日-19日投资者关系活动记录表",
+      "title_ch": "新和成:2026年3月18日-19日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602031819624667",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-02-03 17:05:04:331",
+      "eiTime": "2026-02-03 17:06:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-04 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2026年度第一期科技创新债券发行结果公告",
+      "title_ch": "新和成:2026年度第一期科技创新债券发行结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601261818428739",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-01-26 17:03:20:535",
+      "eiTime": "2026-01-26 17:04:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-27 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于第五期员工持股计划实施进展的公告",
+      "title_ch": "新和成:关于第五期员工持股计划实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601231818341030",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-01-23 21:56:09:680",
+      "eiTime": "2026-01-23 21:55:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-23 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2026年1月22日-23日投资者关系活动记录表",
+      "title_ch": "新 和 成:2026年1月22日-23日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601061816119881",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-01-06 17:28:05:397",
+      "eiTime": "2026-01-06 17:29:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-07 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于第五期员工持股计划实施进展的公告",
+      "title_ch": "新和成:关于第五期员工持股计划实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601041814692230",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-01-04 15:31:37:298",
+      "eiTime": "2026-01-04 15:32:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-05 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购公司股份进展暨回购完成的公告",
+      "title_ch": "新和成:关于回购公司股份进展暨回购完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811383266",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-30 18:25:18:547",
+      "eiTime": "2025-12-30 18:26:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于公司参与竞拍土地使用权的进展公告",
+      "title_ch": "新和成:关于公司参与竞拍土地使用权的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808724068",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-26 21:03:10:638",
+      "eiTime": "2025-12-26 21:04:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于非独立董事辞任暨选举职工代表董事的公告",
+      "title_ch": "新和成:关于非独立董事辞任暨选举职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808724067",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2025-12-26 21:03:10:638",
+      "eiTime": "2025-12-26 21:03:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第五期员工持股计划",
+      "title_ch": "新和成:第五期员工持股计划",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808724069",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-26 21:03:10:656",
+      "eiTime": "2025-12-26 21:03:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "331",
+      "title": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司2025年第三次临时股东大会的法律意见书",
+      "title_ch": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司2025年第三次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808723096",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-26 21:01:05:442",
+      "eiTime": "2025-12-26 21:02:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第九届董事会第十七次会议决议公告",
+      "title_ch": "新和成:第九届董事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808723097",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-26 21:01:05:437",
+      "eiTime": "2025-12-26 21:01:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年第三次临时股东大会决议公告",
+      "title_ch": "新和成:2025年第三次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512191803854259",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-19 18:11:07:302",
+      "eiTime": "2025-12-19 18:11:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-20 12:00:00",
+      "source_type": "331",
+      "title": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司第五期员工持股计划之法律意见书",
+      "title_ch": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司第五期员工持股计划之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512191803854261",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2025-12-19 18:11:07:288",
+      "eiTime": "2025-12-19 18:12:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-20 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第五期员工持股计划第一次持有人会议决议公告",
+      "title_ch": "新和成:第五期员工持股计划第一次持有人会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690038",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:510",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于聘任会计师事务所的公告",
+      "title_ch": "新和成:关于聘任会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690058",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:472",
+      "eiTime": "2025-12-10 17:42:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:对外投资管理制度(2025年12月)",
+      "title_ch": "新和成:对外投资管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690059",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:454",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关联交易决策制度(2025年12月)",
+      "title_ch": "新和成:关联交易决策制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690037",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:448",
+      "eiTime": "2025-12-10 17:42:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:董事会战略委员会议事规则(2025年12月)",
+      "title_ch": "新和成:董事会战略委员会议事规则(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690052",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:447",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:重大事项内部报告管理办法(2025年12月)",
+      "title_ch": "新和成:重大事项内部报告管理办法(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690029",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:439",
+      "eiTime": "2025-12-10 17:42:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:外汇套期保值业务管理制度(2025年12月)",
+      "title_ch": "新和成:外汇套期保值业务管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690039",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:437",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于召开2025年第三次临时股东大会的通知",
+      "title_ch": "新和成:关于召开2025年第三次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690042",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:434",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:信息披露管理制度(2025年12月)",
+      "title_ch": "新和成:信息披露管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690053",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:434",
+      "eiTime": "2025-12-10 17:42:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:董事会薪酬与考核委员会议事规则(2025年12月)",
+      "title_ch": "新和成:董事会薪酬与考核委员会议事规则(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690066",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:433",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:董事会审计委员会议事规则(2025年12月)",
+      "title_ch": "新和成:董事会审计委员会议事规则(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690067",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:411",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:投资者关系管理制度(2025年12月)",
+      "title_ch": "新和成:投资者关系管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690034",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:411",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:财务管理制度(2025年12月)",
+      "title_ch": "新和成:财务管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690030",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:411",
+      "eiTime": "2025-12-10 17:42:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:环境、社会和公司治理(ESG)管理制度(2025年12月)",
+      "title_ch": "新和成:环境、社会和公司治理(ESG)管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690056",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:405",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第五期员工持股计划(草案)摘要",
+      "title_ch": "新和成:第五期员工持股计划(草案)摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690047",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:399",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:董事、高级管理人员离职管理制度(2025年12月)",
+      "title_ch": "新和成:董事、高级管理人员离职管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690041",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:410",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:对外担保管理制度(2025年12月)",
+      "title_ch": "新和成:对外担保管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690050",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:398",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:筹资管理制度(2025年12月)",
+      "title_ch": "新和成:筹资管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690051",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:396",
+      "eiTime": "2025-12-10 17:42:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:银行间债券市场债务融资工具信息披露管理制度(2025年12月)",
+      "title_ch": "新和成:银行间债券市场债务融资工具信息披露管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690063",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        },
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:385",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第五期员工持股计划管理办法",
+      "title_ch": "新和成:第五期员工持股计划管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690040",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:373",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于修订《公司章程》的公告",
+      "title_ch": "新和成:关于修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690032",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:371",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:突发事件应急处理制度(2025年12月)",
+      "title_ch": "新和成:突发事件应急处理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690057",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:360",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:股东会议事规则(2025年12月)",
+      "title_ch": "新和成:股东会议事规则(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690043",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:351",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:董事会议事规则(2025年12月)",
+      "title_ch": "新和成:董事会议事规则(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690049",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:357",
+      "eiTime": "2025-12-10 17:42:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:董事会秘书工作制度(2025年12月)",
+      "title_ch": "新和成:董事会秘书工作制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690031",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:367",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:独立董事专门会议工作制度(2025年12月)",
+      "title_ch": "新和成:独立董事专门会议工作制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690033",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:357",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:内部控制制度(2025年12月)",
+      "title_ch": "新和成:内部控制制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690048",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:351",
+      "eiTime": "2025-12-10 17:42:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第九届监事会第十一次会议决议公告",
+      "title_ch": "新和成:第九届监事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690060",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:374",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:董事和高级管理人员所持本公司股份及其变动管理制度(2025年12月)",
+      "title_ch": "新和成:董事和高级管理人员所持本公司股份及其变动管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690054",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:342",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:审计委员会年报工作规程(2025年12月)",
+      "title_ch": "新和成:审计委员会年报工作规程(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690028",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:325",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:会计师事务所选聘制度(2025年12月)",
+      "title_ch": "新和成:会计师事务所选聘制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690055",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:339",
+      "eiTime": "2025-12-10 17:42:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:总经理工作细则(2025年12月)",
+      "title_ch": "新和成:总经理工作细则(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690036",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:330",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:对外捐赠及赞助制度(2025年12月)",
+      "title_ch": "新和成:对外捐赠及赞助制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690061",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:322",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第五期员工持股计划(草案)",
+      "title_ch": "新和成:第五期员工持股计划(草案)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690062",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:334",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:募集资金使用管理办法(2025年12月)",
+      "title_ch": "新和成:募集资金使用管理办法(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690064",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:340",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第九届董事会第十六次会议决议公告",
+      "title_ch": "新和成:第九届董事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690035",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:304",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:公司章程(2025年12月)",
+      "title_ch": "新和成:公司章程(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690065",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:282",
+      "eiTime": "2025-12-10 17:42:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:独立董事年报工作制度(2025年12月)",
+      "title_ch": "新和成:独立董事年报工作制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690046",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:300",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:内部审计制度(2025年12月)",
+      "title_ch": "新和成:内部审计制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690068",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:286",
+      "eiTime": "2025-12-10 17:42:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:独立董事制度(2025年12月)",
+      "title_ch": "新和成:独立董事制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690044",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:277",
+      "eiTime": "2025-12-10 17:41:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:内幕信息知情人登记管理制度(2025年12月)",
+      "title_ch": "新和成:内幕信息知情人登记管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797690045",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2025-12-10 17:41:07:223",
+      "eiTime": "2025-12-10 17:42:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "331",
+      "title": "新和成:董事会薪酬与考核委员会关于公司第五期员工持股计划的核查意见",
+      "title_ch": "新和成:董事会薪酬与考核委员会关于公司第五期员工持股计划的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512011791957374",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-12-01 18:58:09:332",
+      "eiTime": "2025-12-01 18:58:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-02 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购公司股份进展的公告",
+      "title_ch": "新和成:关于回购公司股份进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787253145",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-24 08:35:54:333",
+      "eiTime": "2025-11-24 08:35:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-24 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年11月21日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年11月21日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511141781310985",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-14 20:33:00:596",
+      "eiTime": "2025-11-14 20:32:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-14 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年11月13日-14日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年11月13日-14日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511121779961101",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-12 16:42:39:693",
+      "eiTime": "2025-11-12 16:42:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-12 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年11月11日-12日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年11月11日-12日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511061776289670",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-06 17:29:21:514",
+      "eiTime": "2025-11-06 17:29:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-06 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年11月5日-6日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年11月5日-6日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511031774423426",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-11-03 17:17:03:268",
+      "eiTime": "2025-11-03 17:18:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-04 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购公司股份进展的公告",
+      "title_ch": "新和成:关于回购公司股份进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770761760",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-28 20:08:41:229",
+      "eiTime": "2025-10-28 20:10:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第九届董事会第十五次会议决议公告",
+      "title_ch": "新和成:第九届董事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770761785",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002005001",
+          "column_name": "三季度报告全文（英文）"
+        }
+      ],
+      "display_time": "2025-10-28 20:08:40:828",
+      "eiTime": "2025-10-28 20:09:16:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年第三季度报告(英文版)",
+      "title_ch": "",
+      "title_en": "新和成:2025年第三季度报告(英文版)"
+    },
+    {
+      "art_code": "AN202510281770761018",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-10-28 20:08:40:599",
+      "eiTime": "2025-10-28 20:09:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于2025年度日常关联交易预计调整的公告",
+      "title_ch": "新和成:关于2025年度日常关联交易预计调整的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770761035",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-28 20:08:40:542",
+      "eiTime": "2025-10-28 20:09:28:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002001%26fn%3D%E6%96%B0%E5%92%8C%E6%88%90%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002001%26fn%3D%E6%96%B0%E5%92%8C%E6%88%90%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年三季度报告",
+      "title_ch": "新和成:2025年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510091759034544",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-10-09 20:43:31:249",
+      "eiTime": "2025-10-09 20:46:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-10 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025-0462025年半年度权益分派实施公告",
+      "title_ch": "新和成:2025-0462025年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510091759034545",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-10-09 20:43:31:203",
+      "eiTime": "2025-10-09 20:46:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-10 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025-045关于回购公司股份进展的公告",
+      "title_ch": "新和成:2025-045关于回购公司股份进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509121742431796",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-09-12 18:34:06:270",
+      "eiTime": "2025-09-12 18:35:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-13 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年第二次临时股东大会决议公告",
+      "title_ch": "新和成:2025年第二次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509121742431798",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-12 18:34:06:276",
+      "eiTime": "2025-09-12 18:34:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-13 12:00:00",
+      "source_type": "331",
+      "title": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司2025年第二次临时股东大会的法律意见书",
+      "title_ch": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司2025年第二次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509051739103147",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-05 08:59:01:157",
+      "eiTime": "2025-09-05 08:58:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-05 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年9月4日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年9月4日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509011737712059",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-09-01 18:27:07:995",
+      "eiTime": "2025-09-01 18:28:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-02 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购公司股份进展的公告",
+      "title_ch": "新和成:关于回购公司股份进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736568814",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-08-29 21:22:24:901",
+      "eiTime": "2025-08-29 21:22:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年8月29日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年8月29日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735538011",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2025-08-27 21:31:14:436",
+      "eiTime": "2025-08-27 21:31:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "新和成:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "新和成:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735538020",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002003001",
+          "column_name": "半年度报告全文(英文)"
+        }
+      ],
+      "display_time": "2025-08-27 21:31:14:439",
+      "eiTime": "2025-08-27 21:31:42:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年半年度报告(英文版)",
+      "title_ch": "",
+      "title_en": "新和成:2025年半年度报告(英文版)"
+    },
+    {
+      "art_code": "AN202508271735538012",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002005",
+          "column_name": "半年度财务报告"
+        }
+      ],
+      "display_time": "2025-08-27 21:31:14:430",
+      "eiTime": "2025-08-27 21:31:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年半年度财务报告",
+      "title_ch": "新和成:2025年半年度财务报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735538015",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-27 21:31:14:432",
+      "eiTime": "2025-08-27 21:31:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "新和成:半年报董事会决议公告",
+      "title_ch": "新和成:半年报董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735538003",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-27 21:31:14:414",
+      "eiTime": "2025-08-27 21:31:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于召开2025年第二次临时股东大会的通知",
+      "title_ch": "新和成:关于召开2025年第二次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735538021",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-27 21:31:14:594",
+      "eiTime": "2025-08-27 21:31:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年半年度报告摘要",
+      "title_ch": "新和成:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735538013",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-08-27 21:31:14:582",
+      "eiTime": "2025-08-27 21:32:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年半年度利润分配预案",
+      "title_ch": "新和成:2025年半年度利润分配预案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735538005",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-27 21:31:14:375",
+      "eiTime": "2025-08-27 21:31:42:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002001%26fn%3D%E6%96%B0%E5%92%8C%E6%88%90%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002001%26fn%3D%E6%96%B0%E5%92%8C%E6%88%90%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年半年度报告",
+      "title_ch": "新和成:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735538001",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-27 21:31:05:559",
+      "eiTime": "2025-08-27 21:31:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于注册发行债务融资工具的公告",
+      "title_ch": "新和成:关于注册发行债务融资工具的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508041721374581",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-08-04 17:17:06:447",
+      "eiTime": "2025-08-04 17:18:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-05 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购公司股份进展的公告",
+      "title_ch": "新和成:关于回购公司股份进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507011701054679",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "2025-07-01 18:14:05:454",
+      "eiTime": "2025-07-01 18:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-02 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年半年度业绩预告",
+      "title_ch": "新和成:2025年半年度业绩预告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700449521",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-06-30 18:33:19:328",
+      "eiTime": "2025-06-30 18:34:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-01 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购公司股份进展的公告",
+      "title_ch": "新和成:关于回购公司股份进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698537148",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-06-27 14:05:36:919",
+      "eiTime": "2025-06-27 14:05:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-27 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年6月26日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年6月26日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697415783",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 17:34:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于第四期员工持股计划出售完毕暨终止的公告",
+      "title_ch": "新和成:关于第四期员工持股计划出售完毕暨终止的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506171692641045",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-17 17:44:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-18 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于董事、董事会秘书增持公司股份结果的公告",
+      "title_ch": "新和成:关于董事、董事会秘书增持公司股份结果的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690227308",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 16:29:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于参与竞拍土地使用权的进展公告",
+      "title_ch": "新和成:关于参与竞拍土地使用权的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506061685835411",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-06 13:57:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-06 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年6月5日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年6月5日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506031684147758",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-03 17:04:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-04 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购股份的进展公告",
+      "title_ch": "新和成:关于回购股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681865051",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:44:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年5月29日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年5月29日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505191675561062",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-19 20:45:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-20 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于参与竞拍土地使用权的公告",
+      "title_ch": "新和成:关于参与竞拍土地使用权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505191675558048",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-19 20:41:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-20 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第九届董事会第十三次会议决议公告",
+      "title_ch": "新和成:第九届董事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505131672257290",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-13 19:03:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-14 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年年度权益分派实施公告",
+      "title_ch": "新和成:2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505081669533651",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-08 18:55:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-09 12:00:00",
+      "source_type": "331",
+      "title": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司2024年年度股东大会的法律意见书",
+      "title_ch": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司2024年年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505081669533625",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-08 18:53:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-09 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年年度股东大会决议公告",
+      "title_ch": "新和成:2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505091669976378",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-09 14:21:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-08 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年5月7日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年5月7日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505081669616784",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-08 22:35:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-08 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年5月8日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年5月8日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505061668418262",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-06 18:13:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-07 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购公司股份进展暨首次回购公司股份的公告",
+      "title_ch": "新和成:关于回购公司股份进展暨首次回购公司股份的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543549",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:57:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年4月29日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年4月29日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663923826",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002004001",
+          "column_name": "一季度报告全文(英文)"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 18:01:47:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年第一季度报告(英文版)",
+      "title_ch": "",
+      "title_en": "新和成:2025年第一季度报告(英文版)"
+    },
+    {
+      "art_code": "AN202504281663923825",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 18:01:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年一季度报告",
+      "title_ch": "新和成:2025年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658498024",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:13:26:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年度环境、社会及公司治理(ESG)报告(英文版)",
+      "title_ch": "",
+      "title_en": "新和成:2024年度环境、社会及公司治理(ESG)报告(英文版)"
+    },
+    {
+      "art_code": "AN202504181658498033",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002002001",
+          "column_name": "年度报告全文(英文)"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:12:57:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年年度报告(英文版)",
+      "title_ch": "",
+      "title_en": "新和成:2024年年度报告(英文版)"
+    },
+    {
+      "art_code": "AN202504181658498019",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:12:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购股份事项前十名股东持股信息的公告",
+      "title_ch": "新和成:关于回购股份事项前十名股东持股信息的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658498020",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009002001",
+          "column_name": "回购报告书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:12:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "新和成:回购股份报告书",
+      "title_ch": "新和成:回购股份报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437119",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:21:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年度环境、社会及公司治理(ESG)报告",
+      "title_ch": "新和成:2024年度环境、社会及公司治理(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437113",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年独立董事述职报告(王洋)",
+      "title_ch": "新和成:2024年独立董事述职报告(王洋)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437122",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年独立董事述职报告(万峰)",
+      "title_ch": "新和成:2024年独立董事述职报告(万峰)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437125",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年独立董事述职报告(沈玉平)",
+      "title_ch": "新和成:2024年独立董事述职报告(沈玉平)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437121",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:中信建投证券股份有限公司关于浙江新和成股份有限公司2024年度募集资金存放与使用情况的专项核查意见",
+      "title_ch": "新和成:中信建投证券股份有限公司关于浙江新和成股份有限公司2024年度募集资金存放与使用情况的专项核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437117",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年年度审计报告",
+      "title_ch": "新和成:2024年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437126",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:内部控制自我评价报告",
+      "title_ch": "新和成:内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437115",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001005",
+          "column_name": "年度财务报告"
+        },
+        {
+          "column_code": "001001001005001",
+          "column_name": "财务报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年年度财务报告",
+      "title_ch": "新和成:2024年年度财务报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437114",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "新和成:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437111",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002001%26fn%3D%E6%96%B0%E5%92%8C%E6%88%90%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002001%26fn%3D%E6%96%B0%E5%92%8C%E6%88%90%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年年度报告",
+      "title_ch": "新和成:2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437123",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于举行2024年度网上业绩说明会的通知",
+      "title_ch": "新和成:关于举行2024年度网上业绩说明会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437118",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于购买董监高责任险的公告",
+      "title_ch": "新和成:关于购买董监高责任险的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437116",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于会计政策变更的公告",
+      "title_ch": "新和成:关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437120",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于以自有资金购买理财产品的公告",
+      "title_ch": "新和成:关于以自有资金购买理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437112",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于2025年度日常关联交易预计的公告",
+      "title_ch": "新和成:关于2025年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437128",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于开展外汇套期保值业务的公告",
+      "title_ch": "新和成:关于开展外汇套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437124",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年第一季度业绩预告",
+      "title_ch": "新和成:2025年第一季度业绩预告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437127",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:20:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于2024年度利润分配预案的公告",
+      "title_ch": "新和成:关于2024年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437094",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:董事会对独立董事独立性评估的专项意见",
+      "title_ch": "新和成:董事会对独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437090",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001001",
+          "column_name": "回购预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购公司股份方案的公告",
+      "title_ch": "新和成:关于回购公司股份方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437092",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        },
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:年度募集资金使用情况专项说明",
+      "title_ch": "新和成:年度募集资金使用情况专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437088",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于开展票据池业务的公告",
+      "title_ch": "新和成:关于开展票据池业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437087",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:年度关联方资金占用专项审计报告",
+      "title_ch": "新和成:年度关联方资金占用专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437091",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:年度股东大会通知",
+      "title_ch": "新和成:年度股东大会通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437082",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:内部控制审计报告",
+      "title_ch": "新和成:内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437085",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年度独立董事述职报告(季建阳)",
+      "title_ch": "新和成:2024年度独立董事述职报告(季建阳)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437084",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:市值管理制度(2025年04月)",
+      "title_ch": "新和成:市值管理制度(2025年04月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437083",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:监事会决议公告",
+      "title_ch": "新和成:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437086",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:年度募集资金使用鉴证报告",
+      "title_ch": "新和成:年度募集资金使用鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437089",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:董事会决议公告",
+      "title_ch": "新和成:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437093",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于为控股子公司提供担保的公告",
+      "title_ch": "新和成:关于为控股子公司提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656437081",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 19:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年年度报告摘要",
+      "title_ch": "新和成:2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504081653280444",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-08 17:02:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-09 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于实际控制人、董事长提议回购公司部分股份的提示性公告",
+      "title_ch": "新和成:关于实际控制人、董事长提议回购公司部分股份的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644378723",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 19:04:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-14 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年3月13日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年3月13日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502271643568542",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-27 18:35:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-27 12:00:00",
+      "source_type": "324",
+      "title": "新 和 成:2025年2月27日投资者关系活动记录表",
+      "title_ch": "新 和 成:2025年2月27日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501211642407704",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-21 17:23:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-22 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年度业绩预告",
+      "title_ch": "新和成:2024年度业绩预告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501171642017304",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008001",
+          "column_name": "保荐代表人（机构）变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-17 15:57:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-18 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于变更持续督导保荐代表人的公告",
+      "title_ch": "新和成:关于变更持续督导保荐代表人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501141641922257",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-14 18:31:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-15 12:00:00",
+      "source_type": "331",
+      "title": "新和成:特别分红权益分派实施公告",
+      "title_ch": "新和成:特别分红权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501071641839128",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-07 16:51:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-08 12:00:00",
+      "source_type": "331",
+      "title": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_ch": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501071641839133",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-07 16:51:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-08 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2025年第一次临时股东大会决议公告",
+      "title_ch": "新和成:2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412251641426261",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-25 17:29:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-26 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于第四期员工持股计划存续期即将届满的提示性公告",
+      "title_ch": "新和成:关于第四期员工持股计划存续期即将届满的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412181641347961",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-18 17:43:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-19 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于召开2025年第一次临时股东大会的通知",
+      "title_ch": "新和成:关于召开2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412181641347963",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-18 17:43:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-19 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于特别分红方案的公告",
+      "title_ch": "新和成:关于特别分红方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412181641347960",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-18 17:44:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-19 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第九届董事会第十次会议决议公告",
+      "title_ch": "新和成:第九届董事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412161641314838",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        },
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-16 16:57:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-17 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于回购股份注销完成暨股份变动的公告",
+      "title_ch": "新和成:关于回购股份注销完成暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412041641180165",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-04 17:57:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-05 12:00:00",
+      "source_type": "331",
+      "title": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司2024年第二次临时股东大会的法律意见书",
+      "title_ch": "新和成:浙江天册律师事务所关于浙江新和成股份有限公司2024年第二次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412041641180166",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-04 17:57:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-05 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于注销回购股份暨减少注册资本的债权人通知公告",
+      "title_ch": "新和成:关于注销回购股份暨减少注册资本的债权人通知公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412041641180164",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-04 17:58:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-05 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年第二次临时股东大会决议公告",
+      "title_ch": "新和成:2024年第二次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411181640941950",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-18 18:13:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-19 12:00:00",
+      "source_type": "331",
+      "title": "新和成:公司章程(2024年11月)",
+      "title_ch": "新和成:公司章程(2024年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411181640941959",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-18 18:13:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-19 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于召开2024年第二次临时股东大会的通知",
+      "title_ch": "新和成:关于召开2024年第二次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411181640941955",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-18 18:13:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-19 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于变更回购股份用途并注销的公告",
+      "title_ch": "新和成:关于变更回购股份用途并注销的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411181640941957",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-18 18:13:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-19 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于减少注册资本并修订《公司章程》的公告",
+      "title_ch": "新和成:关于减少注册资本并修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411181640941965",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-18 18:13:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-19 12:00:00",
+      "source_type": "331",
+      "title": "新和成:第九届董事会第九次会议决议公告",
+      "title_ch": "新和成:第九届董事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410231640441313",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-23 18:45:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-24 12:00:00",
+      "source_type": "331",
+      "title": "新和成:全面预算管理制度",
+      "title_ch": "新和成:全面预算管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410231640441311",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002005001",
+          "column_name": "三季度报告全文（英文）"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-23 18:45:34:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2024-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-24 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年第三季度报告(英文版)",
+      "title_ch": "",
+      "title_en": "新和成:2024年第三季度报告(英文版)"
+    },
+    {
+      "art_code": "AN202410231640441327",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-23 18:45:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-24 12:00:00",
+      "source_type": "331",
+      "title": "新和成:关于2024年度日常关联交易预计调整的公告",
+      "title_ch": "新和成:关于2024年度日常关联交易预计调整的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410231640441331",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-23 18:45:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-24 12:00:00",
+      "source_type": "331",
+      "title": "新和成:董事会决议公告",
+      "title_ch": "新和成:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410231640441332",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "10880014354650",
+          "market_code": "0",
+          "short_name": "新和成",
+          "stock_code": "002001"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-23 18:45:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-24 12:00:00",
+      "source_type": "331",
+      "title": "新和成:2024年三季度报告",
+      "title_ch": "新和成:2024年三季度报告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 227,
+  "last_query_fetched": 227
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "date": "2025-11-14",
+    "symbol": "603345.SS",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2025-12-19",
+    "symbol": "002179.SZ",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2025-12-22",
+    "symbol": "600600.SS",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-01-07",
+    "symbol": "600436.SS",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-02-06",
+    "symbol": "000423.SZ",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-02-09",
+    "symbol": "002594.SZ",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-02-10",
+    "symbol": "002594.SZ",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-02-11",
+    "symbol": "002594.SZ",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-03-31",
+    "symbol": "300760.SZ",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-06-16",
+    "symbol": "000858.SZ",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-07-16",
+    "symbol": "002304.SZ",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-08-06",
+    "symbol": "603501.SS",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-08-07",
+    "symbol": "603501.SS",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-08-26",
+    "symbol": "601689.SS",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-09-02",
+    "symbol": "002032.SZ",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-09-02",
+    "symbol": "002304.SZ",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  },
+  {
+    "date": "2026-09-22",
+    "symbol": "603160.SS",
+    "reason": "目标仓位不足一手",
+    "side": "buy"
+  }
+]

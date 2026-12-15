@@ -1,0 +1,125 @@
+[
+  {
+    "symbol": "000333.SZ",
+    "source": {
+      "name": "000333-2024",
+      "url": "https://ea-cdn.eurolandir.com/press-releases-attachments./3545565/0239dbe8-ee73-4c87-af3f-3e3ec40bcb0b.PDF",
+      "sha256": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+      "pages": 295
+    },
+    "original_facts": {
+      "file": "000333-2024.pdf",
+      "notice": "2025-03-29",
+      "pages": [
+        9,
+        10,
+        136,
+        156,
+        157,
+        158,
+        295
+      ],
+      "units": "CNY; financial tables originally CNY thousands",
+      "parent": 38537237000.0,
+      "core": 35741418000.0,
+      "eps": 5.44,
+      "core_eps": 5.04,
+      "roe": 21.29,
+      "cashflow": 60511572000.0,
+      "shares": 7655955883.0,
+      "equity": 216750057000.0,
+      "assets": 604351853000.0,
+      "liabilities": 376684462000.0,
+      "prior_core": 32974908000.0,
+      "revenue": 409084266000.0,
+      "prior_revenue": 373709804000.0
+    },
+    "original_row": {
+      "REPORT_DATE": "2024-12-31 00:00:00",
+      "NOTICE_DATE": "2025-03-29 00:00:00",
+      "UPDATE_DATE": "2025-03-29 00:00:00",
+      "PARENTNETPROFIT": 38537237000.0,
+      "KCFJCXSYJLR": 35741418000.0,
+      "EPSJB": 5.44,
+      "EPSKCJB": 5.04,
+      "ROEJQ": 21.29,
+      "BPS": 28.311299113059427,
+      "MGJYXJJE": 7.903855890074491,
+      "ZCFZL": 62.32866832957323,
+      "KCFJCXSYJLRTZ": 8.389742891776987,
+      "TOTALOPERATEREVETZ": 9.465757018245103
+    },
+    "vendor_difference": {
+      "PARENTNETPROFIT": 0.0,
+      "KCFJCXSYJLR": 0.0,
+      "EPSJB": 0.0,
+      "EPSKCJB": 0.0,
+      "ROEJQ": 0.0,
+      "BPS": -4.32659426508053e-07,
+      "MGJYXJJE": -1.207884903209333e-07,
+      "ZCFZL": 2.6766144856082974e-11,
+      "KCFJCXSYJLRTZ": 1.4210854715202004e-14,
+      "TOTALOPERATEREVETZ": -1.0302869668521453e-13
+    }
+  },
+  {
+    "symbol": "600900.SS",
+    "source": {
+      "name": "600900-2024",
+      "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2025-04-30/185241_20250430_YVDL.pdf",
+      "sha256": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+      "pages": 262
+    },
+    "original_facts": {
+      "file": "600900-2024.pdf",
+      "notice": "2025-04-30",
+      "pages": [
+        2,
+        5,
+        6,
+        89
+      ],
+      "units": "CNY",
+      "parent": 32496172808.65,
+      "core": 32507551977.06,
+      "eps": 1.3281,
+      "core_eps": 1.3286,
+      "roe": 15.71,
+      "cashflow": 59648468284.22,
+      "shares": 24468217716.0,
+      "equity": 210288410895.97,
+      "assets": 566071979792.34,
+      "liabilities": 344116086078.58,
+      "prior_core": 27508231223.76,
+      "revenue": 84491870566.52,
+      "prior_revenue": 78143535736.1
+    },
+    "original_row": {
+      "REPORT_DATE": "2024-12-31 00:00:00",
+      "NOTICE_DATE": "2025-04-30 00:00:00",
+      "UPDATE_DATE": "2025-04-30 00:00:00",
+      "PARENTNETPROFIT": 32496172808.65,
+      "KCFJCXSYJLR": 32507551977.06,
+      "EPSJB": 1.3281,
+      "EPSKCJB": 1.3286,
+      "ROEJQ": 15.71,
+      "BPS": 8.594349344801703,
+      "MGJYXJJE": 2.437793752554985,
+      "ZCFZL": 60.790164212829765,
+      "KCFJCXSYJLRTZ": 18.17390842993163,
+      "TOTALOPERATEREVETZ": 8.1239411176109
+    },
+    "vendor_difference": {
+      "PARENTNETPROFIT": 0.0,
+      "KCFJCXSYJLR": 0.0,
+      "EPSJB": 0.0,
+      "EPSKCJB": 0.0,
+      "ROEJQ": 0.0,
+      "BPS": 2.9665159217984183e-13,
+      "MGJYXJJE": 1.509903313490213e-14,
+      "ZCFZL": 0.012885080770232094,
+      "KCFJCXSYJLRTZ": 3.694822225952521e-13,
+      "TOTALOPERATEREVETZ": 9.947598300641403e-14
+    }
+  }
+]

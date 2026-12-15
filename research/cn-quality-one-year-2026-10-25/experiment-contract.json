@@ -1,0 +1,47 @@
+{
+  "start": "2025-10-24",
+  "split": "2026-07-01",
+  "end": "2026-10-23",
+  "initial_cash": 1000000,
+  "experiments": {
+    "baseline": {
+      "harvest": false,
+      "params": {}
+    },
+    "direct20": {
+      "harvest": false,
+      "params": {
+        "entry_mode": "direct"
+      }
+    },
+    "entry15": {
+      "harvest": false,
+      "params": {
+        "entry_discount": 0.15,
+        "min_upside": 0.15
+      }
+    },
+    "harvest20": {
+      "harvest": true,
+      "params": {}
+    },
+    "harvest15": {
+      "harvest": true,
+      "params": {
+        "entry_discount": 0.15,
+        "min_upside": 0.15
+      }
+    },
+    "harvest25": {
+      "harvest": true,
+      "params": {
+        "entry_discount": 0.25
+      }
+    }
+  },
+  "objective": "train return - 0.5 * absolute drawdown; >=5 fills; drawdown<=12%; improvement>=0.2pp",
+  "selection_data": "announcement_approximate through day before split only",
+  "test_status": "chronologically withheld from parameter selection, previously observed historical market; not prospective/unseen data",
+  "active_parameters_modified": false,
+  "source_snapshot": "20261024T152126415988Z"
+}

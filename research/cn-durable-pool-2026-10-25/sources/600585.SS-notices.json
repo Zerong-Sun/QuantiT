@@ -1,0 +1,6821 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610151830509915",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-10-15 16:31:15:476",
+      "eiTime": "2026-10-15 16:30:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-16 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于公司高级管理人员离任的公告",
+      "title_ch": "海螺水泥:关于公司高级管理人员离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610131830408826",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-13 17:01:54:612",
+      "eiTime": "2026-10-13 17:01:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-14 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事會會議通告",
+      "title_ch": "海螺水泥:董事會會議通告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609301830054096",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-30 19:03:42:572",
+      "eiTime": "2026-09-30 19:03:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-01 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:關連交易:附屬公司收購股權",
+      "title_ch": "海螺水泥:關連交易:附屬公司收購股權",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609241829865224",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-24 17:08:45:535",
+      "eiTime": "2026-09-24 17:08:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609231829804739",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-23 17:37:36:560",
+      "eiTime": "2026-09-23 17:37:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-24 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609221829761809",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-09-22 17:59:19:231",
+      "eiTime": "2026-09-22 17:58:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-23 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2026年半年度权益分派实施公告",
+      "title_ch": "海螺水泥:2026年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609221829761807",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-09-22 17:59:15:666",
+      "eiTime": "2026-09-22 17:58:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-23 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:北京市竞天公诚律师事务所关于安徽海螺水泥股份有限公司差异化权益分派相关事项之法律意见书",
+      "title_ch": "海螺水泥:北京市竞天公诚律师事务所关于安徽海螺水泥股份有限公司差异化权益分派相关事项之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609221829761808",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011099",
+          "column_name": "其他担保公告"
+        }
+      ],
+      "display_time": "2026-09-22 17:58:36:699",
+      "eiTime": "2026-09-22 17:58:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-23 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于担保实施进展的公告",
+      "title_ch": "海螺水泥:关于担保实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609221829761402",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-22 17:47:30:618",
+      "eiTime": "2026-09-22 17:47:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-23 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609211829724338",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-21 17:45:54:394",
+      "eiTime": "2026-09-21 17:45:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-22 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609181829617495",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-18 16:51:42:698",
+      "eiTime": "2026-09-18 16:51:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-19 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609171829517975",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-17 17:30:24:522",
+      "eiTime": "2026-09-17 17:29:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-18 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609161829466747",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-16 17:57:54:626",
+      "eiTime": "2026-09-16 17:55:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-17 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609161829463312",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-09-16 16:21:36:658",
+      "eiTime": "2026-09-16 16:21:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-17 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于公司高级管理人员变动的公告",
+      "title_ch": "海螺水泥:关于公司高级管理人员变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609151829418177",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-15 17:55:18:718",
+      "eiTime": "2026-09-15 17:50:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-16 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609141829373955",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-14 17:32:51:549",
+      "eiTime": "2026-09-14 17:32:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-15 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609111829272084",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-11 17:01:57:595",
+      "eiTime": "2026-09-11 17:01:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-12 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609101829232669",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-10 18:31:57:481",
+      "eiTime": "2026-09-10 18:31:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-11 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609091829175363",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-09 17:36:09:536",
+      "eiTime": "2026-09-09 17:35:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-10 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609081829134179",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-08 17:33:51:594",
+      "eiTime": "2026-09-08 17:33:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-09 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609071829100801",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-07 17:30:09:480",
+      "eiTime": "2026-09-07 17:29:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-08 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609041829015476",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-04 16:33:17:190",
+      "eiTime": "2026-09-04 16:01:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-05 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "海螺水泥:关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609031828964235",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-03 17:46:06:644",
+      "eiTime": "2026-09-03 17:41:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-04 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609021828930110",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-02 17:50:18:502",
+      "eiTime": "2026-09-02 17:49:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-03 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609011828883263",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-01 17:06:28:009",
+      "eiTime": "2026-09-01 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-02 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608311828817873",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-31 17:41:21:572",
+      "eiTime": "2026-08-31 17:40:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-01 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828635406",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-28 18:01:30:855",
+      "eiTime": "2026-08-28 18:00:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828549352",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-27 18:15:51:612",
+      "eiTime": "2026-08-27 18:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828488016",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        },
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        },
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-08-26 17:52:42:694",
+      "eiTime": "2026-08-26 17:52:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于A股股份回购实施结果暨股份变动的公告",
+      "title_ch": "海螺水泥:关于A股股份回购实施结果暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828487784",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-26 17:49:06:610",
+      "eiTime": "2026-08-26 17:48:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会决议公告",
+      "title_ch": "海螺水泥:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828487776",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-26 17:49:06:577",
+      "eiTime": "2026-08-26 17:48:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于会计政策变更的公告",
+      "title_ch": "海螺水泥:关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828487778",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-26 17:49:06:605",
+      "eiTime": "2026-08-26 17:48:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:未来三年股东分红回报规划(2025-2027年度)(修订稿)",
+      "title_ch": "海螺水泥:未来三年股东分红回报规划(2025-2027年度)(修订稿)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828487777",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        }
+      ],
+      "display_time": "2026-08-26 17:49:06:635",
+      "eiTime": "2026-08-26 17:48:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于调整2026年度委托理财额度的公告",
+      "title_ch": "海螺水泥:关于调整2026年度委托理财额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828487780",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-08-26 17:49:06:650",
+      "eiTime": "2026-08-26 17:48:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2026年度中期利润分配方案公告",
+      "title_ch": "海螺水泥:2026年度中期利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828487779",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-26 17:49:06:612",
+      "eiTime": "2026-08-26 17:48:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2026年半年度报告摘要",
+      "title_ch": "海螺水泥:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828487783",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-26 17:48:33:561",
+      "eiTime": "2026-08-26 17:48:06:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600585%26fn%3D%E6%B5%B7%E8%9E%BA%E6%B0%B4%E6%B3%A5%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600585%26fn%3D%E6%B5%B7%E8%9E%BA%E6%B0%B4%E6%B3%A5%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2026年半年度报告",
+      "title_ch": "海螺水泥:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828415323",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-25 17:27:30:833",
+      "eiTime": "2026-08-25 17:27:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828364014",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-24 17:02:15:494",
+      "eiTime": "2026-08-24 17:01:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608211828271735",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-21 17:57:06:589",
+      "eiTime": "2026-08-21 17:56:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608201828208278",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-20 17:27:54:629",
+      "eiTime": "2026-08-20 17:27:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-21 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608191828157477",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-19 17:18:09:571",
+      "eiTime": "2026-08-19 17:17:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-20 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828110490",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-18 17:01:42:834",
+      "eiTime": "2026-08-18 17:01:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828052162",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-17 16:48:42:591",
+      "eiTime": "2026-08-17 16:48:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露报表",
+      "title_ch": "海螺水泥:翌日披露报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608131827941280",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-13 17:05:15:451",
+      "eiTime": "2026-08-13 17:04:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-14 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事會會議通告",
+      "title_ch": "海螺水泥:董事會會議通告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608131827941281",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-13 17:04:39:867",
+      "eiTime": "2026-08-13 17:04:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-14 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露报表",
+      "title_ch": "海螺水泥:翌日披露报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608121827906903",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-12 17:32:06:549",
+      "eiTime": "2026-08-12 17:31:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-13 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608111827859779",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-11 17:15:06:825",
+      "eiTime": "2026-08-11 17:14:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-12 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608101827809313",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-10 17:24:03:389",
+      "eiTime": "2026-08-10 17:23:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-11 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608071827754086",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-07 17:30:42:585",
+      "eiTime": "2026-08-07 17:30:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-08 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608061827713842",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-06 17:00:57:495",
+      "eiTime": "2026-08-06 17:00:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-07 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608051827672669",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-05 17:24:27:514",
+      "eiTime": "2026-08-05 17:24:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-06 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608041827625025",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-04 18:03:27:682",
+      "eiTime": "2026-08-04 18:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-05 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608031827589267",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-03 17:28:42:454",
+      "eiTime": "2026-08-03 17:28:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-04 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608031827587917",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-08-03 17:05:30:453",
+      "eiTime": "2026-08-03 17:05:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-04 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于A股股份回购进展的公告",
+      "title_ch": "海螺水泥:关于A股股份回购进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607311827530632",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-31 17:25:18:590",
+      "eiTime": "2026-07-31 17:24:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-01 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607301827491243",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-30 17:16:06:562",
+      "eiTime": "2026-07-30 17:15:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-31 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607291827457520",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-29 17:45:24:484",
+      "eiTime": "2026-07-29 17:45:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607281827421098",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-28 17:31:00:731",
+      "eiTime": "2026-07-28 17:30:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-29 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607271827385588",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-27 17:02:00:448",
+      "eiTime": "2026-07-27 17:01:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-28 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607241827320846",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-24 17:53:15:597",
+      "eiTime": "2026-07-24 17:52:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607231827290544",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-23 17:36:24:600",
+      "eiTime": "2026-07-23 17:36:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-24 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607221827259561",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-22 17:42:27:635",
+      "eiTime": "2026-07-22 17:41:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-23 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607211827213637",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-21 17:52:27:876",
+      "eiTime": "2026-07-21 17:51:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-22 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607201827152258",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-20 18:41:24:506",
+      "eiTime": "2026-07-20 18:40:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-21 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607201827150590",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-07-20 18:14:42:656",
+      "eiTime": "2026-07-20 18:14:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-21 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于A股股份回购进展的公告",
+      "title_ch": "海螺水泥:关于A股股份回购进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607171827059028",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-17 17:41:49:104",
+      "eiTime": "2026-07-17 17:41:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-18 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607161827027111",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-16 17:47:27:504",
+      "eiTime": "2026-07-16 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-17 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607151826992108",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-15 17:34:45:507",
+      "eiTime": "2026-07-15 17:34:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-16 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607141826959911",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-14 17:32:45:648",
+      "eiTime": "2026-07-14 17:32:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-15 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607131826930704",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-13 17:42:34:012",
+      "eiTime": "2026-07-13 17:41:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-14 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607131826929965",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-07-13 17:28:57:604",
+      "eiTime": "2026-07-13 17:28:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-14 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于实施A股回购股份注销暨股本变动的公告",
+      "title_ch": "海螺水泥:关于实施A股回购股份注销暨股本变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607101826877320",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-10 17:53:42:663",
+      "eiTime": "2026-07-10 17:53:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-11 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607091826847667",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-09 17:59:45:603",
+      "eiTime": "2026-07-09 17:59:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-10 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826818879",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-08 18:05:21:498",
+      "eiTime": "2026-07-08 18:04:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607071826774547",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-07 17:32:24:531",
+      "eiTime": "2026-07-07 17:31:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-08 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607061826750215",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-06 18:37:30:318",
+      "eiTime": "2026-07-06 18:37:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-07 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607031826700368",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-03 17:58:54:778",
+      "eiTime": "2026-07-03 17:58:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-04 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607031826700324",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-07-03 17:56:21:749",
+      "eiTime": "2026-07-03 17:56:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-04 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于A股股份回购进展的公告",
+      "title_ch": "海螺水泥:关于A股股份回购进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607031826700325",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-07-03 17:55:48:946",
+      "eiTime": "2026-07-03 17:55:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-04 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于公司职工董事变更的公告",
+      "title_ch": "海螺水泥:关于公司职工董事变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607021826669442",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-02 21:30:54:817",
+      "eiTime": "2026-07-02 21:30:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-03 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607021826669364",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-07-02 21:22:06:707",
+      "eiTime": "2026-07-02 21:21:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-03 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于收购资产暨关联交易的公告",
+      "title_ch": "海螺水泥:关于收购资产暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606301826594693",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-30 17:55:01:053",
+      "eiTime": "2026-06-30 17:54:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-01 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606291826542432",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-29 18:03:27:543",
+      "eiTime": "2026-06-29 18:02:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824666841",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-26 18:04:18:693",
+      "eiTime": "2026-06-26 18:03:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606251823854645",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-25 18:34:57:601",
+      "eiTime": "2026-06-25 18:34:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-26 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606251823854208",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-25 18:26:57:624",
+      "eiTime": "2026-06-25 18:26:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-26 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:北京市竞天公诚律师事务所关于安徽海螺水泥股份有限公司差异化权益分派相关事项之法律意见书",
+      "title_ch": "海螺水泥:北京市竞天公诚律师事务所关于安徽海螺水泥股份有限公司差异化权益分派相关事项之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606251823854209",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-06-25 18:25:12:558",
+      "eiTime": "2026-06-25 18:24:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-26 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年年度末期权益分派实施公告",
+      "title_ch": "海螺水泥:2025年年度末期权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606241823814103",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011099",
+          "column_name": "其他担保公告"
+        }
+      ],
+      "display_time": "2026-06-24 18:01:12:712",
+      "eiTime": "2026-06-24 18:00:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于担保实施进展的公告",
+      "title_ch": "海螺水泥:关于担保实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606241823814101",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-24 18:00:36:656",
+      "eiTime": "2026-06-24 18:00:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:關連交易:收購海螺設計院100%股權",
+      "title_ch": "海螺水泥:關連交易:收購海螺設計院100%股權",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606041823251251",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-04 17:36:54:833",
+      "eiTime": "2026-06-04 17:36:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823211405",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-03 18:37:00:663",
+      "eiTime": "2026-06-03 18:36:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823211404",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-03 18:35:18:629",
+      "eiTime": "2026-06-03 18:34:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:須予披露的交易:認購理財產品",
+      "title_ch": "海螺水泥:須予披露的交易:認購理財產品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606021823164252",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-02 18:06:57:653",
+      "eiTime": "2026-06-02 18:06:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-03 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:翌日披露報表",
+      "title_ch": "海螺水泥:翌日披露報表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606011823129344",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-06-01 17:35:57:459",
+      "eiTime": "2026-06-01 17:35:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-02 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于回购股份事项前十大股东及前十大无限售条件股东持股情况的公告",
+      "title_ch": "海螺水泥:关于回购股份事项前十大股东及前十大无限售条件股东持股情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606011823129343",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-06-01 17:35:21:431",
+      "eiTime": "2026-06-01 17:34:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-02 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于以集中竞价交易方式首次回购公司A股的公告",
+      "title_ch": "海螺水泥:关于以集中竞价交易方式首次回购公司A股的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605281822951304",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-05-28 18:38:03:638",
+      "eiTime": "2026-05-28 18:37:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事和高级管理人员薪酬管理制度",
+      "title_ch": "海螺水泥:董事和高级管理人员薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605281822951298",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-28 18:38:36:510",
+      "eiTime": "2026-05-28 18:37:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度股东周年大会、2026年第一次A股类别股东会之法律意见书",
+      "title_ch": "海螺水泥:2025年度股东周年大会、2026年第一次A股类别股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605281822951302",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "2026-05-28 18:49:20:232",
+      "eiTime": "2026-05-28 18:37:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于注销回购A股股份减少注册资本暨通知债权人的公告",
+      "title_ch": "海螺水泥:关于注销回购A股股份减少注册资本暨通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605281822951297",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-05-28 18:49:20:166",
+      "eiTime": "2026-05-28 18:37:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:累积投票制实施细则",
+      "title_ch": "海螺水泥:累积投票制实施细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605281822951301",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-28 18:37:46:028",
+      "eiTime": "2026-05-28 18:37:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度股东周年大会、2026年第一次A股类别股东会决议公告",
+      "title_ch": "海螺水泥:2025年度股东周年大会、2026年第一次A股类别股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605281822951303",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2026-05-28 18:37:25:539",
+      "eiTime": "2026-05-28 18:36:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:安徽海螺水泥股份有限公司章程",
+      "title_ch": "海螺水泥:安徽海螺水泥股份有限公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605261822886216",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001001",
+          "column_name": "回购预案"
+        },
+        {
+          "column_code": "001002007003009002001",
+          "column_name": "回购报告书"
+        }
+      ],
+      "display_time": "2026-05-26 19:06:12:592",
+      "eiTime": "2026-05-26 19:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于以集中竞价交易方式回购公司A股的方案暨回购报告书",
+      "title_ch": "海螺水泥:关于以集中竞价交易方式回购公司A股的方案暨回购报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822643951",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-05-21 16:29:27:536",
+      "eiTime": "2026-05-21 16:29:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度股东周年大会、2026年第一次A股类别股东会会议资料",
+      "title_ch": "海螺水泥:2025年度股东周年大会、2026年第一次A股类别股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605121822220609",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-05-12 18:36:30:565",
+      "eiTime": "2026-05-12 18:35:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-13 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于聘任高级管理人员的公告",
+      "title_ch": "海螺水泥:关于聘任高级管理人员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605071822036169",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-07 18:47:34:026",
+      "eiTime": "2026-05-07 18:47:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-08 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:持續關連交易:修訂水泥外加劑採購合同單價及年度上限之補充合同",
+      "title_ch": "海螺水泥:持續關連交易:修訂水泥外加劑採購合同單價及年度上限之補充合同",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821754047",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-29 21:33:01:472",
+      "eiTime": "2026-04-29 17:57:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会决议公告",
+      "title_ch": "海螺水泥:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821754043",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 21:33:11:787",
+      "eiTime": "2026-04-29 17:57:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于2026年度“提质增效重回报”行动方案的公告",
+      "title_ch": "海螺水泥:关于2026年度“提质增效重回报”行动方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821754044",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-29 21:34:30:766",
+      "eiTime": "2026-04-29 17:57:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2026年第一季度报告",
+      "title_ch": "海螺水泥:2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604231821507978",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-23 18:59:45:890",
+      "eiTime": "2026-04-23 18:58:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-24 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于召开2025年度股东周年大会、2026年第一次A股类别股东会的通知",
+      "title_ch": "海螺水泥:关于召开2025年度股东周年大会、2026年第一次A股类别股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821237028",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-15 16:46:42:584",
+      "eiTime": "2026-04-15 16:46:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事會會議通告",
+      "title_ch": "海螺水泥:董事會會議通告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604091821091424",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-09 17:33:09:528",
+      "eiTime": "2026-04-09 17:32:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-10 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:北京市竞天公诚律师事务所关于安徽海螺集团有限责任公司增持安徽海螺水泥股份有限公司股份的专项核查意见",
+      "title_ch": "海螺水泥:北京市竞天公诚律师事务所关于安徽海螺集团有限责任公司增持安徽海螺水泥股份有限公司股份的专项核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604091821091421",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2026-04-09 17:33:09:525",
+      "eiTime": "2026-04-09 17:32:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-10 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于控股股东增持股份结果公告",
+      "title_ch": "海螺水泥:关于控股股东增持股份结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820955751",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-04-01 18:30:45:828",
+      "eiTime": "2026-04-01 18:30:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于更换证券事务代表的公告",
+      "title_ch": "海螺水泥:关于更换证券事务代表的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820856302",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 16:16:30:396",
+      "eiTime": "2026-03-30 16:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于召开2025年度业绩说明会的公告",
+      "title_ch": "海螺水泥:关于召开2025年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603251820745096",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2026-03-25 17:55:30:502",
+      "eiTime": "2026-03-25 17:54:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-26 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于控股股东权益变动触及1%刻度的提示性公告",
+      "title_ch": "海螺水泥:关于控股股东权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726828",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-24 19:35:00:633",
+      "eiTime": "2026-03-24 19:34:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度内部控制审计报告",
+      "title_ch": "海螺水泥:2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726818",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-24 19:32:09:601",
+      "eiTime": "2026-03-24 19:31:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会审核委员会2025年度履职报告",
+      "title_ch": "海螺水泥:董事会审核委员会2025年度履职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726822",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-24 19:32:09:658",
+      "eiTime": "2026-03-24 19:31:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:对会计师事务所2025年度履职情况评估报告",
+      "title_ch": "海螺水泥:对会计师事务所2025年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726816",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-03-24 19:32:09:614",
+      "eiTime": "2026-03-24 19:31:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于续聘会计师事务所的公告",
+      "title_ch": "海螺水泥:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726826",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-24 19:32:09:581",
+      "eiTime": "2026-03-24 19:31:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于2025年度计提资产减值准备的公告",
+      "title_ch": "海螺水泥:关于2025年度计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726811",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-03-24 19:32:09:579",
+      "eiTime": "2026-03-24 19:31:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于修订《公司章程》部分条款的公告",
+      "title_ch": "海螺水泥:关于修订《公司章程》部分条款的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726817",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-24 19:32:09:634",
+      "eiTime": "2026-03-24 19:31:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会关于独立董事独立性情况的专项意见",
+      "title_ch": "海螺水泥:董事会关于独立董事独立性情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726814",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-24 19:32:09:580",
+      "eiTime": "2026-03-24 19:31:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "海螺水泥:2025年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726825",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-24 19:32:09:604",
+      "eiTime": "2026-03-24 19:31:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度环境、社会及管治报告摘要",
+      "title_ch": "海螺水泥:2025年度环境、社会及管治报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726813",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-03-24 19:32:09:575",
+      "eiTime": "2026-03-24 19:31:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度末期利润分配方案公告",
+      "title_ch": "海螺水泥:2025年度末期利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726810",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-24 19:32:09:586",
+      "eiTime": "2026-03-24 19:31:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会审核委员会对会计师事务所2025年度履行监督职责情况的报告",
+      "title_ch": "海螺水泥:董事会审核委员会对会计师事务所2025年度履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726821",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001002",
+          "column_name": "回购方案修订"
+        }
+      ],
+      "display_time": "2026-03-24 19:32:06:572",
+      "eiTime": "2026-03-24 19:31:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于变更回购A股股份用途并注销的公告",
+      "title_ch": "海螺水泥:关于变更回购A股股份用途并注销的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726829",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-03-24 19:31:39:724",
+      "eiTime": "2026-03-24 19:31:04:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600585%26fn%3D%E6%B5%B7%E8%9E%BA%E6%B0%B4%E6%B3%A5%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600585%26fn%3D%E6%B5%B7%E8%9E%BA%E6%B0%B4%E6%B3%A5%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度报告",
+      "title_ch": "海螺水泥:2025年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726824",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-24 19:31:39:678",
+      "eiTime": "2026-03-24 19:31:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度中国准则审计报告(含财务报告)",
+      "title_ch": "海螺水泥:2025年度中国准则审计报告(含财务报告)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726823",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-24 19:31:37:168",
+      "eiTime": "2026-03-24 19:30:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会决议公告",
+      "title_ch": "海螺水泥:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726820",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-24 19:31:37:180",
+      "eiTime": "2026-03-24 19:30:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度环境、社会及管治报告",
+      "title_ch": "海螺水泥:2025年度环境、社会及管治报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726819",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-03-24 19:31:37:165",
+      "eiTime": "2026-03-24 19:30:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于为附属公司及合营公司提供担保额度预计的公告",
+      "title_ch": "海螺水泥:关于为附属公司及合营公司提供担保额度预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726815",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-24 19:31:37:164",
+      "eiTime": "2026-03-24 19:30:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度独立非执行董事述职报告",
+      "title_ch": "海螺水泥:2025年度独立非执行董事述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726827",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-24 19:31:37:159",
+      "eiTime": "2026-03-24 19:30:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度内部控制评价报告",
+      "title_ch": "海螺水泥:2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726812",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-24 19:31:37:163",
+      "eiTime": "2026-03-24 19:30:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度报告摘要",
+      "title_ch": "海螺水泥:2025年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820726809",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-24 19:31:30:602",
+      "eiTime": "2026-03-24 19:30:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事和高级管理人员离职管理制度",
+      "title_ch": "海螺水泥:董事和高级管理人员离职管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603201820672593",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-20 18:47:06:566",
+      "eiTime": "2026-03-20 18:46:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-21 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:關連交易及持續關連交易:接受工程項目設計與技術服務、礦山基建項目工程設計與施工服務、SCR脱硝技改服務、分佈式光伏項目EPC服務及除氯系統技改服務",
+      "title_ch": "海螺水泥:關連交易及持續關連交易:接受工程項目設計與技術服務、礦山基建項目工程設計與施工服務、SCR脱硝技改服務、分佈式光伏項目EPC服務及除氯系統技改服務",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603121820522936",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-12 18:04:42:532",
+      "eiTime": "2026-03-12 18:04:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-13 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事會會議通告",
+      "title_ch": "海螺水泥:董事會會議通告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602241819997504",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2026-02-24 18:29:00:638",
+      "eiTime": "2026-02-24 18:28:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于控股股东增持公司股份计划的公告",
+      "title_ch": "海螺水泥:关于控股股东增持公司股份计划的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601291818548511",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-01-29 19:00:00:565",
+      "eiTime": "2026-01-29 18:59:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于控股股东出具不竞争承诺函的公告",
+      "title_ch": "海螺水泥:关于控股股东出具不竞争承诺函的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601261818428753",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        }
+      ],
+      "display_time": "2026-01-26 17:05:09:543",
+      "eiTime": "2026-01-26 17:04:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于2026年度委托理财计划的公告",
+      "title_ch": "海螺水泥:关于2026年度委托理财计划的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601261818428752",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-01-26 17:05:09:543",
+      "eiTime": "2026-01-26 17:04:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于2026年度开展外汇衍生品交易的公告",
+      "title_ch": "海螺水泥:关于2026年度开展外汇衍生品交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512311812074368",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-31 18:17:36:519",
+      "eiTime": "2025-12-31 18:17:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-01 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:持續關連交易:採購燃燒促進劑、熔解促進劑、脫硫劑及水處理劑",
+      "title_ch": "海螺水泥:持續關連交易:採購燃燒促進劑、熔解促進劑、脫硫劑及水處理劑",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512311812074367",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-31 18:17:36:497",
+      "eiTime": "2025-12-31 18:17:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-01 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:持續關連交易:接受供應鏈物流運輸服務;及提供充(換)電站設備及供電",
+      "title_ch": "海螺水泥:持續關連交易:接受供應鏈物流運輸服務;及提供充(換)電站設備及供電",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799006823",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011099",
+          "column_name": "其他担保公告"
+        }
+      ],
+      "display_time": "2025-12-12 17:08:18:525",
+      "eiTime": "2025-12-12 17:07:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于担保实施进展的公告",
+      "title_ch": "海螺水泥:关于担保实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511271789388467",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-27 17:53:06:617",
+      "eiTime": "2025-11-27 17:52:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-28 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:持續關連交易:採購水泥外加劑、混凝土外加劑及其他外加劑",
+      "title_ch": "海螺水泥:持續關連交易:採購水泥外加劑、混凝土外加劑及其他外加劑",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771951471",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011099",
+          "column_name": "其他担保公告"
+        }
+      ],
+      "display_time": "2025-10-30 17:33:24:498",
+      "eiTime": "2025-10-30 17:32:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于担保实施进展的公告",
+      "title_ch": "海螺水泥:关于担保实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771951469",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-30 17:33:24:573",
+      "eiTime": "2025-10-30 17:32:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "海螺水泥:关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771951466",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-30 17:32:55:884",
+      "eiTime": "2025-10-30 17:32:21:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600585%26fn%3D%E6%B5%B7%E8%9E%BA%E6%B0%B4%E6%B3%A5%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600585%26fn%3D%E6%B5%B7%E8%9E%BA%E6%B0%B4%E6%B3%A5%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年第三季度报告",
+      "title_ch": "海螺水泥:2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510231767573759",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011099",
+          "column_name": "其他担保公告"
+        }
+      ],
+      "display_time": "2025-10-23 17:31:57:545",
+      "eiTime": "2025-10-23 17:31:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-24 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于担保实施进展的公告",
+      "title_ch": "海螺水泥:关于担保实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510171763887239",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-17 17:48:00:595",
+      "eiTime": "2025-10-17 17:47:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-18 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事會會議通告",
+      "title_ch": "海螺水泥:董事會會議通告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510151762672890",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-15 18:35:03:576",
+      "eiTime": "2025-10-15 18:34:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-16 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:持續關連交易:修訂採購熔解促進劑年度上限之補充合同",
+      "title_ch": "海螺水泥:持續關連交易:修訂採購熔解促進劑年度上限之補充合同",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748542462",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-09-22 18:04:45:511",
+      "eiTime": "2025-09-22 18:04:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年半年度权益分派实施公告",
+      "title_ch": "海螺水泥:2025年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748542463",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-22 18:04:31:032",
+      "eiTime": "2025-09-22 18:04:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:北京市竞天公诚律师事务所关于安徽海螺水泥股份有限公司差异化权益分派相关事项之法律意见书",
+      "title_ch": "海螺水泥:北京市竞天公诚律师事务所关于安徽海螺水泥股份有限公司差异化权益分派相关事项之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509181746043950",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011099",
+          "column_name": "其他担保公告"
+        }
+      ],
+      "display_time": "2025-09-18 16:23:24:519",
+      "eiTime": "2025-09-18 16:22:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-19 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于担保实施进展的公告",
+      "title_ch": "海螺水泥:关于担保实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509041738835068",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-04 16:15:12:397",
+      "eiTime": "2025-09-04 16:14:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-05 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "海螺水泥:关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830164",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:45:627",
+      "eiTime": "2025-08-26 17:39:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:投资者关系管理办法",
+      "title_ch": "海螺水泥:投资者关系管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830178",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:45:616",
+      "eiTime": "2025-08-26 17:39:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:信息披露事务管理办法",
+      "title_ch": "海螺水泥:信息披露事务管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830175",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:45:611",
+      "eiTime": "2025-08-26 17:39:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:防范控股股东、实际控制人及其他关联方占用公司资金管理办法",
+      "title_ch": "海螺水泥:防范控股股东、实际控制人及其他关联方占用公司资金管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830173",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:45:622",
+      "eiTime": "2025-08-26 17:39:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:总经理办公会议事规则",
+      "title_ch": "海螺水泥:总经理办公会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830177",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:45:627",
+      "eiTime": "2025-08-26 17:39:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关联交易管理办法",
+      "title_ch": "海螺水泥:关联交易管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830166",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:45:613",
+      "eiTime": "2025-08-26 17:39:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事和高级管理人员买卖公司股份管理办法",
+      "title_ch": "海螺水泥:董事和高级管理人员买卖公司股份管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830165",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:45:613",
+      "eiTime": "2025-08-26 17:39:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会审核委员会年报工作规程",
+      "title_ch": "海螺水泥:董事会审核委员会年报工作规程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830171",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:09:376",
+      "eiTime": "2025-08-26 17:38:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度中期利润分配方案公告",
+      "title_ch": "海螺水泥:2025年度中期利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830169",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:12:423",
+      "eiTime": "2025-08-26 17:38:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:内幕信息知情人登记管理办法",
+      "title_ch": "海螺水泥:内幕信息知情人登记管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830172",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:09:382",
+      "eiTime": "2025-08-26 17:38:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于年报信息披露重大差错责任追究的办法",
+      "title_ch": "海螺水泥:关于年报信息披露重大差错责任追究的办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830174",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:12:420",
+      "eiTime": "2025-08-26 17:38:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:独立董事工作制度",
+      "title_ch": "海螺水泥:独立董事工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830168",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:12:417",
+      "eiTime": "2025-08-26 17:38:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:募集资金管理办法",
+      "title_ch": "海螺水泥:募集资金管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830176",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:09:374",
+      "eiTime": "2025-08-26 17:38:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会决议公告",
+      "title_ch": "海螺水泥:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830167",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-26 17:39:01:414",
+      "eiTime": "2025-08-26 17:38:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年半年度报告摘要",
+      "title_ch": "海螺水泥:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734830170",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-26 17:38:31:135",
+      "eiTime": "2025-08-26 17:38:10:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600585%26fn%3D%E6%B5%B7%E8%9E%BA%E6%B0%B4%E6%B3%A5%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600585%26fn%3D%E6%B5%B7%E8%9E%BA%E6%B0%B4%E6%B3%A5%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年半年度报告",
+      "title_ch": "海螺水泥:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508131726798394",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-13 17:17:57:345",
+      "eiTime": "2025-08-13 17:17:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-14 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事會會議通告",
+      "title_ch": "海螺水泥:董事會會議通告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508111725572657",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-08-11 17:46:27:386",
+      "eiTime": "2025-08-11 17:46:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-12 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于公司总经理变更的公告",
+      "title_ch": "海螺水泥:关于公司总经理变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507281717212086",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-28 17:49:06:739",
+      "eiTime": "2025-07-28 17:48:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-29 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:薪酬及提名委员会职权范围书",
+      "title_ch": "海螺水泥:薪酬及提名委员会职权范围书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507281717212085",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-07-28 17:48:24:424",
+      "eiTime": "2025-07-28 17:48:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-29 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会决议公告",
+      "title_ch": "海螺水泥:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697385045",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011099",
+          "column_name": "其他担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 16:29:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于担保实施进展的公告",
+      "title_ch": "海螺水泥:关于担保实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506191693845416",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-19 17:54:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-20 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:北京市竞天公诚律师事务所关于安徽海螺水泥股份有限公司差异化权益分派相关事项之法律意见书",
+      "title_ch": "海螺水泥:北京市竞天公诚律师事务所关于安徽海螺水泥股份有限公司差异化权益分派相关事项之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506191693845415",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-19 17:51:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-20 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年年度权益分派实施公告",
+      "title_ch": "海螺水泥:2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681331078",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 19:56:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:股东会议事规则",
+      "title_ch": "海螺水泥:股东会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681331073",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 19:55:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年年度股东大会决议公告",
+      "title_ch": "海螺水泥:2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681331075",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 19:55:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:安徽海螺水泥股份有限公司章程",
+      "title_ch": "海螺水泥:安徽海螺水泥股份有限公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681331074",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 19:55:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年年度股东大会的法律意见书",
+      "title_ch": "海螺水泥:2024年年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681331077",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 19:55:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会决议公告",
+      "title_ch": "海螺水泥:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681331076",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 19:55:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会议事规则",
+      "title_ch": "海螺水泥:董事会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505231677809062",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-23 17:55:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-24 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:關連交易:接受工程項目設計與技術服務、礦山基建項目工程設計與施工服務和SCR脫硝技改服務",
+      "title_ch": "海螺水泥:關連交易:接受工程項目設計與技術服務、礦山基建項目工程設計與施工服務和SCR脫硝技改服務",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505211676632118",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-21 17:40:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-22 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年年度股东大会会议资料",
+      "title_ch": "海螺水泥:2024年年度股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664500001",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:24:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年第一季度报告",
+      "title_ch": "海螺水泥:2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662230285",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:03:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于附属公司2025年度第一期绿色中期票据发行结果的公告",
+      "title_ch": "海螺水泥:关于附属公司2025年度第一期绿色中期票据发行结果的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661656366",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 17:14:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于召开2024年年度股东大会的通知",
+      "title_ch": "海螺水泥:关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657949130",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 18:05:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:独立董事提名人声明与承诺",
+      "title_ch": "海螺水泥:独立董事提名人声明与承诺",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657949131",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 18:05:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:审核委员会职权范围书",
+      "title_ch": "海螺水泥:审核委员会职权范围书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657949133",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 18:05:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于修订《公司章程》部分条款的公告",
+      "title_ch": "海螺水泥:关于修订《公司章程》部分条款的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657949134",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 18:05:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:独立董事候选人声明与承诺",
+      "title_ch": "海螺水泥:独立董事候选人声明与承诺",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657949132",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 18:05:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会决议公告",
+      "title_ch": "海螺水泥:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656896755",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 17:19:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事會會議通告",
+      "title_ch": "海螺水泥:董事會會議通告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504081653276355",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-08 16:53:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-09 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年第一季度业绩预告",
+      "title_ch": "海螺水泥:2025年第一季度业绩预告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504071652794009",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-07 17:12:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于召开2024年度业绩说明会的公告",
+      "title_ch": "海螺水泥:关于召开2024年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953692",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会审核委员会对会计师事务所2024年度履行监督职责情况的报告",
+      "title_ch": "海螺水泥:董事会审核委员会对会计师事务所2024年度履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953709",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:对会计师事务所2024年度履职情况评估报告",
+      "title_ch": "海螺水泥:对会计师事务所2024年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953694",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会关于独立董事独立性情况的专项意见",
+      "title_ch": "海螺水泥:董事会关于独立董事独立性情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953690",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:未来三年股东分红回报规划(2025-2027年度)",
+      "title_ch": "海螺水泥:未来三年股东分红回报规划(2025-2027年度)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953704",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:28:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600585%26fn%3D%E6%B5%B7%E8%9E%BA%E6%B0%B4%E6%B3%A5%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600585%26fn%3D%E6%B5%B7%E8%9E%BA%E6%B0%B4%E6%B3%A5%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年度报告",
+      "title_ch": "海螺水泥:2024年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953698",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年度环境、社会及管治报告",
+      "title_ch": "海螺水泥:2024年度环境、社会及管治报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953693",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年度中国准则审计报告(含财务报告)",
+      "title_ch": "海螺水泥:2024年度中国准则审计报告(含财务报告)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953695",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年度内部控制审计报告",
+      "title_ch": "海螺水泥:2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953705",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年度报告摘要",
+      "title_ch": "海螺水泥:2024年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953708",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:监事会决议公告",
+      "title_ch": "海螺水泥:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953710",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年度内部控制评价报告",
+      "title_ch": "海螺水泥:2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953699",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会决议公告",
+      "title_ch": "海螺水泥:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953707",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于为附属公司提供担保额度预计的公告",
+      "title_ch": "海螺水泥:关于为附属公司提供担保额度预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953696",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于续聘会计师事务所的公告",
+      "title_ch": "海螺水泥:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953706",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2025年度估值提升计划",
+      "title_ch": "海螺水泥:2025年度估值提升计划",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953703",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年度独立非执行董事述职报告",
+      "title_ch": "海螺水泥:2024年度独立非执行董事述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953701",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年度“提质增效重回报”行动方案的评估报告",
+      "title_ch": "海螺水泥:2024年度“提质增效重回报”行动方案的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953697",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年年度利润分配方案公告",
+      "title_ch": "海螺水泥:2024年年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953702",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事会审核委员会2024年度履职报告",
+      "title_ch": "海螺水泥:董事会审核委员会2024年度履职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953700",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于修订《公司章程》部分条款的公告",
+      "title_ch": "海螺水泥:关于修订《公司章程》部分条款的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646953691",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 20:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "海螺水泥:2024年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644373119",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 17:07:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于聘任总法律顾问、首席合规官的公告",
+      "title_ch": "海螺水泥:关于聘任总法律顾问、首席合规官的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503121644302974",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-12 17:28:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-13 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:董事會會議通告",
+      "title_ch": "海螺水泥:董事會會議通告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502051642804073",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002001002007003",
+          "column_name": "增发终止"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-05 16:48:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-06 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于终止认购中建西部建设股份有限公司非公开发行A股股份的公告",
+      "title_ch": "海螺水泥:关于终止认购中建西部建设股份有限公司非公开发行A股股份的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501201642367196",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-20 17:10:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-21 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:H股公告(没收未领取的股息)",
+      "title_ch": "海螺水泥:H股公告(没收未领取的股息)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501101641886521",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011099",
+          "column_name": "其他担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-10 17:42:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-11 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于担保实施进展的公告",
+      "title_ch": "海螺水泥:关于担保实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412311641495158",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011099",
+          "column_name": "其他担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-31 18:46:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-01 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于担保实施进展的公告",
+      "title_ch": "海螺水泥:关于担保实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412311641494140",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-31 18:11:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-01 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:持續關連交易:採購燃燒促進劑、熔解促進劑及脫硫劑",
+      "title_ch": "海螺水泥:持續關連交易:採購燃燒促進劑、熔解促進劑及脫硫劑",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412301641474827",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-30 18:13:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于按期收回委托理财本金及收益的公告",
+      "title_ch": "海螺水泥:关于按期收回委托理财本金及收益的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412271641452092",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-27 17:26:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-28 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:持續關連交易:接受供應鏈物流運輸服務",
+      "title_ch": "海螺水泥:持續關連交易:接受供應鏈物流運輸服務",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412231641399455",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-23 17:42:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-24 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:持續關連交易:採購水泥外加劑、混凝土外加劑及其他外加劑",
+      "title_ch": "海螺水泥:持續關連交易:採購水泥外加劑、混凝土外加劑及其他外加劑",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412041641178985",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011099",
+          "column_name": "其他担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-04 17:20:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-05 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于担保实施进展的公告",
+      "title_ch": "海螺水泥:关于担保实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411131640861282",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-13 18:03:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-14 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:持續關連交易:修訂接受供應鏈物流運輸服務年度上限之補充合同",
+      "title_ch": "海螺水泥:持續關連交易:修訂接受供應鏈物流運輸服務年度上限之補充合同",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411071640764819",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-07 16:24:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-08 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "海螺水泥:关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640571284",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37505550046859",
+          "market_code": "1",
+          "short_name": "海螺水泥",
+          "stock_code": "600585"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 17:38:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "海螺水泥:2024年第三季度报告",
+      "title_ch": "海螺水泥:2024年第三季度报告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 232,
+  "last_query_fetched": 232
+}

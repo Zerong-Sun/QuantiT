@@ -1,7 +1,7 @@
 """Bounded public-source downloads and schema-checked parsers."""
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from email.utils import parsedate_to_datetime
 import hashlib
 import html
@@ -33,7 +33,7 @@ def get_bytes(url, params=None):
     return response.content
 
 
-def download_dataset(provider, dataset):
+def download_dataset(provider, dataset, country=None):
     if provider == "FRED":
         url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={dataset}"
         return get_bytes(url), "csv", {"download_url": url}
@@ -46,7 +46,7 @@ def download_dataset(provider, dataset):
             raise ValueError("Provider history exceeds one page; refusing truncated history")
         return data, "json", {"download_url": "https://datacenter-web.eastmoney.com/api/data/v1/get"}
     if provider == "World Bank WDI":
-        url = f"https://api.worldbank.org/v2/country/CHN/indicator/{dataset}"
+        url = f"https://api.worldbank.org/v2/country/{country or 'CHN'}/indicator/{dataset}"
         return get_bytes(url, {"format": "json", "per_page": 1000}), "json", {"download_url": url}
     if dataset == "ff5":
         try:
@@ -152,26 +152,40 @@ def safe_url(raw):
 
 def parse_news(payload, source_id, source, now=None):
     now = now or datetime.now(timezone.utc)
-    if b"<!DOCTYPE" in payload.upper() or b"<!ENTITY" in payload.upper():
-        raise ValueError("DTD/entity declarations are not accepted in feeds")
-    root = ET.fromstring(payload)
+    if source.get("format") == "hkma_json":
+        data = json.loads(payload)
+        if data.get("header", {}).get("success") is not True:
+            raise ValueError("HKMA API did not succeed")
+        rows = data.get("result", {}).get("records")
+        if not isinstance(rows, list) or not rows:
+            raise ValueError("HKMA API returned no records")
+        items = [(r.get("title"), r.get("link"), r.get("date")) for r in rows]
+    else:
+        if b"<!DOCTYPE" in payload.upper() or b"<!ENTITY" in payload.upper():
+            raise ValueError("DTD/entity declarations are not accepted in feeds")
+        root = ET.fromstring(payload)
+        items = [(item.findtext("title"), item.findtext("link"), item.findtext("pubDate"))
+                 for item in root.findall(".//item")]
     result = []
-    for item in root.findall(".//item"):
-        title = html.unescape(re.sub("<[^>]+>", "", item.findtext("title") or "")).strip()
-        url = safe_url(item.findtext("link") or "")
+    for raw_title, raw_url, raw_date in items:
+        title = html.unescape(re.sub("<[^>]+>", "", raw_title or "")).strip()
+        url = safe_url(raw_url or "")
         if not title or not url:
             continue
         published = None
         try:
-            value = parsedate_to_datetime(item.findtext("pubDate") or "")
-            if value.tzinfo is None:
-                # An unspecified timezone must not become a fabricated recent event.
-                value = None
-            if value:
-                value = value.astimezone(timezone.utc)
-                if value > now:
+            if source.get("format") == "hkma_json":
+                value = date.fromisoformat(raw_date)
+                if value > now.date():
                     continue
-                published = value.isoformat()
+                published = value.isoformat()  # HKMA only supplies a date, not a time.
+            else:
+                value = parsedate_to_datetime(raw_date or "")
+                if value.tzinfo is not None:
+                    value = value.astimezone(timezone.utc)
+                    if value > now:
+                        continue
+                    published = value.isoformat()
         except (TypeError, ValueError, OverflowError):
             pass
         tags = []

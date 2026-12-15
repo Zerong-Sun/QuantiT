@@ -1,0 +1,6707 @@
+{
+  "list": [
+    {
+      "art_code": "AN202609291829998115",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-29 17:23:00:801",
+      "eiTime": "2026-09-29 17:22:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-29 12:00:00",
+      "source_type": "311",
+      "title": "南京银行:南京银行股份有限公司7月20日-9月29日投资者交流活动概览",
+      "title_ch": "南京银行:南京银行股份有限公司7月20日-9月29日投资者交流活动概览",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609211829723274",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-09-21 17:13:31:195",
+      "eiTime": "2026-09-21 17:14:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于董事辞任的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于董事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609151829415821",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-09-15 17:09:13:221",
+      "eiTime": "2026-09-15 17:09:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-16 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于独立董事辞任的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于独立董事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609081829133551",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-08 17:17:18:263",
+      "eiTime": "2026-09-08 17:18:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-09 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于优先股全部赎回及摘牌完成的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于优先股全部赎回及摘牌完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609081829133550",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-09-08 17:17:18:223",
+      "eiTime": "2026-09-08 17:18:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-09 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第二十二次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第二十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609011828887450",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004008",
+          "column_name": "停牌公告"
+        }
+      ],
+      "display_time": "2026-09-01 18:41:35:384",
+      "eiTime": "2026-09-01 18:42:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-02 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于优先股停牌的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于优先股停牌的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609011828887451",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-09-01 18:41:34:262",
+      "eiTime": "2026-09-01 18:42:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-02 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于高级管理人员辞任的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于高级管理人员辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609011828887449",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-01 18:41:24:206",
+      "eiTime": "2026-09-01 18:42:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-02 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于优先股全部赎回及摘牌的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于优先股全部赎回及摘牌的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828551132",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-27 18:35:05:498",
+      "eiTime": "2026-08-27 18:36:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司优先股股息发放实施公告",
+      "title_ch": "南京银行:南京银行股份有限公司优先股股息发放实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828551130",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-27 18:35:05:498",
+      "eiTime": "2026-08-27 18:36:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于赎回优先股的第三次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于赎回优先股的第三次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608211828262046",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-21 16:29:26:371",
+      "eiTime": "2026-08-21 16:30:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于赎回优先股的第二次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于赎回优先股的第二次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828115604",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-18 19:00:42:371",
+      "eiTime": "2026-08-18 19:01:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第二十一次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第二十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828115601",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-18 19:00:42:351",
+      "eiTime": "2026-08-18 19:00:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2026年半年度报告摘要",
+      "title_ch": "南京银行:南京银行股份有限公司2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828115600",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-08-18 19:00:42:347",
+      "eiTime": "2026-08-18 19:01:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司董事和高级管理人员所持公司股份及其变动规定",
+      "title_ch": "南京银行:南京银行股份有限公司董事和高级管理人员所持公司股份及其变动规定",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828115603",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-18 19:00:42:352",
+      "eiTime": "2026-08-18 19:01:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司内幕信息及知情人管理制度",
+      "title_ch": "南京银行:南京银行股份有限公司内幕信息及知情人管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828115598",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-18 19:00:42:344",
+      "eiTime": "2026-08-18 19:00:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司信息披露事务管理制度",
+      "title_ch": "南京银行:南京银行股份有限公司信息披露事务管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828115602",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-18 19:00:42:291",
+      "eiTime": "2026-08-18 19:01:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于拟赎回优先股的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于拟赎回优先股的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828115597",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-18 19:00:38:259",
+      "eiTime": "2026-08-18 19:00:57:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601009%26fn%3D%E5%8D%97%E4%BA%AC%E9%93%B6%E8%A1%8C%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601009%26fn%3D%E5%8D%97%E4%BA%AC%E9%93%B6%E8%A1%8C%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2026年半年度报告",
+      "title_ch": "南京银行:南京银行股份有限公司2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828115599",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-18 19:00:38:217",
+      "eiTime": "2026-08-18 19:01:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于赎回优先股的第一次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于赎回优先股的第一次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608121827907591",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-12 17:53:24:256",
+      "eiTime": "2026-08-12 17:54:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-13 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608061827719370",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-06 19:11:45:356",
+      "eiTime": "2026-08-06 19:12:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-07 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于2026年金融债券(第一期)(债券通)发行完毕的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于2026年金融债券(第一期)(债券通)发行完毕的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607201827146263",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2026-07-20 17:03:43:174",
+      "eiTime": "2026-07-20 17:04:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-21 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于持股5%以上股东权益变动触及5%整数倍的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于持股5%以上股东权益变动触及5%整数倍的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607201827146261",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2026-07-20 17:03:37:188",
+      "eiTime": "2026-07-20 17:04:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-21 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司简式权益变动报告书",
+      "title_ch": "南京银行:南京银行股份有限公司简式权益变动报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607201827146555",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-07-20 17:13:09:976",
+      "eiTime": "2026-07-20 17:12:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-20 12:00:00",
+      "source_type": "311",
+      "title": "南京银行:南京银行股份有限公司6月1日-7月17日投资者交流活动概览",
+      "title_ch": "南京银行:南京银行股份有限公司6月1日-7月17日投资者交流活动概览",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606041823251617",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-06-04 17:38:03:248",
+      "eiTime": "2026-06-04 17:39:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-05 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年年度权益分派实施公告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823019522",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-29 17:31:28:303",
+      "eiTime": "2026-05-29 17:32:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于江苏交通控股有限公司变更股权获得监管机构批复的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于江苏交通控股有限公司变更股权获得监管机构批复的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012230",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-29 16:11:03:640",
+      "eiTime": "2026-05-29 16:10:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "311",
+      "title": "南京银行:南京银行股份有限公司投资者交流活动概览",
+      "title_ch": "南京银行:南京银行股份有限公司投资者交流活动概览",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605181822399730",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-05-18 17:43:27:413",
+      "eiTime": "2026-05-18 17:44:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于董事辞任的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于董事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605181822399727",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "2026-05-18 17:43:27:256",
+      "eiTime": "2026-05-18 17:44:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于注册资本完成变更登记的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于注册资本完成变更登记的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605151822352040",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-15 18:30:40:728",
+      "eiTime": "2026-05-15 18:31:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-16 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:关于南京银行股份有限公司2025年年度股东会的法律意见书",
+      "title_ch": "南京银行:关于南京银行股份有限公司2025年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605151822352038",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-15 18:30:40:714",
+      "eiTime": "2026-05-15 18:31:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-16 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年年度股东会决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605061821992782",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-05-06 18:41:28:194",
+      "eiTime": "2026-05-06 18:42:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-07 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年年度股东会资料",
+      "title_ch": "南京银行:南京银行股份有限公司2025年年度股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605061821991002",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-05-06 17:54:25:350",
+      "eiTime": "2026-05-06 17:55:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-07 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于高级管理人员任职资格获监管机构核准的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于高级管理人员任职资格获监管机构核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468020",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:51:423",
+      "eiTime": "2026-04-22 22:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司内部控制审计报告(2025年12月31日)",
+      "title_ch": "南京银行:南京银行股份有限公司内部控制审计报告(2025年12月31日)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468018",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:51:425",
+      "eiTime": "2026-04-22 22:05:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于召开2025年年度股东会的通知",
+      "title_ch": "南京银行:南京银行股份有限公司关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468017",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:51:416",
+      "eiTime": "2026-04-22 22:05:38:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601009%26fn%3D%E5%8D%97%E4%BA%AC%E9%93%B6%E8%A1%8C%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601009%26fn%3D%E5%8D%97%E4%BA%AC%E9%93%B6%E8%A1%8C%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年年度报告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468021",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:51:415",
+      "eiTime": "2026-04-22 22:05:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年度可持续发展报告摘要",
+      "title_ch": "南京银行:南京银行股份有限公司2025年度可持续发展报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468019",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:51:286",
+      "eiTime": "2026-04-22 22:05:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年度可持续发展报告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年度可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821467999",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:659",
+      "eiTime": "2026-04-22 22:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2026年度“提质增效重回报”行动方案",
+      "title_ch": "南京银行:南京银行股份有限公司2026年度“提质增效重回报”行动方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468014",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:630",
+      "eiTime": "2026-04-22 22:05:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年度“提质增效重回报”行动方案执行情况评估报告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年度“提质增效重回报”行动方案执行情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468011",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:559",
+      "eiTime": "2026-04-22 22:05:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司部分关联方情况介绍",
+      "title_ch": "南京银行:南京银行股份有限公司部分关联方情况介绍",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468008",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:520",
+      "eiTime": "2026-04-22 22:05:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年度内部控制评价报告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468002",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:523",
+      "eiTime": "2026-04-22 22:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:关于南京银行股份有限公司2025年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "南京银行:关于南京银行股份有限公司2025年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821467996",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:521",
+      "eiTime": "2026-04-22 22:05:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司已审财务报表(2025年度)",
+      "title_ch": "南京银行:南京银行股份有限公司已审财务报表(2025年度)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468012",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:519",
+      "eiTime": "2026-04-22 22:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2026年度部分关联方日常关联交易预计额度的公告",
+      "title_ch": "南京银行:南京银行股份有限公司2026年度部分关联方日常关联交易预计额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468001",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:517",
+      "eiTime": "2026-04-22 22:05:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2026年度部分关联方日常关联交易预计额度表",
+      "title_ch": "南京银行:南京银行股份有限公司2026年度部分关联方日常关联交易预计额度表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821467998",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:514",
+      "eiTime": "2026-04-22 22:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于召开2025年度暨2026年一季度业绩说明会的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于召开2025年度暨2026年一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468010",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:541",
+      "eiTime": "2026-04-22 22:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_ch": "南京银行:南京银行股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821467995",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:470",
+      "eiTime": "2026-04-22 22:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司董事会关于独立董事独立性的专项意见",
+      "title_ch": "南京银行:南京银行股份有限公司董事会关于独立董事独立性的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468003",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:463",
+      "eiTime": "2026-04-22 22:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第二十次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468004",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:466",
+      "eiTime": "2026-04-22 22:08:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年度绿色金融专题报告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年度绿色金融专题报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468013",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:438",
+      "eiTime": "2026-04-22 22:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司独立董事2025年度述职报告",
+      "title_ch": "南京银行:南京银行股份有限公司独立董事2025年度述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468005",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:413",
+      "eiTime": "2026-04-22 22:05:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年年度报告摘要",
+      "title_ch": "南京银行:南京银行股份有限公司2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468007",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:411",
+      "eiTime": "2026-04-22 22:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年度会计师事务所履职情况评估报告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年度会计师事务所履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468009",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:406",
+      "eiTime": "2026-04-22 22:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司董事会审计委员会对2025年度会计师事务所履行监督职责情况报告",
+      "title_ch": "南京银行:南京银行股份有限公司董事会审计委员会对2025年度会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468006",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:372",
+      "eiTime": "2026-04-22 22:08:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司可持续发展报告独立鉴证报告",
+      "title_ch": "南京银行:南京银行股份有限公司可持续发展报告独立鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821468000",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:454",
+      "eiTime": "2026-04-22 22:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2026年第一季度报告",
+      "title_ch": "南京银行:南京银行股份有限公司2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821467997",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-22 22:04:45:329",
+      "eiTime": "2026-04-22 22:05:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年度利润分配方案公告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603311820916962",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-03-31 17:18:35:365",
+      "eiTime": "2026-03-31 17:19:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-01 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于董事任职资格获监管机构核准的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于董事任职资格获监管机构核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603311820913873",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-03-31 15:54:03:870",
+      "eiTime": "2026-03-31 15:53:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "311",
+      "title": "南京银行:南京银行股份有限公司3月10日-3月31日投资者交流活动概览",
+      "title_ch": "南京银行:南京银行股份有限公司3月10日-3月31日投资者交流活动概览",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603191820647469",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-19 17:16:37:170",
+      "eiTime": "2026-03-19 17:17:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-20 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第十九次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603131820547155",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-03-13 17:28:37:209",
+      "eiTime": "2026-03-13 17:29:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-14 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于独立董事任职报告完成的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于独立董事任职报告完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820457889",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-03-10 17:05:46:232",
+      "eiTime": "2026-03-10 17:06:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于董事任职资格获监管机构核准的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于董事任职资格获监管机构核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820453580",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-03-10 15:33:15:680",
+      "eiTime": "2026-03-10 15:32:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-10 12:00:00",
+      "source_type": "311",
+      "title": "南京银行:南京银行股份有限公司2月1日-3月9日投资者交流活动概览",
+      "title_ch": "南京银行:南京银行股份有限公司2月1日-3月9日投资者交流活动概览",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602101819854995",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-02-10 16:01:53:251",
+      "eiTime": "2026-02-10 16:02:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-11 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第十八次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601291818545833",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-01-29 17:43:57:574",
+      "eiTime": "2026-01-29 17:43:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-29 12:00:00",
+      "source_type": "311",
+      "title": "南京银行:南京银行股份有限公司1月1日-1月29日投资者交流活动概览",
+      "title_ch": "南京银行:南京银行股份有限公司1月1日-1月29日投资者交流活动概览",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601221818281028",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "2026-01-22 18:33:34:252",
+      "eiTime": "2026-01-22 18:34:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-23 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年度业绩快报公告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年度业绩快报公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816948879",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2026-01-12 18:12:29:270",
+      "eiTime": "2026-01-12 18:13:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601051815394336",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-01-05 16:21:20:513",
+      "eiTime": "2026-01-05 16:22:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-06 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于董事任职资格获监管机构核准的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于董事任职资格获监管机构核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512311812005698",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-12-31 16:02:09:519",
+      "eiTime": "2025-12-31 16:01:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "311",
+      "title": "南京银行:南京银行股份有限公司12月3日-12月31日投资者交流活动概览",
+      "title_ch": "南京银行:南京银行股份有限公司12月3日-12月31日投资者交流活动概览",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808654954",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-26 18:34:19:290",
+      "eiTime": "2025-12-26 18:35:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年第三次临时股东会决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年第三次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808654953",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-26 18:34:20:266",
+      "eiTime": "2025-12-26 18:35:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:关于南京银行股份有限公司2025年第三次临时股东会的法律意见书",
+      "title_ch": "南京银行:关于南京银行股份有限公司2025年第三次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808654956",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-26 18:34:19:580",
+      "eiTime": "2025-12-26 18:35:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第十七次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808654955",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-26 18:34:19:263",
+      "eiTime": "2025-12-26 18:35:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于高级管理人员辞任的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于高级管理人员辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808654952",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-26 18:34:19:193",
+      "eiTime": "2025-12-26 18:35:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于不再设立监事会的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于不再设立监事会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512241807228689",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-24 16:45:35:354",
+      "eiTime": "2025-12-24 16:46:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-25 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于优先股全部赎回及摘牌完成的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于优先股全部赎回及摘牌完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512191803835958",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-19 17:34:14:421",
+      "eiTime": "2025-12-19 17:35:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-20 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于选举产生第十届董事会职工董事的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于选举产生第十届董事会职工董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512171802488421",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-12-17 19:39:56:525",
+      "eiTime": "2025-12-17 19:40:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-18 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年第三次临时股东会资料",
+      "title_ch": "南京银行:南京银行股份有限公司2025年第三次临时股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512171802433632",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-17 17:49:58:252",
+      "eiTime": "2025-12-17 17:51:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-18 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于优先股全部赎回及摘牌的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于优先股全部赎回及摘牌的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512171802433633",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004008",
+          "column_name": "停牌公告"
+        }
+      ],
+      "display_time": "2025-12-17 17:49:58:232",
+      "eiTime": "2025-12-17 17:51:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-18 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于优先股停牌的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于优先股停牌的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512111798400573",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-11 19:20:30:467",
+      "eiTime": "2025-12-11 19:21:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-12 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司优先股股息发放实施公告",
+      "title_ch": "南京银行:南京银行股份有限公司优先股股息发放实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796389356",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-12-08 18:13:31:325",
+      "eiTime": "2025-12-08 18:13:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于召开2025年第三次临时股东会的通知",
+      "title_ch": "南京银行:南京银行股份有限公司关于召开2025年第三次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796389357",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-08 18:13:31:324",
+      "eiTime": "2025-12-08 18:13:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第十六次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796389358",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2025-12-08 18:13:31:304",
+      "eiTime": "2025-12-08 18:13:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于变更会计师事务所的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于变更会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796389355",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-12-08 18:13:31:313",
+      "eiTime": "2025-12-08 18:13:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:独立董事提名人声明与承诺(王遥)",
+      "title_ch": "南京银行:独立董事提名人声明与承诺(王遥)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796389353",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-12-08 18:13:31:295",
+      "eiTime": "2025-12-08 18:13:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:独立董事候选人声明与承诺(王遥)",
+      "title_ch": "南京银行:独立董事候选人声明与承诺(王遥)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796389354",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-08 18:13:31:267",
+      "eiTime": "2025-12-08 18:14:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于赎回优先股的第三次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于赎回优先股的第三次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512031793236104",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-12-03 18:17:57:477",
+      "eiTime": "2025-12-03 18:17:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-03 12:00:00",
+      "source_type": "311",
+      "title": "南京银行:南京银行股份有限公司11月1日-12月3日投资者交流活动概览",
+      "title_ch": "南京银行:南京银行股份有限公司11月1日-12月3日投资者交流活动概览",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511281789992849",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-11-28 16:52:22:317",
+      "eiTime": "2025-11-28 16:53:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-29 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于公司章程修改获监管机构核准的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于公司章程修改获监管机构核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511281789992848",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-11-28 16:52:22:287",
+      "eiTime": "2025-11-28 16:52:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-29 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司章程",
+      "title_ch": "南京银行:南京银行股份有限公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511281789992846",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-28 16:52:22:250",
+      "eiTime": "2025-11-28 16:53:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-29 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于赎回优先股的第二次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于赎回优先股的第二次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511211785618131",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-21 18:10:15:443",
+      "eiTime": "2025-11-21 18:11:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于拟赎回优先股的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于拟赎回优先股的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511211785618133",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2025-11-21 18:10:15:449",
+      "eiTime": "2025-11-21 18:11:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于2025年金融债券(第二期)(债券通)发行完毕的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于2025年金融债券(第二期)(债券通)发行完毕的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511211785618129",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-11-21 18:10:15:481",
+      "eiTime": "2025-11-21 18:11:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第十五次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511211785618130",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-21 18:10:15:405",
+      "eiTime": "2025-11-21 18:11:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于赎回优先股的第一次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于赎回优先股的第一次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511211785618132",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-11-21 18:10:15:395",
+      "eiTime": "2025-11-21 18:11:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201784958119",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "2025-11-20 16:43:41:277",
+      "eiTime": "2025-11-20 16:44:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于变更注册资本获监管机构核准的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于变更注册资本获监管机构核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511131780628708",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-11-13 18:17:43:227",
+      "eiTime": "2025-11-13 18:18:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-14 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年半年度权益分派实施公告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511121779979544",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-11-12 17:19:59:574",
+      "eiTime": "2025-11-12 17:21:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-13 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年第二次临时股东大会决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年第二次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511121779979547",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-11-12 17:19:59:520",
+      "eiTime": "2025-11-12 17:20:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-13 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:关于南京银行股份有限公司2025年第二次临时股东大会的法律意见书",
+      "title_ch": "南京银行:关于南京银行股份有限公司2025年第二次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770053166",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-27 17:57:13:260",
+      "eiTime": "2025-10-27 17:58:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第十四次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770053169",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-27 17:57:13:257",
+      "eiTime": "2025-10-27 17:58:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届监事会第十一次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届监事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770053171",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-10-27 17:57:13:246",
+      "eiTime": "2025-10-27 17:57:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于召开2025年第二次临时股东大会的通知",
+      "title_ch": "南京银行:南京银行股份有限公司关于召开2025年第二次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770053172",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-27 17:57:13:245",
+      "eiTime": "2025-10-27 17:57:48:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601009%26fn%3D%E5%8D%97%E4%BA%AC%E9%93%B6%E8%A1%8C%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601009%26fn%3D%E5%8D%97%E4%BA%AC%E9%93%B6%E8%A1%8C%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年第三季度报告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770053170",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-10-27 17:57:13:240",
+      "eiTime": "2025-10-27 17:58:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年中期利润分配方案公告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年中期利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770053168",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-10-27 17:57:13:212",
+      "eiTime": "2025-10-27 17:57:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年第二次临时股东大会资料",
+      "title_ch": "南京银行:南京银行股份有限公司2025年第二次临时股东大会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510231767539166",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-23 16:14:24:208",
+      "eiTime": "2025-10-23 16:15:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-24 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510091758984920",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-09 18:30:39:244",
+      "eiTime": "2025-10-09 18:32:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-10 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第十三次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509281752174579",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-09-28 15:41:44:321",
+      "eiTime": "2025-09-28 15:43:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-29 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509191746661178",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2025-09-19 16:07:43:194",
+      "eiTime": "2025-09-19 16:08:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-20 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于持股5%以上股东增持股份的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于持股5%以上股东增持股份的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509181746066658",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "2025-09-18 17:06:22:248",
+      "eiTime": "2025-09-18 17:07:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于2025年金融债券(第一期)(债券通)发行完毕的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于2025年金融债券(第一期)(债券通)发行完毕的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744837889",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-09-16 17:29:29:446",
+      "eiTime": "2025-09-16 17:29:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年第一次临时股东大会决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744837891",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-16 17:29:29:258",
+      "eiTime": "2025-09-16 17:30:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:关于南京银行股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_ch": "南京银行:关于南京银行股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509121742394309",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003005",
+          "column_name": "股权转让"
+        }
+      ],
+      "display_time": "2025-09-12 17:11:54:328",
+      "eiTime": "2025-09-12 17:12:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-13 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于股东股份无偿划转过户完成的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于股东股份无偿划转过户完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509111741759714",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-09-11 16:38:39:237",
+      "eiTime": "2025-09-11 16:39:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-12 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509081740360196",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-09-08 16:39:42:262",
+      "eiTime": "2025-09-08 16:40:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-09 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年第一次临时股东大会资料",
+      "title_ch": "南京银行:南京银行股份有限公司2025年第一次临时股东大会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736079872",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-28 19:43:45:388",
+      "eiTime": "2025-08-28 19:44:15:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601009%26fn%3D%E5%8D%97%E4%BA%AC%E9%93%B6%E8%A1%8C%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601009%26fn%3D%E5%8D%97%E4%BA%AC%E9%93%B6%E8%A1%8C%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年半年度报告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736079870",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-08-28 19:43:45:402",
+      "eiTime": "2025-08-28 19:44:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关联交易公告",
+      "title_ch": "南京银行:南京银行股份有限公司关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736079871",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-28 19:43:45:374",
+      "eiTime": "2025-08-28 19:44:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年半年度报告摘要",
+      "title_ch": "南京银行:南京银行股份有限公司2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736079873",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-28 19:43:45:393",
+      "eiTime": "2025-08-28 19:44:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第十二次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736079868",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-28 19:43:38:235",
+      "eiTime": "2025-08-28 19:44:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于召开2025年第一次临时股东大会的通知",
+      "title_ch": "南京银行:南京银行股份有限公司关于召开2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736079869",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-28 19:43:38:225",
+      "eiTime": "2025-08-28 19:44:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届监事会第十次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届监事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731775079",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-21 18:48:43:157",
+      "eiTime": "2025-08-21 18:49:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第十一次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731775077",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-21 18:48:43:164",
+      "eiTime": "2025-08-21 18:49:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731775078",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-21 18:48:42:223",
+      "eiTime": "2025-08-21 18:49:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司优先股股息发放实施公告",
+      "title_ch": "南京银行:南京银行股份有限公司优先股股息发放实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731775080",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-21 18:48:42:198",
+      "eiTime": "2025-08-21 18:49:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届监事会第九次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届监事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508111725568308",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003005",
+          "column_name": "股权转让"
+        }
+      ],
+      "display_time": "2025-08-11 17:39:00:591",
+      "eiTime": "2025-08-11 17:40:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-12 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于股东股份无偿划转的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于股东股份无偿划转的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508041721383469",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-08-04 17:37:40:626",
+      "eiTime": "2025-08-04 17:38:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-05 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507181711264150",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        }
+      ],
+      "display_time": "2025-07-18 18:08:30:686",
+      "eiTime": "2025-07-18 18:09:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于“南银转债”赎回结果暨股份变动的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于“南银转债”赎回结果暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507161710022847",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-16 17:10:01:691",
+      "eiTime": "2025-07-16 17:11:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-17 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的最后一次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的最后一次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507151709373293",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-15 16:20:43:160",
+      "eiTime": "2025-07-15 16:21:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-16 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第二十一次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第二十一次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507141708786089",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-14 17:37:32:226",
+      "eiTime": "2025-07-14 17:38:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-15 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第二十次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第二十次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507111706989975",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-11 16:40:28:289",
+      "eiTime": "2025-07-11 16:41:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-12 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十九次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十九次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507101706416512",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-10 17:39:41:229",
+      "eiTime": "2025-07-10 17:41:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-11 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十八次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十八次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507091705791318",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-09 16:39:16:256",
+      "eiTime": "2025-07-09 16:40:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-10 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十七次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十七次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507081705199383",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-08 16:46:47:172",
+      "eiTime": "2025-07-08 16:47:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-09 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十六次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十六次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507071704594327",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-07 16:32:51:172",
+      "eiTime": "2025-07-07 16:34:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-08 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十五次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十五次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507041702821044",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-04 16:30:43:206",
+      "eiTime": "2025-07-04 16:31:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-05 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十四次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十四次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507031702241618",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-03 17:25:23:224",
+      "eiTime": "2025-07-03 17:26:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-04 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十三次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十三次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507021701608215",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-02 16:24:37:202",
+      "eiTime": "2025-07-02 16:25:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-03 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十二次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十二次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507011701020094",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-01 16:57:18:281",
+      "eiTime": "2025-07-01 16:57:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-02 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十一次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十一次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507011701020090",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        }
+      ],
+      "display_time": "2025-07-01 16:57:18:276",
+      "eiTime": "2025-07-01 16:58:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-02 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于可转债转股结果暨股份变动的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于可转债转股结果暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700410523",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-06-30 17:09:12:321",
+      "eiTime": "2025-06-30 17:10:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-01 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第十次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698605077",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-06-27 16:37:50:598",
+      "eiTime": "2025-06-27 16:38:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第九次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第九次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506261698008450",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-26 17:16:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-27 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第八次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第八次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697388252",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 16:35:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第七次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第七次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506241696815832",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-24 17:43:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-25 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第六次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第六次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506231696178410",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-23 16:34:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-24 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第五次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第五次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506201694426328",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-20 17:05:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-21 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第四次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第四次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506191693817532",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-19 16:46:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-20 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第三次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第三次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506181693236536",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-18 17:28:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第二次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第二次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506171692649414",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-17 17:57:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-18 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第一次提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的第一次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506161692036140",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-16 17:30:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-17 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施“南银转债”赎回暨摘牌的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506161692036138",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-16 17:31:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-17 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2024年年度权益分派实施公告",
+      "title_ch": "南京银行:南京银行股份有限公司2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506161692036142",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-16 17:31:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-17 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于根据2024年度利润分配方案调整可转换公司债券转股价格的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于根据2024年度利润分配方案调整可转换公司债券转股价格的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506161692036143",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-16 17:31:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-17 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于2025年绿色金融债券(第一期)(债券通)发行完毕的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于2025年绿色金融债券(第一期)(债券通)发行完毕的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690296242",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001002",
+          "column_name": "分配方案调整"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 19:04:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于调整2024年度利润分配方案的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于调整2024年度利润分配方案的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690293625",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 19:00:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于A股可转换公司债券2025年度跟踪评级结果的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于A股可转换公司债券2025年度跟踪评级结果的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690293626",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 19:00:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年度跟踪评级报告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年度跟踪评级报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506121689637853",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-12 16:51:26:000",
+      "language": "0",
+      "listing_state": "2",
+      "notice_date": "2025-06-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-13 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于2025年科技创新债券(第一期)(债券通)发行完毕的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于2025年科技创新债券(第一期)(债券通)发行完毕的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506101688287442",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004008",
+          "column_name": "停牌公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-10 17:08:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-11 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于实施2024年度权益分派时“南银转债”转股连续停牌的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于实施2024年度权益分派时“南银转债”转股连续停牌的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506091687712657",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-09 18:00:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-10 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于提前赎回“南银转债”的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于提前赎回“南银转债”的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506091687710856",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-09 18:00:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-10 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第十次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506091687712658",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-09 18:00:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-10 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:中信建投证券股份有限公司关于南京银行股份有限公司提前赎回“南银转债”的核查意见",
+      "title_ch": "南京银行:中信建投证券股份有限公司关于南京银行股份有限公司提前赎回“南银转债”的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506091687681451",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-09 16:56:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-10 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于“南银转债”2025年付息事宜的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于“南银转债”2025年付息事宜的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681846387",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:01:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于“南银转债”可能满足赎回条件的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于“南银转债”可能满足赎回条件的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505201676063262",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "003014",
+          "column_name": "其它"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-20 18:17:12:000",
+      "language": "0",
+      "listing_state": "2",
+      "notice_date": "2025-05-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-21 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于独立董事任职资格获监管机构核准的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于独立董事任职资格获监管机构核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673901785",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 18:50:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2024年年度股东大会决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673901772",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 18:50:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:关于南京银行股份有限公司2024年度股东大会的法律意见书",
+      "title_ch": "南京银行:关于南京银行股份有限公司2024年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505081669508715",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-08 17:49:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-09 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2024年年度股东大会资料",
+      "title_ch": "南京银行:南京银行股份有限公司2024年年度股东大会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661660862",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 17:24:58:000",
+      "language": "0",
+      "listing_state": "2",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于二级资本债券发行完毕的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于二级资本债券发行完毕的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096689",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于召开2024年年度股东大会的通知",
+      "title_ch": "南京银行:南京银行股份有限公司关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096694",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:10:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司独立董事关于给予部分关联方2025年度日常关联交易预计额度的事前认可声明",
+      "title_ch": "南京银行:南京银行股份有限公司独立董事关于给予部分关联方2025年度日常关联交易预计额度的事前认可声明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096686",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于部分关联方2025年度日常关联交易预计额度的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于部分关联方2025年度日常关联交易预计额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096695",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:10:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年第一季度报告",
+      "title_ch": "南京银行:南京银行股份有限公司2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096711",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2024年年度报告摘要",
+      "title_ch": "南京银行:南京银行股份有限公司2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096692",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2024年度可持续发展报告",
+      "title_ch": "南京银行:南京银行股份有限公司2024年度可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096709",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        },
+        {
+          "column_code": "003014",
+          "column_name": "其它"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "2",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届监事会第八次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届监事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096691",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:10:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2024年度会计师事务所履职情况评估报告",
+      "title_ch": "南京银行:南京银行股份有限公司2024年度会计师事务所履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096707",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2024年绿色金融专题报告",
+      "title_ch": "南京银行:南京银行股份有限公司2024年绿色金融专题报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096706",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003017002002",
+          "column_name": "受托管理事务定期报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "2",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:中信建投证券股份有限公司关于南京银行股份有限公司公开发行A股可转换公司债券受托管理事务报告(2024年度)",
+      "title_ch": "南京银行:中信建投证券股份有限公司关于南京银行股份有限公司公开发行A股可转换公司债券受托管理事务报告(2024年度)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096710",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:10:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:关于南京银行股份有限公司2024年度非经营性资金占用及其他关联资金往来情况的专项说",
+      "title_ch": "南京银行:关于南京银行股份有限公司2024年度非经营性资金占用及其他关联资金往来情况的专项说",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096693",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:10:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司董事会关于独立董事独立性的专项意见",
+      "title_ch": "南京银行:南京银行股份有限公司董事会关于独立董事独立性的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096690",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003014",
+          "column_name": "其它"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "2",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于召开2024年度暨2025年一季度业绩说明会的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于召开2024年度暨2025年一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096684",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司内部控制审计报告(2024年12月31日)",
+      "title_ch": "南京银行:南京银行股份有限公司内部控制审计报告(2024年12月31日)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096685",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司已审财务报表(2024年度)",
+      "title_ch": "南京银行:南京银行股份有限公司已审财务报表(2024年度)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096700",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:44:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601009%26fn%3D%E5%8D%97%E4%BA%AC%E9%93%B6%E8%A1%8C%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601009%26fn%3D%E5%8D%97%E4%BA%AC%E9%93%B6%E8%A1%8C%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2024年年度报告",
+      "title_ch": "南京银行:南京银行股份有限公司2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096696",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:10:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司董事会审计委员会2024年度履职情况报告",
+      "title_ch": "南京银行:南京银行股份有限公司董事会审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096701",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:10:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第九次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096687",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:10:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司独立董事关于续聘会计师事务所的事前认可意见",
+      "title_ch": "南京银行:南京银行股份有限公司独立董事关于续聘会计师事务所的事前认可意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096688",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:10:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096712",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2024年度内部控制评价报告",
+      "title_ch": "南京银行:南京银行股份有限公司2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096703",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:10:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司估值提升暨提质增效重回报计划",
+      "title_ch": "南京银行:南京银行股份有限公司估值提升暨提质增效重回报计划",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096697",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:10:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司独立董事对相关事项的独立意见",
+      "title_ch": "南京银行:南京银行股份有限公司独立董事对相关事项的独立意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096708",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司独立董事2024年度述职报告",
+      "title_ch": "南京银行:南京银行股份有限公司独立董事2024年度述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096699",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司部分关联方情况介绍",
+      "title_ch": "南京银行:南京银行股份有限公司部分关联方情况介绍",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096702",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司可持续发展报告独立鉴证报告",
+      "title_ch": "南京银行:南京银行股份有限公司可持续发展报告独立鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096713",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:10:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司董事会审计委员会对2024年度会计师事务所履行监督职责情况报告",
+      "title_ch": "南京银行:南京银行股份有限公司董事会审计委员会对2024年度会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096698",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003012002002",
+          "column_name": "赎回实施公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "2",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于赎回二级资本债券的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于赎回二级资本债券的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096704",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2024年度利润分配方案公告",
+      "title_ch": "南京银行:南京银行股份有限公司2024年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660096705",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 22:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2025年度部分关联方日常关联交易预计额度表",
+      "title_ch": "南京银行:南京银行股份有限公司2025年度部分关联方日常关联交易预计额度表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504161657430903",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-16 17:56:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-17 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司非公开发行限售股上市流通公告",
+      "title_ch": "南京银行:南京银行股份有限公司非公开发行限售股上市流通公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504161657430904",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-16 17:56:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-17 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:中信建投证券股份有限公司关于南京银行股份有限公司非公开发行股票部分限售股解禁上市流通的核查意见",
+      "title_ch": "南京银行:中信建投证券股份有限公司关于南京银行股份有限公司非公开发行股票部分限售股解禁上市流通的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654828025",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 17:51:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于部分股东增持股份的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于部分股东增持股份的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504011649933426",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-01 18:11:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-02 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于可转债转股结果暨股份变动的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于可转债转股结果暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501271642593855",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-27 15:31:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-28 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2024年度业绩快报公告",
+      "title_ch": "南京银行:南京银行股份有限公司2024年度业绩快报公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501241642524043",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-24 17:42:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-24 12:00:00",
+      "source_type": "311",
+      "title": "南京银行:南京银行股份有限公司1月16日-1月24日投资者交流活动概览",
+      "title_ch": "南京银行:南京银行股份有限公司1月16日-1月24日投资者交流活动概览",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501161641951193",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-16 16:39:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-16 12:00:00",
+      "source_type": "311",
+      "title": "南京银行:南京银行股份有限公司投资者交流活动概览",
+      "title_ch": "南京银行:南京银行股份有限公司投资者交流活动概览",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501031641798013",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-03 16:08:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-03 12:00:00",
+      "source_type": "311",
+      "title": "南京银行:南京银行股份有限公司2024年度投资者交流活动概览",
+      "title_ch": "南京银行:南京银行股份有限公司2024年度投资者交流活动概览",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501021641513146",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-02 17:33:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-03 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于可转债转股结果暨股份变动的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于可转债转股结果暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412301641474287",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003012002002",
+          "column_name": "赎回实施公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-30 17:56:13:000",
+      "language": "0",
+      "listing_state": "2",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于赎回二级资本债券的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于赎回二级资本债券的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412271641451646",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "003014",
+          "column_name": "其它"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-27 17:09:05:000",
+      "language": "0",
+      "listing_state": "2",
+      "notice_date": "2024-12-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-28 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于董事任职资格获监管机构核准的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于董事任职资格获监管机构核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412271641451647",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-27 17:09:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-28 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于董事辞任的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于董事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412261641435433",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-26 15:54:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-27 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于“南银转债”转股数量累计达到转股前本公司已发行股份总额10%暨股份变动的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于“南银转债”转股数量累计达到转股前本公司已发行股份总额10%暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412181641349806",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-18 18:56:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第八次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412181641349804",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        },
+        {
+          "column_code": "003014",
+          "column_name": "其它"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-18 18:56:04:000",
+      "language": "0",
+      "listing_state": "2",
+      "notice_date": "2024-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-19 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届监事会第七次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届监事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412131641296295",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-13 17:45:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-14 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司优先股股息发放实施公告",
+      "title_ch": "南京银行:南京银行股份有限公司优先股股息发放实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411081640788081",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-08 16:47:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-09 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于5%以上股东增持达1%的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于5%以上股东增持达1%的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640544718",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 18:07:07:000",
+      "language": "0",
+      "listing_state": "2",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于2024年金融债券(第三期)(债券通)发行完毕的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于2024年金融债券(第三期)(债券通)发行完毕的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410241640465713",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-24 17:46:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-25 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于根据2024年中期利润分配方案调整可转换公司债券转股价格的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于根据2024年中期利润分配方案调整可转换公司债券转股价格的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410241640465714",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-24 17:46:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-25 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2024年半年度权益分派实施公告",
+      "title_ch": "南京银行:南京银行股份有限公司2024年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410231640443569",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001002",
+          "column_name": "分配方案调整"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-23 19:59:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-24 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于调整2024年中期利润分配方案的提示性公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于调整2024年中期利润分配方案的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410231640439701",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-23 17:56:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-24 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司2024年第三季度报告",
+      "title_ch": "南京银行:南京银行股份有限公司2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410231640439698",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-23 17:57:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-24 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届董事会第七次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届董事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410231640439700",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003014",
+          "column_name": "其它"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-23 17:57:27:000",
+      "language": "0",
+      "listing_state": "2",
+      "notice_date": "2024-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-24 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "南京银行:南京银行股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410231640439699",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "12167675494859",
+          "market_code": "1",
+          "short_name": "南京银行",
+          "stock_code": "601009"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-23 17:56:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-24 12:00:00",
+      "source_type": "31",
+      "title": "南京银行:南京银行股份有限公司第十届监事会第六次会议决议公告",
+      "title_ch": "南京银行:南京银行股份有限公司第十届监事会第六次会议决议公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 226,
+  "last_query_fetched": 226
+}

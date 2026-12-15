@@ -1,0 +1,6816 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610221830802694",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-22 17:02:18:341",
+      "eiTime": "2026-10-22 17:03:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-23 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718634",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:22:476",
+      "eiTime": "2026-10-20 16:47:42:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600660%26fn%3D%E7%A6%8F%E8%80%80%E7%8E%BB%E7%92%83%26reportDate%3D2026-09-30%26reportType%3D2026%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600660%26fn%3D%E7%A6%8F%E8%80%80%E7%8E%BB%E7%92%83%26reportDate%3D2026-09-30%26reportType%3D2026%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年第三季度报告",
+      "title_ch": "福耀玻璃:福耀玻璃2026年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718643",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:22:483",
+      "eiTime": "2026-10-20 16:48:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事候选人声明与承诺(薛祖云)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事候选人声明与承诺(薛祖云)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718642",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:22:464",
+      "eiTime": "2026-10-20 16:48:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事候选人声明与承诺(达正浩)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事候选人声明与承诺(达正浩)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718633",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:22:452",
+      "eiTime": "2026-10-20 16:47:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃第十一届董事局第十四次会议决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃第十一届董事局第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718636",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:22:377",
+      "eiTime": "2026-10-20 16:48:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事提名人声明与承诺(程雁)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事提名人声明与承诺(程雁)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718635",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:20:553",
+      "eiTime": "2026-10-20 16:48:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事候选人声明与承诺(程雁)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事候选人声明与承诺(程雁)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718645",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:20:612",
+      "eiTime": "2026-10-20 16:48:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_ch": "福耀玻璃:福耀玻璃关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718644",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:20:611",
+      "eiTime": "2026-10-20 16:47:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃日常关联交易公告",
+      "title_ch": "福耀玻璃:福耀玻璃日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718640",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:20:553",
+      "eiTime": "2026-10-20 16:48:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事提名人声明与承诺(刘小稚)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事提名人声明与承诺(刘小稚)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718637",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:20:553",
+      "eiTime": "2026-10-20 16:48:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事候选人声明与承诺(刘小稚)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事候选人声明与承诺(刘小稚)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718639",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:20:491",
+      "eiTime": "2026-10-20 16:47:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于开展外汇衍生品交易业务公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于开展外汇衍生品交易业务公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718638",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:20:594",
+      "eiTime": "2026-10-20 16:48:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事提名人声明与承诺(薛祖云)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事提名人声明与承诺(薛祖云)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718641",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:20:508",
+      "eiTime": "2026-10-20 16:48:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于召开2026年第三季度业绩说明会的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于召开2026年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830718646",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-10-20 16:47:20:595",
+      "eiTime": "2026-10-20 16:47:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事提名人声明与承诺(达正浩)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事提名人声明与承诺(达正浩)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610071830184987",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-07 15:30:45:667",
+      "eiTime": "2026-10-07 15:31:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-08 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告",
+      "title_ch": "福耀玻璃:H股市场公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610071830184970",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-07 15:30:45:617",
+      "eiTime": "2026-10-07 15:31:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-08 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告",
+      "title_ch": "福耀玻璃:H股市场公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609171829511079",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-17 16:18:05:618",
+      "eiTime": "2026-09-17 16:19:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年度第四期超短期融资券发行情况公告",
+      "title_ch": "福耀玻璃:福耀玻璃2026年度第四期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609161829464873",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-09-16 17:02:17:282",
+      "eiTime": "2026-09-16 17:02:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年半年度A股权益分派实施公告",
+      "title_ch": "福耀玻璃:福耀玻璃2026年半年度A股权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609091829173287",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-09 16:47:15:466",
+      "eiTime": "2026-09-09 16:47:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-10 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告",
+      "title_ch": "福耀玻璃:H股市场公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609091829173285",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-09 16:47:15:465",
+      "eiTime": "2026-09-09 16:48:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-10 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(派付2026年中期股利)",
+      "title_ch": "福耀玻璃:H股市场公告(派付2026年中期股利)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609021828931087",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-02 18:22:45:454",
+      "eiTime": "2026-09-02 18:23:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-03 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告",
+      "title_ch": "福耀玻璃:H股市场公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828470635",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-26 15:33:03:721",
+      "eiTime": "2026-08-26 15:32:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "311",
+      "title": "福耀玻璃:2026年8月26日福耀玻璃投资者关系活动记录表",
+      "title_ch": "福耀玻璃:2026年8月26日福耀玻璃投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109731",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:40:634",
+      "eiTime": "2026-08-18 16:44:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃内部审计制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃内部审计制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109733",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:40:564",
+      "eiTime": "2026-08-18 16:44:12:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600660%26fn%3D%E7%A6%8F%E8%80%80%E7%8E%BB%E7%92%83%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600660%26fn%3D%E7%A6%8F%E8%80%80%E7%8E%BB%E7%92%83%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年半年度报告",
+      "title_ch": "福耀玻璃:福耀玻璃2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109735",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:40:564",
+      "eiTime": "2026-08-18 16:44:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年中期利润分配方案公告",
+      "title_ch": "福耀玻璃:福耀玻璃2026年中期利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109732",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:40:564",
+      "eiTime": "2026-08-18 16:44:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃新媒体登记监控制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃新媒体登记监控制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109734",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:40:569",
+      "eiTime": "2026-08-18 16:44:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃资产减值准备管理制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃资产减值准备管理制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109725",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:38:381",
+      "eiTime": "2026-08-18 16:44:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109723",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:38:306",
+      "eiTime": "2026-08-18 16:44:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃突发事件应急处理制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃突发事件应急处理制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109727",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:38:307",
+      "eiTime": "2026-08-18 16:44:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃社会责任制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃社会责任制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109724",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:38:306",
+      "eiTime": "2026-08-18 16:44:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃内部控制制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃内部控制制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109730",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:38:307",
+      "eiTime": "2026-08-18 16:44:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年半年度报告摘要",
+      "title_ch": "福耀玻璃:福耀玻璃2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109729",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:38:307",
+      "eiTime": "2026-08-18 16:44:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃第十一届董事局第十三次会议决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃第十一届董事局第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109726",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:38:308",
+      "eiTime": "2026-08-18 16:44:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃反舞弊管理制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃反舞弊管理制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109728",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:38:265",
+      "eiTime": "2026-08-18 16:44:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃债券还本付息管理制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃债券还本付息管理制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828109722",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-18 16:43:38:338",
+      "eiTime": "2026-08-18 16:44:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃战略管理制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃战略管理制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827985405",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-14 16:15:22:316",
+      "eiTime": "2026-08-14 16:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年度第三期超短期融资券发行情况公告",
+      "title_ch": "福耀玻璃:福耀玻璃2026年度第三期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608041827621493",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-04 16:32:44:528",
+      "eiTime": "2026-08-04 16:33:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-05 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告",
+      "title_ch": "福耀玻璃:H股市场公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608041827621494",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-04 16:32:44:342",
+      "eiTime": "2026-08-04 16:33:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-05 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告",
+      "title_ch": "福耀玻璃:H股市场公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607231827291522",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-07-23 17:55:28:373",
+      "eiTime": "2026-07-23 17:56:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-24 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年度第四期中期票据发行情况公告",
+      "title_ch": "福耀玻璃:福耀玻璃2026年度第四期中期票据发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607071826774763",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-07-07 17:38:32:320",
+      "eiTime": "2026-07-07 17:39:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-08 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年度第三期科技创新债券发行情况公告",
+      "title_ch": "福耀玻璃:福耀玻璃2026年度第三期科技创新债券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607021826659342",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-02 16:09:40:648",
+      "eiTime": "2026-07-02 16:10:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-03 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告",
+      "title_ch": "福耀玻璃:H股市场公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606091823390890",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-06-09 16:18:40:652",
+      "eiTime": "2026-06-09 16:19:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-10 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年度第二期中期票据发行情况公告",
+      "title_ch": "福耀玻璃:福耀玻璃2026年度第二期中期票据发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606011823125151",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-01 16:09:42:340",
+      "eiTime": "2026-06-01 16:10:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-02 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(证券变动月报表)",
+      "title_ch": "福耀玻璃:H股市场公告(证券变动月报表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821846368",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-30 17:39:26:375",
+      "eiTime": "2026-04-30 17:39:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(股份發行人及根據《上市規則》第十九B章上市的香港預託證券發行人的證券變動月報表)",
+      "title_ch": "福耀玻璃:H股市场公告(股份發行人及根據《上市規則》第十九B章上市的香港預託證券發行人的證券變動月報表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821846366",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-30 17:39:26:372",
+      "eiTime": "2026-04-30 17:40:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(派付2025年度末期股利)",
+      "title_ch": "福耀玻璃:H股市场公告(派付2025年度末期股利)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821838914",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-04-30 16:47:13:196",
+      "eiTime": "2026-04-30 16:47:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃公司章程(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃公司章程(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821838907",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-04-30 16:47:05:545",
+      "eiTime": "2026-04-30 16:48:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于修改《公司章程》《股东会议事规则》及《董事局议事规则》的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于修改《公司章程》《股东会议事规则》及《董事局议事规则》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821838908",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-04-30 16:47:05:531",
+      "eiTime": "2026-04-30 16:48:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃股东会议事规则(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃股东会议事规则(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821838909",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-04-30 16:47:05:510",
+      "eiTime": "2026-04-30 16:47:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃董事局议事规则(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃董事局议事规则(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821838910",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-04-30 16:47:05:515",
+      "eiTime": "2026-04-30 16:48:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年度A股权益分派实施公告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年度A股权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821544087",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-04-24 16:51:21:578",
+      "eiTime": "2026-04-24 16:52:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年度第一期中期票据发行情况公告",
+      "title_ch": "福耀玻璃:福耀玻璃2026年度第一期中期票据发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821385904",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-21 18:07:01:596",
+      "eiTime": "2026-04-21 18:07:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃年报信息披露重大差错责任追究制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃年报信息披露重大差错责任追究制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821385895",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-21 18:07:01:512",
+      "eiTime": "2026-04-21 18:07:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃境外发行证券及上市相关的保密及档案管理制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃境外发行证券及上市相关的保密及档案管理制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821385902",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-04-21 18:07:01:478",
+      "eiTime": "2026-04-21 18:07:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃股东会议事规则(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃股东会议事规则(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821385896",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-04-21 18:07:01:444",
+      "eiTime": "2026-04-21 18:07:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年度股东会、2026年第一次A股类别股东会及2026年第一次H股类别股东会决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年度股东会、2026年第一次A股类别股东会及2026年第一次H股类别股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821385898",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-21 18:07:01:444",
+      "eiTime": "2026-04-21 18:07:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃董事、高级管理人员薪酬管理制度",
+      "title_ch": "福耀玻璃:福耀玻璃董事、高级管理人员薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821385897",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-04-21 18:07:01:478",
+      "eiTime": "2026-04-21 18:07:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃董事局议事规则(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃董事局议事规则(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821385901",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-21 18:07:01:444",
+      "eiTime": "2026-04-21 18:07:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃利益冲突管理制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃利益冲突管理制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821385899",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-21 18:07:01:478",
+      "eiTime": "2026-04-21 18:07:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃第十一届董事局第十二次会议决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃第十一届董事局第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821385905",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-04-21 18:07:01:443",
+      "eiTime": "2026-04-21 18:07:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃公司章程(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃公司章程(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821385900",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-04-21 18:06:54:430",
+      "eiTime": "2026-04-21 18:10:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:关于福耀玻璃工业集团股份有限公司2025年度股东会、2026年第一次A股类别股东会及2026年第一次H股类别股东会的法律意见书",
+      "title_ch": "福耀玻璃:关于福耀玻璃工业集团股份有限公司2025年度股东会、2026年第一次A股类别股东会及2026年第一次H股类别股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821385894",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-21 18:06:54:541",
+      "eiTime": "2026-04-21 18:07:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃银行间债券市场债务融资工具信息披露事务管理制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃银行间债券市场债务融资工具信息披露事务管理制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821385903",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-21 18:06:54:323",
+      "eiTime": "2026-04-21 18:07:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年第一季度报告",
+      "title_ch": "福耀玻璃:福耀玻璃2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604161821261729",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-04-16 16:14:38:331",
+      "eiTime": "2026-04-16 16:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年度第二期超短期融资券发行情况公告",
+      "title_ch": "福耀玻璃:福耀玻璃2026年度第二期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604081821063146",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-08 16:13:28:317",
+      "eiTime": "2026-04-08 16:14:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-09 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(董事局会议召开日期)",
+      "title_ch": "福耀玻璃:H股市场公告(董事局会议召开日期)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820980520",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-04-02 16:16:13:216",
+      "eiTime": "2026-04-02 16:17:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2026年度第一期超短期融资券发行情况公告",
+      "title_ch": "福耀玻璃:福耀玻璃2026年度第一期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820980348",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-02 16:11:38:370",
+      "eiTime": "2026-04-02 16:12:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(证券变动月报表)",
+      "title_ch": "福耀玻璃:H股市场公告(证券变动月报表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820795749",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-03-27 15:33:00:854",
+      "eiTime": "2026-03-27 15:32:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "311",
+      "title": "福耀玻璃:2026年3月27日福耀玻璃投资者关系活动记录表",
+      "title_ch": "福耀玻璃:2026年3月27日福耀玻璃投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820722619",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-03-24 17:25:23:374",
+      "eiTime": "2026-03-24 17:26:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年度股东会、2026年第一次A股类别股东会及2026年第一次H股类别股东会会议资料",
+      "title_ch": "福耀玻璃:福耀玻璃2025年度股东会、2026年第一次A股类别股东会及2026年第一次H股类别股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820721965",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-03-24 17:01:11:296",
+      "eiTime": "2026-03-24 17:00:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于召开2025年度股东会、2026年第一次A股类别股东会及2026年第一次H股类别股东会的通知",
+      "title_ch": "福耀玻璃:福耀玻璃关于召开2025年度股东会、2026年第一次A股类别股东会及2026年第一次H股类别股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820721780",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-24 16:53:59:283",
+      "eiTime": "2026-03-24 16:54:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(2025年度股东周年会及2026年第一次H股类别股东会)",
+      "title_ch": "福耀玻璃:H股市场公告(2025年度股东周年会及2026年第一次H股类别股东会)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603181820619952",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-18 15:55:03:396",
+      "eiTime": "2026-03-18 15:55:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(2025年年度业绩公告)",
+      "title_ch": "福耀玻璃:H股市场公告(2025年年度业绩公告)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603181820619954",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-18 15:55:03:372",
+      "eiTime": "2026-03-18 15:56:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(股票發行人現金股息公告)",
+      "title_ch": "福耀玻璃:H股市场公告(股票發行人現金股息公告)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602571",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:491",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于会计师事务所2025年度审计履职情况的评估报告",
+      "title_ch": "福耀玻璃:福耀玻璃关于会计师事务所2025年度审计履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602560",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:538",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于召开2025年年度业绩说明会的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于召开2025年年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602559",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:537",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年度内部控制审计报告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602564",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:536",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事2025年度述职报告(程雁)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事2025年度述职报告(程雁)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602551",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        },
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:420",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于利用自有资金进行委托理财的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于利用自有资金进行委托理财的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602570",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:491",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年度利润分配方案及提请股东会授权董事局制定2026年中期分红方案的公告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年度利润分配方案及提请股东会授权董事局制定2026年中期分红方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602552",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:491",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年年度报告摘要",
+      "title_ch": "福耀玻璃:福耀玻璃2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602572",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:434",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_ch": "福耀玻璃:福耀玻璃关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602569",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:419",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事2025年度述职报告(薛祖云)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事2025年度述职报告(薛祖云)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602548",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:482",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事2025年度述职报告(刘小稚)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事2025年度述职报告(刘小稚)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602566",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:420",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃董事局审计委员会2025年度履职情况报告",
+      "title_ch": "福耀玻璃:福耀玻璃董事局审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602565",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:419",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年度审计报告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602556",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:433",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年环境、社会和公司治理报告(ESG报告)摘要",
+      "title_ch": "福耀玻璃:福耀玻璃2025年环境、社会和公司治理报告(ESG报告)摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602577",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:419",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃第十一届董事局第十一次会议决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃第十一届董事局第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602575",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:371",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年度内部控制评价报告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602568",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:371",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃董事局审计委员会对会计师事务所履行监督职责情况报告",
+      "title_ch": "福耀玻璃:福耀玻璃董事局审计委员会对会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602557",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:433",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于修改《公司章程》《股东会议事规则》及《董事局议事规则》的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于修改《公司章程》《股东会议事规则》及《董事局议事规则》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602573",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:418",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600660%26fn%3D%E7%A6%8F%E8%80%80%E7%8E%BB%E7%92%83%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600660%26fn%3D%E7%A6%8F%E8%80%80%E7%8E%BB%E7%92%83%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年年度报告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602558",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:420",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃外部信息报送和使用管理制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃外部信息报送和使用管理制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602563",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:372",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃敏感信息排查管理制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃敏感信息排查管理制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602555",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:372",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃董事局关于独立董事独立性情况的专项意见",
+      "title_ch": "福耀玻璃:福耀玻璃董事局关于独立董事独立性情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602553",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:383",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事2025年度述职报告(达正浩)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事2025年度述职报告(达正浩)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602562",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:297",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_ch": "福耀玻璃:福耀玻璃非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602561",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:371",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于中期票据、超短期融资券获准注册的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于中期票据、超短期融资券获准注册的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602549",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:298",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于开展外汇衍生品交易业务公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于开展外汇衍生品交易业务公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602567",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:239",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于续聘会计师事务所的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602574",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:219",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事2025年度述职报告(刘京(退任))",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事2025年度述职报告(刘京(退任))",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602547",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:216",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年度“提质增效重回报”行动方案的评估报告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年度“提质增效重回报”行动方案的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602576",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:226",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃信息披露暂缓与豁免事务管理制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃信息披露暂缓与豁免事务管理制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602550",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:23:196",
+      "eiTime": "2026-03-17 18:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃重大信息内部报告制度(2026年第一次修订)",
+      "title_ch": "福耀玻璃:福耀玻璃重大信息内部报告制度(2026年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820602554",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-17 18:25:15:391",
+      "eiTime": "2026-03-17 18:25:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年环境、社会和公司治理报告(ESG报告)",
+      "title_ch": "福耀玻璃:福耀玻璃2025年环境、社会和公司治理报告(ESG报告)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603021820187153",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-02 16:43:52:321",
+      "eiTime": "2026-03-02 16:45:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-03 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(董事局会议召开日期)",
+      "title_ch": "福耀玻璃:H股市场公告(董事局会议召开日期)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603021820187155",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-02 16:43:52:318",
+      "eiTime": "2026-03-02 16:44:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-03 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(证券变动月报表)",
+      "title_ch": "福耀玻璃:H股市场公告(证券变动月报表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602021819345011",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-02-02 16:43:48:227",
+      "eiTime": "2026-02-02 16:44:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-03 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(证券变动月报表)",
+      "title_ch": "福耀玻璃:H股市场公告(证券变动月报表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601051815369709",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-01-05 15:33:03:338",
+      "eiTime": "2026-01-05 15:34:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-06 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告",
+      "title_ch": "福耀玻璃:H股市场公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512021792532435",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-02 16:22:00:447",
+      "eiTime": "2025-12-02 16:21:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-03 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告",
+      "title_ch": "福耀玻璃:H股市场公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775031052",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        },
+        {
+          "column_code": "001002005004",
+          "column_name": "公司关联方基本资料变更"
+        }
+      ],
+      "display_time": "2025-11-04 16:53:39:520",
+      "eiTime": "2025-11-04 16:53:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于审计机构变更项目合伙人及签字注册会计师的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于审计机构变更项目合伙人及签字注册会计师的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775031051",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008003",
+          "column_name": "法定代表人变更"
+        }
+      ],
+      "display_time": "2025-11-04 16:53:39:519",
+      "eiTime": "2025-11-04 16:53:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于完成法定代表人变更登记的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于完成法定代表人变更登记的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511031774374947",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-03 15:36:21:491",
+      "eiTime": "2025-11-03 15:34:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-04 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告",
+      "title_ch": "福耀玻璃:H股市场公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771262115",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-29 15:32:39:944",
+      "eiTime": "2025-10-29 15:32:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "311",
+      "title": "福耀玻璃:2025年10月29日福耀玻璃投资者关系活动记录表",
+      "title_ch": "福耀玻璃:2025年10月29日福耀玻璃投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260532",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-16 17:25:06:723",
+      "eiTime": "2025-10-16 17:24:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:董事局审计委员会年度报告审议工作规程(2025年第一次修订)",
+      "title_ch": "福耀玻璃:董事局审计委员会年度报告审议工作规程(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260522",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-16 17:25:06:702",
+      "eiTime": "2025-10-16 17:24:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:内部问责制度(2025年第一次修订)",
+      "title_ch": "福耀玻璃:内部问责制度(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260536",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008003",
+          "column_name": "法定代表人变更"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-10-16 17:25:06:682",
+      "eiTime": "2025-10-16 17:24:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于变更公司董事长暨法定代表人及委任终身荣誉董事长的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于变更公司董事长暨法定代表人及委任终身荣誉董事长的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260524",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-16 17:25:06:683",
+      "eiTime": "2025-10-16 17:24:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:募集资金管理办法(2025年制定)",
+      "title_ch": "福耀玻璃:募集资金管理办法(2025年制定)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260539",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-16 17:25:06:747",
+      "eiTime": "2025-10-16 17:24:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:委托理财管理制度(2025年第一次修订)",
+      "title_ch": "福耀玻璃:委托理财管理制度(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260520",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-16 17:25:06:648",
+      "eiTime": "2025-10-16 17:24:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:外汇衍生品交易业务管理制度(2025年第一次修订)",
+      "title_ch": "福耀玻璃:外汇衍生品交易业务管理制度(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260525",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-16 17:25:06:674",
+      "eiTime": "2025-10-16 17:24:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260529",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-16 17:25:06:705",
+      "eiTime": "2025-10-16 17:24:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:董事局秘书工作细则(2025年第一次修订)",
+      "title_ch": "福耀玻璃:董事局秘书工作细则(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260538",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-16 17:25:06:683",
+      "eiTime": "2025-10-16 17:24:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:独立董事年度报告工作制度(2025年第一次修订)",
+      "title_ch": "福耀玻璃:独立董事年度报告工作制度(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260527",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-16 17:24:34:053",
+      "eiTime": "2025-10-16 17:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃第十一届董事局第十次会议决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃第十一届董事局第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260521",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-16 17:24:33:843",
+      "eiTime": "2025-10-16 17:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:董事局审计委员会工作规则(2025年第一次修订)",
+      "title_ch": "福耀玻璃:董事局审计委员会工作规则(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260528",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-16 17:24:34:049",
+      "eiTime": "2025-10-16 17:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:对外投资管理制度(2025年制定)",
+      "title_ch": "福耀玻璃:对外投资管理制度(2025年制定)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260523",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-16 17:24:33:675",
+      "eiTime": "2025-10-16 17:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:董事局薪酬和考核委员会工作规则(2025年第一次修订)",
+      "title_ch": "福耀玻璃:董事局薪酬和考核委员会工作规则(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260535",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-16 17:24:33:854",
+      "eiTime": "2025-10-16 17:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:内幕信息知情人登记管理制度(2025年第一次修订)",
+      "title_ch": "福耀玻璃:内幕信息知情人登记管理制度(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260534",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-10-16 17:24:34:073",
+      "eiTime": "2025-10-16 17:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃日常关联交易公告",
+      "title_ch": "福耀玻璃:福耀玻璃日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260530",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-16 17:24:33:852",
+      "eiTime": "2025-10-16 17:24:18:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600660%26fn%3D%E7%A6%8F%E8%80%80%E7%8E%BB%E7%92%83%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600660%26fn%3D%E7%A6%8F%E8%80%80%E7%8E%BB%E7%92%83%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年第三季度报告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260526",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-16 17:24:34:020",
+      "eiTime": "2025-10-16 17:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:董事局战略发展委员会工作规则(2025年第一次修订)",
+      "title_ch": "福耀玻璃:董事局战略发展委员会工作规则(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260533",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-16 17:24:33:705",
+      "eiTime": "2025-10-16 17:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:投资者关系管理制度(2025年第一次修订)",
+      "title_ch": "福耀玻璃:投资者关系管理制度(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260531",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-16 17:24:33:843",
+      "eiTime": "2025-10-16 17:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:信息披露事务管理制度(2025年第一次修订)",
+      "title_ch": "福耀玻璃:信息披露事务管理制度(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260540",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-16 17:24:34:046",
+      "eiTime": "2025-10-16 17:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:董事和高级管理人员所持本公司股份及其变动管理办法(2025年第一次修订)",
+      "title_ch": "福耀玻璃:董事和高级管理人员所持本公司股份及其变动管理办法(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763260537",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-16 17:24:33:842",
+      "eiTime": "2025-10-16 17:24:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:董事局提名委员会工作规则(2025年第一次修订)",
+      "title_ch": "福耀玻璃:董事局提名委员会工作规则(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510081758294111",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-08 15:35:03:394",
+      "eiTime": "2025-10-08 15:34:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-09 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告",
+      "title_ch": "福耀玻璃:H股市场公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510081758294107",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-08 15:34:31:024",
+      "eiTime": "2025-10-08 15:33:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-09 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(證券變動月報表)",
+      "title_ch": "福耀玻璃:H股市场公告(證券變動月報表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752814747",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-29 16:40:00:831",
+      "eiTime": "2025-09-29 16:39:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(董事名单及其角色与职责)",
+      "title_ch": "福耀玻璃:H股市场公告(董事名单及其角色与职责)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752800393",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-29 16:07:39:331",
+      "eiTime": "2025-09-29 16:07:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃职工代表大会决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃职工代表大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509251750394506",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-25 17:53:36:434",
+      "eiTime": "2025-09-25 17:53:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-26 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告",
+      "title_ch": "福耀玻璃:H股市场公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509251750377798",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-09-25 17:13:57:385",
+      "eiTime": "2025-09-25 17:13:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-26 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年半年度A股权益分派实施公告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年半年度A股权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744855691",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-16 18:14:45:579",
+      "eiTime": "2025-09-16 18:14:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年第一次临时股东大会的法律意见书",
+      "title_ch": "福耀玻璃:福耀玻璃2025年第一次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744855688",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-09-16 18:11:57:333",
+      "eiTime": "2025-09-16 18:11:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:公司章程(2025年第一次修订)",
+      "title_ch": "福耀玻璃:公司章程(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744855696",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-16 18:11:27:368",
+      "eiTime": "2025-09-16 18:10:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年第一次临时股东大会决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744855689",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-09-16 18:11:27:363",
+      "eiTime": "2025-09-16 18:10:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:股东会议事规则(2025年第一次修订)",
+      "title_ch": "福耀玻璃:股东会议事规则(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744855693",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-09-16 18:11:27:364",
+      "eiTime": "2025-09-16 18:10:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:股东会网络投票实施细则(2025年第一次修订)",
+      "title_ch": "福耀玻璃:股东会网络投票实施细则(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744855692",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-16 18:11:24:496",
+      "eiTime": "2025-09-16 18:10:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:独立董事制度(2025年第一次修订)",
+      "title_ch": "福耀玻璃:独立董事制度(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744855687",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-16 18:11:24:400",
+      "eiTime": "2025-09-16 18:10:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:对外担保管理制度(2025年第一次修订)",
+      "title_ch": "福耀玻璃:对外担保管理制度(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744855695",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-16 18:11:24:496",
+      "eiTime": "2025-09-16 18:10:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:独立董事现场工作制度(2025年第一次修订)",
+      "title_ch": "福耀玻璃:独立董事现场工作制度(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744855697",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-09-16 18:11:24:402",
+      "eiTime": "2025-09-16 18:10:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:董事局议事规则(2025年第一次修订)",
+      "title_ch": "福耀玻璃:董事局议事规则(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744855690",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-09-16 18:11:27:368",
+      "eiTime": "2025-09-16 18:10:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:关联交易管理制度(2025年第一次修订)",
+      "title_ch": "福耀玻璃:关联交易管理制度(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509151744256989",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2025-09-15 19:00:45:522",
+      "eiTime": "2025-09-15 19:00:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-16 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年度第二期超短期融资券发行情况公告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年度第二期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509011737680004",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-01 16:37:15:480",
+      "eiTime": "2025-09-01 16:37:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-02 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(股份發行人及根據《上市規則》第十九B章上市的香港預託證券發行人的證券變動月報表)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(股份發行人及根據《上市規則》第十九B章上市的香港預託證券發行人的證券變動月報表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436141",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:39:457",
+      "eiTime": "2025-08-29 15:32:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "311",
+      "title": "福耀玻璃:2025年8月29日福耀玻璃投资者关系活动记录表",
+      "title_ch": "福耀玻璃:2025年8月29日福耀玻璃投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734843890",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-26 18:09:48:406",
+      "eiTime": "2025-08-26 18:09:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(2025年第一次临时股东大会之代表委任表格)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(2025年第一次临时股东大会之代表委任表格)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734843889",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-26 18:09:21:358",
+      "eiTime": "2025-08-26 18:08:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(2025年第一次臨時股東大會)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(2025年第一次臨時股東大會)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734822500",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-08-26 17:23:15:528",
+      "eiTime": "2025-08-26 17:23:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年第一次临时股东大会会议资料",
+      "title_ch": "福耀玻璃:福耀玻璃2025年第一次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734805496",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-26 16:44:57:350",
+      "eiTime": "2025-08-26 16:44:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于召开2025年第一次临时股东大会的通知",
+      "title_ch": "福耀玻璃:福耀玻璃关于召开2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492689",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:54:417",
+      "eiTime": "2025-08-19 17:23:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492684",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:16:047",
+      "eiTime": "2025-08-19 17:22:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于修改《公司章程》《股东大会议事规则》及《董事局议事规则》的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于修改《公司章程》《股东大会议事规则》及《董事局议事规则》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492685",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:09:339",
+      "eiTime": "2025-08-19 17:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于公司独立董事任职到期离任的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于公司独立董事任职到期离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492683",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:09:346",
+      "eiTime": "2025-08-19 17:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:独立董事候选人声明(程雁)",
+      "title_ch": "福耀玻璃:独立董事候选人声明(程雁)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492692",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:09:342",
+      "eiTime": "2025-08-19 17:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:独立董事候选人声明(刘小稚)",
+      "title_ch": "福耀玻璃:独立董事候选人声明(刘小稚)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492686",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:09:338",
+      "eiTime": "2025-08-19 17:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃第十一届董事局第九次会议决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃第十一届董事局第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492696",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:09:328",
+      "eiTime": "2025-08-19 17:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:董事、高级管理人员离职管理制度",
+      "title_ch": "福耀玻璃:董事、高级管理人员离职管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492694",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:09:330",
+      "eiTime": "2025-08-19 17:22:43:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600660%26fn%3D%E7%A6%8F%E8%80%80%E7%8E%BB%E7%92%83%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600660%26fn%3D%E7%A6%8F%E8%80%80%E7%8E%BB%E7%92%83%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年半年度报告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492691",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:09:330",
+      "eiTime": "2025-08-19 17:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于修改部分制度的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于修改部分制度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492693",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:09:339",
+      "eiTime": "2025-08-19 17:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年中期利润分配方案公告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年中期利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492695",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:09:333",
+      "eiTime": "2025-08-19 17:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:独立董事提名人声明(程雁)",
+      "title_ch": "福耀玻璃:独立董事提名人声明(程雁)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492697",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:09:329",
+      "eiTime": "2025-08-19 17:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:总经理工作细则(2025年第一次修订)",
+      "title_ch": "福耀玻璃:总经理工作细则(2025年第一次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492688",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:09:328",
+      "eiTime": "2025-08-19 17:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃第十一届监事会第八次会议决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃第十一届监事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492690",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:09:329",
+      "eiTime": "2025-08-19 17:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:独立董事提名人声明(刘小稚)",
+      "title_ch": "福耀玻璃:独立董事提名人声明(刘小稚)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730492687",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-19 17:23:09:340",
+      "eiTime": "2025-08-19 17:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年半年度报告摘要",
+      "title_ch": "福耀玻璃:福耀玻璃2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508051721944448",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-05 16:18:39:328",
+      "eiTime": "2025-08-05 16:18:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-06 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508011719570777",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-01 15:56:30:626",
+      "eiTime": "2025-08-01 15:56:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-02 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(证券变动月报表)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(证券变动月报表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507021701603015",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-02 16:15:05:204",
+      "eiTime": "2025-07-02 16:14:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-03 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(证券变动月报表)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(证券变动月报表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506201694401240",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-20 16:14:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-21 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年度第一期超短期融资券发行情况公告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年度第一期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506031684123069",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-03 16:08:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-04 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(證券變動月報表)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(證券變動月報表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505151673273669",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-15 15:34:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-15 12:00:00",
+      "source_type": "311",
+      "title": "福耀玻璃:2025年5月14日福耀玻璃投资者关系活动记录表",
+      "title_ch": "福耀玻璃:2025年5月14日福耀玻璃投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505061668413960",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-06 18:03:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-07 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(證券變動月報表)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(證券變動月報表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664518422",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:02:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于参加2025年福建辖区上市公司投资者网上集体接待日活动的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于参加2025年福建辖区上市公司投资者网上集体接待日活动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664518403",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2024年度A股权益分派实施公告",
+      "title_ch": "福耀玻璃:福耀玻璃2024年度A股权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664507436",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:38:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(派付2024年度末期股利)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(派付2024年度末期股利)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657952095",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 18:14:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2024年度股东大会的法律意见书",
+      "title_ch": "福耀玻璃:福耀玻璃2024年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657952090",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 18:12:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2024年度股东大会决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃2024年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657952094",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 18:12:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_ch": "福耀玻璃:福耀玻璃关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657952091",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 18:12:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于开展外汇衍生品交易业务公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于开展外汇衍生品交易业务公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657952092",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 18:12:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃第十一届监事会第七次会议决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃第十一届监事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657952093",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 18:12:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃第十一届董事局第八次会议决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃第十一届董事局第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657952096",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 18:12:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2025年第一季度报告",
+      "title_ch": "福耀玻璃:福耀玻璃2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504081653168172",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-08 11:39:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于持续开展“提质增效重回报”行动的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于持续开展“提质增效重回报”行动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650370278",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 17:37:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(董事局會議召開日期)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(董事局會議召開日期)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504011649906545",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-01 16:16:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-02 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(股份發行人及根據《上市規則》第十九B章上市的香港預託證券發行人的證券變動月報表)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(股份發行人及根據《上市規則》第十九B章上市的香港預託證券發行人的證券變動月報表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647775584",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 17:05:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "311",
+      "title": "福耀玻璃:2025年3月26日福耀玻璃投资者关系活动记录表",
+      "title_ch": "福耀玻璃:2025年3月26日福耀玻璃投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647327516",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 16:59:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(2024年度股東週年大會)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(2024年度股東週年大會)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647327515",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 16:58:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2024年度股东大会会议资料",
+      "title_ch": "福耀玻璃:福耀玻璃2024年度股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647327514",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 16:58:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(2024年度股東週年大會之代表委任表格)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(2024年度股東週年大會之代表委任表格)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647316822",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 16:26:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于召开2024年度股东大会的通知",
+      "title_ch": "福耀玻璃:福耀玻璃关于召开2024年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644496783",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 18:47:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:H股市场公告(2024年年度業績公告)",
+      "title_ch": "福耀玻璃:H股市场公告(2024年年度業績公告)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489155",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 18:00:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2024年度“提质增效重回报”行动方案的评估报告",
+      "title_ch": "福耀玻璃:福耀玻璃2024年度“提质增效重回报”行动方案的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489561",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 18:00:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃第十一届监事会第六次会议决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃第十一届监事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489557",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 18:00:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2024年度利润分配方案公告",
+      "title_ch": "福耀玻璃:福耀玻璃2024年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489146",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 18:00:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于对全资子公司福耀玻璃伊利诺伊有限公司增加投资的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于对全资子公司福耀玻璃伊利诺伊有限公司增加投资的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489562",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 18:00:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:董事局审计委员会对会计师事务所履行监督职责情况报告",
+      "title_ch": "福耀玻璃:董事局审计委员会对会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489563",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 18:00:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于发行超短期融资券的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于发行超短期融资券的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489564",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2024年度内部控制审计报告",
+      "title_ch": "福耀玻璃:福耀玻璃2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489149",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600660%26fn%3D%E7%A6%8F%E8%80%80%E7%8E%BB%E7%92%83%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600660%26fn%3D%E7%A6%8F%E8%80%80%E7%8E%BB%E7%92%83%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2024年年度报告",
+      "title_ch": "福耀玻璃:福耀玻璃2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489560",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2024年环境、社会及管治报告",
+      "title_ch": "福耀玻璃:福耀玻璃2024年环境、社会及管治报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489152",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2024年年度报告摘要",
+      "title_ch": "福耀玻璃:福耀玻璃2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489558",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2024年度内部控制评价报告",
+      "title_ch": "福耀玻璃:福耀玻璃2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489147",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_ch": "福耀玻璃:福耀玻璃非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489145",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃2024年度审计报告",
+      "title_ch": "福耀玻璃:福耀玻璃2024年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489151",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃第十一届董事局第七次会议决议公告",
+      "title_ch": "福耀玻璃:福耀玻璃第十一届董事局第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489565",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事2024年度述职报告(达正浩)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事2024年度述职报告(达正浩)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489566",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃董事局审计委员会2024年度履职情况报告",
+      "title_ch": "福耀玻璃:福耀玻璃董事局审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489567",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事2024年度述职报告(刘京)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事2024年度述职报告(刘京)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489156",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于续聘会计师事务所的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489153",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃独立董事2024年度述职报告(薛祖云)",
+      "title_ch": "福耀玻璃:福耀玻璃独立董事2024年度述职报告(薛祖云)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489148",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃董事局关于独立董事独立性情况的专项意见",
+      "title_ch": "福耀玻璃:福耀玻璃董事局关于独立董事独立性情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489150",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于会计师事务所2024年度审计履职情况的评估报告",
+      "title_ch": "福耀玻璃:福耀玻璃关于会计师事务所2024年度审计履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489154",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于发行中期票据的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于发行中期票据的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489559",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:59:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃关于召开2024年年度业绩说明会的公告",
+      "title_ch": "福耀玻璃:福耀玻璃关于召开2024年年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503041644040317",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-04 17:09:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-05 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(董事局会议召开日期)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(董事局会议召开日期)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503041644040316",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-04 17:08:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-05 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(证券变动月报表)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(证券变动月报表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502051642800705",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-05 15:33:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-06 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(股份發行人及根據《上市規則》第十九B章上市的香港預託證券發行人的證券變動月報表)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(股份發行人及根據《上市規則》第十九B章上市的香港預託證券發行人的證券變動月報表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501021641510724",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-02 16:40:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-03 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(证券变动月报表)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(证券变动月报表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412031641159399",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-03 15:31:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-04 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(证券变动月报表)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(证券变动月报表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411011640668228",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-01 16:19:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-02 12:00:00",
+      "source_type": "31",
+      "title": "福耀玻璃:福耀玻璃H股公告(股份發行人及根據《上市規則》第十九B章上市的香港預託證券發行人的證券變動月報表)",
+      "title_ch": "福耀玻璃:福耀玻璃H股公告(股份發行人及根據《上市規則》第十九B章上市的香港預託證券發行人的證券變動月報表)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411011640664318",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "19059519721621",
+          "market_code": "1",
+          "short_name": "福耀玻璃",
+          "stock_code": "600660"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-01 15:34:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-01 12:00:00",
+      "source_type": "311",
+      "title": "福耀玻璃:2024年10月29日福耀玻璃投资者关系活动记录表",
+      "title_ch": "福耀玻璃:2024年10月29日福耀玻璃投资者关系活动记录表",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 230,
+  "last_query_fetched": 230
+}

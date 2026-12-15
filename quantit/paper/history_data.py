@@ -39,6 +39,10 @@ def cn_symbol(instrument: str) -> str:
 
 def request_symbols(panel: pd.DataFrame) -> dict[str, str]:
     symbols = {}
+    from quantit.research.params import strategy_params
+    if strategy_params("cn_quality_book").get("strategy_mode")=="durable_range_v2":
+        from quantit.data.cn_durable_pool import DURABLE_CANDIDATES
+        symbols.update({s:"cn" for s in DURABLE_CANDIDATES})
     for book, names in BOOK_SYMBOLS.items():
         for symbol in names:
             if asset_class(venue_of(book), symbol) in {"equity", "etf"}:

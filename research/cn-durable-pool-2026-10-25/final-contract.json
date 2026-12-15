@@ -1,0 +1,44 @@
+{
+  "cases": [
+    [
+      "strict",
+      "healthcare_cap",
+      {
+        "aggregate_healthcare": true
+      },
+      252,
+      1
+    ],
+    [
+      "strict",
+      "healthcare_double_cost",
+      {
+        "aggregate_healthcare": true
+      },
+      252,
+      2
+    ],
+    [
+      "strict",
+      "healthcare_stop20",
+      {
+        "aggregate_healthcare": true,
+        "stop_loss": 0.2
+      },
+      252,
+      1
+    ],
+    [
+      "strict",
+      "baseline_replay_check",
+      {
+        "aggregate_healthcare": false
+      },
+      252,
+      1
+    ]
+  ],
+  "reason": "Shared 25% healthcare exposure budget, since pharma and medical are correlated; policy correction, not highest-return selection",
+  "production_case": "healthcare_cap",
+  "other_cases": "sensitivity only"
+}

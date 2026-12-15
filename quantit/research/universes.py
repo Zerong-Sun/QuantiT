@@ -64,7 +64,7 @@ HK_QUALITY: tuple[str, ...] = (
 # 600036.SS CMB: bank franchise / risk systems.
 # 601318.SS Ping An: insurance + operating platforms.
 # 600519.SS Moutai: durable consumer franchise.
-CN_QUALITY: tuple[str, ...] = (
+CN_LEGACY_QUALITY: tuple[str, ...] = (
     "000333.SZ",
     "600276.SS",
     "600900.SS",
@@ -72,6 +72,11 @@ CN_QUALITY: tuple[str, ...] = (
     "601318.SS",
     "600519.SS",
 )
+
+from quantit.data.cn_quality_pool import CANDIDATES
+
+# Candidate membership is not eligibility; financial and opportunity gates run as of each date.
+CN_QUALITY: tuple[str, ...] = tuple(CANDIDATES)
 
 CN_QUALITY_MARKET: str = "510300.SS"
 

@@ -1,0 +1,1556 @@
+{
+  "version": "cn-durable-swing-v2-2026-10-25",
+  "members": {
+    "000333.SZ": {
+      "name": "美的集团",
+      "sector": "appliances",
+      "sector_name": "家电与零部件",
+      "model": "industrial",
+      "rationale": "渠道、品牌、制造体系；检查地产需求、出口与库存",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000333",
+      "status": "candidate_not_risk_certified"
+    },
+    "000651.SZ": {
+      "name": "格力电器",
+      "sector": "appliances",
+      "sector_name": "家电与零部件",
+      "model": "industrial",
+      "rationale": "渠道、品牌、制造体系；检查地产需求、出口与库存",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000651",
+      "status": "candidate_not_risk_certified"
+    },
+    "600690.SS": {
+      "name": "海尔智家",
+      "sector": "appliances",
+      "sector_name": "家电与零部件",
+      "model": "industrial",
+      "rationale": "渠道、品牌、制造体系；检查地产需求、出口与库存",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600690",
+      "status": "candidate_not_risk_certified"
+    },
+    "002032.SZ": {
+      "name": "苏泊尔",
+      "sector": "appliances",
+      "sector_name": "家电与零部件",
+      "model": "industrial",
+      "rationale": "渠道、品牌、制造体系；检查地产需求、出口与库存",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002032",
+      "status": "candidate_not_risk_certified"
+    },
+    "002508.SZ": {
+      "name": "老板电器",
+      "sector": "appliances",
+      "sector_name": "家电与零部件",
+      "model": "industrial",
+      "rationale": "渠道、品牌、制造体系；检查地产需求、出口与库存",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002508",
+      "status": "candidate_not_risk_certified"
+    },
+    "002050.SZ": {
+      "name": "三花智控",
+      "sector": "appliances",
+      "sector_name": "家电与零部件",
+      "model": "industrial",
+      "rationale": "渠道、品牌、制造体系；检查地产需求、出口与库存",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002050",
+      "status": "candidate_not_risk_certified"
+    },
+    "000921.SZ": {
+      "name": "海信家电",
+      "sector": "appliances",
+      "sector_name": "家电与零部件",
+      "model": "industrial",
+      "rationale": "渠道、品牌、制造体系；检查地产需求、出口与库存",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000921",
+      "status": "candidate_not_risk_certified"
+    },
+    "600060.SS": {
+      "name": "海信视像",
+      "sector": "appliances",
+      "sector_name": "家电与零部件",
+      "model": "industrial",
+      "rationale": "渠道、品牌、制造体系；检查地产需求、出口与库存",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600060",
+      "status": "candidate_not_risk_certified"
+    },
+    "002242.SZ": {
+      "name": "九阳股份",
+      "sector": "appliances",
+      "sector_name": "家电与零部件",
+      "model": "industrial",
+      "rationale": "渠道、品牌、制造体系；检查地产需求、出口与库存",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002242",
+      "status": "candidate_not_risk_certified"
+    },
+    "002241.SZ": {
+      "name": "歌尔股份",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002241",
+      "status": "candidate_not_risk_certified"
+    },
+    "002475.SZ": {
+      "name": "立讯精密",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002475",
+      "status": "candidate_not_risk_certified"
+    },
+    "002600.SZ": {
+      "name": "领益智造",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002600",
+      "status": "candidate_not_risk_certified"
+    },
+    "002351.SZ": {
+      "name": "漫步者",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002351",
+      "status": "candidate_not_risk_certified"
+    },
+    "002138.SZ": {
+      "name": "顺络电子",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002138",
+      "status": "candidate_not_risk_certified"
+    },
+    "002273.SZ": {
+      "name": "水晶光电",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002273",
+      "status": "candidate_not_risk_certified"
+    },
+    "600183.SS": {
+      "name": "生益科技",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600183",
+      "status": "candidate_not_risk_certified"
+    },
+    "002463.SZ": {
+      "name": "沪电股份",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002463",
+      "status": "candidate_not_risk_certified"
+    },
+    "002916.SZ": {
+      "name": "深南电路",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002916",
+      "status": "candidate_not_risk_certified"
+    },
+    "000021.SZ": {
+      "name": "深科技",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000021",
+      "status": "candidate_not_risk_certified"
+    },
+    "600584.SS": {
+      "name": "长电科技",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600584",
+      "status": "candidate_not_risk_certified"
+    },
+    "002185.SZ": {
+      "name": "华天科技",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002185",
+      "status": "candidate_not_risk_certified"
+    },
+    "603501.SS": {
+      "name": "韦尔股份",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603501",
+      "status": "candidate_not_risk_certified"
+    },
+    "603986.SS": {
+      "name": "兆易创新",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603986",
+      "status": "candidate_not_risk_certified"
+    },
+    "603160.SS": {
+      "name": "汇顶科技",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603160",
+      "status": "candidate_not_risk_certified"
+    },
+    "002938.SZ": {
+      "name": "鹏鼎控股",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002938",
+      "status": "candidate_not_risk_certified"
+    },
+    "000725.SZ": {
+      "name": "京东方A",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000725",
+      "status": "candidate_not_risk_certified"
+    },
+    "000100.SZ": {
+      "name": "TCL科技",
+      "sector": "electronics",
+      "sector_name": "消费电子与元件",
+      "model": "industrial",
+      "rationale": "客户认证、规模制造和产品周期；检查客户集中、订单与现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000100",
+      "status": "candidate_not_risk_certified"
+    },
+    "600660.SS": {
+      "name": "福耀玻璃",
+      "sector": "auto_parts",
+      "sector_name": "汽车与零部件",
+      "model": "industrial",
+      "rationale": "客户认证与规模制造；检查整车降价、客户周期和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600660",
+      "status": "candidate_not_risk_certified"
+    },
+    "000338.SZ": {
+      "name": "潍柴动力",
+      "sector": "auto_parts",
+      "sector_name": "汽车与零部件",
+      "model": "industrial",
+      "rationale": "客户认证与规模制造；检查整车降价、客户周期和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000338",
+      "status": "candidate_not_risk_certified"
+    },
+    "600741.SS": {
+      "name": "华域汽车",
+      "sector": "auto_parts",
+      "sector_name": "汽车与零部件",
+      "model": "industrial",
+      "rationale": "客户认证与规模制造；检查整车降价、客户周期和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600741",
+      "status": "candidate_not_risk_certified"
+    },
+    "601799.SS": {
+      "name": "星宇股份",
+      "sector": "auto_parts",
+      "sector_name": "汽车与零部件",
+      "model": "industrial",
+      "rationale": "客户认证与规模制造；检查整车降价、客户周期和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601799",
+      "status": "candidate_not_risk_certified"
+    },
+    "601689.SS": {
+      "name": "拓普集团",
+      "sector": "auto_parts",
+      "sector_name": "汽车与零部件",
+      "model": "industrial",
+      "rationale": "客户认证与规模制造；检查整车降价、客户周期和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601689",
+      "status": "candidate_not_risk_certified"
+    },
+    "002048.SZ": {
+      "name": "宁波华翔",
+      "sector": "auto_parts",
+      "sector_name": "汽车与零部件",
+      "model": "industrial",
+      "rationale": "客户认证与规模制造；检查整车降价、客户周期和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002048",
+      "status": "candidate_not_risk_certified"
+    },
+    "000581.SZ": {
+      "name": "威孚高科",
+      "sector": "auto_parts",
+      "sector_name": "汽车与零部件",
+      "model": "industrial",
+      "rationale": "客户认证与规模制造；检查整车降价、客户周期和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000581",
+      "status": "candidate_not_risk_certified"
+    },
+    "002126.SZ": {
+      "name": "银轮股份",
+      "sector": "auto_parts",
+      "sector_name": "汽车与零部件",
+      "model": "industrial",
+      "rationale": "客户认证与规模制造；检查整车降价、客户周期和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002126",
+      "status": "candidate_not_risk_certified"
+    },
+    "600104.SS": {
+      "name": "上汽集团",
+      "sector": "auto_parts",
+      "sector_name": "汽车与零部件",
+      "model": "industrial",
+      "rationale": "客户认证与规模制造；检查整车降价、客户周期和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600104",
+      "status": "candidate_not_risk_certified"
+    },
+    "000625.SZ": {
+      "name": "长安汽车",
+      "sector": "auto_parts",
+      "sector_name": "汽车与零部件",
+      "model": "industrial",
+      "rationale": "客户认证与规模制造；检查整车降价、客户周期和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000625",
+      "status": "candidate_not_risk_certified"
+    },
+    "601633.SS": {
+      "name": "长城汽车",
+      "sector": "auto_parts",
+      "sector_name": "汽车与零部件",
+      "model": "industrial",
+      "rationale": "客户认证与规模制造；检查整车降价、客户周期和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601633",
+      "status": "candidate_not_risk_certified"
+    },
+    "002594.SZ": {
+      "name": "比亚迪",
+      "sector": "auto_parts",
+      "sector_name": "汽车与零部件",
+      "model": "industrial",
+      "rationale": "客户认证与规模制造；检查整车降价、客户周期和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002594",
+      "status": "candidate_not_risk_certified"
+    },
+    "601965.SS": {
+      "name": "中国汽研",
+      "sector": "auto_parts",
+      "sector_name": "汽车与零部件",
+      "model": "industrial",
+      "rationale": "客户认证与规模制造；检查整车降价、客户周期和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601965",
+      "status": "candidate_not_risk_certified"
+    },
+    "600031.SS": {
+      "name": "三一重工",
+      "sector": "machinery",
+      "sector_name": "机械与工业自动化",
+      "model": "industrial",
+      "rationale": "工艺、售后与客户黏性；检查订单周期、应收账款和海外业务",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600031",
+      "status": "candidate_not_risk_certified"
+    },
+    "000157.SZ": {
+      "name": "中联重科",
+      "sector": "machinery",
+      "sector_name": "机械与工业自动化",
+      "model": "industrial",
+      "rationale": "工艺、售后与客户黏性；检查订单周期、应收账款和海外业务",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000157",
+      "status": "candidate_not_risk_certified"
+    },
+    "000425.SZ": {
+      "name": "徐工机械",
+      "sector": "machinery",
+      "sector_name": "机械与工业自动化",
+      "model": "industrial",
+      "rationale": "工艺、售后与客户黏性；检查订单周期、应收账款和海外业务",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000425",
+      "status": "candidate_not_risk_certified"
+    },
+    "601100.SS": {
+      "name": "恒立液压",
+      "sector": "machinery",
+      "sector_name": "机械与工业自动化",
+      "model": "industrial",
+      "rationale": "工艺、售后与客户黏性；检查订单周期、应收账款和海外业务",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601100",
+      "status": "candidate_not_risk_certified"
+    },
+    "603338.SS": {
+      "name": "浙江鼎力",
+      "sector": "machinery",
+      "sector_name": "机械与工业自动化",
+      "model": "industrial",
+      "rationale": "工艺、售后与客户黏性；检查订单周期、应收账款和海外业务",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603338",
+      "status": "candidate_not_risk_certified"
+    },
+    "000528.SZ": {
+      "name": "柳工",
+      "sector": "machinery",
+      "sector_name": "机械与工业自动化",
+      "model": "industrial",
+      "rationale": "工艺、售后与客户黏性；检查订单周期、应收账款和海外业务",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000528",
+      "status": "candidate_not_risk_certified"
+    },
+    "002008.SZ": {
+      "name": "大族激光",
+      "sector": "machinery",
+      "sector_name": "机械与工业自动化",
+      "model": "industrial",
+      "rationale": "工艺、售后与客户黏性；检查订单周期、应收账款和海外业务",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002008",
+      "status": "candidate_not_risk_certified"
+    },
+    "300124.SZ": {
+      "name": "汇川技术",
+      "sector": "machinery",
+      "sector_name": "机械与工业自动化",
+      "model": "industrial",
+      "rationale": "工艺、售后与客户黏性；检查订单周期、应收账款和海外业务",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=300124",
+      "status": "candidate_not_risk_certified"
+    },
+    "002444.SZ": {
+      "name": "巨星科技",
+      "sector": "machinery",
+      "sector_name": "机械与工业自动化",
+      "model": "industrial",
+      "rationale": "工艺、售后与客户黏性；检查订单周期、应收账款和海外业务",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002444",
+      "status": "candidate_not_risk_certified"
+    },
+    "002833.SZ": {
+      "name": "弘亚数控",
+      "sector": "machinery",
+      "sector_name": "机械与工业自动化",
+      "model": "industrial",
+      "rationale": "工艺、售后与客户黏性；检查订单周期、应收账款和海外业务",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002833",
+      "status": "candidate_not_risk_certified"
+    },
+    "603915.SS": {
+      "name": "国茂股份",
+      "sector": "machinery",
+      "sector_name": "机械与工业自动化",
+      "model": "industrial",
+      "rationale": "工艺、售后与客户黏性；检查订单周期、应收账款和海外业务",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603915",
+      "status": "candidate_not_risk_certified"
+    },
+    "002430.SZ": {
+      "name": "杭氧股份",
+      "sector": "machinery",
+      "sector_name": "机械与工业自动化",
+      "model": "industrial",
+      "rationale": "工艺、售后与客户黏性；检查订单周期、应收账款和海外业务",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002430",
+      "status": "candidate_not_risk_certified"
+    },
+    "600406.SS": {
+      "name": "国电南瑞",
+      "sector": "grid_equipment",
+      "sector_name": "电网与电气设备",
+      "model": "industrial",
+      "rationale": "电网客户和技术认证；检查回款、项目和投资周期",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600406",
+      "status": "candidate_not_risk_certified"
+    },
+    "000400.SZ": {
+      "name": "许继电气",
+      "sector": "grid_equipment",
+      "sector_name": "电网与电气设备",
+      "model": "industrial",
+      "rationale": "电网客户和技术认证；检查回款、项目和投资周期",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000400",
+      "status": "candidate_not_risk_certified"
+    },
+    "600312.SS": {
+      "name": "平高电气",
+      "sector": "grid_equipment",
+      "sector_name": "电网与电气设备",
+      "model": "industrial",
+      "rationale": "电网客户和技术认证；检查回款、项目和投资周期",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600312",
+      "status": "candidate_not_risk_certified"
+    },
+    "600089.SS": {
+      "name": "特变电工",
+      "sector": "grid_equipment",
+      "sector_name": "电网与电气设备",
+      "model": "industrial",
+      "rationale": "电网客户和技术认证；检查回款、项目和投资周期",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600089",
+      "status": "candidate_not_risk_certified"
+    },
+    "601126.SS": {
+      "name": "四方股份",
+      "sector": "grid_equipment",
+      "sector_name": "电网与电气设备",
+      "model": "industrial",
+      "rationale": "电网客户和技术认证；检查回款、项目和投资周期",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601126",
+      "status": "candidate_not_risk_certified"
+    },
+    "002028.SZ": {
+      "name": "思源电气",
+      "sector": "grid_equipment",
+      "sector_name": "电网与电气设备",
+      "model": "industrial",
+      "rationale": "电网客户和技术认证；检查回款、项目和投资周期",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002028",
+      "status": "candidate_not_risk_certified"
+    },
+    "600885.SS": {
+      "name": "宏发股份",
+      "sector": "grid_equipment",
+      "sector_name": "电网与电气设备",
+      "model": "industrial",
+      "rationale": "电网客户和技术认证；检查回款、项目和投资周期",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600885",
+      "status": "candidate_not_risk_certified"
+    },
+    "601877.SS": {
+      "name": "正泰电器",
+      "sector": "grid_equipment",
+      "sector_name": "电网与电气设备",
+      "model": "industrial",
+      "rationale": "电网客户和技术认证；检查回款、项目和投资周期",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601877",
+      "status": "candidate_not_risk_certified"
+    },
+    "002179.SZ": {
+      "name": "中航光电",
+      "sector": "grid_equipment",
+      "sector_name": "电网与电气设备",
+      "model": "industrial",
+      "rationale": "电网客户和技术认证；检查回款、项目和投资周期",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002179",
+      "status": "candidate_not_risk_certified"
+    },
+    "600038.SS": {
+      "name": "中直股份",
+      "sector": "grid_equipment",
+      "sector_name": "电网与电气设备",
+      "model": "industrial",
+      "rationale": "电网客户和技术认证；检查回款、项目和投资周期",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600038",
+      "status": "candidate_not_risk_certified"
+    },
+    "600887.SS": {
+      "name": "伊利股份",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600887",
+      "status": "candidate_not_risk_certified"
+    },
+    "000895.SZ": {
+      "name": "双汇发展",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000895",
+      "status": "candidate_not_risk_certified"
+    },
+    "603288.SS": {
+      "name": "海天味业",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603288",
+      "status": "candidate_not_risk_certified"
+    },
+    "603345.SS": {
+      "name": "安井食品",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603345",
+      "status": "candidate_not_risk_certified"
+    },
+    "002507.SZ": {
+      "name": "涪陵榨菜",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002507",
+      "status": "candidate_not_risk_certified"
+    },
+    "600298.SS": {
+      "name": "安琪酵母",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600298",
+      "status": "candidate_not_risk_certified"
+    },
+    "603027.SS": {
+      "name": "千禾味业",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603027",
+      "status": "candidate_not_risk_certified"
+    },
+    "603317.SS": {
+      "name": "天味食品",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603317",
+      "status": "candidate_not_risk_certified"
+    },
+    "603886.SS": {
+      "name": "元祖股份",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603886",
+      "status": "candidate_not_risk_certified"
+    },
+    "002557.SZ": {
+      "name": "洽洽食品",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002557",
+      "status": "candidate_not_risk_certified"
+    },
+    "600873.SS": {
+      "name": "梅花生物",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600873",
+      "status": "candidate_not_risk_certified"
+    },
+    "603899.SS": {
+      "name": "晨光股份",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603899",
+      "status": "candidate_not_risk_certified"
+    },
+    "600315.SS": {
+      "name": "上海家化",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600315",
+      "status": "candidate_not_risk_certified"
+    },
+    "603605.SS": {
+      "name": "珀莱雅",
+      "sector": "food",
+      "sector_name": "食品与日用消费",
+      "model": "consumer",
+      "rationale": "品牌、渠道和重复购买；检查食品安全、需求和原料成本",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603605",
+      "status": "candidate_not_risk_certified"
+    },
+    "600519.SS": {
+      "name": "贵州茅台",
+      "sector": "alcohol",
+      "sector_name": "酒类",
+      "model": "consumer",
+      "rationale": "品牌与经销渠道；检查消费需求、库存、批价和应收",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600519",
+      "status": "candidate_not_risk_certified"
+    },
+    "000858.SZ": {
+      "name": "五粮液",
+      "sector": "alcohol",
+      "sector_name": "酒类",
+      "model": "consumer",
+      "rationale": "品牌与经销渠道；检查消费需求、库存、批价和应收",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000858",
+      "status": "candidate_not_risk_certified"
+    },
+    "600600.SS": {
+      "name": "青岛啤酒",
+      "sector": "alcohol",
+      "sector_name": "酒类",
+      "model": "consumer",
+      "rationale": "品牌与经销渠道；检查消费需求、库存、批价和应收",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600600",
+      "status": "candidate_not_risk_certified"
+    },
+    "000568.SZ": {
+      "name": "泸州老窖",
+      "sector": "alcohol",
+      "sector_name": "酒类",
+      "model": "consumer",
+      "rationale": "品牌与经销渠道；检查消费需求、库存、批价和应收",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000568",
+      "status": "candidate_not_risk_certified"
+    },
+    "000596.SZ": {
+      "name": "古井贡酒",
+      "sector": "alcohol",
+      "sector_name": "酒类",
+      "model": "consumer",
+      "rationale": "品牌与经销渠道；检查消费需求、库存、批价和应收",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000596",
+      "status": "candidate_not_risk_certified"
+    },
+    "600809.SS": {
+      "name": "山西汾酒",
+      "sector": "alcohol",
+      "sector_name": "酒类",
+      "model": "consumer",
+      "rationale": "品牌与经销渠道；检查消费需求、库存、批价和应收",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600809",
+      "status": "candidate_not_risk_certified"
+    },
+    "002304.SZ": {
+      "name": "洋河股份",
+      "sector": "alcohol",
+      "sector_name": "酒类",
+      "model": "consumer",
+      "rationale": "品牌与经销渠道；检查消费需求、库存、批价和应收",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002304",
+      "status": "candidate_not_risk_certified"
+    },
+    "603369.SS": {
+      "name": "今世缘",
+      "sector": "alcohol",
+      "sector_name": "酒类",
+      "model": "consumer",
+      "rationale": "品牌与经销渠道；检查消费需求、库存、批价和应收",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603369",
+      "status": "candidate_not_risk_certified"
+    },
+    "600132.SS": {
+      "name": "重庆啤酒",
+      "sector": "alcohol",
+      "sector_name": "酒类",
+      "model": "consumer",
+      "rationale": "品牌与经销渠道；检查消费需求、库存、批价和应收",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600132",
+      "status": "candidate_not_risk_certified"
+    },
+    "000729.SZ": {
+      "name": "燕京啤酒",
+      "sector": "alcohol",
+      "sector_name": "酒类",
+      "model": "consumer",
+      "rationale": "品牌与经销渠道；检查消费需求、库存、批价和应收",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000729",
+      "status": "candidate_not_risk_certified"
+    },
+    "000756.SZ": {
+      "name": "新华制药",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000756",
+      "status": "candidate_not_risk_certified"
+    },
+    "600276.SS": {
+      "name": "恒瑞医药",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600276",
+      "status": "candidate_not_risk_certified"
+    },
+    "000538.SZ": {
+      "name": "云南白药",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000538",
+      "status": "candidate_not_risk_certified"
+    },
+    "600085.SS": {
+      "name": "同仁堂",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600085",
+      "status": "candidate_not_risk_certified"
+    },
+    "000423.SZ": {
+      "name": "东阿阿胶",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000423",
+      "status": "candidate_not_risk_certified"
+    },
+    "600436.SS": {
+      "name": "片仔癀",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600436",
+      "status": "candidate_not_risk_certified"
+    },
+    "000999.SZ": {
+      "name": "华润三九",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000999",
+      "status": "candidate_not_risk_certified"
+    },
+    "600566.SS": {
+      "name": "济川药业",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600566",
+      "status": "candidate_not_risk_certified"
+    },
+    "600332.SS": {
+      "name": "白云山",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600332",
+      "status": "candidate_not_risk_certified"
+    },
+    "002422.SZ": {
+      "name": "科伦药业",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002422",
+      "status": "candidate_not_risk_certified"
+    },
+    "002020.SZ": {
+      "name": "京新药业",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002020",
+      "status": "candidate_not_risk_certified"
+    },
+    "600521.SS": {
+      "name": "华海药业",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600521",
+      "status": "candidate_not_risk_certified"
+    },
+    "600867.SS": {
+      "name": "通化东宝",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600867",
+      "status": "candidate_not_risk_certified"
+    },
+    "600380.SS": {
+      "name": "健康元",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600380",
+      "status": "candidate_not_risk_certified"
+    },
+    "000513.SZ": {
+      "name": "丽珠集团",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000513",
+      "status": "candidate_not_risk_certified"
+    },
+    "002001.SZ": {
+      "name": "新和成",
+      "sector": "pharma",
+      "sector_name": "医药制造",
+      "model": "industrial",
+      "rationale": "产品与渠道积累；检查集采、研发失败、合规和现金流",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002001",
+      "status": "candidate_not_risk_certified"
+    },
+    "300760.SZ": {
+      "name": "迈瑞医疗",
+      "sector": "medical",
+      "sector_name": "医疗器械与服务",
+      "model": "industrial",
+      "rationale": "产品认证与服务网络；检查招采、商誉、合规和收入质量",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=300760",
+      "status": "candidate_not_risk_certified"
+    },
+    "002223.SZ": {
+      "name": "鱼跃医疗",
+      "sector": "medical",
+      "sector_name": "医疗器械与服务",
+      "model": "industrial",
+      "rationale": "产品认证与服务网络；检查招采、商誉、合规和收入质量",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002223",
+      "status": "candidate_not_risk_certified"
+    },
+    "600763.SS": {
+      "name": "通策医疗",
+      "sector": "medical",
+      "sector_name": "医疗器械与服务",
+      "model": "industrial",
+      "rationale": "产品认证与服务网络；检查招采、商誉、合规和收入质量",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600763",
+      "status": "candidate_not_risk_certified"
+    },
+    "300015.SZ": {
+      "name": "爱尔眼科",
+      "sector": "medical",
+      "sector_name": "医疗器械与服务",
+      "model": "industrial",
+      "rationale": "产品认证与服务网络；检查招采、商誉、合规和收入质量",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=300015",
+      "status": "candidate_not_risk_certified"
+    },
+    "603658.SS": {
+      "name": "安图生物",
+      "sector": "medical",
+      "sector_name": "医疗器械与服务",
+      "model": "industrial",
+      "rationale": "产品认证与服务网络；检查招采、商誉、合规和收入质量",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603658",
+      "status": "candidate_not_risk_certified"
+    },
+    "300003.SZ": {
+      "name": "乐普医疗",
+      "sector": "medical",
+      "sector_name": "医疗器械与服务",
+      "model": "industrial",
+      "rationale": "产品认证与服务网络；检查招采、商誉、合规和收入质量",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=300003",
+      "status": "candidate_not_risk_certified"
+    },
+    "600309.SS": {
+      "name": "万华化学",
+      "sector": "chemicals",
+      "sector_name": "化工与材料",
+      "model": "industrial",
+      "rationale": "成本、工艺和客户认证；检查商品价格、扩产和环保",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600309",
+      "status": "candidate_not_risk_certified"
+    },
+    "600426.SS": {
+      "name": "华鲁恒升",
+      "sector": "chemicals",
+      "sector_name": "化工与材料",
+      "model": "industrial",
+      "rationale": "成本、工艺和客户认证；检查商品价格、扩产和环保",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600426",
+      "status": "candidate_not_risk_certified"
+    },
+    "600346.SS": {
+      "name": "恒力石化",
+      "sector": "chemicals",
+      "sector_name": "化工与材料",
+      "model": "industrial",
+      "rationale": "成本、工艺和客户认证；检查商品价格、扩产和环保",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600346",
+      "status": "candidate_not_risk_certified"
+    },
+    "002493.SZ": {
+      "name": "荣盛石化",
+      "sector": "chemicals",
+      "sector_name": "化工与材料",
+      "model": "industrial",
+      "rationale": "成本、工艺和客户认证；检查商品价格、扩产和环保",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002493",
+      "status": "candidate_not_risk_certified"
+    },
+    "002648.SZ": {
+      "name": "卫星化学",
+      "sector": "chemicals",
+      "sector_name": "化工与材料",
+      "model": "industrial",
+      "rationale": "成本、工艺和客户认证；检查商品价格、扩产和环保",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002648",
+      "status": "candidate_not_risk_certified"
+    },
+    "600486.SS": {
+      "name": "扬农化工",
+      "sector": "chemicals",
+      "sector_name": "化工与材料",
+      "model": "industrial",
+      "rationale": "成本、工艺和客户认证；检查商品价格、扩产和环保",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600486",
+      "status": "candidate_not_risk_certified"
+    },
+    "600176.SS": {
+      "name": "中国巨石",
+      "sector": "chemicals",
+      "sector_name": "化工与材料",
+      "model": "industrial",
+      "rationale": "成本、工艺和客户认证；检查商品价格、扩产和环保",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600176",
+      "status": "candidate_not_risk_certified"
+    },
+    "002080.SZ": {
+      "name": "中材科技",
+      "sector": "chemicals",
+      "sector_name": "化工与材料",
+      "model": "industrial",
+      "rationale": "成本、工艺和客户认证；检查商品价格、扩产和环保",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002080",
+      "status": "candidate_not_risk_certified"
+    },
+    "002271.SZ": {
+      "name": "东方雨虹",
+      "sector": "chemicals",
+      "sector_name": "化工与材料",
+      "model": "industrial",
+      "rationale": "成本、工艺和客户认证；检查商品价格、扩产和环保",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002271",
+      "status": "candidate_not_risk_certified"
+    },
+    "002372.SZ": {
+      "name": "伟星新材",
+      "sector": "chemicals",
+      "sector_name": "化工与材料",
+      "model": "industrial",
+      "rationale": "成本、工艺和客户认证；检查商品价格、扩产和环保",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002372",
+      "status": "candidate_not_risk_certified"
+    },
+    "000786.SZ": {
+      "name": "北新建材",
+      "sector": "chemicals",
+      "sector_name": "化工与材料",
+      "model": "industrial",
+      "rationale": "成本、工艺和客户认证；检查商品价格、扩产和环保",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000786",
+      "status": "candidate_not_risk_certified"
+    },
+    "600585.SS": {
+      "name": "海螺水泥",
+      "sector": "chemicals",
+      "sector_name": "化工与材料",
+      "model": "industrial",
+      "rationale": "成本、工艺和客户认证；检查商品价格、扩产和环保",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600585",
+      "status": "candidate_not_risk_certified"
+    },
+    "600900.SS": {
+      "name": "长江电力",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600900",
+      "status": "candidate_not_risk_certified"
+    },
+    "600025.SS": {
+      "name": "华能水电",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600025",
+      "status": "candidate_not_risk_certified"
+    },
+    "600886.SS": {
+      "name": "国投电力",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600886",
+      "status": "candidate_not_risk_certified"
+    },
+    "600027.SS": {
+      "name": "华电国际",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600027",
+      "status": "candidate_not_risk_certified"
+    },
+    "600011.SS": {
+      "name": "华能国际",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600011",
+      "status": "candidate_not_risk_certified"
+    },
+    "601985.SS": {
+      "name": "中国核电",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601985",
+      "status": "candidate_not_risk_certified"
+    },
+    "003816.SZ": {
+      "name": "中国广核",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=003816",
+      "status": "candidate_not_risk_certified"
+    },
+    "600674.SS": {
+      "name": "川投能源",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600674",
+      "status": "candidate_not_risk_certified"
+    },
+    "600008.SS": {
+      "name": "首创环保",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600008",
+      "status": "candidate_not_risk_certified"
+    },
+    "601158.SS": {
+      "name": "重庆水务",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601158",
+      "status": "candidate_not_risk_certified"
+    },
+    "600323.SS": {
+      "name": "瀚蓝环境",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600323",
+      "status": "candidate_not_risk_certified"
+    },
+    "600483.SS": {
+      "name": "福能股份",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600483",
+      "status": "candidate_not_risk_certified"
+    },
+    "600642.SS": {
+      "name": "申能股份",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600642",
+      "status": "candidate_not_risk_certified"
+    },
+    "600795.SS": {
+      "name": "国电电力",
+      "sector": "utilities",
+      "sector_name": "公用事业",
+      "model": "utility",
+      "rationale": "特许经营与资产网络；检查来水、燃料、监管电价和负债",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600795",
+      "status": "candidate_not_risk_certified"
+    },
+    "601006.SS": {
+      "name": "大秦铁路",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601006",
+      "status": "candidate_not_risk_certified"
+    },
+    "601816.SS": {
+      "name": "京沪高铁",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601816",
+      "status": "candidate_not_risk_certified"
+    },
+    "600377.SS": {
+      "name": "宁沪高速",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600377",
+      "status": "candidate_not_risk_certified"
+    },
+    "600012.SS": {
+      "name": "皖通高速",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600012",
+      "status": "candidate_not_risk_certified"
+    },
+    "600350.SS": {
+      "name": "山东高速",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600350",
+      "status": "candidate_not_risk_certified"
+    },
+    "600548.SS": {
+      "name": "深高速",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600548",
+      "status": "candidate_not_risk_certified"
+    },
+    "600009.SS": {
+      "name": "上海机场",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600009",
+      "status": "candidate_not_risk_certified"
+    },
+    "600004.SS": {
+      "name": "白云机场",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600004",
+      "status": "candidate_not_risk_certified"
+    },
+    "601021.SS": {
+      "name": "春秋航空",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601021",
+      "status": "candidate_not_risk_certified"
+    },
+    "002352.SZ": {
+      "name": "顺丰控股",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002352",
+      "status": "candidate_not_risk_certified"
+    },
+    "600233.SS": {
+      "name": "圆通速递",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600233",
+      "status": "candidate_not_risk_certified"
+    },
+    "002120.SZ": {
+      "name": "韵达股份",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002120",
+      "status": "candidate_not_risk_certified"
+    },
+    "601872.SS": {
+      "name": "招商轮船",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601872",
+      "status": "candidate_not_risk_certified"
+    },
+    "601919.SS": {
+      "name": "中远海控",
+      "sector": "transport",
+      "sector_name": "交通与物流",
+      "model": "utility",
+      "rationale": "基础设施、线路与服务网络；检查运量、运价和资本开支",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601919",
+      "status": "candidate_not_risk_certified"
+    },
+    "600036.SS": {
+      "name": "招商银行",
+      "sector": "banks",
+      "sector_name": "银行",
+      "model": "bank",
+      "rationale": "存款与客户网络；使用不良率、拨备和核心资本独立门槛",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600036",
+      "status": "candidate_not_risk_certified"
+    },
+    "601398.SS": {
+      "name": "工商银行",
+      "sector": "banks",
+      "sector_name": "银行",
+      "model": "bank",
+      "rationale": "存款与客户网络；使用不良率、拨备和核心资本独立门槛",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601398",
+      "status": "candidate_not_risk_certified"
+    },
+    "601939.SS": {
+      "name": "建设银行",
+      "sector": "banks",
+      "sector_name": "银行",
+      "model": "bank",
+      "rationale": "存款与客户网络；使用不良率、拨备和核心资本独立门槛",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601939",
+      "status": "candidate_not_risk_certified"
+    },
+    "601288.SS": {
+      "name": "农业银行",
+      "sector": "banks",
+      "sector_name": "银行",
+      "model": "bank",
+      "rationale": "存款与客户网络；使用不良率、拨备和核心资本独立门槛",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601288",
+      "status": "candidate_not_risk_certified"
+    },
+    "601988.SS": {
+      "name": "中国银行",
+      "sector": "banks",
+      "sector_name": "银行",
+      "model": "bank",
+      "rationale": "存款与客户网络；使用不良率、拨备和核心资本独立门槛",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601988",
+      "status": "candidate_not_risk_certified"
+    },
+    "601166.SS": {
+      "name": "兴业银行",
+      "sector": "banks",
+      "sector_name": "银行",
+      "model": "bank",
+      "rationale": "存款与客户网络；使用不良率、拨备和核心资本独立门槛",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601166",
+      "status": "candidate_not_risk_certified"
+    },
+    "600919.SS": {
+      "name": "江苏银行",
+      "sector": "banks",
+      "sector_name": "银行",
+      "model": "bank",
+      "rationale": "存款与客户网络；使用不良率、拨备和核心资本独立门槛",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600919",
+      "status": "candidate_not_risk_certified"
+    },
+    "600926.SS": {
+      "name": "杭州银行",
+      "sector": "banks",
+      "sector_name": "银行",
+      "model": "bank",
+      "rationale": "存款与客户网络；使用不良率、拨备和核心资本独立门槛",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600926",
+      "status": "candidate_not_risk_certified"
+    },
+    "002142.SZ": {
+      "name": "宁波银行",
+      "sector": "banks",
+      "sector_name": "银行",
+      "model": "bank",
+      "rationale": "存款与客户网络；使用不良率、拨备和核心资本独立门槛",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002142",
+      "status": "candidate_not_risk_certified"
+    },
+    "601009.SS": {
+      "name": "南京银行",
+      "sector": "banks",
+      "sector_name": "银行",
+      "model": "bank",
+      "rationale": "存款与客户网络；使用不良率、拨备和核心资本独立门槛",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601009",
+      "status": "candidate_not_risk_certified"
+    },
+    "603000.SS": {
+      "name": "人民网",
+      "sector": "media",
+      "sector_name": "传媒与出版",
+      "model": "consumer",
+      "rationale": "内容、渠道与资质；检查概念交易、广告周期和投资收益",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603000",
+      "status": "candidate_not_risk_certified"
+    },
+    "603888.SS": {
+      "name": "新华网",
+      "sector": "media",
+      "sector_name": "传媒与出版",
+      "model": "consumer",
+      "rationale": "内容、渠道与资质；检查概念交易、广告周期和投资收益",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603888",
+      "status": "candidate_not_risk_certified"
+    },
+    "601098.SS": {
+      "name": "中南传媒",
+      "sector": "media",
+      "sector_name": "传媒与出版",
+      "model": "consumer",
+      "rationale": "内容、渠道与资质；检查概念交易、广告周期和投资收益",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601098",
+      "status": "candidate_not_risk_certified"
+    },
+    "601928.SS": {
+      "name": "凤凰传媒",
+      "sector": "media",
+      "sector_name": "传媒与出版",
+      "model": "consumer",
+      "rationale": "内容、渠道与资质；检查概念交易、广告周期和投资收益",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601928",
+      "status": "candidate_not_risk_certified"
+    },
+    "601019.SS": {
+      "name": "山东出版",
+      "sector": "media",
+      "sector_name": "传媒与出版",
+      "model": "consumer",
+      "rationale": "内容、渠道与资质；检查概念交易、广告周期和投资收益",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601019",
+      "status": "candidate_not_risk_certified"
+    },
+    "601900.SS": {
+      "name": "南方传媒",
+      "sector": "media",
+      "sector_name": "传媒与出版",
+      "model": "consumer",
+      "rationale": "内容、渠道与资质；检查概念交易、广告周期和投资收益",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601900",
+      "status": "candidate_not_risk_certified"
+    },
+    "600373.SS": {
+      "name": "中文传媒",
+      "sector": "media",
+      "sector_name": "传媒与出版",
+      "model": "consumer",
+      "rationale": "内容、渠道与资质；检查概念交易、广告周期和投资收益",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600373",
+      "status": "candidate_not_risk_certified"
+    },
+    "600757.SS": {
+      "name": "长江传媒",
+      "sector": "media",
+      "sector_name": "传媒与出版",
+      "model": "consumer",
+      "rationale": "内容、渠道与资质；检查概念交易、广告周期和投资收益",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600757",
+      "status": "candidate_not_risk_certified"
+    },
+    "600941.SS": {
+      "name": "中国移动",
+      "sector": "telecom",
+      "sector_name": "通信与网络",
+      "model": "industrial",
+      "rationale": "网络规模与客户服务；检查资本开支、技术替代和贸易限制",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600941",
+      "status": "candidate_not_risk_certified"
+    },
+    "601728.SS": {
+      "name": "中国电信",
+      "sector": "telecom",
+      "sector_name": "通信与网络",
+      "model": "industrial",
+      "rationale": "网络规模与客户服务；检查资本开支、技术替代和贸易限制",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=601728",
+      "status": "candidate_not_risk_certified"
+    },
+    "600050.SS": {
+      "name": "中国联通",
+      "sector": "telecom",
+      "sector_name": "通信与网络",
+      "model": "industrial",
+      "rationale": "网络规模与客户服务；检查资本开支、技术替代和贸易限制",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600050",
+      "status": "candidate_not_risk_certified"
+    },
+    "000063.SZ": {
+      "name": "中兴通讯",
+      "sector": "telecom",
+      "sector_name": "通信与网络",
+      "model": "industrial",
+      "rationale": "网络规模与客户服务；检查资本开支、技术替代和贸易限制",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=000063",
+      "status": "candidate_not_risk_certified"
+    },
+    "600487.SS": {
+      "name": "亨通光电",
+      "sector": "telecom",
+      "sector_name": "通信与网络",
+      "model": "industrial",
+      "rationale": "网络规模与客户服务；检查资本开支、技术替代和贸易限制",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600487",
+      "status": "candidate_not_risk_certified"
+    },
+    "600522.SS": {
+      "name": "中天科技",
+      "sector": "telecom",
+      "sector_name": "通信与网络",
+      "model": "industrial",
+      "rationale": "网络规模与客户服务；检查资本开支、技术替代和贸易限制",
+      "disclosure_url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=600522",
+      "status": "candidate_not_risk_certified"
+    }
+  },
+  "defined_before_backtest": true,
+  "purpose": "经营韧性筛选＋价格区间波段；不是无风险保证",
+  "end": "2026-10-23"
+}

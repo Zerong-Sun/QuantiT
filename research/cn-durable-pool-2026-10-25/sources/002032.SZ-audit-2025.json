@@ -1,0 +1,51 @@
+{
+  "data": {
+    "art_code": "AN202604021820988761",
+    "attach_list": [
+      {
+        "attach_size": 224,
+        "attach_type": "0",
+        "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604021820988761_1.pdf?1775161818000.pdf",
+        "seq": 1
+      }
+    ],
+    "attach_list_ch": [
+      {
+        "attach_size": 224,
+        "attach_type": "0",
+        "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604021820988761_1.pdf?1775161818000.pdf",
+        "seq": 1
+      }
+    ],
+    "attach_list_en": [],
+    "attach_size": "224",
+    "attach_type": "0",
+    "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604021820988761_1.pdf?1775161818000.pdf",
+    "attach_url_web": "https://pdf.dfcfw.com/pdf/H2_AN202604021820988761_1.pdf?1775161818000.pdf",
+    "eitime": "2026-04-02 19:50:36",
+    "extend": {},
+    "is_ai_summary": 0,
+    "is_rich": 0,
+    "is_rich2": 0,
+    "language": "0",
+    "notice_content": "\n证券代码：002032                            证券简称：苏 泊 尔                        公告编号：2026-007\n    浙江苏泊尔股份有限公司 2025 年年度报告摘要\n\n一、重要提示\n\n  本年度报告摘要来自年度报告全文，为全面了解本公司的经营成果、财务状况及未来发展规划，投资者应当到证监\n会指定媒体仔细阅读年度报告全文。\n\n  所有董事均已出席了审议本报告的董事会会议。\n\n  非标准审计意见提示\n\n  □适用 不适用\n\n  董事会审议的报告期利润分配预案或公积金转增股本预案\n\n  适用 □不适用\n……\n",
+    "notice_date": "2026-04-03 00:00:00",
+    "notice_title": "苏泊尔:2025年年度报告摘要",
+    "page_size": 1,
+    "page_size_ch": 0,
+    "page_size_cht": 0,
+    "page_size_en": 0,
+    "security": [
+      {
+        "market_uni": "0",
+        "short_name": "苏泊尔",
+        "short_name_ch": "苏泊尔",
+        "short_name_cht": "蘇泊爾",
+        "short_name_en": "SUPOR",
+        "stock": "002032"
+      }
+    ],
+    "short_name": "苏泊尔"
+  },
+  "success": 1
+}

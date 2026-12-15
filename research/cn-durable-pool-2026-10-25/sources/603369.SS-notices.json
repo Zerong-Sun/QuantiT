@@ -1,0 +1,4985 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610081830207390",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-10-08 15:33:48:401",
+      "eiTime": "2026-10-08 15:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-08 12:00:00",
+      "source_type": "311",
+      "title": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2026年9月)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2026年9月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828050593",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-08-17 16:16:51:256",
+      "eiTime": "2026-08-17 16:17:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于修订公司《战略委员会工作细则》及《董事会秘书工作细则》的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于修订公司《战略委员会工作细则》及《董事会秘书工作细则》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828050589",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-17 16:16:51:269",
+      "eiTime": "2026-08-17 16:17:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828050596",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-08-17 16:16:51:239",
+      "eiTime": "2026-08-17 16:17:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会战略与预算委员会工作细则",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会战略与预算委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828050598",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-08-17 16:16:51:254",
+      "eiTime": "2026-08-17 16:17:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会可持续发展与风险管理委员会工作细则",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会可持续发展与风险管理委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828050595",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-08-17 16:16:51:242",
+      "eiTime": "2026-08-17 16:17:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会秘书工作细则",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会秘书工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828050592",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-17 16:16:51:228",
+      "eiTime": "2026-08-17 16:17:09:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603369%26fn%3D%E4%BB%8A%E4%B8%96%E7%BC%98%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603369%26fn%3D%E4%BB%8A%E4%B8%96%E7%BC%98%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2026年半年度报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828050594",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-17 16:16:51:238",
+      "eiTime": "2026-08-17 16:17:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2026年半年度报告摘要",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828050597",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-17 16:16:51:248",
+      "eiTime": "2026-08-17 16:17:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司内部审计管理办法",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司内部审计管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828050591",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-17 16:16:51:206",
+      "eiTime": "2026-08-17 16:17:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第六届董事会第二次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第六届董事会第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828050590",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-08-17 16:16:51:220",
+      "eiTime": "2026-08-17 16:17:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2026年上半年与行业相关的定期经营数据公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2026年上半年与行业相关的定期经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608071827749532",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-07 15:33:21:617",
+      "eiTime": "2026-08-07 15:32:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-07 12:00:00",
+      "source_type": "311",
+      "title": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2026年7月)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2026年7月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606081823357170",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-06-08 15:33:00:335",
+      "eiTime": "2026-06-08 15:32:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-08 12:00:00",
+      "source_type": "311",
+      "title": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2026年5月)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605281822947299",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-05-28 17:04:20:467",
+      "eiTime": "2026-05-28 17:05:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年度权益分派实施公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822652824",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-05-21 19:26:47:503",
+      "eiTime": "2026-05-21 19:27:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年年度股东会决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822652821",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-05-21 19:26:47:378",
+      "eiTime": "2026-05-21 19:27:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于选举职工代表董事的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于选举职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822652823",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-21 19:26:47:321",
+      "eiTime": "2026-05-21 19:27:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:北京大成(南京)律师事务所关于江苏今世缘酒业股份有限公司2025年年度股东会法律意见书",
+      "title_ch": "今世缘:北京大成(南京)律师事务所关于江苏今世缘酒业股份有限公司2025年年度股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822652822",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-21 19:26:47:244",
+      "eiTime": "2026-05-21 19:27:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第六届董事会第一次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第六届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605111822163997",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-05-11 18:01:57:360",
+      "eiTime": "2026-05-11 18:02:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-12 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年度股东会会议材料",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年度股东会会议材料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700966",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:374",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年度“提质增效重回报”行动方案年度评估报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年度“提质增效重回报”行动方案年度评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700972",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:368",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会审计委员会对会计师事务所2025年度履行监督职责情况的报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会审计委员会对会计师事务所2025年度履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700975",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:349",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年度利润分配预案",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年度利润分配预案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700973",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:328",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700981",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:330",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会关于独立董事独立性评估的专项意见",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会关于独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700985",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:322",
+      "eiTime": "2026-04-28 21:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年度独立董事述职报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年度独立董事述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700968",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:294",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事、高级管理人员离职管理制度",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事、高级管理人员离职管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700974",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:324",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:第五届董事会第二十次会议决议",
+      "title_ch": "今世缘:第五届董事会第二十次会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700967",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:295",
+      "eiTime": "2026-04-28 21:18:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:天职业字[2026]20135号江苏今世缘酒业股份有限公司审计报告",
+      "title_ch": "今世缘:天职业字[2026]20135号江苏今世缘酒业股份有限公司审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700978",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:309",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于会计师事务所2025年度履职情况评估报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于会计师事务所2025年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700964",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:277",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第二十次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700969",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:275",
+      "eiTime": "2026-04-28 21:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年年度报告摘要",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700976",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:265",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司高级管理人员薪酬与考核管理办法",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司高级管理人员薪酬与考核管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700961",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:280",
+      "eiTime": "2026-04-28 21:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年度可持续发展(ESG)报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年度可持续发展(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700965",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:335",
+      "eiTime": "2026-04-28 21:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于续聘公司2026年度审计业务承办机构的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于续聘公司2026年度审计业务承办机构的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700987",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:274",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司未来三年(2026-2028)股东回报规划",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司未来三年(2026-2028)股东回报规划",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700962",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:286",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年度可持续发展(ESG)报告摘要",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年度可持续发展(ESG)报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700977",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:269",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于确认公司2025年度日常关联交易情况的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于确认公司2025年度日常关联交易情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700983",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:265",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年非经营性资金占用及其他关联资金往来情况",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年非经营性资金占用及其他关联资金往来情况",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700979",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:272",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事和高级管理人员持有本公司股份及其变动管理制度",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事和高级管理人员持有本公司股份及其变动管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700970",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:245",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:17江苏今世缘酒业股份有限公司2026年第一季度与行业相关的定期经营数据公告",
+      "title_ch": "今世缘:17江苏今世缘酒业股份有限公司2026年第一季度与行业相关的定期经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700971",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:243",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于召开2025年年度股东会的通知",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700986",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:317",
+      "eiTime": "2026-04-28 21:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司章程(修订)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司章程(修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700988",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:307",
+      "eiTime": "2026-04-28 21:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年内部控制评价报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700980",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:222",
+      "eiTime": "2026-04-28 21:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于修订公司《章程》及《董事、监事和高级管理人员持有本公司股份及其变动管理制度》的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于修订公司《章程》及《董事、监事和高级管理人员持有本公司股份及其变动管理制度》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700963",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:233",
+      "eiTime": "2026-04-28 21:15:18:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603369%26fn%3D%E4%BB%8A%E4%B8%96%E7%BC%98%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603369%26fn%3D%E4%BB%8A%E4%B8%96%E7%BC%98%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年年度报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700984",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:235",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于授权以闲置自有资金购买保本型理财产品的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于授权以闲置自有资金购买保本型理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700982",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:53:200",
+      "eiTime": "2026-04-28 21:15:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2026年一季度报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2026年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700936",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:45:337",
+      "eiTime": "2026-04-28 21:18:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:天职业字[2026]20691号江苏今世缘酒业股份有限公司内控审计报告",
+      "title_ch": "今世缘:天职业字[2026]20691号江苏今世缘酒业股份有限公司内控审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821700935",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 21:14:45:331",
+      "eiTime": "2026-04-28 21:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2026年度“提质增效重回报”行动方案",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2026年度“提质增效重回报”行动方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821608906",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 16:27:32:358",
+      "eiTime": "2026-04-27 16:28:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于召开2025年度业绩说明会的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于召开2025年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604071821044269",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-04-07 17:13:04:231",
+      "eiTime": "2026-04-07 17:13:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-08 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于董事会换届选举的提示性公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于董事会换届选举的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604071821043413",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-07 16:49:03:328",
+      "eiTime": "2026-04-07 16:48:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-07 12:00:00",
+      "source_type": "311",
+      "title": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2026年3月)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2026年3月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820719203",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-24 15:40:02:185",
+      "eiTime": "2026-03-24 15:41:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十九次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602031819604879",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-02-03 15:33:18:614",
+      "eiTime": "2026-02-03 15:32:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-03 12:00:00",
+      "source_type": "311",
+      "title": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2026年1月)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2026年1月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851413",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:454",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司信息披露暂缓及豁免管理制度",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司信息披露暂缓及豁免管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851418",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:430",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司内幕信息知情人登记管理制度",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司内幕信息知情人登记管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851412",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:428",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会秘书工作细则",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会秘书工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851415",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:450",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会审计委员会工作细则",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会审计委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851423",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:452",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于预计2026年度日常关联交易金额的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于预计2026年度日常关联交易金额的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851424",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:449",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于修订《信息披露管理制度》等十项治理制度部分条款的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于修订《信息披露管理制度》等十项治理制度部分条款的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851425",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:450",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会薪酬与考核委员会工作细则",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会薪酬与考核委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851411",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:375",
+      "eiTime": "2026-01-08 17:53:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司投资者关系管理制度",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司投资者关系管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851414",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:396",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届董事会独立董事专门会议第六次会议决议",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届董事会独立董事专门会议第六次会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851417",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:440",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司总经理工作细则",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司总经理工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851416",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:443",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会战略委员会工作细则",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会战略委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851420",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:409",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会提名委员会工作细则",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会提名委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851426",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:355",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年度“提质增效重回报”行动方案半年度评估报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年度“提质增效重回报”行动方案半年度评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851421",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:353",
+      "eiTime": "2026-01-08 17:53:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司全面风险管理办法",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司全面风险管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851419",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:362",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十八次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816851422",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-01-08 17:53:12:444",
+      "eiTime": "2026-01-08 17:54:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司信息披露管理制度",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司信息披露管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512041793804672",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-12-04 15:33:21:728",
+      "eiTime": "2025-12-04 15:32:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-04 12:00:00",
+      "source_type": "311",
+      "title": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2025年11月)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511171783061135",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-17 16:12:09:187",
+      "eiTime": "2025-11-17 16:13:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511051775653737",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-11-05 16:56:56:307",
+      "eiTime": "2025-11-05 16:57:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-06 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:北京大成(南京)律师事务所关于今世缘控股股东增持公司股份的法律意见书",
+      "title_ch": "今世缘:北京大成(南京)律师事务所关于今世缘控股股东增持公司股份的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511051775653736",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        },
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2025-11-05 16:56:56:304",
+      "eiTime": "2025-11-05 16:57:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-06 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于控股股东增持股份结果暨权益变动触及1%刻度的提示性公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于控股股东增持股份结果暨权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771934725",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-10-30 17:00:08:353",
+      "eiTime": "2025-10-30 17:00:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:035江苏今世缘酒业股份有限公司2025年1至9月份与行业相关的定期经营数据公告",
+      "title_ch": "今世缘:035江苏今世缘酒业股份有限公司2025年1至9月份与行业相关的定期经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771934724",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-30 17:00:08:374",
+      "eiTime": "2025-10-30 17:02:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十七次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771934721",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-30 17:00:08:351",
+      "eiTime": "2025-10-30 17:00:40:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603369%26fn%3D%E4%BB%8A%E4%B8%96%E7%BC%98%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603369%26fn%3D%E4%BB%8A%E4%B8%96%E7%BC%98%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年第三季度报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510171763905065",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-10-17 18:19:55:411",
+      "eiTime": "2025-10-17 18:22:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于注销已授予但尚未行权的股票期权的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于注销已授予但尚未行权的股票期权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510171763905066",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2025-10-17 18:19:55:380",
+      "eiTime": "2025-10-17 18:22:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会薪酬与考核委员会关于公司第五届董事会第十六次会议相关事项的审核意见",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会薪酬与考核委员会关于公司第五届董事会第十六次会议相关事项的审核意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510171763905064",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-10-17 18:19:55:370",
+      "eiTime": "2025-10-17 18:22:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于2020年股票期权激励计划第二个行权期符合行权条件的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于2020年股票期权激励计划第二个行权期符合行权条件的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510171763905063",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-17 18:19:55:363",
+      "eiTime": "2025-10-17 18:22:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十六次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510171763905061",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-10-17 18:19:55:348",
+      "eiTime": "2025-10-17 18:22:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:北京大成(南京)律师事务所关于今世缘2020年股票期权激励计划相关事项的法律意见书",
+      "title_ch": "今世缘:北京大成(南京)律师事务所关于今世缘2020年股票期权激励计划相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510171763905068",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001003",
+          "column_name": "股权激励对象名单"
+        },
+        {
+          "column_code": "001002007001006",
+          "column_name": "股权激励行权价（数量）调整"
+        }
+      ],
+      "display_time": "2025-10-17 18:19:55:329",
+      "eiTime": "2025-10-17 18:22:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于调整2020年股票期权激励计划行权价格、激励对象名单及股票期权数量并注销部分期权的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于调整2020年股票期权激励计划行权价格、激励对象名单及股票期权数量并注销部分期权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510101759549817",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-10 16:34:24:582",
+      "eiTime": "2025-10-10 16:33:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-10 12:00:00",
+      "source_type": "311",
+      "title": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2025年9月)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2025年9月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734185657",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-25 17:03:09:280",
+      "eiTime": "2025-08-25 17:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734184455",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-25 17:03:09:271",
+      "eiTime": "2025-08-25 17:03:45:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603369%26fn%3D%E4%BB%8A%E4%B8%96%E7%BC%98%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603369%26fn%3D%E4%BB%8A%E4%B8%96%E7%BC%98%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年半年度报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734185660",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-25 17:03:09:267",
+      "eiTime": "2025-08-25 17:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十五次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734184456",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-08-25 17:03:09:259",
+      "eiTime": "2025-08-25 17:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于选举职工代表董事的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于选举职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734185658",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-25 17:03:09:248",
+      "eiTime": "2025-08-25 17:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年半年度报告(摘要)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年半年度报告(摘要)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734185659",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-08-25 17:03:09:241",
+      "eiTime": "2025-08-25 17:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年上半年与行业相关的定期经营数据公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年上半年与行业相关的定期经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508051721963695",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-08-05 16:51:51:314",
+      "eiTime": "2025-08-05 16:51:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-05 12:00:00",
+      "source_type": "311",
+      "title": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2025年7月)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2025年7月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700450961",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-06-30 18:34:59:259",
+      "eiTime": "2025-06-30 18:35:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-01 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十四次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700450958",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-06-30 18:34:59:236",
+      "eiTime": "2025-06-30 18:35:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-01 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年度“提质增效重回报”行动方案公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年度“提质增效重回报”行动方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700450960",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2025-06-30 18:34:59:235",
+      "eiTime": "2025-06-30 18:35:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-01 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于控股股东增持公司股份计划实施进展暨增持时间过半的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于控股股东增持公司股份计划实施进展暨增持时间过半的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700450959",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-06-30 18:34:59:219",
+      "eiTime": "2025-06-30 18:35:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-01 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年度“提质增效重回报”行动方案评估报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年度“提质增效重回报”行动方案评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506061685876641",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-06 15:33:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-06 12:00:00",
+      "source_type": "311",
+      "title": "今世缘:江苏今世缘酒业股份有限公司投资者关系活动记录表(2025年5月)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司投资者关系活动记录表(2025年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681244116",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 16:30:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年度权益分派实施公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505211676649916",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-21 18:22:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-22 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:北京大成(南京)律师事务所关于江苏今世缘酒业股份有限公司2024年年度股东大会的法律意见书",
+      "title_ch": "今世缘:北京大成(南京)律师事务所关于江苏今世缘酒业股份有限公司2024年年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505211676649917",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-21 18:19:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-22 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年年度股东大会决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505091670138578",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003002001",
+          "column_name": "增加股东大会议案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-09 21:17:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-10 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于2024年年度股东大会增加临时提案暨2024年年度股东大会补充通知的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于2024年年度股东大会增加临时提案暨2024年年度股东大会补充通知的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505091670138576",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-09 21:17:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-10 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于2025年董事离任暨提名增选的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于2025年董事离任暨提名增选的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505091670138560",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-09 21:16:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-10 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年度股东大会会议材料",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年度股东大会会议材料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505051667811605",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-05 16:07:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-06 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十三次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543643",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年年度报告摘要",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543646",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年度独立董事述职报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年度独立董事述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543627",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:59:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:第五届董事会独立董事专门会议第五次会议决议",
+      "title_ch": "今世缘:第五届董事会独立董事专门会议第五次会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543623",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司会计师事务所选聘制度(修订)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司会计师事务所选聘制度(修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543624",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:59:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司对外担保决策制度(修订)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司对外担保决策制度(修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543629",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603369%26fn%3D%E4%BB%8A%E4%B8%96%E7%BC%98%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603369%26fn%3D%E4%BB%8A%E4%B8%96%E7%BC%98%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年年度报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543632",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:59:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会审计委员会关于第五届董事会第十二次会议相关议案的事前审核意见",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会审计委员会关于第五届董事会第十二次会议相关议案的事前审核意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543630",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十二次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543617",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年度内部控制评价报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543635",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会关于独立董事独立性评估的专项意见",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会关于独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543634",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:59:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于2024年度利润分配预案的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于2024年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543620",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于续聘公司2025年度审计业务承办机构的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于续聘公司2025年度审计业务承办机构的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543640",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关联交易决策制度(修订)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关联交易决策制度(修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543622",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司独立董事制度(修订)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司独立董事制度(修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543650",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:59:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于会计师事务所2024年度履职情况评估报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于会计师事务所2024年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543628",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会审计委员会对会计师事务所2024年度履行监督职责情况的报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会审计委员会对会计师事务所2024年度履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543644",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届监事会第八次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届监事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543645",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于公司《章程》及部分治理制度修订的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于公司《章程》及部分治理制度修订的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543649",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于确认公司2024年度日常关联交易情况的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于确认公司2024年度日常关联交易情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543631",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年第一季度报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543642",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司股东会议事规则(修订)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司股东会议事规则(修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543648",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:59:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年非经营性资金占用及其他关联资金往来情况",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年非经营性资金占用及其他关联资金往来情况",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543625",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于召开2024年年度股东大会的通知",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543639",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司审计委员会2024年度履职情况报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543638",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:01:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年度审计报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543621",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年环境、社会及公司治理(ESG)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年环境、社会及公司治理(ESG)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543641",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:59:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2025年第一季度与行业相关的定期经营数据公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2025年第一季度与行业相关的定期经营数据公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543633",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:00:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年内部控制审计报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543618",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:59:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司董事会议事规则(修订)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司董事会议事规则(修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543637",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司募集资金管理办法(修订)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司募集资金管理办法(修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543636",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:59:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于授权以闲置自有资金购买保本型理财产品的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于授权以闲置自有资金购买保本型理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543647",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司章程(修订)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司章程(修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664543626",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 18:59:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于购买董责险的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于购买董责险的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664488381",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:02:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:今世缘控股股东及其他关联方资金占用情况的专项说明",
+      "title_ch": "今世缘:今世缘控股股东及其他关联方资金占用情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661609845",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 15:31:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于召开2024年度业绩说明会的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于召开2024年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645100984",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 15:52:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于2020年股票期权激励计划第一个行权期自主行权实施的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于2020年股票期权激励计划第一个行权期自主行权实施的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645100983",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 15:52:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于变更签字注册会计师的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于变更签字注册会计师的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503051644073205",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-05 15:32:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-05 12:00:00",
+      "source_type": "311",
+      "title": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2025年2月)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2025年2月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501171642301981",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        },
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-17 20:37:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于控股股东增持计划进展暨权益变动的提示性公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于控股股东增持计划进展暨权益变动的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501171642301982",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-17 20:34:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-18 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司详式权益变动报告书",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司详式权益变动报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501151641935494",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        },
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-15 17:02:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-16 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于回购股份注销实施暨股份变动的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于回购股份注销实施暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501021641517840",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006002",
+          "column_name": "获得补贴（资助）"
+        },
+        {
+          "column_code": "001002006006",
+          "column_name": "借贷"
+        },
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-02 21:11:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-03 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于控股股东获得A股股份增持资金贷款支持的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于控股股东获得A股股份增持资金贷款支持的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412311641491976",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-31 17:19:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-01 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于预计2025年度日常关联交易金额的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于预计2025年度日常关联交易金额的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412311641491978",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-31 17:19:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-01 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年度“提质增效重回报”行动方案半年度评估报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年度“提质增效重回报”行动方案半年度评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412311641491979",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-31 17:19:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-01 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十一次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412301641476217",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-30 18:56:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于控股股东增持公司股份计划的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于控股股东增持公司股份计划的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412091641225396",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-09 15:34:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-09 12:00:00",
+      "source_type": "311",
+      "title": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2024年11月)",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司投资者来访接待记录表(2024年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411261641072425",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-26 16:58:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-27 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:北京大成(南京)律师事务所关于今世缘2024年第一次临时股东大会法律意见书",
+      "title_ch": "今世缘:北京大成(南京)律师事务所关于今世缘2024年第一次临时股东大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411261641072423",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-26 16:56:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-27 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年第一次临时股东大会决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411261641072422",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-26 16:56:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-27 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于注销回购股份减少注册资本暨通知债权人的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于注销回购股份减少注册资本暨通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411141640884678",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-14 16:58:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-15 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411141640884677",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-14 16:59:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-15 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于投资认购股权投资基金份额的进展公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于投资认购股权投资基金份额的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411141640884094",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-14 16:40:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-15 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年第一次临时股东大会会议材料",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年第一次临时股东大会会议材料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411101640804836",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-10 15:31:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-11 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司信息披露管理制度",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司信息披露管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411101640804805",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-10 15:31:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-11 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于召开2024年第一次临时股东大会的通知",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于召开2024年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411101640804809",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001006",
+          "column_name": "股权激励行权价（数量）调整"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-10 15:31:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-11 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于调整2020年股票期权激励计划行权价格、激励对象名单及股票期权数量并注销部分期权的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于调整2020年股票期权激励计划行权价格、激励对象名单及股票期权数量并注销部分期权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411101640804803",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-10 15:32:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-11 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411101640804807",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001002",
+          "column_name": "回购方案修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-10 15:32:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-11 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于变更已回购股份用途并注销的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于变更已回购股份用途并注销的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411101640804810",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-10 15:32:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-11 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届监事会第七次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届监事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411101640804802",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-10 15:31:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-11 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司关于2020年股票期权激励计划第一个行权期行权条件成就的公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司关于2020年股票期权激励计划第一个行权期行权条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411101640804808",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-10 15:31:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-11 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:北京大成(南京)律师事务所关于今世缘调整2020年股票期权激励计划股票期权行权价格、激励对象名单及股票期权数量并注销部分期权、第一个行权期行权条件成就及变更已回购股份用途并注销相关事项法律意见书",
+      "title_ch": "今世缘:北京大成(南京)律师事务所关于今世缘调整2020年股票期权激励计划股票期权行权价格、激励对象名单及股票期权数量并注销部分期权、第一个行权期行权条件成就及变更已回购股份用途并注销相关事项法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640601318",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:18:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年第三季度报告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640601332",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:18:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届监事会第六次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届监事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640601321",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:18:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第九次会议决议公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司第五届董事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640601322",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "13250061341851",
+          "market_code": "1",
+          "short_name": "今世缘",
+          "stock_code": "603369"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:19:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "今世缘:江苏今世缘酒业股份有限公司2024年1至9月份与行业相关的定期经营数据公告",
+      "title_ch": "今世缘:江苏今世缘酒业股份有限公司2024年1至9月份与行业相关的定期经营数据公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 168,
+  "last_query_fetched": 168
+}

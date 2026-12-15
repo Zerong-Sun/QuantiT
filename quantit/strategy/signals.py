@@ -311,30 +311,32 @@ def theme_signal(symbol: str) -> dict[str, Any]:
 
 
 def cn_quality_signal(symbol: str) -> dict[str, Any]:
+    if strategy_params("cn_quality_book").get("strategy_mode")=="durable_range_v2":
+        from quantit.api.cn_quality import durable_snapshot
+        pool=durable_snapshot()
+        canonical=canonical_cn_symbol(symbol)
+        row=next((r for r in pool["rows"] if r["symbol"]==canonical),{})
+        return {"strategy_id":"cn_quality_book","name":"A股质量 · 经营韧性波段","action":"watch",
+            "reason":row.get("reason","不在经营韧性候选池")+"；空仓准入预览，实际操作受持仓成本与组合限额约束。",
+            "values":row}
+    from quantit.data.cn_quality import load_panels
+    from quantit.strategy.cn_book import CNQualityBookStrategy, config_params
     entry = get_strategy("cn_quality_book") or {}
     canonical = canonical_cn_symbol(symbol)
-    values: dict[str, Any] = {
-        "name": CN_STOCK_UNIVERSE.get(canonical, symbol),
-        "universe": list(CN_QUALITY),
-    }
-    out = {
-        "strategy_id": "cn_quality_book",
-        "name": entry.get("name", "CN Quality Basket TSMOM"),
-        "action": "watch",
-        "reason": "",
-        "values": values,
-    }
+    out = {"strategy_id": "cn_quality_book", "name": entry.get("name", "A股质量 · 估值修复"),
+           "action": "watch", "reason": "", "values": {"name": CN_STOCK_UNIVERSE.get(canonical, symbol), "universe": list(CN_QUALITY)}}
     if canonical not in CN_QUALITY:
-        out["action"] = "hold"
-        out["reason"] = (
-            f"{symbol} is outside the CN quality book "
-            "(operating blue chips, not industry ETFs). No sleeve weight."
-        )
+        out.update(action="hold", reason="不在质量候选池中；无新增仓位。")
         return out
-    out["reason"] = (
-        f"{symbol} ({CN_STOCK_UNIVERSE.get(canonical, symbol)}) sits in the equal-weight quality basket. "
-        "Membership only — the book rebalances each session; this card is not a single-name buy/sell."
-    )
+    panels = load_panels()
+    frame = panels.get(canonical)
+    now = pd.Timestamp.now(tz="Asia/Shanghai")
+    cutoff = now.tz_localize(None).normalize() - pd.Timedelta(days=int(now.hour < 15))
+    strategy = CNQualityBookStrategy(**config_params(strategy_params("cn_quality_book")))
+    _, _, diagnostics = strategy.evaluate({canonical: frame} if frame is not None else {}, cutoff, {})
+    detail = diagnostics.get(canonical, {})
+    out["reason"] = detail.get("reason", "等待财务与价格数据") + "；此卡为准入预览，实际交易还受持仓阶段与组合限额约束。"
+    out["values"].update(detail)
     return out
 
 

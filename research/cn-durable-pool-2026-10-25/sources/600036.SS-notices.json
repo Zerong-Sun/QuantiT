@@ -1,0 +1,5982 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610231830844845",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-23 17:20:42:613",
+      "eiTime": "2026-10-23 17:20:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-24 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于召开2026年第三季度业绩说明会的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于召开2026年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610201830720752",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-20 17:32:45:769",
+      "eiTime": "2026-10-20 17:32:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609301830050201",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-09-30 17:36:54:619",
+      "eiTime": "2026-09-30 17:36:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-01 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于非执行董事离任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于非执行董事离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609291830000315",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-09-29 18:15:06:731",
+      "eiTime": "2026-09-29 18:14:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609221829763391",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-09-22 18:41:57:628",
+      "eiTime": "2026-09-22 18:41:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-23 11:59:40",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于董事任职资格核准及董事会专门委员会成员调整的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于董事任职资格核准及董事会专门委员会成员调整的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609081829136261",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-09-08 18:36:15:577",
+      "eiTime": "2026-09-08 18:35:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-09 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于独立董事任职资格核准及董事会专门委员会成员调整的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于独立董事任职资格核准及董事会专门委员会成员调整的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609071829103079",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-09-07 18:31:54:487",
+      "eiTime": "2026-09-07 18:31:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-08 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于高级管理人员离任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于高级管理人员离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828637733",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-28 18:17:39:758",
+      "eiTime": "2026-08-28 18:17:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828637732",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-28 18:17:15:737",
+      "eiTime": "2026-08-28 18:16:55:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600036%26fn%3D%E6%8B%9B%E5%95%86%E9%93%B6%E8%A1%8C%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600036%26fn%3D%E6%8B%9B%E5%95%86%E9%93%B6%E8%A1%8C%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2026年半年度报告",
+      "title_ch": "招商银行:招商银行股份有限公司2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828637734",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-28 18:17:03:962",
+      "eiTime": "2026-08-28 18:16:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2026年半年度第三支柱报告",
+      "title_ch": "招商银行:招商银行股份有限公司2026年半年度第三支柱报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828637735",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-28 18:17:03:792",
+      "eiTime": "2026-08-28 18:16:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2026年半年度报告摘要",
+      "title_ch": "招商银行:招商银行股份有限公司2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828489156",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-26 18:10:00:615",
+      "eiTime": "2026-08-26 18:09:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608211828271246",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-21 17:52:03:678",
+      "eiTime": "2026-08-21 17:51:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于召开2026年中期业绩说明会的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于召开2026年中期业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608201828212053",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-08-20 18:36:06:505",
+      "eiTime": "2026-08-20 18:35:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-21 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于董事任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于董事任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828112030",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-18 17:40:33:800",
+      "eiTime": "2026-08-18 17:39:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607281827419248",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-07-28 16:45:21:658",
+      "eiTime": "2026-07-28 16:44:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于行长任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于行长任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607101826877136",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-10 17:48:12:692",
+      "eiTime": "2026-07-10 17:47:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-11 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司更换联席公司秘书",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司更换联席公司秘书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607101826875895",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-07-10 17:18:57:647",
+      "eiTime": "2026-07-10 17:18:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-11 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行信息披露事务管理制度(2026年修订)",
+      "title_ch": "招商银行:招商银行信息披露事务管理制度(2026年修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607101826875896",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-07-10 17:17:18:737",
+      "eiTime": "2026-07-10 17:16:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-11 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607101826875900",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-07-10 17:17:06:708",
+      "eiTime": "2026-07-10 17:16:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-11 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行投资者关系管理制度(2026年修订)",
+      "title_ch": "招商银行:招商银行投资者关系管理制度(2026年修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607101826875899",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-07-10 17:16:36:620",
+      "eiTime": "2026-07-10 17:16:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-11 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行内幕信息及知情人管理制度(2026年修订)",
+      "title_ch": "招商银行:招商银行内幕信息及知情人管理制度(2026年修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607031826699619",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-07-03 17:42:51:709",
+      "eiTime": "2026-07-03 17:42:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-04 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年年度A股分红派息实施公告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年年度A股分红派息实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824610223",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-26 17:29:09:763",
+      "eiTime": "2026-06-26 17:28:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司支付H股股东2025年度末期股息",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司支付H股股东2025年度末期股息",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824620047",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-06-26 17:35:07:163",
+      "eiTime": "2026-06-26 17:34:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-26 12:00:00",
+      "source_type": "311",
+      "title": "招商银行:2026年6月25日投资者调研报告",
+      "title_ch": "招商银行:2026年6月25日投资者调研报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606251823855387",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-25 18:41:09:571",
+      "eiTime": "2026-06-25 18:40:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年度股东会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606251823855386",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-25 18:41:03:583",
+      "eiTime": "2026-06-25 18:40:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:北京市君合(深圳)律师事务所关于招商银行股份有限公司2025年度股东会的法律意见书",
+      "title_ch": "招商银行:北京市君合(深圳)律师事务所关于招商银行股份有限公司2025年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606161823605926",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-06-16 17:43:57:773",
+      "eiTime": "2026-06-16 17:43:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-17 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于无固定期限资本债券发行完毕的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于无固定期限资本债券发行完毕的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606021823163123",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-06-02 17:31:54:674",
+      "eiTime": "2026-06-02 17:31:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-03 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年度股东会文件",
+      "title_ch": "招商银行:招商银行股份有限公司2025年度股东会文件",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606021823163126",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-06-02 17:30:09:631",
+      "eiTime": "2026-06-02 17:29:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-03 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于召开2025年度股东会的通知",
+      "title_ch": "招商银行:招商银行股份有限公司关于召开2025年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605281822950518",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-28 18:22:45:565",
+      "eiTime": "2026-05-28 18:21:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605281822950517",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-05-28 18:22:45:547",
+      "eiTime": "2026-05-28 18:21:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司日常关联交易公告",
+      "title_ch": "招商银行:招商银行股份有限公司日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822688736",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-22 17:57:33:730",
+      "eiTime": "2026-05-22 17:57:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "311",
+      "title": "招商银行:2026年3月30日投资者调研报告",
+      "title_ch": "招商银行:2026年3月30日投资者调研报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821845649",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-30 17:36:22:773",
+      "eiTime": "2026-04-30 17:35:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821845650",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-04-30 17:36:07:568",
+      "eiTime": "2026-04-30 17:35:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于执行董事及行长离任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于执行董事及行长离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679151",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-28 19:47:48:207",
+      "eiTime": "2026-04-28 18:05:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679148",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-04-28 19:48:00:914",
+      "eiTime": "2026-04-28 18:05:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于独立非执行董事辞任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于独立非执行董事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679154",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 19:47:45:085",
+      "eiTime": "2026-04-28 18:04:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2026年第一季度第三支柱报告",
+      "title_ch": "招商银行:招商银行股份有限公司2026年第一季度第三支柱报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679143",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-28 19:48:22:236",
+      "eiTime": "2026-04-28 18:04:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2026年第一季度报告",
+      "title_ch": "招商银行:招商银行股份有限公司2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821456201",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 18:44:24:830",
+      "eiTime": "2026-04-22 18:44:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司伦敦分行在招商银行股份有限公司的50亿美元中期票据计划下发行于2029年到期的人民币30亿元票息为1.73%的票据",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司伦敦分行在招商银行股份有限公司的50亿美元中期票据计划下发行于2029年到期的人民币30亿元票息为1.73%的票据",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604161821268293",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-16 18:24:36:552",
+      "eiTime": "2026-04-16 18:24:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-17 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于优先股全部赎回及摘牌完成的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于优先股全部赎回及摘牌完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604161821264751",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-16 17:08:54:612",
+      "eiTime": "2026-04-16 17:08:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-17 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821242544",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-04-15 18:37:06:579",
+      "eiTime": "2026-04-15 18:36:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于无固定期限资本债券发行完毕的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于无固定期限资本债券发行完毕的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604091821089983",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004008",
+          "column_name": "停牌公告"
+        }
+      ],
+      "display_time": "2026-04-09 17:05:06:476",
+      "eiTime": "2026-04-09 17:04:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-10 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于优先股停牌的提示性公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于优先股停牌的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604091821089984",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-09 17:05:06:481",
+      "eiTime": "2026-04-09 17:04:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-10 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于优先股全部赎回及摘牌的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于优先股全部赎回及摘牌的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604081821067609",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-08 18:08:57:506",
+      "eiTime": "2026-04-08 18:08:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-09 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于刊发50亿美元中期票据计划发售通函的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于刊发50亿美元中期票据计划发售通函的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820986282",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-02 18:33:42:505",
+      "eiTime": "2026-04-02 18:33:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]于香港联合交易所有限公司上市之通告——招商银行股份有限公司50亿美元中期票据计划",
+      "title_ch": "招商银行:[H股公告]于香港联合交易所有限公司上市之通告——招商银行股份有限公司50亿美元中期票据计划",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603311820922036",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-31 19:18:00:913",
+      "eiTime": "2026-03-31 19:17:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-01 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于赎回优先股的第三次提示性公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于赎回优先股的第三次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811715",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-27 20:54:57:672",
+      "eiTime": "2026-03-27 20:54:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811698",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-27 20:54:57:638",
+      "eiTime": "2026-03-27 20:54:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会审计委员会对2025年度会计师事务所履行监督职责情况报告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会审计委员会对2025年度会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811723",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:57:689",
+      "eiTime": "2026-03-27 20:51:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811710",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:57:645",
+      "eiTime": "2026-03-27 20:51:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年度可持续发展报告摘要",
+      "title_ch": "招商银行:招商银行股份有限公司2025年度可持续发展报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811725",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:57:705",
+      "eiTime": "2026-03-27 20:51:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "招商银行:非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811734",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:57:744",
+      "eiTime": "2026-03-27 20:51:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于2025年度会计师事务所履职情况的评估报告",
+      "title_ch": "招商银行:招商银行股份有限公司关于2025年度会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811704",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:57:642",
+      "eiTime": "2026-03-27 20:51:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年度内部控制审计报告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811745",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:57:730",
+      "eiTime": "2026-03-27 20:51:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年度内部控制评价报告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811746",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:57:742",
+      "eiTime": "2026-03-27 20:51:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811727",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:57:690",
+      "eiTime": "2026-03-27 20:51:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年度利润分配方案公告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811709",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:57:594",
+      "eiTime": "2026-03-27 20:51:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会关于独立董事独立性的专项意见",
+      "title_ch": "招商银行:招商银行股份有限公司董事会关于独立董事独立性的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811738",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:36:650",
+      "eiTime": "2026-03-27 20:51:05:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600036%26fn%3D%E6%8B%9B%E5%95%86%E9%93%B6%E8%A1%8C%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600036%26fn%3D%E6%8B%9B%E5%95%86%E9%93%B6%E8%A1%8C%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年度报告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811712",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:24:687",
+      "eiTime": "2026-03-27 20:50:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年度审计报告(含经审计的财务报表及附注)",
+      "title_ch": "招商银行:招商银行股份有限公司2025年度审计报告(含经审计的财务报表及附注)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811707",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:24:680",
+      "eiTime": "2026-03-27 20:50:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年度可持续发展报告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年度可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811737",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:15:628",
+      "eiTime": "2026-03-27 20:50:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司独立董事2025年度述职报告",
+      "title_ch": "招商银行:招商银行股份有限公司独立董事2025年度述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811731",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:15:592",
+      "eiTime": "2026-03-27 20:50:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年度第三支柱报告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年度第三支柱报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820811714",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-27 20:51:15:570",
+      "eiTime": "2026-03-27 20:50:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年度报告摘要",
+      "title_ch": "招商银行:招商银行股份有限公司2025年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603251820747297",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-25 19:06:21:543",
+      "eiTime": "2026-03-25 19:05:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603201820672218",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-20 18:34:24:585",
+      "eiTime": "2026-03-20 18:33:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-21 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于召开2025年度业绩说明会的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于召开2025年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603201820672219",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-20 18:34:24:582",
+      "eiTime": "2026-03-20 18:33:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-21 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于赎回优先股的第二次提示性公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于赎回优先股的第二次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820600188",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-17 17:16:12:692",
+      "eiTime": "2026-03-17 17:15:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603131820547890",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-13 17:46:39:588",
+      "eiTime": "2026-03-13 17:46:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-14 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于赎回优先股的第一次提示性公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于赎回优先股的第一次提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603131820547889",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-13 17:46:39:617",
+      "eiTime": "2026-03-13 17:46:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-14 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于拟赎回优先股的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于拟赎回优先股的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602271820105465",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-02-27 18:25:54:659",
+      "eiTime": "2026-02-27 18:25:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602021819350157",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-02-02 17:07:12:409",
+      "eiTime": "2026-02-02 17:06:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-03 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于首席风险官任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于首席风险官任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601231818331868",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "2026-01-23 17:15:39:593",
+      "eiTime": "2026-01-23 17:15:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-24 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年度业绩快报公告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年度业绩快报公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601091816882616",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-01-09 17:33:03:554",
+      "eiTime": "2026-01-09 17:32:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-10 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年半年度A股分红派息实施公告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年半年度A股分红派息实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811369707",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-30 18:07:03:553",
+      "eiTime": "2025-12-30 18:06:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811352855",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-30 17:27:06:566",
+      "eiTime": "2025-12-30 17:26:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于高级管理人员任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于高级管理人员任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811352854",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-30 17:27:06:553",
+      "eiTime": "2025-12-30 17:26:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于非执行董事辞任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于非执行董事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811352853",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-30 17:27:06:512",
+      "eiTime": "2025-12-30 17:26:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于董事任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于董事任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512291810659463",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-29 17:28:36:337",
+      "eiTime": "2025-12-29 17:28:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512291810659464",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-12-29 17:28:36:325",
+      "eiTime": "2025-12-29 17:28:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年半年度利润分配方案公告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年半年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512221805893880",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-22 18:22:30:693",
+      "eiTime": "2025-12-22 18:22:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-23 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司持续关连交易公告",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司持续关连交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512221805883003",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-22 18:00:42:732",
+      "eiTime": "2025-12-22 18:00:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-23 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512221805883004",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-12-22 18:00:09:799",
+      "eiTime": "2025-12-22 17:59:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-23 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司日常关联交易公告",
+      "title_ch": "招商银行:招商银行股份有限公司日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512191803822133",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-12-19 17:08:06:484",
+      "eiTime": "2025-12-19 17:07:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-20 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于公司章程修订获核准及不再设置监事会的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于公司章程修订获核准及不再设置监事会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512191803822134",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-12-19 17:07:30:519",
+      "eiTime": "2025-12-19 17:06:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-20 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司章程(2025年修订)",
+      "title_ch": "招商银行:招商银行股份有限公司章程(2025年修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512191803822138",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-19 17:07:30:542",
+      "eiTime": "2025-12-19 17:06:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-20 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会议事规则(2025年修订)",
+      "title_ch": "招商银行:招商银行股份有限公司董事会议事规则(2025年修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512191803822135",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-19 17:07:30:519",
+      "eiTime": "2025-12-19 17:06:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-20 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司股东会议事规则(2025年修订)",
+      "title_ch": "招商银行:招商银行股份有限公司股东会议事规则(2025年修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512051794500820",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-12-05 17:18:15:633",
+      "eiTime": "2025-12-05 17:17:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-06 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司境内优先股股息派发实施公告",
+      "title_ch": "招商银行:招商银行股份有限公司境内优先股股息派发实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512051794500822",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-05 17:18:15:642",
+      "eiTime": "2025-12-05 17:17:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-06 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512051794500821",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-05 17:17:39:671",
+      "eiTime": "2025-12-05 17:17:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-06 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行信息披露暂缓与豁免管理办法(2025年修订)",
+      "title_ch": "招商银行:招商银行信息披露暂缓与豁免管理办法(2025年修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511231786818983",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-23 15:33:57:465",
+      "eiTime": "2025-11-23 15:33:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-24 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于招银金融资产投资有限公司获准开业的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于招银金融资产投资有限公司获准开业的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775030990",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-04 16:51:30:583",
+      "eiTime": "2025-11-04 16:51:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775023794",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-11-04 16:36:06:552",
+      "eiTime": "2025-11-04 16:35:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于董事任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于董事任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511031774430565",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-03 17:32:54:620",
+      "eiTime": "2025-11-03 17:32:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-03 12:00:00",
+      "source_type": "311",
+      "title": "招商银行:2025年10月31日投资者调研报告",
+      "title_ch": "招商银行:2025年10月31日投资者调研报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510311772617955",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-31 18:36:30:738",
+      "eiTime": "2025-10-31 18:36:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-01 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510311772617956",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-10-31 18:36:27:721",
+      "eiTime": "2025-10-31 18:36:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-01 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于首席风险官辞任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于首席风险官辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771327622",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-29 18:10:47:665",
+      "eiTime": "2025-10-29 17:50:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771327621",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-29 18:10:46:724",
+      "eiTime": "2025-10-29 17:50:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771327623",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-29 18:10:47:148",
+      "eiTime": "2025-10-29 17:50:06:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600036%26fn%3D%E6%8B%9B%E5%95%86%E9%93%B6%E8%A1%8C%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600036%26fn%3D%E6%8B%9B%E5%95%86%E9%93%B6%E8%A1%8C%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年第三季度报告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771327608",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-29 18:10:47:130",
+      "eiTime": "2025-10-29 17:50:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年第三季度第三支柱报告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年第三季度第三支柱报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770678338",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-28 17:10:12:867",
+      "eiTime": "2025-10-28 17:10:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770673969",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-10-28 16:59:57:953",
+      "eiTime": "2025-10-28 16:59:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于董事任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于董事任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510231767568370",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-23 17:20:54:615",
+      "eiTime": "2025-10-23 17:20:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-24 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510171763872920",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-17 17:10:48:558",
+      "eiTime": "2025-10-17 17:10:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-18 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752860483",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-29 18:17:39:367",
+      "eiTime": "2025-09-29 18:17:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752860484",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-29 18:17:39:323",
+      "eiTime": "2025-09-29 18:17:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司“提质增效重回报”行动方案执行情况评估报告",
+      "title_ch": "招商银行:招商银行股份有限公司“提质增效重回报”行动方案执行情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736493347",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-29 18:10:01:148",
+      "eiTime": "2025-08-29 18:09:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年半年度第三支柱报告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年半年度第三支柱报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736493345",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-29 18:09:12:499",
+      "eiTime": "2025-08-29 18:08:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736493346",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-29 18:08:51:355",
+      "eiTime": "2025-08-29 18:08:23:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600036%26fn%3D%E6%8B%9B%E5%95%86%E9%93%B6%E8%A1%8C%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600036%26fn%3D%E6%8B%9B%E5%95%86%E9%93%B6%E8%A1%8C%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年半年度报告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736493348",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-29 18:08:27:458",
+      "eiTime": "2025-08-29 18:07:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年半年度报告摘要",
+      "title_ch": "招商银行:招商银行股份有限公司2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736493344",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-29 18:08:15:528",
+      "eiTime": "2025-08-29 18:07:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735408014",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-27 16:36:48:404",
+      "eiTime": "2025-08-27 16:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735408013",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-27 16:36:48:414",
+      "eiTime": "2025-08-27 16:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731712105",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-21 16:36:03:414",
+      "eiTime": "2025-08-21 16:35:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于召开2025年中期业绩说明会的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于召开2025年中期业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730494288",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-19 17:26:39:385",
+      "eiTime": "2025-08-19 17:26:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508041721358471",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-08-04 16:41:57:514",
+      "eiTime": "2025-08-04 16:41:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-05 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于副行长辞任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于副行长辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508041721358470",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-08-04 16:41:18:673",
+      "eiTime": "2025-08-04 16:41:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-05 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于独立非执行董事辞任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于独立非执行董事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507101706405502",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003012002002",
+          "column_name": "赎回实施公告"
+        }
+      ],
+      "display_time": "2025-07-10 17:16:15:559",
+      "eiTime": "2025-07-10 17:15:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-11 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于对2020年第一期无固定期限资本债券行使赎回选择权的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于对2020年第一期无固定期限资本债券行使赎回选择权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507091705817359",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-07-09 17:35:36:406",
+      "eiTime": "2025-07-09 17:35:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-10 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507031702249481",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-03 17:42:24:709",
+      "eiTime": "2025-07-03 17:41:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-04 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于招银金融资产投资有限公司获准筹建的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于招银金融资产投资有限公司获准筹建的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507031702249462",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-07-03 17:42:09:672",
+      "eiTime": "2025-07-03 17:41:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-04 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年年度A股分红派息实施公告",
+      "title_ch": "招商银行:招商银行股份有限公司2024年年度A股分红派息实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698670216",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-06-27 19:02:10:361",
+      "eiTime": "2025-06-27 19:01:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698670210",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-06-27 19:01:40:313",
+      "eiTime": "2025-06-27 19:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司日常关联交易公告",
+      "title_ch": "招商银行:招商银行股份有限公司日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698670212",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-06-27 19:01:40:305",
+      "eiTime": "2025-06-27 19:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司“提质增效重回报”行动方案",
+      "title_ch": "招商银行:招商银行股份有限公司“提质增效重回报”行动方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506261698033203",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-26 18:10:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-27 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司支付H股股东2024年度末期股息",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司支付H股股东2024年度末期股息",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697453488",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:59:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697453486",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:59:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697453492",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:59:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于监事辞任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于监事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697453489",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:59:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年度股东大会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司2024年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697453485",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:59:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:北京市君合(深圳)律师事务所关于招商银行股份有限公司2024年度股东大会的法律意见书",
+      "title_ch": "招商银行:北京市君合(深圳)律师事务所关于招商银行股份有限公司2024年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697453475",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:59:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506061685936440",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-06 17:51:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-07 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于副行长任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于副行长任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681873755",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 18:13:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年度股东大会文件",
+      "title_ch": "招商银行:招商银行股份有限公司2024年度股东大会文件",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681873753",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 18:07:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于召开2024年度股东大会的通知",
+      "title_ch": "招商银行:招商银行股份有限公司关于召开2024年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681873754",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 18:07:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于无固定期限资本债券发行完毕的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于无固定期限资本债券发行完毕的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505281680710344",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-28 18:30:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505281680710345",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-28 18:30:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-29 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505231677814976",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-23 18:10:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-24 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505231677814977",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-23 18:10:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-24 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于执行董事辞任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于执行董事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505151673321416",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-15 17:36:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-16 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于副行长任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于副行长任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505081669495061",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-08 17:14:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-09 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于投资设立金融资产投资公司的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于投资设立金融资产投资公司的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504301665110738",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-30 17:51:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-01 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于无固定期限资本债券发行完毕的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于无固定期限资本债券发行完毕的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664505523",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:34:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年第一季度第三支柱报告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年第一季度第三支柱报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664505522",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:34:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664505504",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:34:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2025年第一季度报告",
+      "title_ch": "招商银行:招商银行股份有限公司2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664505512",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:34:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656888773",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 16:55:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504011649921423",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-01 17:14:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-01 12:00:00",
+      "source_type": "311",
+      "title": "招商银行:2025年3月27日投资者调研报告",
+      "title_ch": "招商银行:2025年3月27日投资者调研报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351566",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:10:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年度审计报告(含经审计的财务报表及附注)",
+      "title_ch": "招商银行:招商银行股份有限公司2024年度审计报告(含经审计的财务报表及附注)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351565",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:10:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会审计委员会对2024年度会计师事务所履行监督职责情况报告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会审计委员会对2024年度会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351569",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:10:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会审计委员会2024年度履职情况报告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351571",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:10:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351562",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:09:42:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600036%26fn%3D%E6%8B%9B%E5%95%86%E9%93%B6%E8%A1%8C%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600036%26fn%3D%E6%8B%9B%E5%95%86%E9%93%B6%E8%A1%8C%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年度报告",
+      "title_ch": "招商银行:招商银行股份有限公司2024年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351570",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:09:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年度可持续发展报告",
+      "title_ch": "招商银行:招商银行股份有限公司2024年度可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351573",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:09:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351561",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:09:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于2024年度会计师事务所履职情况的评估报告",
+      "title_ch": "招商银行:招商银行股份有限公司关于2024年度会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351559",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:09:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会关于独立董事独立性的专项意见",
+      "title_ch": "招商银行:招商银行股份有限公司董事会关于独立董事独立性的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351560",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:09:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351575",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:09:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年度内部控制评价报告",
+      "title_ch": "招商银行:招商银行股份有限公司2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351564",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:09:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司独立董事2024年度述职报告",
+      "title_ch": "招商银行:招商银行股份有限公司独立董事2024年度述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351568",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:09:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年度报告摘要",
+      "title_ch": "招商银行:招商银行股份有限公司2024年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351574",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:09:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年度第三支柱报告",
+      "title_ch": "招商银行:招商银行股份有限公司2024年度第三支柱报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351567",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:09:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "招商银行:非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351572",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:09:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年度利润分配方案公告",
+      "title_ch": "招商银行:招商银行股份有限公司2024年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647351563",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 18:09:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年度内部控制审计报告",
+      "title_ch": "招商银行:招商银行股份有限公司2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646881555",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 17:04:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646881556",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 17:04:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645146596",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 18:08:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503201645126761",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-20 17:05:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-21 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于非执行董事辞任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于非执行董事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503191644755636",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-19 19:01:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-20 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于股东监事辞任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于股东监事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503191644755637",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-19 19:01:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-20 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于董事任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于董事任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503191644755633",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-19 19:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-20 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644488422",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:51:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于召开2024年度业绩说明会的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于召开2024年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644378362",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 18:55:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644378358",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 18:55:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644378245",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 18:55:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503131644337291",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-13 17:24:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-14 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502201643328095",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-20 17:42:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-21 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502201643328081",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-20 17:41:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-21 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于非执行董事辞任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于非执行董事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502111642976037",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-11 18:06:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-12 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501201642371107",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-20 18:43:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-21 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501141641921244",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-14 17:38:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-15 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501141641921214",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-14 17:36:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-15 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于董事任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于董事任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501141641921215",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-14 17:36:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-15 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年度业绩快报公告",
+      "title_ch": "招商银行:招商银行股份有限公司2024年度业绩快报公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412301641473665",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-30 17:35:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412271641452516",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-27 17:41:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-28 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412111641263392",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-11 18:15:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-12 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于首席信息官任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于首席信息官任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412091641229027",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-09 17:54:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-10 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_ch": "招商银行:[H股公告]招商银行股份有限公司董事名单与其角色和职能",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412091641228973",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-09 17:51:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-10 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于董事和首席风险官任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于董事和首席风险官任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641211379",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 18:14:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-07 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司境内优先股股息派发实施公告",
+      "title_ch": "招商银行:招商银行股份有限公司境内优先股股息派发实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411291641119598",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-29 17:50:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411291641119597",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-29 17:50:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于独立非执行董事辞任的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于独立非执行董事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411291641119599",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-29 17:50:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411121640834604",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-12 17:43:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-13 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于独立董事任职资格核准的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于独立董事任职资格核准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411061640747498",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-06 18:16:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-07 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于无固定期限资本债券发行完毕的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于无固定期限资本债券发行完毕的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411051640724647",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-05 17:25:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-05 12:00:00",
+      "source_type": "311",
+      "title": "招商银行:2024年11月1日投资者调研报告",
+      "title_ch": "招商银行:2024年11月1日投资者调研报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640570449",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 17:21:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年第三季度报告",
+      "title_ch": "招商银行:招商银行股份有限公司2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640570454",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 17:21:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640570456",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 17:21:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司2024年第三季度第三支柱报告",
+      "title_ch": "招商银行:招商银行股份有限公司2024年第三季度第三支柱报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640570455",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 17:21:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_ch": "招商银行:招商银行股份有限公司监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410241640462749",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39766115721573",
+          "market_code": "1",
+          "short_name": "招商银行",
+          "stock_code": "600036"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-24 16:51:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-25 12:00:00",
+      "source_type": "31",
+      "title": "招商银行:招商银行股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "招商银行:招商银行股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 201,
+  "last_query_fetched": 201
+}

@@ -138,7 +138,7 @@ class TestResearchCostWiring:
         for strategy_id in ("tsmom", "us_book", "hk_quality_book", "theme_rotation"):
             assert research_cost_kwargs(strategy_id) == {}
 
-    def test_run_backtest_cn_quality_charges_profile_on_fills(self) -> None:
+    def test_legacy_cn_momentum_charges_profile_on_fills(self) -> None:
         from quantit.engine.broker import OrderSide
         from quantit.research.search import run_backtest
 
@@ -160,7 +160,7 @@ class TestResearchCostWiring:
 
         book = {"600519.SS": _ohlcv(100.0, 0.4), "600036.SS": _ohlcv(80.0, 0.36)}
         row = run_backtest(
-            "cn_quality_book",
+            "cn_legacy_momentum",
             {"lookback": 40, "skip": 5, "risk_off_scale": 0.5},
             book,
             symbol="CN",

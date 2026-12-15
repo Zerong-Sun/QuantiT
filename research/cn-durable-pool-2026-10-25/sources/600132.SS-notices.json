@@ -1,0 +1,3929 @@
+{
+  "list": [
+    {
+      "art_code": "AN202609151829415145",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-15 16:53:38:322",
+      "eiTime": "2026-09-15 16:54:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-16 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于参加“重庆辖区上市公司2026年投资者网上集体接待日暨半年度业绩说明会活动”的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于参加“重庆辖区上市公司2026年投资者网上集体接待日暨半年度业绩说明会活动”的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608211828262921",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-21 16:41:49:257",
+      "eiTime": "2026-08-21 16:42:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608191828159035",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-19 17:59:03:395",
+      "eiTime": "2026-08-19 17:59:31:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600132%26fn%3D%E9%87%8D%E5%BA%86%E5%95%A4%E9%85%92%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600132%26fn%3D%E9%87%8D%E5%BA%86%E5%95%A4%E9%85%92%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-20 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2026年半年度报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608191828159037",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-19 17:59:03:411",
+      "eiTime": "2026-08-19 17:59:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-20 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2026年半年度报告摘要",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608191828159036",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-19 17:59:03:311",
+      "eiTime": "2026-08-19 18:00:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-20 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第九次会议决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606101823424397",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-06-10 17:09:57:321",
+      "eiTime": "2026-06-10 17:10:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年年度权益分派实施公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822652530",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-21 19:16:37:345",
+      "eiTime": "2026-05-21 19:17:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年年度股东会法律意见书",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年年度股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822652526",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-21 19:16:37:285",
+      "eiTime": "2026-05-21 19:17:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年年度股东会决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605141822316781",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-05-14 17:18:16:050",
+      "eiTime": "2026-05-14 17:18:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-15 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年年度股东会会议资料",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年年度股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821743644",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-29 16:36:14:612",
+      "eiTime": "2026-04-29 16:36:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2026年第一季度报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821743642",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-29 16:36:14:614",
+      "eiTime": "2026-04-29 16:36:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于召开2025年年度股东会的通知",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821743645",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002002001",
+          "column_name": "年度报告全文(英文)"
+        }
+      ],
+      "display_time": "2026-04-29 16:36:14:602",
+      "eiTime": "2026-04-29 16:36:40:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年年度报告(英文版)",
+      "title_ch": "",
+      "title_en": "重庆啤酒:重庆啤酒股份有限公司2025年年度报告(英文版)"
+    },
+    {
+      "art_code": "AN202604291821743648",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-29 16:36:14:614",
+      "eiTime": "2026-04-29 16:37:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第八次会议决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821743647",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-29 16:36:14:602",
+      "eiTime": "2026-04-29 16:37:00:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年环境、社会和公司治理报告(英文版)",
+      "title_ch": "",
+      "title_en": "重庆啤酒:重庆啤酒股份有限公司2025年环境、社会和公司治理报告(英文版)"
+    },
+    {
+      "art_code": "AN202604291821743640",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-29 16:36:14:377",
+      "eiTime": "2026-04-29 16:37:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司董事、高级管理人员薪酬管理制度",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司董事、高级管理人员薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821449486",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 17:23:29:318",
+      "eiTime": "2026-04-22 17:24:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于召开2026年第一季度业绩说明会的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于召开2026年第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465284",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:21:329",
+      "eiTime": "2026-03-10 22:02:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年度内部控制评价报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465275",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:591",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465270",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:479",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司信息披露管理制度(2026年)",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司信息披露管理制度(2026年)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465278",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:444",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465268",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:450",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465276",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:445",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司审计委员会对会计师事务所2025年度履行监督职责情况报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司审计委员会对会计师事务所2025年度履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465271",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:479",
+      "eiTime": "2026-03-10 22:02:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年年度报告摘要",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465279",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:444",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年度独立董事述职报告(朱乾宇)",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年度独立董事述职报告(朱乾宇)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465277",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:497",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司董事和高级管理人员所持本公司股份及其变动管理制度(2026年)",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司董事和高级管理人员所持本公司股份及其变动管理制度(2026年)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465281",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:480",
+      "eiTime": "2026-03-10 22:03:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第七次会议决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465269",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:479",
+      "eiTime": "2026-03-10 22:02:38:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600132%26fn%3D%E9%87%8D%E5%BA%86%E5%95%A4%E9%85%92%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600132%26fn%3D%E9%87%8D%E5%BA%86%E5%95%A4%E9%85%92%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年年度报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465272",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:480",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司会计师事务所2025年度履职情况评估报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司会计师事务所2025年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465267",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:479",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于2025年度利润分配方案的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于2025年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465274",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:449",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司董事会关于独立董事独立性自查情况的专项意见",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司董事会关于独立董事独立性自查情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465283",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:444",
+      "eiTime": "2026-03-10 22:02:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年环境、社会和公司治理报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年环境、社会和公司治理报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465265",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:444",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年度内部控制审计报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465266",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:479",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年度独立董事述职报告(袁英红)",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年度独立董事述职报告(袁英红)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465282",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:478",
+      "eiTime": "2026-03-10 22:02:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年度财务审计报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年度财务审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465273",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005004",
+          "column_name": "公司关联方基本资料变更"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:445",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于控股子公司存续分立的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于控股子公司存续分立的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465264",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:444",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于2026年“提质增效重回报”行动方案的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于2026年“提质增效重回报”行动方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603101820465280",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-10 22:02:09:450",
+      "eiTime": "2026-03-10 22:03:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年度独立董事述职报告(盛学军)",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年度独立董事述职报告(盛学军)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603041820263783",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-04 16:10:47:247",
+      "eiTime": "2026-03-04 16:11:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-05 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于召开2025年度业绩说明会的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于召开2025年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602041819767328",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "2026-02-04 15:32:33:340",
+      "eiTime": "2026-02-04 15:33:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-05 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年度业绩快报公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年度业绩快报公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601151817049124",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006014",
+          "column_name": "诉讼仲裁"
+        }
+      ],
+      "display_time": "2026-01-15 16:20:02:544",
+      "eiTime": "2026-01-15 16:20:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-16 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于公司涉及诉讼进展暨收到撤诉裁定的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于公司涉及诉讼进展暨收到撤诉裁定的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601051815402367",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006014",
+          "column_name": "诉讼仲裁"
+        }
+      ],
+      "display_time": "2026-01-05 16:36:59:322",
+      "eiTime": "2026-01-05 16:37:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-06 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于公司涉及诉讼进展暨收到调解书的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于公司涉及诉讼进展暨收到调解书的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512311812027060",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-31 16:44:16:347",
+      "eiTime": "2025-12-31 16:45:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-01 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年第三次临时股东会决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年第三次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512311812027059",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-31 16:44:16:342",
+      "eiTime": "2025-12-31 16:45:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-01 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年第三次临时股东会法律意见书",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年第三次临时股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512241807216720",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-12-24 16:20:58:318",
+      "eiTime": "2025-12-24 16:21:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-25 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年第三次临时股东会会议资料",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年第三次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801114293",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-12-15 19:50:20:662",
+      "eiTime": "2025-12-15 19:51:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于召开2025年第三次临时股东会的通知",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于召开2025年第三次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801114294",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        },
+        {
+          "column_code": "001002006014",
+          "column_name": "诉讼仲裁"
+        }
+      ],
+      "display_time": "2025-12-15 19:50:20:680",
+      "eiTime": "2025-12-15 19:51:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于公司涉及诉讼进展暨拟签订《调解协议》的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于公司涉及诉讼进展暨拟签订《调解协议》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801114292",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-15 19:50:20:637",
+      "eiTime": "2025-12-15 19:51:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第六次会议决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512111798328195",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-12-11 16:48:28:345",
+      "eiTime": "2025-12-11 16:48:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-12 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年中期权益分派实施公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年中期权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512041793902570",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-04 18:59:33:342",
+      "eiTime": "2025-12-04 19:00:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-05 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年第二次临时股东会法律意见书",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年第二次临时股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512041793902568",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-04 18:59:33:295",
+      "eiTime": "2025-12-04 19:00:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-05 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年第二次临时股东会决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511261788720504",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-11-26 16:31:30:721",
+      "eiTime": "2025-11-26 16:32:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-27 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年第二次临时股东会会议资料",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年第二次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511121780019118",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-11-12 18:49:46:461",
+      "eiTime": "2025-11-12 18:50:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-13 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于召开公司2025年第二次临时股东会的通知",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于召开公司2025年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511121780019114",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-11-12 18:49:46:457",
+      "eiTime": "2025-11-12 18:50:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-13 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于2025年度中期利润分配方案的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于2025年度中期利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511121780019113",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-11-12 18:49:46:424",
+      "eiTime": "2025-11-12 18:50:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-13 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第五次会议决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511121780019117",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-11-12 18:49:46:425",
+      "eiTime": "2025-11-12 18:50:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-13 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于预计2026年度日常关联交易的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于预计2026年度日常关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511121780019116",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-12 18:49:46:421",
+      "eiTime": "2025-11-12 18:50:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-13 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于2026年开展铝材套期保值业务的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于2026年开展铝材套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511121780019115",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        }
+      ],
+      "display_time": "2025-11-12 18:49:46:322",
+      "eiTime": "2025-11-12 18:50:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-13 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于2026年度委托理财的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于2026年度委托理财的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771911364",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-30 16:11:59:252",
+      "eiTime": "2025-10-30 16:12:36:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600132%26fn%3D%E9%87%8D%E5%BA%86%E5%95%A4%E9%85%92%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600132%26fn%3D%E9%87%8D%E5%BA%86%E5%95%A4%E9%85%92%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年第三季度报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510231767596361",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-23 18:21:39:642",
+      "eiTime": "2025-10-23 18:22:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-24 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509251750350185",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-25 16:12:44:351",
+      "eiTime": "2025-09-25 16:14:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-26 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第三次会议决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744833635",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-16 17:23:18:415",
+      "eiTime": "2025-09-16 17:24:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于参加“重庆辖区上市公司2025年投资者网上集体接待日暨半年度业绩说明会活动”的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于参加“重庆辖区上市公司2025年投资者网上集体接待日暨半年度业绩说明会活动”的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509101741189888",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-09-10 18:25:40:611",
+      "eiTime": "2025-09-10 18:27:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年第一次临时股东会决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509101741189889",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-10 18:25:40:633",
+      "eiTime": "2025-09-10 18:26:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年第一次临时股东会法律意见书",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年第一次临时股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509031738442662",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-09-03 16:03:49:282",
+      "eiTime": "2025-09-03 16:04:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-04 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年第一次临时股东会会议资料",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508141727426902",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        }
+      ],
+      "display_time": "2025-08-14 17:38:42:425",
+      "eiTime": "2025-08-14 17:39:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-15 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于嘉士伯啤酒(佛山)有限公司增资的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于嘉士伯啤酒(佛山)有限公司增资的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508141727426901",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-14 17:38:42:428",
+      "eiTime": "2025-08-14 17:39:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-15 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第二次会议决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508141727426900",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-14 17:38:42:323",
+      "eiTime": "2025-08-14 17:39:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-15 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年半年度报告摘要",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508141727426899",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-14 17:38:42:323",
+      "eiTime": "2025-08-14 17:39:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-15 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年“提质增效重回报”行动方案半年度评估报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年“提质增效重回报”行动方案半年度评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508141727426898",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-14 17:38:42:406",
+      "eiTime": "2025-08-14 17:39:00:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600132%26fn%3D%E9%87%8D%E5%BA%86%E5%95%A4%E9%85%92%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600132%26fn%3D%E9%87%8D%E5%BA%86%E5%95%A4%E9%85%92%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-15 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年半年度报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508141727426897",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-14 17:38:42:324",
+      "eiTime": "2025-08-14 17:39:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-15 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于召开2025年第一次临时股东会的通知",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于召开2025年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508071723132267",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-07 15:34:41:319",
+      "eiTime": "2025-08-07 15:36:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-08 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506121689657120",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-12 17:32:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-13 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年年度权益分派实施公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681323693",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 19:38:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年年度股东会法律意见书",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年年度股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681323692",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 19:38:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年年度股东会决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681323691",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 19:38:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第一次会议决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司第十一届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505201676006278",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-20 16:05:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-21 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年年度股东大会会议资料",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年年度股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505201676001034",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-20 15:55:28:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-05-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-21 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年环境、社会和公司治理报告(英文版)",
+      "title_ch": "",
+      "title_en": "重庆啤酒:重庆啤酒股份有限公司2024年环境、社会和公司治理报告(英文版)"
+    },
+    {
+      "art_code": "AN202504291664509267",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:独立董事提名人声明与承诺(袁英红)",
+      "title_ch": "重庆啤酒:独立董事提名人声明与承诺(袁英红)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664509266",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:独立董事候选人声明与承诺(朱乾宇)",
+      "title_ch": "重庆啤酒:独立董事候选人声明与承诺(朱乾宇)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664509264",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:独立董事候选人声明与承诺(盛学军)",
+      "title_ch": "重庆啤酒:独立董事候选人声明与承诺(盛学军)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664509268",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司第十届董事会第二十一次会议决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司第十届董事会第二十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664509263",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:独立董事提名人声明与承诺(朱乾宇)",
+      "title_ch": "重庆啤酒:独立董事提名人声明与承诺(朱乾宇)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664509269",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:独立董事候选人声明与承诺(袁英红)",
+      "title_ch": "重庆啤酒:独立董事候选人声明与承诺(袁英红)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664509265",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:独立董事提名人声明与承诺(盛学军)",
+      "title_ch": "重庆啤酒:独立董事提名人声明与承诺(盛学军)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664508754",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2025年第一季度报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664508756",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于召开2024年年度股东大会的通知",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664508752",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002002001",
+          "column_name": "年度报告全文(英文)"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:06:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年年度报告(英文版)",
+      "title_ch": "",
+      "title_en": "重庆啤酒:重庆啤酒股份有限公司2024年年度报告(英文版)"
+    },
+    {
+      "art_code": "AN202504291664508750",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司董事会议事规则(2025年)",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司董事会议事规则(2025年)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664508751",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于修订《公司章程》的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664508753",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司章程(2025年)",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司章程(2025年)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664508755",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:42:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司股东会议事规则(2025年)",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司股东会议事规则(2025年)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504231661076967",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-23 16:38:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-24 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504031650870961",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006014",
+          "column_name": "诉讼仲裁"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-03 17:39:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-04 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于公司涉及诉讼进展公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于公司涉及诉讼进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411346",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年度独立董事述职报告(朱乾宇)",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年度独立董事述职报告(朱乾宇)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411355",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司第十届监事会第十三次会议决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司第十届监事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411345",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年度财务审计报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年度财务审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411351",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年度内部控制审计报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411348",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:56:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600132%26fn%3D%E9%87%8D%E5%BA%86%E5%95%A4%E9%85%92%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600132%26fn%3D%E9%87%8D%E5%BA%86%E5%95%A4%E9%85%92%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年年度报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411343",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年环境、社会和公司治理报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年环境、社会和公司治理报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411335",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411347",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年度内部控制评价报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411333",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司董事会关于独立董事独立性自查情况的专项意见",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司董事会关于独立董事独立性自查情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411341",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司董事会审计委员会2024年度履职情况报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司董事会审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411352",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年度独立董事述职报告(袁英红)",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年度独立董事述职报告(袁英红)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411337",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司董事会关于会计政策变更的说明",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司董事会关于会计政策变更的说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411339",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司第十届董事会第二十次会议决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司第十届董事会第二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411334",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于继续开展铝材套期保值业务的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于继续开展铝材套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411338",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司会计师事务所2024年度履职情况评估报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司会计师事务所2024年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411350",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司监事会关于会计政策变更的说明",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司监事会关于会计政策变更的说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411354",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年年度报告摘要",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411342",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年度独立董事述职报告(盛学军)",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年度独立董事述职报告(盛学军)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411340",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于2024年计提事项的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于2024年计提事项的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411353",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于2025年“提质增效重回报”行动方案的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于2025年“提质增效重回报”行动方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411349",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司董事会审计委员会对会计师事务所2024年度履行监督职责情况报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司董事会审计委员会对会计师事务所2024年度履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411344",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650411336",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 19:30:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于2024年度利润分配方案的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于2024年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644381363",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006014",
+          "column_name": "诉讼仲裁"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 20:08:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于公司涉及诉讼进展公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于公司涉及诉讼进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502061642841462",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-06 19:13:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-07 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年度业绩快报公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年度业绩快报公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412201641381341",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-20 18:48:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-21 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于子公司涉及诉讼进展公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于子公司涉及诉讼进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412131641294819",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-13 17:08:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-14 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年中期权益分派实施公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年中期权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412101641245878",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-10 17:34:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-11 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于子公司涉及诉讼进展公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于子公司涉及诉讼进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412021641141911",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-02 17:39:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年第三次临时股东大会法律意见书",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年第三次临时股东大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412021641141907",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-02 17:39:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-03 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年第三次临时股东大会决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年第三次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411191640960970",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-19 16:40:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-20 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于参加“重庆辖区上市公司2024年投资者网上集体接待日活动”的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于参加“重庆辖区上市公司2024年投资者网上集体接待日活动”的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411151640915426",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-15 17:15:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-16 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年第三次临时股东大会会议资料",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年第三次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411121640836432",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-12 18:45:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-13 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于2025年度委托理财的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于2025年度委托理财的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411121640836433",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-12 18:45:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-13 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于召开2024年第三次临时股东大会的通知",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于召开2024年第三次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411121640836430",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-12 18:45:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-13 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于预计2025年度日常关联交易的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于预计2025年度日常关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411121640836434",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-12 18:46:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-13 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司第十届董事会第十九次会议决议公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司第十届董事会第十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411121640836431",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-12 18:45:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-13 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司关于2024年度中期利润分配方案的公告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司关于2024年度中期利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640602279",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002005001",
+          "column_name": "三季度报告全文（英文）"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:33:35:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年第三季度报告(英文版)",
+      "title_ch": "",
+      "title_en": "重庆啤酒:重庆啤酒股份有限公司2024年第三季度报告(英文版)"
+    },
+    {
+      "art_code": "AN202410301640602277",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "15249985266891",
+          "market_code": "1",
+          "short_name": "重庆啤酒",
+          "stock_code": "600132"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:33:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2024年第三季度报告",
+      "title_ch": "重庆啤酒:重庆啤酒股份有限公司2024年第三季度报告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 132,
+  "last_query_fetched": 132
+}

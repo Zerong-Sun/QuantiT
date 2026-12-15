@@ -1,0 +1,4513 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610161830609777",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-10-16 16:24:12:300",
+      "eiTime": "2026-10-16 16:25:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-17 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610131830404367",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002007001007003",
+          "column_name": "通知债权人公告"
+        }
+      ],
+      "display_time": "2026-10-13 15:47:52:339",
+      "eiTime": "2026-10-13 15:48:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-14 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于回购股份减少注册资本通知债权人的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于回购股份减少注册资本通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609301830040111",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-09-30 15:37:40:599",
+      "eiTime": "2026-09-30 15:38:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-01 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609161829462759",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-09-16 16:05:02:300",
+      "eiTime": "2026-09-16 16:06:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-17 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609091829171547",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-09-09 16:04:01:842",
+      "eiTime": "2026-09-09 16:04:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-10 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609011828877600",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        },
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        },
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-09-01 16:15:43:284",
+      "eiTime": "2026-09-01 16:16:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-02 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于股份回购实施结果暨股份变动的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于股份回购实施结果暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608311828808756",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-31 16:24:08:328",
+      "eiTime": "2026-08-31 16:25:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-01 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于2026年半年度业绩说明会召开情况的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于2026年半年度业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828359803",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-24 15:33:11:271",
+      "eiTime": "2026-08-24 15:33:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828104863",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-18 15:33:00:963",
+      "eiTime": "2026-08-18 15:32:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "311",
+      "title": "通策医疗:通策医疗股份有限公司2026年8月17日机构调研内容纪要",
+      "title_ch": "通策医疗:通策医疗股份有限公司2026年8月17日机构调研内容纪要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827989273",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-14 17:50:14:361",
+      "eiTime": "2026-08-14 17:50:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2026年半年度报告摘要",
+      "title_ch": "通策医疗:通策医疗股份有限公司2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827989271",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-14 17:50:13:302",
+      "eiTime": "2026-08-14 17:50:26:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600763%26fn%3D%E9%80%9A%E7%AD%96%E5%8C%BB%E7%96%97%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600763%26fn%3D%E9%80%9A%E7%AD%96%E5%8C%BB%E7%96%97%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2026年半年度报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608121827902820",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-08-12 15:36:33:478",
+      "eiTime": "2026-08-12 15:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-13 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608041827619448",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-08-04 15:34:56:296",
+      "eiTime": "2026-08-04 15:35:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-05 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于以集中竞价交易方式回购公司股份的进展公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于以集中竞价交易方式回购公司股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607311827526884",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-07-31 15:56:19:320",
+      "eiTime": "2026-07-31 15:57:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-01 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607231827286976",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-07-23 15:56:25:468",
+      "eiTime": "2026-07-23 15:57:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-24 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于以集中竞价交易方式回购公司股份的进展公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于以集中竞价交易方式回购公司股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606301826589178",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-06-30 16:44:49:625",
+      "eiTime": "2026-06-30 16:45:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-01 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于以集中竞价交易方式首次回购公司股份的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于以集中竞价交易方式首次回购公司股份的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824601211",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-06-26 17:23:01:861",
+      "eiTime": "2026-06-26 17:24:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2025年年度股东会决议公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824601215",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-26 17:23:01:662",
+      "eiTime": "2026-06-26 17:23:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:浙江天册律师事务所关于通策医疗股份有限公司2025年年度股东会的法律意见书",
+      "title_ch": "通策医疗:浙江天册律师事务所关于通策医疗股份有限公司2025年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824601209",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002007001007003",
+          "column_name": "通知债权人公告"
+        }
+      ],
+      "display_time": "2026-06-26 17:23:01:679",
+      "eiTime": "2026-06-26 17:24:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于回购股份减少注册资本通知债权人的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于回购股份减少注册资本通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824601213",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-06-26 17:23:01:661",
+      "eiTime": "2026-06-26 17:24:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于收购股权暨关联交易的进展公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于收购股权暨关联交易的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824601208",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009002001",
+          "column_name": "回购报告书"
+        }
+      ],
+      "display_time": "2026-06-26 17:23:01:678",
+      "eiTime": "2026-06-26 17:24:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于以集中竞价交易方式回购公司股份的回购报告书",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于以集中竞价交易方式回购公司股份的回购报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606221823736615",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-06-22 15:55:45:483",
+      "eiTime": "2026-06-22 15:56:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606181823667034",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-06-18 16:35:51:304",
+      "eiTime": "2026-06-18 16:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-19 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2025年年度股东会资料",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年年度股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606181823665081",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-06-18 15:34:04:348",
+      "eiTime": "2026-06-18 15:34:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-19 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606101823421262",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004001",
+          "column_name": "高管人员持股变动"
+        },
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2026-06-10 15:52:34:728",
+      "eiTime": "2026-06-10 15:53:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-11 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于董事、高管、其他管理人员增持股份计划完成的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于董事、高管、其他管理人员增持股份计划完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606041823246355",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-06-04 15:41:06:345",
+      "eiTime": "2026-06-04 15:41:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-05 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于召开2025年年度股东会的通知",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823212062",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-06-03 18:50:11:298",
+      "eiTime": "2026-06-03 18:51:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于修订《董事与高级管理人员薪酬管理制度》的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于修订《董事与高级管理人员薪酬管理制度》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823212064",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-06-03 18:50:04:423",
+      "eiTime": "2026-06-03 18:51:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:董事与高级管理人员薪酬管理制度(20260603修订)",
+      "title_ch": "通策医疗:董事与高级管理人员薪酬管理制度(20260603修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823212063",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-03 18:50:04:312",
+      "eiTime": "2026-06-03 18:51:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司第十届董事会第十四次会议决议公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司第十届董事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823212060",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-06-03 18:50:04:313",
+      "eiTime": "2026-06-03 18:51:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2026年独立董事专门会议第三次会议的审核意见",
+      "title_ch": "通策医疗:通策医疗股份有限公司2026年独立董事专门会议第三次会议的审核意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823212061",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001001",
+          "column_name": "回购预案"
+        }
+      ],
+      "display_time": "2026-06-03 18:50:04:313",
+      "eiTime": "2026-06-03 18:51:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于以集中竞价交易方式回购股份方案的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于以集中竞价交易方式回购股份方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605271822912937",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-05-27 16:04:41:295",
+      "eiTime": "2026-05-27 16:05:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-28 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605111822158691",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-11 16:32:42:367",
+      "eiTime": "2026-05-11 16:33:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-12 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于2025年年度暨2026年第一季度业绩暨现金分红说明会召开情况的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于2025年年度暨2026年第一季度业绩暨现金分红说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821737496",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-04-29 15:33:42:692",
+      "eiTime": "2026-04-29 15:34:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票继续质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票继续质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821662877",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 15:32:56:415",
+      "eiTime": "2026-04-28 15:33:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于召开2025年年度暨2026年第一季度业绩暨现金分红说明会的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于召开2025年年度暨2026年第一季度业绩暨现金分红说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821376900",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-21 15:31:48:843",
+      "eiTime": "2026-04-21 15:31:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "311",
+      "title": "通策医疗:通策医疗股份有限公司2026年4月20日机构调研内容纪要",
+      "title_ch": "通策医疗:通策医疗股份有限公司2026年4月20日机构调研内容纪要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298080",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:601",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司审计委员会对会计师事务所履行监督职责情况报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司审计委员会对会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298094",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:570",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于2025年利润分配的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于2025年利润分配的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298090",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:480",
+      "eiTime": "2026-04-17 17:58:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司内部控制审计报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298088",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:552",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298085",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:481",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司独立董事述职报告(刘曙峰)",
+      "title_ch": "通策医疗:通策医疗股份有限公司独立董事述职报告(刘曙峰)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298087",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:491",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司独立董事述职报告(李敏)",
+      "title_ch": "通策医疗:通策医疗股份有限公司独立董事述职报告(李敏)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298082",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:491",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司董事会审计委员会2025年度履职报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司董事会审计委员会2025年度履职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298093",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:459",
+      "eiTime": "2026-04-17 17:58:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2025年审计报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298083",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:481",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2025年年度报告_摘要",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年年度报告_摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298089",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:482",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司第十届董事会第十三次会议决议公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司第十届董事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298081",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:458",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于预计2026年度日常关联交易的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于预计2026年度日常关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298078",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:446",
+      "eiTime": "2026-04-17 17:58:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司内部控制评价报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298077",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:490",
+      "eiTime": "2026-04-17 18:00:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2025年社会责任报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298086",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:491",
+      "eiTime": "2026-04-17 17:58:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:关于通策医疗股份有限公司非经营性资金占用及其他关联资金往来情况的专项审核说明",
+      "title_ch": "通策医疗:关于通策医疗股份有限公司非经营性资金占用及其他关联资金往来情况的专项审核说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298084",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:481",
+      "eiTime": "2026-04-17 17:58:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司董事会关于独立董事独立性自查情况的专项报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司董事会关于独立董事独立性自查情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298076",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:481",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于“提质增效重回报”行动方案的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于“提质增效重回报”行动方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298079",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:480",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司独立董事述职报告(王绪强)",
+      "title_ch": "通策医疗:通策医疗股份有限公司独立董事述职报告(王绪强)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298091",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:458",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于确认其他权益工具公允价值变动公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于确认其他权益工具公允价值变动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298092",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:458",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司对会计师事务所2025年度履职情况评估报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司对会计师事务所2025年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298075",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:465",
+      "eiTime": "2026-04-17 17:58:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2026年第一季度报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821298074",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-17 17:57:45:446",
+      "eiTime": "2026-04-17 17:58:11:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600763%26fn%3D%E9%80%9A%E7%AD%96%E5%8C%BB%E7%96%97%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600763%26fn%3D%E9%80%9A%E7%AD%96%E5%8C%BB%E7%96%97%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2025年年度报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604091821088883",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-04-09 16:49:13:379",
+      "eiTime": "2026-04-09 16:49:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-10 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2026年第一次临时股东会法律意见书",
+      "title_ch": "通策医疗:通策医疗股份有限公司2026年第一次临时股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604091821088884",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-04-09 16:49:13:308",
+      "eiTime": "2026-04-09 16:50:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-10 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2026年第一次临时股东会决议公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604031821011726",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-04-03 15:45:50:585",
+      "eiTime": "2026-04-03 15:46:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-04 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2026年第一次临时股东会资料",
+      "title_ch": "通策医疗:通策医疗股份有限公司2026年第一次临时股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820955766",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002013002",
+          "column_name": "监管工作函回复公告"
+        }
+      ],
+      "display_time": "2026-04-01 18:30:06:393",
+      "eiTime": "2026-04-01 18:34:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:中联评估关于监管工作函资产评估相关问题的回复",
+      "title_ch": "通策医疗:中联评估关于监管工作函资产评估相关问题的回复",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820955765",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-01 18:30:06:358",
+      "eiTime": "2026-04-01 18:30:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于回复上海证券交易所工作函的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于回复上海证券交易所工作函的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820800988",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004001",
+          "column_name": "高管人员持股变动"
+        },
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2026-03-27 17:22:17:287",
+      "eiTime": "2026-03-27 17:23:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于公司董事、高管、其他管理人员增持股份的进展公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于公司董事、高管、其他管理人员增持股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820725833",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-24 18:53:33:298",
+      "eiTime": "2026-03-24 18:57:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:浙联评报字[2026]第125号-通策医疗股份有限公司拟现金收购宁波广济眼视光科技有限公司全部股权涉及的其股东全部权益市场价值评估项目",
+      "title_ch": "通策医疗:浙联评报字[2026]第125号-通策医疗股份有限公司拟现金收购宁波广济眼视光科技有限公司全部股权涉及的其股东全部权益市场价值评估项目",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820725831",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-24 18:53:33:298",
+      "eiTime": "2026-03-24 18:54:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司第十届董事会第十二次会议决议公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司第十届董事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820725835",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-24 18:53:33:318",
+      "eiTime": "2026-03-24 18:57:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:浙联评报字[2026]第124号-通策医疗股份有限公司拟现金收购新昌广济眼镜有限公司全部股权涉及的其股东全部权益市场价值评估项目",
+      "title_ch": "通策医疗:浙联评报字[2026]第124号-通策医疗股份有限公司拟现金收购新昌广济眼镜有限公司全部股权涉及的其股东全部权益市场价值评估项目",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820725834",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-24 18:53:33:366",
+      "eiTime": "2026-03-24 18:57:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:浙联评报字[2026]第126号-通策医疗股份有限公司拟现金收购杭州存济眼镜有限公司全部股权涉及的其股东全部权益市场价值评估项目",
+      "title_ch": "通策医疗:浙联评报字[2026]第126号-通策医疗股份有限公司拟现金收购杭州存济眼镜有限公司全部股权涉及的其股东全部权益市场价值评估项目",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820725837",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-03-24 18:53:33:298",
+      "eiTime": "2026-03-24 18:54:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于召开2026年第一次临时股东会的通知",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820725839",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-24 18:53:33:299",
+      "eiTime": "2026-03-24 18:53:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:杭州存济眼镜有限公司审计报告",
+      "title_ch": "通策医疗:杭州存济眼镜有限公司审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820725840",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-03-24 18:53:33:338",
+      "eiTime": "2026-03-24 18:53:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于收购股权暨关联交易的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于收购股权暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820725836",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-24 18:53:33:299",
+      "eiTime": "2026-03-24 18:53:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:宁波广济眼视光科技有限公司审计报告",
+      "title_ch": "通策医疗:宁波广济眼视光科技有限公司审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820725832",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-24 18:53:33:317",
+      "eiTime": "2026-03-24 18:53:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:新昌广济眼镜有限公司审计报告",
+      "title_ch": "通策医疗:新昌广济眼镜有限公司审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820725838",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-24 18:53:33:298",
+      "eiTime": "2026-03-24 18:54:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2026年独立董事专门会议第一次会议的审核意见",
+      "title_ch": "通策医疗:通策医疗股份有限公司2026年独立董事专门会议第一次会议的审核意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820729265",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "010002009005",
+          "column_name": "上交所股票监管工作函"
+        }
+      ],
+      "display_time": "2026-03-24 22:17:30:670",
+      "eiTime": "2026-03-24 22:16:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "31",
+      "title": "关于通策医疗股份有限公司向关联方购买资产相关事项的监管工作函",
+      "title_ch": "关于通策医疗股份有限公司向关联方购买资产相关事项的监管工作函",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602231819981254",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004001",
+          "column_name": "高管人员持股变动"
+        },
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2026-02-23 15:30:52:553",
+      "eiTime": "2026-02-23 15:31:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-24 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于公司董事、高管、其他管理人员增持股份及后续增持计划的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于公司董事、高管、其他管理人员增持股份及后续增持计划的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602091819832674",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-02-09 15:33:08:373",
+      "eiTime": "2026-02-09 15:34:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-10 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于审计机构变更项目质量控制复核人的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于审计机构变更项目质量控制复核人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797667578",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-10 16:55:15:501",
+      "eiTime": "2025-12-10 16:55:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2025年第一次临时股东会法律意见书",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年第一次临时股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797667577",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-10 16:55:15:483",
+      "eiTime": "2025-12-10 16:55:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于选举职工董事及取消职工监事的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于选举职工董事及取消职工监事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797667579",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-10 16:55:15:473",
+      "eiTime": "2025-12-10 16:55:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2025年第一次临时股东会决议公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512031793174448",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-12-03 16:11:09:339",
+      "eiTime": "2025-12-03 16:11:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-04 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2025年第一次临时股东会资料",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年第一次临时股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787449084",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-11-24 16:00:09:308",
+      "eiTime": "2025-11-24 16:01:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于召开2025年第一次临时股东会的通知",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于召开2025年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511111779331090",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-11-11 16:20:03:282",
+      "eiTime": "2025-11-11 16:21:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-12 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771892074",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-30 15:32:31:289",
+      "eiTime": "2025-10-30 15:32:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "311",
+      "title": "通策医疗:通策医疗股份有限公司2025年10月28日机构调研内容纪要",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年10月28日机构调研内容纪要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771262127",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-29 15:32:40:151",
+      "eiTime": "2025-10-29 15:32:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "311",
+      "title": "通策医疗:通策医疗股份有限公司2025年10月28日机构调研内容纪要",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年10月28日机构调研内容纪要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770021212",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-27 16:49:37:299",
+      "eiTime": "2025-10-27 16:50:08:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600763%26fn%3D%E9%80%9A%E7%AD%96%E5%8C%BB%E7%96%97%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600763%26fn%3D%E9%80%9A%E7%AD%96%E5%8C%BB%E7%96%97%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2025年第三季度报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510231767554259",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-10-23 16:47:35:420",
+      "eiTime": "2025-10-23 16:48:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-24 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510221766953992",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-22 17:33:47:290",
+      "eiTime": "2025-10-22 17:34:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于2025年半年度业绩说明会召开情况的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于2025年半年度业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510131761367201",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-13 16:02:17:303",
+      "eiTime": "2025-10-13 16:03:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-14 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744819212",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-09-16 16:50:50:584",
+      "eiTime": "2025-09-16 16:51:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509111741758164",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-09-11 16:33:09:273",
+      "eiTime": "2025-09-11 16:34:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-12 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734770240",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-08-26 15:31:28:505",
+      "eiTime": "2025-08-26 15:32:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于收购上海存济口腔门诊部有限公司100%股权暨关联交易的补充公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于收购上海存济口腔门诊部有限公司100%股权暨关联交易的补充公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734141773",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-08-25 15:32:21:447",
+      "eiTime": "2025-08-25 15:31:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-25 12:00:00",
+      "source_type": "311",
+      "title": "通策医疗:通策医疗股份有限公司2025年8月23日机构调研内容纪要",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年8月23日机构调研内容纪要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359177",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:497",
+      "eiTime": "2025-08-22 17:20:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2025年半年度报告摘要",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359189",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:488",
+      "eiTime": "2025-08-22 17:20:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于收购上海存济口腔门诊部有限公司100%股权暨关联交易的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于收购上海存济口腔门诊部有限公司100%股权暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359174",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:497",
+      "eiTime": "2025-08-22 17:19:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于取消监事会的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于取消监事会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359175",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:483",
+      "eiTime": "2025-08-22 17:20:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司董事与高级管理人员薪酬管理制度",
+      "title_ch": "通策医疗:通策医疗股份有限公司董事与高级管理人员薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359186",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:488",
+      "eiTime": "2025-08-22 17:20:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司防范控股股东及关联方占用公司资金制度",
+      "title_ch": "通策医疗:通策医疗股份有限公司防范控股股东及关联方占用公司资金制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359179",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:488",
+      "eiTime": "2025-08-22 17:20:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:TC-DSH-005通策医疗股份有限公司独立董事制度-202508修订",
+      "title_ch": "通策医疗:TC-DSH-005通策医疗股份有限公司独立董事制度-202508修订",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359188",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:497",
+      "eiTime": "2025-08-22 17:20:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司第十届董事会第十次会议决议公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司第十届董事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359187",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:487",
+      "eiTime": "2025-08-22 17:20:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:TC-DSH-003通策医疗股份有限公司董事会议事规则-202508修订",
+      "title_ch": "通策医疗:TC-DSH-003通策医疗股份有限公司董事会议事规则-202508修订",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359185",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:396",
+      "eiTime": "2025-08-22 17:20:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司第十届监事会第九次会议决议公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司第十届监事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359176",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:397",
+      "eiTime": "2025-08-22 17:20:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:TC-DSH-015通策医疗股份有限公司关联交易决策制度-202508修订",
+      "title_ch": "通策医疗:TC-DSH-015通策医疗股份有限公司关联交易决策制度-202508修订",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359173",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:386",
+      "eiTime": "2025-08-22 17:20:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:TC-DSH-012通策医疗股份有限公司对外投资管理制度-202508修订",
+      "title_ch": "通策医疗:TC-DSH-012通策医疗股份有限公司对外投资管理制度-202508修订",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359180",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:382",
+      "eiTime": "2025-08-22 17:19:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:上海存济口腔门诊部有限公司-审计报告",
+      "title_ch": "通策医疗:上海存济口腔门诊部有限公司-审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359182",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:390",
+      "eiTime": "2025-08-22 17:19:19:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600763%26fn%3D%E9%80%9A%E7%AD%96%E5%8C%BB%E7%96%97%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600763%26fn%3D%E9%80%9A%E7%AD%96%E5%8C%BB%E7%96%97%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2025年半年度报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359184",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:428",
+      "eiTime": "2025-08-22 17:19:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:TC-DSH-002通策医疗股份有限公司股东会议事规则-202508修订",
+      "title_ch": "通策医疗:TC-DSH-002通策医疗股份有限公司股东会议事规则-202508修订",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359181",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:241",
+      "eiTime": "2025-08-22 17:19:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司会计师事务所选聘制度",
+      "title_ch": "通策医疗:通策医疗股份有限公司会计师事务所选聘制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359183",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:424",
+      "eiTime": "2025-08-22 17:19:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于修订《公司章程》及其他制度的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于修订《公司章程》及其他制度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359178",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-08-22 17:19:29:398",
+      "eiTime": "2025-08-22 17:19:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:TC-DSH-001通策医疗股份有限公司章程-202508修订",
+      "title_ch": "通策医疗:TC-DSH-001通策医疗股份有限公司章程-202508修订",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508051721939550",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-08-05 16:03:35:366",
+      "eiTime": "2025-08-05 16:04:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-06 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票继续质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票继续质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507181711217907",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-07-18 16:26:21:232",
+      "eiTime": "2025-07-18 16:27:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-19 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507111706984381",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2025-07-11 16:28:41:382",
+      "eiTime": "2025-07-11 16:29:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-12 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700366049",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001006",
+          "column_name": "公司办公地址变更"
+        }
+      ],
+      "display_time": "2025-06-30 15:31:40:545",
+      "eiTime": "2025-06-30 15:32:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-01 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于变更办公地址的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于变更办公地址的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506241696799176",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-24 17:00:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于参股基金进入清算期的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于参股基金进入清算期的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506241696799177",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-24 17:00:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于2024年度暨2025年第一季度业绩暨现金分红说明会召开情况的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于2024年度暨2025年第一季度业绩暨现金分红说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506161692010367",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-16 16:28:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-17 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于召开2024年度暨2025年第一季度业绩暨现金分红说明会的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于召开2024年度暨2025年第一季度业绩暨现金分红说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506111688876106",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-11 16:46:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-12 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2024年年度权益分派实施公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506051685329480",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-05 17:29:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-06 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2024年年度股东会决议公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2024年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506051685329469",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-05 17:29:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-06 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:浙江天册律师事务所关于通策医疗股份有限公司2024年年度股东大会的法律意见书",
+      "title_ch": "通策医疗:浙江天册律师事务所关于通策医疗股份有限公司2024年年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681266354",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 17:21:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2024年年度股东会资料",
+      "title_ch": "通策医疗:通策医疗股份有限公司2024年年度股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673833390",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 16:01:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505141672759686",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-14 17:06:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-15 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于召开2024年年度股东大会的通知",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505091670018752",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-09 16:09:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-10 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票继续质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票继续质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663852106",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 15:32:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-28 12:00:00",
+      "source_type": "311",
+      "title": "通策医疗:通策医疗股份有限公司2025年4月27日机构调研内容纪要",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年4月27日机构调研内容纪要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277750",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司审计委员会对会计师事务所履行监督职责情况报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司审计委员会对会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277735",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277741",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司董事会关于独立董事独立性自查情况的专项报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司董事会关于独立董事独立性自查情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277746",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:48:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:关于通策医疗股份有限公司非经营性资金占用及其他关联资金往来情况的专项审核说明",
+      "title_ch": "通策医疗:关于通策医疗股份有限公司非经营性资金占用及其他关联资金往来情况的专项审核说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277751",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于预计2025年度日常关联交易的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于预计2025年度日常关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277737",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司董事会审计委员会2024年度履职报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司董事会审计委员会2024年度履职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277736",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:48:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司内控审计报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司内控审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277743",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2024年年度报告摘要",
+      "title_ch": "通策医疗:通策医疗股份有限公司2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277747",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于确认其他权益工具公允价值变动公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于确认其他权益工具公允价值变动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277744",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2024年内部控制评价报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2024年内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277739",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司独立董事述职报告(李敏)",
+      "title_ch": "通策医疗:通策医疗股份有限公司独立董事述职报告(李敏)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277748",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司第十届董事会第九次会议决议公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司第十届董事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277749",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600763%26fn%3D%E9%80%9A%E7%AD%96%E5%8C%BB%E7%96%97%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600763%26fn%3D%E9%80%9A%E7%AD%96%E5%8C%BB%E7%96%97%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2024年年度报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277740",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2024年社会责任报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2024年社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277745",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司独立董事述职报告(刘曙峰)",
+      "title_ch": "通策医疗:通策医疗股份有限公司独立董事述职报告(刘曙峰)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277738",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司第十届监事会第八次会议决议公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司第十届监事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277742",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:48:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2024年审计报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2024年审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277731",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司独立董事述职报告(王绪强)",
+      "title_ch": "通策医疗:通策医疗股份有限公司独立董事述职报告(王绪强)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277730",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2025年第一季度报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277732",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司对会计师事务所2024年度履职情况评估报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司对会计师事务所2024年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662277733",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 18:47:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于2024年利润分配的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于2024年利润分配的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412311641490666",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-31 16:34:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-01 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412241641415273",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-24 17:07:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-25 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于公司董事增持公司股份计划完成的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于公司董事增持公司股份计划完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411221641029181",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-22 17:38:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-23 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411181640939722",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-18 17:10:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-19 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640593215",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 15:33:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "311",
+      "title": "通策医疗:通策医疗股份有限公司2024年10月29日机构调研内容纪要",
+      "title_ch": "通策医疗:通策医疗股份有限公司2024年10月29日机构调研内容纪要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640544281",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 17:56:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司2024年第三季度报告",
+      "title_ch": "通策医疗:通策医疗股份有限公司2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410251640507205",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "38436652551189",
+          "market_code": "1",
+          "short_name": "通策医疗",
+          "stock_code": "600763"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-25 17:07:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-26 12:00:00",
+      "source_type": "31",
+      "title": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_ch": "通策医疗:通策医疗股份有限公司关于控股股东部分股票质押及解除质押的公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 152,
+  "last_query_fetched": 152
+}

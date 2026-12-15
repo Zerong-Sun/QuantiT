@@ -7,6 +7,11 @@ import { NotesBoard } from "./components/NotesBoard";
 import { CloseloopPage } from "./components/CloseloopPage";
 import { HistoryPage } from "./components/HistoryPage";
 import { ObservatoryPage } from "./components/ObservatoryPage";
+import { IndicesPage } from "./components/IndicesPage";
+import { TrendLinePanel } from "./components/TrendLinePanel";
+import { Poly60Sg41Watchlist } from "./components/Poly60Sg41Watchlist";
+import { InstrumentProfileCard } from "./components/InstrumentProfileCard";
+import type { CrossEvent, OverlaySeries } from "./components/KLineChart";
 import { PortfolioPage } from "./components/PortfolioPage";
 import { ReasonBanner, signalRationale } from "./components/ReasonBanner";
 import { canSubmitOrder } from "./orderEligibility";
@@ -32,10 +37,11 @@ import type {
 
 const POLL_MS = 15_000;
 type DeskTab = "blotter" | "strategies" | "notes";
-type Page = "overview" | "desk" | "portfolio" | "research" | "history" | "observatory";
+type Page = "overview" | "desk" | "portfolio" | "research" | "history" | "observatory" | "indices";
 
 function readPage(): Page {
   const path = window.location.pathname.replace(/\/+$/, "") || "/";
+  if (path.endsWith("/indices") || window.location.hash === "#/indices") return "indices";
   if (path.endsWith("/observatory") || window.location.hash === "#/observatory") return "observatory";
   if (path.endsWith("/history") || window.location.hash === "#/history") return "history";
   if (path.endsWith("/research") || window.location.hash === "#/research") {
@@ -63,6 +69,8 @@ export function App() {
   const [instrument, setInstrument] = useState<Instrument | null>(null);
   const [quote, setQuote] = useState<Quote | null>(null);
   const [bars, setBars] = useState<Bar[]>([]);
+  const [trendOverlays, setTrendOverlays] = useState<OverlaySeries[]>([]);
+  const [trendCrosses, setTrendCrosses] = useState<CrossEvent[]>([]);
   const [accounts, setAccounts] = useState<Account[]>([]);
   const [positions, setPositions] = useState<Position[]>([]);
   const [orders, setOrders] = useState<Order[]>([]);
@@ -175,6 +183,8 @@ export function App() {
       setInstrument(null);
       setQuote(null);
       setBars([]);
+      setTrendOverlays([]);
+      setTrendCrosses([]);
       setSignals(null);
       setSelectedOrder(null);
       setMessage("");
@@ -213,7 +223,7 @@ export function App() {
   }
 
   function goPage(next: Page) {
-    const url = next === "observatory" ? "/observatory" : next === "history" ? "/history" : next === "portfolio" ? "/portfolio" : next === "research" ? "/research" : next === "desk" ? "/desk" : "/";
+    const url = next === "indices" ? "/indices" : next === "observatory" ? "/observatory" : next === "history" ? "/history" : next === "portfolio" ? "/portfolio" : next === "research" ? "/research" : next === "desk" ? "/desk" : "/";
     window.history.pushState({ page: next }, "", url);
     setPage(next);
     window.scrollTo(0, 0);
@@ -279,6 +289,18 @@ export function App() {
     } catch (err) { setError(err instanceof Error ? err.message : String(err)); }
   }
 
+
+  async function openWatchlistSymbol(book: string, nextSymbol: string) {
+    if (submitting) return;
+    setMarket(book);
+    setInterval("1d");
+    const match = strategies.find((s) => s.book_id === book) ?? strategies.find((s) => s.markets.includes(book));
+    if (match) {
+      setStrategyId(match.id);
+    }
+    await loadSymbol(book, nextSymbol, "1d");
+  }
+
   async function switchMarket(id: string) {
     if (submitting) return;
     setMarket(id);
@@ -342,7 +364,7 @@ export function App() {
       <header className="topbar">
         <button className="brand" onClick={() => goPage("overview")}>QuantiT <span>模拟交易</span></button>
         <nav className="pages" aria-label="主导航">
-          {([["overview", "策略总览"], ["desk", "交易工作台"], ["portfolio", "资产组合"], ["history", "逐日历史"], ["observatory", "宏观与事件"], ["research", "因子研究"]] as const).map(([id, title]) =>
+          {([["overview", "策略总览"], ["desk", "交易工作台"], ["indices", "指数看板"], ["portfolio", "资产组合"], ["history", "逐日历史"], ["observatory", "宏观与事件"], ["research", "因子研究"]] as const).map(([id, title]) =>
             <button key={id} aria-current={page === id ? "page" : undefined} className={page === id ? "active" : ""} onClick={() => goPage(id)}>{title}</button>)}
         </nav>
         <span className={`status-pill ${runner?.running ? "success" : "neutral"}`}>{runner ? runner.running ? "调度运行中" : "调度已暂停" : "连接中"}</span>
@@ -356,6 +378,7 @@ export function App() {
           <button disabled={runnerBusy || !runner} onClick={() => controlRunner("toggle")}>{runner?.running ? "暂停策略调度" : "启动策略调度"}</button></div>
       </> : null}
       {page === "history" ? <HistoryPage /> : null}
+      {page === "indices" ? <IndicesPage /> : null}
       {page === "observatory" ? <ObservatoryPage /> : null}
       {page === "portfolio" ? <PortfolioPage /> : null}
       {page === "research" ? <CloseloopPage /> : null}
@@ -371,6 +394,14 @@ export function App() {
           {state.detail ? <details className="status-detail"><summary>查看账户阻塞原因</summary><p>{state.detail}</p></details> : null}
         </div>
       </> : null}
+      {page === "desk" ? (
+        <Poly60Sg41Watchlist
+          currentSymbol={symbol}
+          currentMarket={market}
+          disabled={submitting || symbolLoading}
+          onOpen={(book, next) => { void openWatchlistSymbol(book, next); }}
+        />
+      ) : null}
       {page === "desk" ? (
       <main className="dashboard desk-dashboard" aria-busy={blotterLoading}>
         <ResizableCard id="chart" className="chart" loading={symbolLoading} minWidth={360} minHeight={280}>
@@ -411,7 +442,17 @@ export function App() {
             <summary>{quote ? "行情刷新失败，保留上次行情；手动下单已暂停" : "行情暂不可用，手动下单已暂停"}</summary>
             <p>{symbolError}</p>
           </details> : null}
-          <KLineChart bars={bars} />
+          <KLineChart bars={bars} overlays={trendOverlays} crosses={trendCrosses} viewKey={market + ":" + symbol + ":" + interval} />
+          <TrendLinePanel
+            market={market}
+            symbol={symbol}
+            interval={interval}
+            onResult={(result) => {
+              setTrendOverlays(result?.series ?? []);
+              setTrendCrosses(result?.crosses ?? []);
+            }}
+          />
+          <InstrumentProfileCard market={market} symbol={symbol} />
           <ReasonBanner signals={signals?.signals ?? []} />
         </ResizableCard>
 

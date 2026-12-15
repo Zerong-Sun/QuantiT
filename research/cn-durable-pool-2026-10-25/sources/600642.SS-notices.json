@@ -1,0 +1,5993 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610191830683743",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        },
+        {
+          "column_code": "003014",
+          "column_name": "其它"
+        }
+      ],
+      "display_time": "2026-10-19 16:32:42:258",
+      "eiTime": "2026-10-19 16:33:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-20 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2026年前三季度控股发电量完成情况公告",
+      "title_ch": "申能股份:申能股份有限公司2026年前三季度控股发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609241829862154",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-24 16:15:50:543",
+      "eiTime": "2026-09-24 16:17:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-25 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券2026年跟踪评级结果的公告",
+      "title_ch": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券2026年跟踪评级结果的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609241829862152",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-24 16:15:47:268",
+      "eiTime": "2026-09-24 16:16:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-25 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券2026年度跟踪评级报告",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券2026年度跟踪评级报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609111829273477",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-11 17:25:48:368",
+      "eiTime": "2026-09-11 17:26:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-12 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司投资者交流会议纪要",
+      "title_ch": "申能股份:申能股份有限公司投资者交流会议纪要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609091829170207",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-09 15:31:58:052",
+      "eiTime": "2026-09-09 15:32:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-10 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于参加2026年上海辖区上市公司集体接待日暨中报业绩说明会活动的公告",
+      "title_ch": "申能股份:申能股份有限公司关于参加2026年上海辖区上市公司集体接待日暨中报业绩说明会活动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609041829020061",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        },
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2026-09-04 17:06:46:346",
+      "eiTime": "2026-09-04 17:06:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-05 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于A股限制性股票激励计划预留授予部分第三个限售期解除限售暨股票上市的提示性公告",
+      "title_ch": "申能股份:申能股份有限公司关于A股限制性股票激励计划预留授予部分第三个限售期解除限售暨股票上市的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828635305",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-08-28 17:59:49:285",
+      "eiTime": "2026-08-28 18:00:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司与关联人共同投资的关联交易公告",
+      "title_ch": "申能股份:申能股份有限公司与关联人共同投资的关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828635298",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-28 17:59:47:437",
+      "eiTime": "2026-08-28 18:00:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于申能集团财务有限公司的风险持续评估报告",
+      "title_ch": "申能股份:申能股份有限公司关于申能集团财务有限公司的风险持续评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828635297",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-28 17:59:47:440",
+      "eiTime": "2026-08-28 18:00:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2026年半年度报告摘要",
+      "title_ch": "申能股份:申能股份有限公司2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828635302",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-28 17:59:47:430",
+      "eiTime": "2026-08-28 18:00:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十二届董事会第二次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十二届董事会第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828635300",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        },
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2026-08-28 17:59:47:438",
+      "eiTime": "2026-08-28 18:00:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于A股限制性股票激励计划预留授予部分第三个限售期解除限售条件成就的公告",
+      "title_ch": "申能股份:申能股份有限公司关于A股限制性股票激励计划预留授予部分第三个限售期解除限售条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828635299",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-28 17:59:47:437",
+      "eiTime": "2026-08-28 18:00:16:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600642%26fn%3D%E7%94%B3%E8%83%BD%E8%82%A1%E4%BB%BD%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600642%26fn%3D%E7%94%B3%E8%83%BD%E8%82%A1%E4%BB%BD%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2026年半年度报告",
+      "title_ch": "申能股份:申能股份有限公司2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828635301",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-08-28 17:59:47:292",
+      "eiTime": "2026-08-28 18:00:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:上海市锦天城律师事务所关于申能股份有限公司A股限制性股票激励计划预留授予部分第三个限售期解除限售条件成就的法律意见书",
+      "title_ch": "申能股份:上海市锦天城律师事务所关于申能股份有限公司A股限制性股票激励计划预留授予部分第三个限售期解除限售条件成就的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608101827807255",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-10 16:27:46:671",
+      "eiTime": "2026-08-10 16:28:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-11 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券上市公告书",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券上市公告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608051827671018",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        },
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-05 16:53:34:632",
+      "eiTime": "2026-08-05 16:54:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-06 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于开立可转换公司债券募集资金专项账户并签署募集资金专户存储三方及四方监管协议的公告",
+      "title_ch": "申能股份:申能股份有限公司关于开立可转换公司债券募集资金专项账户并签署募集资金专户存储三方及四方监管协议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608051827671019",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-08-05 16:53:34:348",
+      "eiTime": "2026-08-05 16:53:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-06 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:大华会计师事务所关于申能股份有限公司向不特定对象发行可转换公司债券的验资报告",
+      "title_ch": "申能股份:大华会计师事务所关于申能股份有限公司向不特定对象发行可转换公司债券的验资报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607301827488994",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "2026-07-30 16:01:38:343",
+      "eiTime": "2026-07-30 16:02:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-31 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于完成2026年度第五、第六期超短期融资券发行的公告",
+      "title_ch": "申能股份:申能股份有限公司关于完成2026年度第五、第六期超短期融资券发行的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607291827460011",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-29 19:01:15:557",
+      "eiTime": "2026-07-29 19:02:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券发行结果公告",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券发行结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607271827383646",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-27 15:57:34:627",
+      "eiTime": "2026-07-27 15:58:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-28 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券网上中签结果公告",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券网上中签结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607261827354823",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-26 15:30:45:408",
+      "eiTime": "2026-07-26 15:31:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券网上中签率及优先配售结果公告",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券网上中签率及优先配售结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607241827320331",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-07-24 17:34:58:504",
+      "eiTime": "2026-07-24 17:36:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-25 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2026年上半年控股发电量完成情况公告",
+      "title_ch": "申能股份:申能股份有限公司2026年上半年控股发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607231827287152",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003014",
+          "column_name": "其它"
+        }
+      ],
+      "display_time": "2026-07-23 16:05:04:371",
+      "eiTime": "2026-07-23 16:06:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-24 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券发行提示性公告",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券发行提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607211827215147",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-21 18:19:05:722",
+      "eiTime": "2026-07-21 18:20:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-22 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券并在主板上市的证券募集说明书摘要",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券并在主板上市的证券募集说明书摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607211827215145",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-21 18:19:05:399",
+      "eiTime": "2026-07-21 18:20:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-22 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券发行公告",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券发行公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607211827215149",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-21 18:19:05:399",
+      "eiTime": "2026-07-21 18:20:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-22 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券信用评级报告",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券信用评级报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607211827215143",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-21 18:19:05:399",
+      "eiTime": "2026-07-21 18:20:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-22 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券并在主板上市的证券募集说明书",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券并在主板上市的证券募集说明书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607211827214769",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-21 18:10:25:549",
+      "eiTime": "2026-07-21 18:11:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-22 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券网上路演公告",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券网上路演公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607201827129911",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-20 09:17:52:415",
+      "eiTime": "2026-07-20 09:19:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-20 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券的进展公告",
+      "title_ch": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607151826987826",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-15 15:33:03:464",
+      "eiTime": "2026-07-15 15:34:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于董事会秘书履职的公告",
+      "title_ch": "申能股份:申能股份有限公司关于董事会秘书履职的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607071826773145",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-07-07 16:55:18:608",
+      "eiTime": "2026-07-07 16:56:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-08 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年度权益分派实施公告",
+      "title_ch": "申能股份:申能股份有限公司2025年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607031826695504",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-07-03 16:24:40:570",
+      "eiTime": "2026-07-03 16:25:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-04 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于完成2026年度第三、第四期超短期融资券发行的公告",
+      "title_ch": "申能股份:申能股份有限公司关于完成2026年度第三、第四期超短期融资券发行的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824914104",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-26 20:14:38:363",
+      "eiTime": "2026-06-26 20:15:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于开展公募REITs申报发行工作的公告",
+      "title_ch": "申能股份:申能股份有限公司关于开展公募REITs申报发行工作的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824807998",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-26 19:15:02:372",
+      "eiTime": "2026-06-26 19:15:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第四十八次(2025年度)股东会决议公告",
+      "title_ch": "申能股份:申能股份有限公司第四十八次(2025年度)股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824807997",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-26 19:15:02:396",
+      "eiTime": "2026-06-26 19:16:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十二届董事会第一次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十二届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824808000",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-26 19:15:02:392",
+      "eiTime": "2026-06-26 19:16:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:上海市锦天城律师事务所关于申能股份有限公司第四十八次(2025年度)股东会的法律意见书",
+      "title_ch": "申能股份:上海市锦天城律师事务所关于申能股份有限公司第四十八次(2025年度)股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606041823253083",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-04 18:05:30:543",
+      "eiTime": "2026-06-04 18:06:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第四十八次(2025年度)股东会文件",
+      "title_ch": "申能股份:申能股份有限公司第四十八次(2025年度)股东会文件",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823202515",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-03 15:32:30:781",
+      "eiTime": "2026-06-03 15:33:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十一届董事会第二十次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十一届董事会第二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823202509",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-06-03 15:32:30:735",
+      "eiTime": "2026-06-03 15:36:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:独立董事候选人声明与承诺",
+      "title_ch": "申能股份:独立董事候选人声明与承诺",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823202512",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-06-03 15:32:30:702",
+      "eiTime": "2026-06-03 15:36:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:独立董事提名人声明与承诺",
+      "title_ch": "申能股份:独立董事提名人声明与承诺",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823202510",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-06-03 15:32:30:702",
+      "eiTime": "2026-06-03 15:33:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于召开第四十八次(2025年度)股东会的通知",
+      "title_ch": "申能股份:申能股份有限公司关于召开第四十八次(2025年度)股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822682482",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-05-22 16:36:47:295",
+      "eiTime": "2026-05-22 15:34:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-23 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于选举产生职工董事的公告",
+      "title_ch": "申能股份:申能股份有限公司关于选举产生职工董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605121822212322",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-12 16:01:38:388",
+      "eiTime": "2026-05-12 16:02:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-13 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:关于向不特定对象发行可转换公司债券募集说明书等文件更新的提示性公告",
+      "title_ch": "申能股份:关于向不特定对象发行可转换公司债券募集说明书等文件更新的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605121822212318",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-12 16:01:38:377",
+      "eiTime": "2026-05-12 16:01:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-13 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券并在主板上市募集说明书(注册稿)",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券并在主板上市募集说明书(注册稿)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605121822212323",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002003",
+          "column_name": "发行保荐书"
+        }
+      ],
+      "display_time": "2026-05-12 16:01:38:322",
+      "eiTime": "2026-05-12 16:01:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-13 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之发行保荐书",
+      "title_ch": "申能股份:华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之发行保荐书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605101822123501",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-10 15:31:06:575",
+      "eiTime": "2026-05-10 15:31:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-11 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于召开2025年度暨2026第一季度业绩说明会的公告",
+      "title_ch": "申能股份:申能股份有限公司关于召开2025年度暨2026第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587649",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-26 15:32:16:538",
+      "eiTime": "2026-04-26 15:33:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司与上海燃气有限公司关于天然气管输、购销业务的日常经营性关联交易公告",
+      "title_ch": "申能股份:申能股份有限公司与上海燃气有限公司关于天然气管输、购销业务的日常经营性关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587730",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-26 15:32:06:877",
+      "eiTime": "2026-04-26 15:33:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "申能股份:申能股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587817",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-26 15:32:06:937",
+      "eiTime": "2026-04-26 15:33:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司董事、高级管理人员薪酬与考核管理制度",
+      "title_ch": "申能股份:申能股份有限公司董事、高级管理人员薪酬与考核管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587850",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-26 15:32:06:878",
+      "eiTime": "2026-04-26 15:33:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十一届董事会第十九次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十一届董事会第十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587647",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-26 15:32:06:685",
+      "eiTime": "2026-04-26 15:32:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司与申能集团财务有限公司关于资金往来的日常经营性关联交易公告",
+      "title_ch": "申能股份:申能股份有限公司与申能集团财务有限公司关于资金往来的日常经营性关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587674",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-26 15:32:06:586",
+      "eiTime": "2026-04-26 15:33:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:关于申能股份有限公司2025年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_ch": "申能股份:关于申能股份有限公司2025年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587362",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:43:386",
+      "eiTime": "2026-04-26 15:32:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年度内部控制评价报告",
+      "title_ch": "申能股份:申能股份有限公司2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587354",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:43:423",
+      "eiTime": "2026-04-26 15:32:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年可持续发展(ESG)报告摘要",
+      "title_ch": "申能股份:申能股份有限公司2025年可持续发展(ESG)报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587368",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:43:423",
+      "eiTime": "2026-04-26 15:32:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2026年第一季度报告",
+      "title_ch": "申能股份:申能股份有限公司2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587357",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:43:423",
+      "eiTime": "2026-04-26 15:32:15:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600642%26fn%3D%E7%94%B3%E8%83%BD%E8%82%A1%E4%BB%BD%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600642%26fn%3D%E7%94%B3%E8%83%BD%E8%82%A1%E4%BB%BD%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年年度报告",
+      "title_ch": "申能股份:申能股份有限公司2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587358",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:43:451",
+      "eiTime": "2026-04-26 15:32:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司对2025年度会计师事务所履职情况的评估报告",
+      "title_ch": "申能股份:申能股份有限公司对2025年度会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587365",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:43:423",
+      "eiTime": "2026-04-26 15:32:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年度利润分配方案公告",
+      "title_ch": "申能股份:申能股份有限公司2025年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587341",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:43:339",
+      "eiTime": "2026-04-26 15:32:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年度提质增效重回报行动方案评估报告暨2026年度行动方案",
+      "title_ch": "申能股份:申能股份有限公司2025年度提质增效重回报行动方案评估报告暨2026年度行动方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587336",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:43:318",
+      "eiTime": "2026-04-26 15:32:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于申能集团财务有限公司的风险持续评估报告",
+      "title_ch": "申能股份:申能股份有限公司关于申能集团财务有限公司的风险持续评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587339",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:43:310",
+      "eiTime": "2026-04-26 15:32:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年年度报告摘要",
+      "title_ch": "申能股份:申能股份有限公司2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587286",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:35:690",
+      "eiTime": "2026-04-26 15:34:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司董事会对独立董事独立性自查情况的专项报告",
+      "title_ch": "申能股份:申能股份有限公司董事会对独立董事独立性自查情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587298",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:35:635",
+      "eiTime": "2026-04-26 15:34:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司独立董事2025年度述职报告",
+      "title_ch": "申能股份:申能股份有限公司独立董事2025年度述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587306",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:35:601",
+      "eiTime": "2026-04-26 15:32:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司控股股东及其他关联方资金占用情况的专项说明",
+      "title_ch": "申能股份:申能股份有限公司控股股东及其他关联方资金占用情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587288",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:35:557",
+      "eiTime": "2026-04-26 15:32:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年环境、社会和公司治理(ESG)报告",
+      "title_ch": "申能股份:申能股份有限公司2025年环境、社会和公司治理(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587282",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:35:602",
+      "eiTime": "2026-04-26 15:32:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司内部控制审计报告",
+      "title_ch": "申能股份:申能股份有限公司内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587305",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:35:635",
+      "eiTime": "2026-04-26 15:32:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于公司会计估计变更公告",
+      "title_ch": "申能股份:申能股份有限公司关于公司会计估计变更公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587269",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:35:600",
+      "eiTime": "2026-04-26 15:32:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司与上海申能融资租赁有限公司关于融资租赁业务的日常经营性关联交易公告",
+      "title_ch": "申能股份:申能股份有限公司与上海申能融资租赁有限公司关于融资租赁业务的日常经营性关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587283",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:35:601",
+      "eiTime": "2026-04-26 15:32:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司审计报告",
+      "title_ch": "申能股份:申能股份有限公司审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587284",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:35:505",
+      "eiTime": "2026-04-26 15:32:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_ch": "申能股份:申能股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587289",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:35:498",
+      "eiTime": "2026-04-26 15:32:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司董事会审计委员会对2025年度会计师事务所履行监督职责情况报告",
+      "title_ch": "申能股份:申能股份有限公司董事会审计委员会对2025年度会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604261821587270",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-26 15:31:35:403",
+      "eiTime": "2026-04-26 15:32:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-27 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2026年度董事、高级管理人员薪酬方案的公告",
+      "title_ch": "申能股份:申能股份有限公司2026年度董事、高级管理人员薪酬方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821562589",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-04-24 19:51:52:332",
+      "eiTime": "2026-04-24 19:51:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司章程(2026修订版)",
+      "title_ch": "申能股份:申能股份有限公司章程(2026修订版)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821291230",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-17 15:33:13:355",
+      "eiTime": "2026-04-17 15:34:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2026年第一季度控股发电量完成情况公告",
+      "title_ch": "申能股份:申能股份有限公司2026年第一季度控股发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820598714",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-17 16:45:01:488",
+      "eiTime": "2026-03-17 16:48:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:中国证券监督管理委员会关于同意申能股份有限公司向不特定对象发行可转换公司债券注册的批复",
+      "title_ch": "申能股份:中国证券监督管理委员会关于同意申能股份有限公司向不特定对象发行可转换公司债券注册的批复",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820598716",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-17 16:45:01:448",
+      "eiTime": "2026-03-17 16:45:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券申请获得中国证券监督管理委员会同意注册批复的公告",
+      "title_ch": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券申请获得中国证券监督管理委员会同意注册批复的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820596607",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003014",
+          "column_name": "其它"
+        }
+      ],
+      "display_time": "2026-03-17 15:41:58:365",
+      "eiTime": "2026-03-17 15:43:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于完成2026年面向专业投资者公开发行可续期公司债券(第一期)的公告",
+      "title_ch": "申能股份:申能股份有限公司关于完成2026年面向专业投资者公开发行可续期公司债券(第一期)的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820600021",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "010002015001009",
+          "column_name": "沪主板再融资审核注册结果通知"
+        }
+      ],
+      "display_time": "2026-03-17 17:11:06:785",
+      "eiTime": "2026-03-17 17:10:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-11 12:00:00",
+      "source_type": "31",
+      "title": "关于同意申能股份有限公司向不特定对象发行可转换公司债券注册的批复",
+      "title_ch": "关于同意申能股份有限公司向不特定对象发行可转换公司债券注册的批复",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602131819919841",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "2026-02-13 15:48:04:317",
+      "eiTime": "2026-02-13 15:49:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-14 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于完成2026年度第一、第二期超短期融资券发行的公告",
+      "title_ch": "申能股份:申能股份有限公司关于完成2026年度第一、第二期超短期融资券发行的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602061819813885",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-02-06 19:17:19:265",
+      "eiTime": "2026-02-06 19:18:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-07 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券申请获得上海证券交易所上市审核委员会审核通过的公告",
+      "title_ch": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券申请获得上海证券交易所上市审核委员会审核通过的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602061819813463",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "010002015001010",
+          "column_name": "沪主板发行上市审核委会议结果公告"
+        }
+      ],
+      "display_time": "2026-02-06 19:04:24:582",
+      "eiTime": "2026-02-06 19:03:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-06 12:00:00",
+      "source_type": "31",
+      "title": "上海证券交易所上市审核委员会2026年第5次审议会议结果公告",
+      "title_ch": "上海证券交易所上市审核委员会2026年第5次审议会议结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602031819627333",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002011001002",
+          "column_name": "回复问询函公告"
+        }
+      ],
+      "display_time": "2026-02-03 17:19:04:337",
+      "eiTime": "2026-02-03 17:19:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-04 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:关于向不特定对象发行可转换公司债券审核问询函回复及募集说明书等申请文件更新的提示性公告",
+      "title_ch": "申能股份:关于向不特定对象发行可转换公司债券审核问询函回复及募集说明书等申请文件更新的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602031819627334",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-02-03 17:18:59:365",
+      "eiTime": "2026-02-03 17:19:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-04 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券并在主板上市募集说明书(上会稿)",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券并在主板上市募集说明书(上会稿)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602031819627335",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002004",
+          "column_name": "上市保荐书"
+        }
+      ],
+      "display_time": "2026-02-03 17:18:59:327",
+      "eiTime": "2026-02-03 17:19:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-04 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之上市保荐书",
+      "title_ch": "申能股份:华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之上市保荐书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602031819627332",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002011001002",
+          "column_name": "回复问询函公告"
+        }
+      ],
+      "display_time": "2026-02-03 17:18:59:330",
+      "eiTime": "2026-02-03 17:19:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-04 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司与华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复",
+      "title_ch": "申能股份:申能股份有限公司与华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602031819627331",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002011001004001",
+          "column_name": "会计师事务所问询函回复公告"
+        }
+      ],
+      "display_time": "2026-02-03 17:18:59:327",
+      "eiTime": "2026-02-03 17:22:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-04 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:大华会计师事务所(特殊普通合伙)关于申能股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复",
+      "title_ch": "申能股份:大华会计师事务所(特殊普通合伙)关于申能股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602031819627336",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002003",
+          "column_name": "发行保荐书"
+        }
+      ],
+      "display_time": "2026-02-03 17:18:59:330",
+      "eiTime": "2026-02-03 17:19:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-04 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之发行保荐书",
+      "title_ch": "申能股份:华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之发行保荐书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601301818590527",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "010002015001002",
+          "column_name": "沪主板发行上市审核上市委会议公告"
+        }
+      ],
+      "display_time": "2026-01-30 19:18:54:636",
+      "eiTime": "2026-01-30 19:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-30 12:00:00",
+      "source_type": "31",
+      "title": "上海证券交易所上市审核委员会2026年第5次审议会议公告",
+      "title_ch": "上海证券交易所上市审核委员会2026年第5次审议会议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601291818540680",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-01-29 15:33:08:529",
+      "eiTime": "2026-01-29 15:34:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司高级管理人员离任公告",
+      "title_ch": "申能股份:申能股份有限公司高级管理人员离任公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601161817721728",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-01-16 15:33:24:508",
+      "eiTime": "2026-01-16 15:34:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-17 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年度控股发电量完成情况公告",
+      "title_ch": "申能股份:申能股份有限公司2025年度控股发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816853619",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002004",
+          "column_name": "上市保荐书"
+        }
+      ],
+      "display_time": "2026-01-08 19:02:12:416",
+      "eiTime": "2026-01-08 19:02:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之上市保荐书",
+      "title_ch": "申能股份:华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之上市保荐书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816853621",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-01-08 19:02:12:471",
+      "eiTime": "2026-01-08 19:02:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券并在主板上市募集说明书(修订稿)",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券并在主板上市募集说明书(修订稿)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816853620",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002011001002",
+          "column_name": "回复问询函公告"
+        }
+      ],
+      "display_time": "2026-01-08 19:02:12:478",
+      "eiTime": "2026-01-08 19:03:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券审核问询函回复及募集说明书等申请文件更新的提示性公告",
+      "title_ch": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券审核问询函回复及募集说明书等申请文件更新的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816853623",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002003",
+          "column_name": "发行保荐书"
+        }
+      ],
+      "display_time": "2026-01-08 19:02:12:478",
+      "eiTime": "2026-01-08 19:02:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之发行保荐书",
+      "title_ch": "申能股份:华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之发行保荐书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816853622",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002011001002",
+          "column_name": "回复问询函公告"
+        }
+      ],
+      "display_time": "2026-01-08 19:02:12:478",
+      "eiTime": "2026-01-08 19:02:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司与华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复",
+      "title_ch": "申能股份:申能股份有限公司与华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601081816853624",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002011001004001",
+          "column_name": "会计师事务所问询函回复公告"
+        }
+      ],
+      "display_time": "2026-01-08 19:02:12:478",
+      "eiTime": "2026-01-08 19:02:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-09 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:大华会计师事务所(特殊普通合伙)关于申能股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复",
+      "title_ch": "申能股份:大华会计师事务所(特殊普通合伙)关于申能股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511111779310562",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-11 15:34:00:889",
+      "eiTime": "2025-11-11 15:35:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-12 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "申能股份:申能股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771903617",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 15:54:32:316",
+      "eiTime": "2025-10-30 15:55:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司银行间债券市场债务融资工具信息披露事务管理制度",
+      "title_ch": "申能股份:申能股份有限公司银行间债券市场债务融资工具信息披露事务管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771903619",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-30 15:54:31:760",
+      "eiTime": "2025-10-30 15:55:10:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600642%26fn%3D%E7%94%B3%E8%83%BD%E8%82%A1%E4%BB%BD%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600642%26fn%3D%E7%94%B3%E8%83%BD%E8%82%A1%E4%BB%BD%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年第三季度报告",
+      "title_ch": "申能股份:申能股份有限公司2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771903618",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-30 15:54:31:657",
+      "eiTime": "2025-10-30 15:55:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十一届董事会第十七次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十一届董事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510171763843381",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-17 16:01:47:304",
+      "eiTime": "2025-10-17 16:02:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-18 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年前三季度控股发电量完成情况公告",
+      "title_ch": "申能股份:申能股份有限公司2025年前三季度控股发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510151762650091",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-15 17:43:09:272",
+      "eiTime": "2025-10-15 17:45:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于向专业投资者公开发行可续期公司债券获得中国证券监督管理委员会注册批复的公告",
+      "title_ch": "申能股份:申能股份有限公司关于向专业投资者公开发行可续期公司债券获得中国证券监督管理委员会注册批复的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510151762650092",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-15 17:43:09:186",
+      "eiTime": "2025-10-15 17:44:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券申请获得上海证券交易所受理的公告",
+      "title_ch": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券申请获得上海证券交易所受理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510151762635431",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "010002015002002006",
+          "column_name": "沪主板再融资审计报告"
+        }
+      ],
+      "display_time": "2025-10-15 17:13:15:563",
+      "eiTime": "2025-10-15 17:13:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "31",
+      "title": "6-1大华会计师事务所(特殊普通合伙)关于申能股份有限公司向不特定对象发行可转换公司债券的财务报告及审计报告(申报稿)(申能股份有限公司)",
+      "title_ch": "6-1大华会计师事务所(特殊普通合伙)关于申能股份有限公司向不特定对象发行可转换公司债券的财务报告及审计报告(申报稿)(申能股份有限公司)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510151762635430",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "010002015002002001",
+          "column_name": "沪主板再融资募集说明书申报稿"
+        }
+      ],
+      "display_time": "2025-10-15 17:12:18:942",
+      "eiTime": "2025-10-15 17:12:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "31",
+      "title": "1-1申能股份有限公司向不特定对象发行可转换公司债券并在主板上市的证券募集说明书(申报稿)",
+      "title_ch": "1-1申能股份有限公司向不特定对象发行可转换公司债券并在主板上市的证券募集说明书(申报稿)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510151762635432",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "010002015002002007",
+          "column_name": "沪主板再融资法律意见书"
+        }
+      ],
+      "display_time": "2025-10-15 17:12:03:584",
+      "eiTime": "2025-10-15 17:11:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "31",
+      "title": "4-1上海市锦天城律师事务所关于申能股份有限公司向不特定对象发行可转换公司债券的法律意见书(申报稿)(申能股份有限公司)",
+      "title_ch": "4-1上海市锦天城律师事务所关于申能股份有限公司向不特定对象发行可转换公司债券的法律意见书(申报稿)(申能股份有限公司)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510151762635425",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "010002015002002004",
+          "column_name": "沪主板再融资发行保荐书"
+        }
+      ],
+      "display_time": "2025-10-15 17:12:03:587",
+      "eiTime": "2025-10-15 17:11:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "31",
+      "title": "3-1华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之发行保荐书(申报稿)(申能股份有限公司)",
+      "title_ch": "3-1华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之发行保荐书(申报稿)(申能股份有限公司)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510151762635424",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "010002015002002005",
+          "column_name": "沪主板再融资上市保荐书"
+        }
+      ],
+      "display_time": "2025-10-15 17:12:03:571",
+      "eiTime": "2025-10-15 17:11:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "31",
+      "title": "3-2华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之上市保荐书(申报稿)(申能股份有限公司)",
+      "title_ch": "3-2华泰联合证券有限责任公司关于申能股份有限公司向不特定对象发行可转换公司债券并在主板上市之上市保荐书(申报稿)(申能股份有限公司)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510101759535871",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-10 16:02:19:593",
+      "eiTime": "2025-10-10 16:02:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-11 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "申能股份:申能股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509111741761707",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "2025-09-11 16:43:51:214",
+      "eiTime": "2025-09-11 16:44:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-12 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于A股限制性股票激励计划首次授予部分第三个限售期及预留授予部分第二个限售期解除限售暨股票上市的提示性公告",
+      "title_ch": "申能股份:申能股份有限公司关于A股限制性股票激励计划首次授予部分第三个限售期及预留授予部分第二个限售期解除限售暨股票上市的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509071739962859",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2025-09-07 15:31:32:312",
+      "eiTime": "2025-09-07 15:32:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-08 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司股权激励限制性股票回购注销实施公告",
+      "title_ch": "申能股份:申能股份有限公司股权激励限制性股票回购注销实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509071739962858",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-07 15:31:32:292",
+      "eiTime": "2025-09-07 15:34:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-08 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:上海锦天城律师事务所关于申能股份有限公司A股限制性股票激励计划部分限制性股票回购注销实施相关事项的法律意见书",
+      "title_ch": "申能股份:上海锦天城律师事务所关于申能股份有限公司A股限制性股票激励计划部分限制性股票回购注销实施相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509041738883643",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-09-04 19:11:59:188",
+      "eiTime": "2025-09-04 19:12:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-05 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第四十七次(2025年第二次临时)股东会决议公告",
+      "title_ch": "申能股份:申能股份有限公司第四十七次(2025年第二次临时)股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509041738883640",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-04 19:11:53:198",
+      "eiTime": "2025-09-04 19:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-05 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:上海市锦天城律师事务所关于申能股份有限公司第四十七次(2025年第二次临时)股东会的法律意见书",
+      "title_ch": "申能股份:上海市锦天城律师事务所关于申能股份有限公司第四十七次(2025年第二次临时)股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736438713",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        },
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-08-29 15:39:09:399",
+      "eiTime": "2025-08-29 15:39:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于A股限制性股票激励计划首次授予部分第三个限售期及预留授予部分第二个限售期解除限售条件成就的公告",
+      "title_ch": "申能股份:申能股份有限公司关于A股限制性股票激励计划首次授予部分第三个限售期及预留授予部分第二个限售期解除限售条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736438715",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-29 15:39:09:404",
+      "eiTime": "2025-08-29 15:39:42:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600642%26fn%3D%E7%94%B3%E8%83%BD%E8%82%A1%E4%BB%BD%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600642%26fn%3D%E7%94%B3%E8%83%BD%E8%82%A1%E4%BB%BD%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年半年度报告",
+      "title_ch": "申能股份:申能股份有限公司2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736438714",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-29 15:39:09:396",
+      "eiTime": "2025-08-29 15:40:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十一届董事会第十六次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十一届董事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736438712",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-08-29 15:39:09:395",
+      "eiTime": "2025-08-29 15:42:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:上海锦天城律师事务所关于申能股份有限公司A股限制性股票激励计划首次授予部分第三个限售期及预留授予部分第二个限售期解除限售条件成就相关事项的法律意见书",
+      "title_ch": "申能股份:上海锦天城律师事务所关于申能股份有限公司A股限制性股票激励计划首次授予部分第三个限售期及预留授予部分第二个限售期解除限售条件成就相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736438711",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-29 15:39:09:277",
+      "eiTime": "2025-08-29 15:39:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年半年度报告摘要",
+      "title_ch": "申能股份:申能股份有限公司2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736438716",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-29 15:39:09:240",
+      "eiTime": "2025-08-29 15:40:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于申能集团财务有限公司的风险持续评估报告",
+      "title_ch": "申能股份:申能股份有限公司关于申能集团财务有限公司的风险持续评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731738794",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-08-21 17:30:49:200",
+      "eiTime": "2025-08-21 17:32:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第四十七次(2025年第二次临时)股东会文件",
+      "title_ch": "申能股份:申能股份有限公司第四十七次(2025年第二次临时)股东会文件",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066214",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:361",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券方案的论证分析报告",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券方案的论证分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066232",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:344",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司未来三年(2025年-2027年)股东分红回报规划",
+      "title_ch": "申能股份:申能股份有限公司未来三年(2025年-2027年)股东分红回报规划",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066226",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:340",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券预案",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券预案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066215",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:331",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司董事会专门委员会工作制度",
+      "title_ch": "申能股份:申能股份有限公司董事会专门委员会工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066227",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:291",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于召开第四十七次(2025年第二次临时)股东会的通知",
+      "title_ch": "申能股份:申能股份有限公司关于召开第四十七次(2025年第二次临时)股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066233",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:278",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司募集资金管理制度",
+      "title_ch": "申能股份:申能股份有限公司募集资金管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066223",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:286",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司可转换公司债券持有人会议规则",
+      "title_ch": "申能股份:申能股份有限公司可转换公司债券持有人会议规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066220",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:263",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于公司无需编制前次募集资金使用情况报告的公告",
+      "title_ch": "申能股份:申能股份有限公司关于公司无需编制前次募集资金使用情况报告的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066228",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:267",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司股东会议事规则",
+      "title_ch": "申能股份:申能股份有限公司股东会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066221",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:262",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司投资者关系管理办法",
+      "title_ch": "申能股份:申能股份有限公司投资者关系管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066229",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:273",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+      "title_ch": "申能股份:申能股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066234",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:258",
+      "eiTime": "2025-08-15 18:02:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司信息披露事务管理制度",
+      "title_ch": "申能股份:申能股份有限公司信息披露事务管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066219",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:251",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司内幕信息知情人和外部信息使用人登记管理制度",
+      "title_ch": "申能股份:申能股份有限公司内幕信息知情人和外部信息使用人登记管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066231",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:245",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十一届董事会第十五次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十一届董事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066222",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:242",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券摊薄即期回报与填补回报措施及相关主体承诺的公告",
+      "title_ch": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券摊薄即期回报与填补回报措施及相关主体承诺的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066218",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:228",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司董事会秘书工作制度",
+      "title_ch": "申能股份:申能股份有限公司董事会秘书工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066230",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:244",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司董事会议事规则",
+      "title_ch": "申能股份:申能股份有限公司董事会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066224",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:222",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司总裁工作制度",
+      "title_ch": "申能股份:申能股份有限公司总裁工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066217",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:222",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司独立董事工作制度",
+      "title_ch": "申能股份:申能股份有限公司独立董事工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066225",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:220",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券预案披露的提示性公告",
+      "title_ch": "申能股份:申能股份有限公司关于向不特定对象发行可转换公司债券预案披露的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728066216",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "2025-08-15 18:02:07:204",
+      "eiTime": "2025-08-15 18:02:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于公司最近五年未被证券监管部门和证券交易所采取监管措施或处罚的公告",
+      "title_ch": "申能股份:申能股份有限公司关于公司最近五年未被证券监管部门和证券交易所采取监管措施或处罚的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508141727423088",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "2025-08-14 17:28:18:293",
+      "eiTime": "2025-08-14 17:30:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-15 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于完成2025年度第三期、第四期中期票据的公告",
+      "title_ch": "申能股份:申能股份有限公司关于完成2025年度第三期、第四期中期票据的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507181711224564",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-07-18 16:39:16:300",
+      "eiTime": "2025-07-18 16:40:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-19 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十一届董事会第十四次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十一届董事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507181711224570",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001002",
+          "column_name": "回购方案修订"
+        }
+      ],
+      "display_time": "2025-07-18 16:39:16:299",
+      "eiTime": "2025-07-18 16:40:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-19 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于回购注销部分限制性股票及调整限制性股票回购价格的公告",
+      "title_ch": "申能股份:申能股份有限公司关于回购注销部分限制性股票及调整限制性股票回购价格的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507181711224563",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007003",
+          "column_name": "通知债权人公告"
+        },
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-07-18 16:39:16:273",
+      "eiTime": "2025-07-18 16:40:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-19 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于回购注销部分限制性股票减资暨通知债权人的公告",
+      "title_ch": "申能股份:申能股份有限公司关于回购注销部分限制性股票减资暨通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507181711224569",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-07-18 16:39:16:236",
+      "eiTime": "2025-07-18 16:42:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-19 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:上海市锦天城律师事务所关于申能股份有限公司A股限制性股票激励计划回购注销部分限制性股票及调整限制性股票回购价格相关事项的法律意见书",
+      "title_ch": "申能股份:上海市锦天城律师事务所关于申能股份有限公司A股限制性股票激励计划回购注销部分限制性股票及调整限制性股票回购价格相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507161709977553",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-07-16 15:31:15:469",
+      "eiTime": "2025-07-16 15:32:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-17 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年上半年控股发电量完成情况公告",
+      "title_ch": "申能股份:申能股份有限公司2025年上半年控股发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507061703977515",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "2025-07-06 15:31:51:930",
+      "eiTime": "2025-07-06 15:33:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-07 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于完成2025年面向专业投资者公开发行碳中和绿色科技创新乡村振兴可续期公司债券(第二期)的公告",
+      "title_ch": "申能股份:申能股份有限公司关于完成2025年面向专业投资者公开发行碳中和绿色科技创新乡村振兴可续期公司债券(第二期)的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507061703977514",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-07-06 15:31:51:847",
+      "eiTime": "2025-07-06 15:33:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-07 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2024年度权益分派实施公告",
+      "title_ch": "申能股份:申能股份有限公司2024年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506201694435278",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-20 17:23:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-21 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第四十六次(2024年度)股东会决议公告",
+      "title_ch": "申能股份:申能股份有限公司第四十六次(2024年度)股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506201694435277",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-20 17:26:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-21 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:上海市锦天城律师事务所关于申能股份有限公司第四十六次(2024年度)股东会的法律意见书",
+      "title_ch": "申能股份:上海市锦天城律师事务所关于申能股份有限公司第四十六次(2024年度)股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684772472",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 18:43:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第四十六次(2024年度)股东大会文件",
+      "title_ch": "申能股份:申能股份有限公司第四十六次(2024年度)股东大会文件",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681821097",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 16:03:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于召开第四十六次(2024年度)股东会的通知",
+      "title_ch": "申能股份:申能股份有限公司关于召开第四十六次(2024年度)股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681821098",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 16:03:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十一届董事会第十三次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十一届董事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505281680630052",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-28 15:31:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-29 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于参加高分红重回报2024年度集体业绩说明会的公告",
+      "title_ch": "申能股份:申能股份有限公司关于参加高分红重回报2024年度集体业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673846423",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 16:35:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司投资者交流会议纪要",
+      "title_ch": "申能股份:申能股份有限公司投资者交流会议纪要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574435",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025年一季度报告",
+      "title_ch": "申能股份:申能股份有限公司2025年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574439",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于修订《公司章程》的公告",
+      "title_ch": "申能股份:申能股份有限公司关于修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574455",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2024年度报告摘要",
+      "title_ch": "申能股份:申能股份有限公司2024年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574447",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:关于申能股份有限公司非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_ch": "申能股份:关于申能股份有限公司非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574446",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600642%26fn%3D%E7%94%B3%E8%83%BD%E8%82%A1%E4%BB%BD%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600642%26fn%3D%E7%94%B3%E8%83%BD%E8%82%A1%E4%BB%BD%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2024年度报告",
+      "title_ch": "申能股份:申能股份有限公司2024年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574452",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十一届董事会第十二次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十一届董事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574453",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:08:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于申请注册发行可续期公司债券的公告",
+      "title_ch": "申能股份:申能股份有限公司关于申请注册发行可续期公司债券的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574451",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司章程(2025修订版)",
+      "title_ch": "申能股份:申能股份有限公司章程(2025修订版)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574436",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:08:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司对2024年度会计师事务所履职情况评估报告",
+      "title_ch": "申能股份:申能股份有限公司对2024年度会计师事务所履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574448",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司内部控制审计报告",
+      "title_ch": "申能股份:申能股份有限公司内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574438",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:08:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2024年度利润分配方案公告",
+      "title_ch": "申能股份:申能股份有限公司2024年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574444",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司独立董事2024年度述职报告",
+      "title_ch": "申能股份:申能股份有限公司独立董事2024年度述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574456",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2024年度环境、社会和公司治理(ESG)报告",
+      "title_ch": "申能股份:申能股份有限公司2024年度环境、社会和公司治理(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574440",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2024年度提质增效重回报行动方案评估报告",
+      "title_ch": "申能股份:申能股份有限公司2024年度提质增效重回报行动方案评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574450",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于申能集团财务有限公司的风险持续评估报告",
+      "title_ch": "申能股份:申能股份有限公司关于申能集团财务有限公司的风险持续评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574437",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司董事会对独立董事独立性自查情况的专项报告",
+      "title_ch": "申能股份:申能股份有限公司董事会对独立董事独立性自查情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574434",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2024年度内部控制评价报告",
+      "title_ch": "申能股份:申能股份有限公司2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574443",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司审计报告",
+      "title_ch": "申能股份:申能股份有限公司审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574441",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司董事会审计委员会对2024年度会计师事务所履行监督职责情况报告",
+      "title_ch": "申能股份:申能股份有限公司董事会审计委员会对2024年度会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574449",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十一届监事会第九次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十一届监事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574442",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司董事会审计委员会2024年度履职情况报告",
+      "title_ch": "申能股份:申能股份有限公司董事会审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574445",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:关于申能股份有限公司2024年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_ch": "申能股份:关于申能股份有限公司2024年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664574454",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:07:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "申能股份:申能股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658412774",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 15:32:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2025第一季度控股发电量完成情况公告",
+      "title_ch": "申能股份:申能股份有限公司2025第一季度控股发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504081653168170",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-08 11:39:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于收到控股股东提议公司实施2024年度分红的公告",
+      "title_ch": "申能股份:申能股份有限公司关于收到控股股东提议公司实施2024年度分红的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647327534",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 16:59:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十一届监事会第八次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十一届监事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646859237",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 15:59:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于完成2025年度第一期绿色中期票据(碳中和债)的公告",
+      "title_ch": "申能股份:申能股份有限公司关于完成2025年度第一期绿色中期票据(碳中和债)的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644370847",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 16:23:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于完成2025年度第三期超短期融资券发行的公告",
+      "title_ch": "申能股份:申能股份有限公司关于完成2025年度第三期超短期融资券发行的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502191643263608",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-19 15:57:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-20 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于完成2025年度第二期超短期融资券发行的公告",
+      "title_ch": "申能股份:申能股份有限公司关于完成2025年度第二期超短期融资券发行的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501271642593827",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-27 15:32:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-28 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于完成2025年度第一期超短期融资券发行的公告",
+      "title_ch": "申能股份:申能股份有限公司关于完成2025年度第一期超短期融资券发行的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501241642520371",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-24 16:29:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-25 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于获得临港1#海上光伏项目竞争配置建设指标的公告",
+      "title_ch": "申能股份:申能股份有限公司关于获得临港1#海上光伏项目竞争配置建设指标的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501161641949511",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-16 15:32:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-17 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2024年度控股发电量完成情况公告",
+      "title_ch": "申能股份:申能股份有限公司2024年度控股发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501131641906333",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-13 18:35:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-14 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十一届董事会第十一次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十一届董事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501131641906336",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-13 18:35:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-14 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第四十五次(2025年第一次临时)股东大会决议公告",
+      "title_ch": "申能股份:申能股份有限公司第四十五次(2025年第一次临时)股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501131641906335",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-13 18:36:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-14 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:上海市锦天城律师事务所关于申能股份有限公司第四十五次(2025年第一次临时)股东大会的法律意见书",
+      "title_ch": "申能股份:上海市锦天城律师事务所关于申能股份有限公司第四十五次(2025年第一次临时)股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501081641854057",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003014",
+          "column_name": "其它"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-08 15:31:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-09 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于完成2025年面向专业投资者公开发行碳中和绿色科技创新可续期公司债券(第一期)的公告",
+      "title_ch": "申能股份:申能股份有限公司关于完成2025年面向专业投资者公开发行碳中和绿色科技创新可续期公司债券(第一期)的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412271641447742",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-27 15:31:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-28 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第四十五次(2025年第一次临时)股东大会文件",
+      "title_ch": "申能股份:申能股份有限公司第四十五次(2025年第一次临时)股东大会文件",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412271641447738",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-27 15:31:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-28 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于召开第四十五次(2025年第一次临时)股东大会的通知",
+      "title_ch": "申能股份:申能股份有限公司关于召开第四十五次(2025年第一次临时)股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412161641312392",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-16 15:31:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-17 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于完成2024年度第六期超短期融资券发行的公告",
+      "title_ch": "申能股份:申能股份有限公司关于完成2024年度第六期超短期融资券发行的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412091641224934",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-09 15:32:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-10 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司第十一届董事会第九次会议决议公告",
+      "title_ch": "申能股份:申能股份有限公司第十一届董事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412031641160804",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006002009002",
+          "column_name": "一般债券发行公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-03 16:10:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-04 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于完成2024年度第五期超短期融资券发行的公告",
+      "title_ch": "申能股份:申能股份有限公司关于完成2024年度第五期超短期融资券发行的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411291641116643",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-29 16:03:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-30 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司投资者交流会议纪要",
+      "title_ch": "申能股份:申能股份有限公司投资者交流会议纪要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411151640910557",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-15 15:31:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-16 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "申能股份:申能股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640595935",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "39492642875413",
+          "market_code": "1",
+          "short_name": "申能股份",
+          "stock_code": "600642"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 15:48:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "申能股份:申能股份有限公司2024年第三季度报告",
+      "title_ch": "申能股份:申能股份有限公司2024年第三季度报告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 200,
+  "last_query_fetched": 200
+}

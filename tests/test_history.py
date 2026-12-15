@@ -305,3 +305,33 @@ def test_frozen_predictions_select_only_pre_start_model_and_reject_unmatured_lab
     (experiment/'report.json').write_text(json.dumps(report))
     with pytest.raises(ValueError,match='not mature'):
         hs.prepare(experiment,data,tmp_path/'bad-signals','2024-01-24')
+
+
+def test_explicit_cn_migration_archives_contract_preserves_other_books(tmp_path):
+    from quantit.paper.history import history_contract
+    from quantit.research.params import write_active_params, load_active_params
+    from scripts.migrate_cn_quality import migrate_history
+    frozen = tmp_path / 'parameters.yaml'
+    write_active_params({'strategies': {'cn_quality_book': {'lookback': 252},
+                                      'us_quality_book': {'lookback': 126}}}, frozen)
+    before = history_contract(tmp_path, '2026-07-01', {}, frozen)
+    (tmp_path / 'protocol.json').write_text(json.dumps(before))
+    (tmp_path / 'cn.json').write_text(json.dumps({'id': 'cn', 'name': 'A股质量',
+                                                'days': [{'day': '2026-10-23', 'equity': 123}]}))
+    migrate_history(tmp_path, {'entry_discount': .2}, 'test')
+    after = json.loads((tmp_path / 'protocol.json').read_text())
+    assert after == history_contract(tmp_path, '2026-07-01', {}, frozen)
+    assert after['strategy_transitions'][0]['effective_from'] == '2026-10-24'
+    assert json.loads((tmp_path / 'version-backups/test/protocol.json').read_text()) == before
+    assert load_active_params(frozen)['strategies']['us_quality_book'] == {'lookback': 126}
+    assert json.loads((tmp_path / 'cn.json').read_text())['days'] == [{'day': '2026-10-23', 'equity': 123}]
+    migrate_history(tmp_path, {'entry_discount': .2}, 'again')
+    assert not (tmp_path / 'version-backups/again').exists()
+
+
+def test_cn_version_boundary_cannot_backfill_old_days(tmp_path):
+    (tmp_path / 'strategy-transitions.json').write_text(json.dumps([
+        {'book': 'cn', 'effective_from': '2026-10-24'}]))
+    days, errors = run_book(tmp_path, 'cn', 'cn', {}, {}, pd.bdate_range('2026-07-01', periods=3),
+                            {}, None, pd.DataFrame(), pd.DataFrame(), '2026-07-01', '2026-07-31', 'test')
+    assert days == [] and errors == []

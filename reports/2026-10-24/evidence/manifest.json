@@ -1,0 +1,35 @@
+{
+  "files": [
+    {
+      "file": "evidence/history-report.json",
+      "sha256": "7d1c0bac7750a5d65995d238d848ca43edb9396379234bbb32d22ec8b860bfc0"
+    },
+    {
+      "file": "evidence/ledger-details.json",
+      "sha256": "93abf4c16d17236e0671142137b6775f0cb277be68427db9757ae58c98ca6fbc"
+    },
+    {
+      "file": "evidence/observatory-series.json",
+      "sha256": "baa28ba1347439a8d77e02357f1c83763a229dde6a2c7aee6317573458be336b"
+    },
+    {
+      "file": "evidence/prices.json",
+      "sha256": "d8d1759260681b50bc36aa97bec43c3cbeb269e396f9b4ca085e64525489899a"
+    },
+    {
+      "file": "evidence/runner-summary.json",
+      "sha256": "6493412ff57ce86e44beda28103ac74ce280f331c3b4dbe88a2ecd2e3abaea65"
+    }
+  ],
+  "feed_manifests": [
+    {
+      "path": "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T220755Z/manifest.json",
+      "sha256": "58e21cf6c70f242cf737a8b5c726f1ce40ab55581374f24d315cfb0c2cd08eb5"
+    },
+    {
+      "path": "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T130306Z/manifest.json",
+      "sha256": "cbb30176a69223a5429b827a017804cd1a980b7f271f3ebeb9902d6272d07494"
+    }
+  ],
+  "script_sha256": "77787e4a58e232c861c8eccf3b2a9140211d448cf324ee4d19ddca4d5a4f355d"
+}
