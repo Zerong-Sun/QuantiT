@@ -15,7 +15,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from typing import Any, List, Literal, Optional
+from typing import Any, List, Optional
 
 import pandas as pd
 from fastapi import FastAPI, HTTPException, Query
@@ -25,12 +25,56 @@ from quantit.analysis.trendlines import polynomial_regression, savitzky_golay, e
 from quantit.paper.books import venue_of
 
 RULE_ID = "poly60_sg41_full_position_v1"
-Method = Literal["poly", "ema", "sma"]
+Method = str
 METHODS = {
     "poly": (RULE_ID, "多项式 60", "因果 SG 41"),
+    "short": ("poly40_sg21_v1", "多项式 40/阶2", "因果 SG 21/阶3"),
     "ema": ("ema_8_30_v1", "EMA 30", "EMA 8"),
     "sma": ("sma_50_200_v1", "SMA 200", "SMA 50"),
 }
+# A is the reference line. B minus A, divided by the close, drives the signal.
+PRESETS = {
+    "poly": "pair_polyreg_60_2_savgol_41_2",
+    "short": "pair_polyreg_40_2_savgol_21_3",
+    "ema": "pair_ema_30_0_ema_8_0",
+    "sma": "pair_sma_200_0_sma_50_0",
+}
+
+
+def pair_spec(method):
+    encoded = PRESETS.get(method, method)
+    line = r"(polyreg|savgol|ema|sma)_([1-9][0-9]{0,2})_([0-5])"
+    match = re.fullmatch("pair_" + line + "_" + line, encoded)
+    if not match:
+        raise HTTPException(422, "无效的趋势线组合")
+    parts = match.groups()
+    lines = []
+    for offset in (0, 3):
+        kind, window, degree = parts[offset:offset+3]
+        w, d = int(window), int(degree)
+        if kind in ("sma", "ema"):
+            valid = 2 <= w <= 250 and d == 0
+            label = f"{kind.upper()} {w}"
+        else:
+            valid = 1 <= d < w and (8 <= w <= 200 if kind == "polyreg" else 5 <= w <= 101 and w % 2 == 1)
+            label = ("多项式" if kind == "polyreg" else "因果 SG") + f" {w}/阶{d}"
+        if not valid:
+            raise HTTPException(422, "窗口或阶数不合法，因果 SG 必须为奇数窗口")
+        lines.append((kind, w, d, label))
+    if lines[0] == lines[1] or (lines[0][2] and lines[0][1:3] == lines[1][1:3]):
+        raise HTTPException(422, "两条线计算结果相同，请调整窗口或阶数")
+    return lines
+
+
+def evaluate_line(close, spec):
+    kind, window, degree, _ = spec
+    if kind == "polyreg":
+        return polynomial_regression(close, window, degree)
+    if kind == "savgol":
+        return savitzky_golay(close, window, degree, causal=True)
+    return (ema if kind == "ema" else sma)(close, window)
+
+
 DEFAULT_ENTRY = 0.015
 DEFAULT_SELL = 0.05
 CACHE_DIR = Path.home() / ".quantit" / "cache" / "watchlist_signals"
@@ -364,7 +408,8 @@ def source_versions(store):
 
 
 def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *, refresh=False, chart=False, method: Method="poly", stamp=None) -> dict[str, Any]:
-    rule_id, slow, fast = METHODS[method]
+    a, b = pair_spec(method)
+    rule_id, slow, fast = METHODS.get(method, (method, a[3], b[3]))
     rule = _rule_meta(entry, sell)
     if method != "poly":
         rule["combo_label"] = fast + " / " + slow
@@ -418,13 +463,11 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
             return base
         base["bars_source"] = bars_source
         close = df["close"].astype(float)
-        if method == "ema":
-            poly, sg = ema(close, 30), ema(close, 8)
-        elif method == "sma":
-            poly, sg = sma(close, 200), sma(close, 50)
-        else:
-            poly = polynomial_regression(close, 60, 2)
-            sg = savitzky_golay(close, 41, 2, causal=True)
+        poly, sg = evaluate_line(close, a), evaluate_line(close, b)
+        if len(close) < max(a[1], b[1]):
+            base["error"] = "指标不足"
+            base["asof"] = _bar_date(df.index[-1])
+            return base
         gap = (sg - poly) / close.where(close > 0)
         valid = gap.replace([float("inf"), -float("inf")], float("nan")).dropna()
         if valid.empty or valid.index[-1] != df.index[-1]:
@@ -649,16 +692,48 @@ def attach_watchlist_signal_routes(app: FastAPI, registry, store=None) -> None:
     from quantit.paper.trend_books import POOL
     trend_pool = [dict(market=market, **item) for market, entries in json.loads(POOL.read_text()).items()
                   for item in entries]
+    blue_pool = json.loads(Path(__file__).with_name("blue_chips.json").read_text())
     scanner = workers["poly"]
     base_pool = set(map(tuple, scanner.universe))
     if store is not None:
         for worker in workers.values():
             worker.universe.extend([r["market"], r["symbol"]] for r in trend_pool
                                    if (r["market"], r["symbol"]) not in base_pool)
+            for r in blue_pool:
+                pair = [r["market"],r["symbol"]]
+                if pair not in worker.universe:
+                    worker.universe.append(pair)
     scanner.positions = getattr(getattr(app.state, "broker", None), "list_positions", None)
     scanner.workers = list(workers.values())
     for worker in scanner.workers:
         worker.stop = scanner.stop
+
+    custom = {}
+    custom_lock = threading.Lock()
+
+    def worker_for(method):
+        if method in workers:
+            return workers[method]
+        pair_spec(method)
+        with custom_lock:
+            if method not in custom:
+                if len(custom) >= 32:
+                    idle = next((k for k,v in custom.items() if not v.running), None)
+                    if idle is None:
+                        raise HTTPException(429, "正在计算其他组合，请稍后重试")
+                    custom.pop(idle)
+                worker = WatchScanner(registry, method, store)
+                worker.stop = scanner.stop
+                worker.universe = scanner.universe
+                custom[method] = worker
+            return custom[method]
+
+    def scope(trend, blue):
+        if trend and blue:
+            raise HTTPException(422, "请选择一个股票池")
+        pool = blue_pool if blue else trend_pool if trend else []
+        allowed = {(r["market"],r["symbol"]) for r in pool} if pool else base_pool
+        return pool, allowed
 
     @app.get("/api/v1/trend-books")
     def trend_books():
@@ -685,27 +760,28 @@ def attach_watchlist_signal_routes(app: FastAPI, registry, store=None) -> None:
             for day, row in frame.iterrows()])
 
     @app.get("/api/v1/watchlist/snapshot")
-    def snapshot(method: Method = "poly", trend: bool = False):
-        scanner = workers[method]
+    def snapshot(method: Method = "poly", trend: bool = False, blue: bool = False):
+        scanner = worker_for(method)
         from quantit.data.daily_store import cutoff
-        allowed = {(r["market"], r["symbol"]) for r in trend_pool} if trend else base_pool
+        pool, allowed = scope(trend, blue)
         dates = {v: str(cutoff(v).date()) for v in ("us","hk","cn")}
         items = [dict(r, stale=r["asof"] < dates[r["market"]]) for r in latest_snapshot(method)
                  if (r["market"], r["symbol"]) in allowed]
         symbols = {sym for _, sym in allowed}
         with scanner.lock:
-            return dict(items=items, pool=trend_pool if trend else [], skipped=scanner.skipped,
+            return dict(items=items, pool=pool, skipped=scanner.skipped,
                         running=scanner.running, done=scanner.done, batch_size=scanner.batch_size,
                         errors={s:e for s,e in scanner.errors.items() if s in symbols}, total=len(allowed))
 
     @app.post("/api/v1/watchlist/refresh")
-    def refresh(failed_only: bool = False, method: Method = "poly", trend: bool = False):
-        scanner = workers[method]
-        scanner.start(failed_only, {(r["market"],r["symbol"]) for r in trend_pool} if trend else base_pool)
+    def refresh(failed_only: bool = False, method: Method = "poly", trend: bool = False, blue: bool = False):
+        scanner = worker_for(method)
+        scanner.start(failed_only, scope(trend, blue)[1])
         return {"running": scanner.running}
 
     @app.get("/api/v1/watchlist/chart")
     def chart(market: str, symbol: str, method: Method = "poly"):
+        pair_spec(method)
         if [market, symbol] not in scanner.universe:
             raise HTTPException(404, "不在观察池")
         return compute_one(registry, market, symbol, DEFAULT_ENTRY, DEFAULT_SELL, chart=True, method=method)

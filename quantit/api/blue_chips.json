@@ -1,0 +1,410 @@
+[
+  {
+    "market": "us",
+    "symbol": "KO",
+    "name": "可口可乐",
+    "sector": "日常消费",
+    "cap": 4019.3,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "PEP",
+    "name": "百事可乐",
+    "sector": "日常消费",
+    "cap": 1891.6,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "PG",
+    "name": "宝洁",
+    "sector": "日常消费",
+    "cap": 4003.3,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "WMT",
+    "name": "沃尔玛",
+    "sector": "零售与餐饮",
+    "cap": 9708.0,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "COST",
+    "name": "好市多",
+    "sector": "零售与餐饮",
+    "cap": 4600.3,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "MCD",
+    "name": "麦当劳",
+    "sector": "零售与餐饮",
+    "cap": 2029.3,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "HD",
+    "name": "家得宝",
+    "sector": "零售与餐饮",
+    "cap": 3389.0,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "LOW",
+    "name": "劳氏",
+    "sector": "零售与餐饮",
+    "cap": 1262.8,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "JNJ",
+    "name": "强生",
+    "sector": "医疗健康",
+    "cap": 6247.9,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "MRK",
+    "name": "默沙东",
+    "sector": "医疗健康",
+    "cap": 3426.4,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "ABBV",
+    "name": "艾伯维公司",
+    "sector": "医疗健康",
+    "cap": 5065.6,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "AMGN",
+    "name": "安进",
+    "sector": "医疗健康",
+    "cap": 2568.4,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "TMO",
+    "name": "赛默飞世尔",
+    "sector": "医疗健康",
+    "cap": 2491.3,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "JPM",
+    "name": "摩根大通",
+    "sector": "银行与支付",
+    "cap": 7809.9,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "BAC",
+    "name": "美国银行",
+    "sector": "银行与支付",
+    "cap": 3054.0,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "WFC",
+    "name": "富国银行",
+    "sector": "银行与支付",
+    "cap": 2219.6,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "AXP",
+    "name": "美国运通",
+    "sector": "银行与支付",
+    "cap": 2012.4,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "V",
+    "name": "Visa",
+    "sector": "银行与支付",
+    "cap": 7992.1,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "MA",
+    "name": "万事达",
+    "sector": "银行与支付",
+    "cap": 5720.6,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "T",
+    "name": "美国电话电报",
+    "sector": "通信服务",
+    "cap": 1519.1,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "VZ",
+    "name": "威瑞森通信",
+    "sector": "通信服务",
+    "cap": 2011.8,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "MSFT",
+    "name": "微软",
+    "sector": "企业服务",
+    "cap": 31798.2,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "IBM",
+    "name": "IBM",
+    "sector": "企业服务",
+    "cap": 2558.9,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "us",
+    "symbol": "CSCO",
+    "name": "思科",
+    "sector": "企业服务",
+    "cap": 4691.9,
+    "date": "2026-12-14"
+  },
+  {
+    "market": "hk",
+    "symbol": "0005.HK",
+    "name": "汇丰控股",
+    "sector": "银行",
+    "cap": 20854.6,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "2388.HK",
+    "name": "中银香港",
+    "sector": "银行",
+    "cap": 4582.2,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "0939.HK",
+    "name": "建设银行",
+    "sector": "银行",
+    "cap": 25440.6,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "1398.HK",
+    "name": "工商银行",
+    "sector": "银行",
+    "cap": 26801.8,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "3988.HK",
+    "name": "中国银行",
+    "sector": "银行",
+    "cap": 18188.9,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "1288.HK",
+    "name": "农业银行",
+    "sector": "银行",
+    "cap": 22381.4,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "3968.HK",
+    "name": "招商银行",
+    "sector": "银行",
+    "cap": 12836.9,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "3328.HK",
+    "name": "交通银行",
+    "sector": "银行",
+    "cap": 7095.6,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "1299.HK",
+    "name": "友邦保险",
+    "sector": "保险",
+    "cap": 7237.6,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "2318.HK",
+    "name": "中国平安",
+    "sector": "保险",
+    "cap": 8995.9,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "2628.HK",
+    "name": "中国人寿",
+    "sector": "保险",
+    "cap": 6173.0,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "2601.HK",
+    "name": "中国太保",
+    "sector": "保险",
+    "cap": 2468.6,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "0941.HK",
+    "name": "中国移动",
+    "sector": "通信服务",
+    "cap": 16932.0,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "0728.HK",
+    "name": "中国电信",
+    "sector": "通信服务",
+    "cap": 4076.6,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "0762.HK",
+    "name": "中国联通",
+    "sector": "通信服务",
+    "cap": 1574.3,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "0788.HK",
+    "name": "中国铁塔",
+    "sector": "通信服务",
+    "cap": 1579.7,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "0002.HK",
+    "name": "中电控股",
+    "sector": "公用事业",
+    "cap": 1961.8,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "0003.HK",
+    "name": "香港中华煤气",
+    "sector": "公用事业",
+    "cap": 1326.7,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "0006.HK",
+    "name": "电能实业",
+    "sector": "公用事业",
+    "cap": 1375.6,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "1038.HK",
+    "name": "长江基建集团",
+    "sector": "公用事业",
+    "cap": 1785.1,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "0836.HK",
+    "name": "华润电力",
+    "sector": "公用事业",
+    "cap": 1003.3,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "1816.HK",
+    "name": "中广核电力",
+    "sector": "公用事业",
+    "cap": 1686.0,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "9633.HK",
+    "name": "农夫山泉",
+    "sector": "日常消费",
+    "cap": 5499.5,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "0066.HK",
+    "name": "港铁公司",
+    "sector": "交通基础设施",
+    "cap": 1906.0,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "0388.HK",
+    "name": "香港交易所",
+    "sector": "交易服务",
+    "cap": 4483.1,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "0001.HK",
+    "name": "长和",
+    "sector": "综合业务",
+    "cap": 2401.4,
+    "date": "2026-12-15"
+  },
+  {
+    "market": "hk",
+    "symbol": "0700.HK",
+    "name": "腾讯控股",
+    "sector": "互联网服务",
+    "cap": 31398.8,
+    "date": "2026-12-15"
+  }
+]

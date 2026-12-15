@@ -860,6 +860,15 @@ OBSERVATION_PRESETS: List[Dict[str, Any]] = [
         "selection": [{"id": "sma", "params": {"fast": 50, "slow": 200}}],
     },
     {
+        "id": "polyreg_40_2_savgol_21_3",
+        "name": "多项式 40/阶2 + 因果 SG 21/阶3",
+        "note": "只使用截至当日的收盘价，仅供观察。",
+        "selection": [
+            {"id": "polyreg", "params": {"window": 40, "degree": 2}},
+            {"id": "savgol", "params": {"window": 21, "degree": 3, "causal": 1}},
+        ],
+    },
+    {
         "id": "polyreg_60_2_savgol_41_2",
         "name": "多项式 60/阶2 + SG 41/阶2",
         "note": "观察组合。多项式回归 60/阶2 配因果 Savitzky-Golay 41/阶2。只用于看图，不接入下单。",
@@ -926,6 +935,11 @@ def compute_selection(
                 slow = int(_param(params, "slow", 20 if ind_id != "hma" else 16))
                 fn = {"sma": sma, "ema": ema, "wma": wma, "hma": hma, "kama": kama}[ind_id]
                 s_fast = fn(close, fast)
+                if params.get("single") == 1:
+                    series_out.append({"id": f"{ind_id}_{fast}", "indicator_id": ind_id,
+                                       "label": f"{meta['name']} {fast}", "pane": pane,
+                                       "color": next_color(), "points": _series_points(times, s_fast)})
+                    continue
                 s_slow = fn(close, slow)
                 c1, c2 = next_color(), next_color()
                 series_out.append({"id": f"{ind_id}_{fast}", "indicator_id": ind_id, "label": f"{meta['name']} {fast}", "pane": pane, "color": c1, "points": _series_points(times, s_fast)})

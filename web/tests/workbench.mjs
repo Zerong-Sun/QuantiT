@@ -45,6 +45,38 @@ try {
   await open("/indices", "canvas");
   await open("/watchlist", "tbody tr");
   assert.equal(await page.locator("tbody tr").count(), 123);
+  await page.getByLabel("观察范围").selectOption("blue");
+  await page.locator("tbody tr").nth(50).waitFor();
+  assert.equal(await page.locator("tbody tr").count(), 51);
+  await page.getByLabel("市场", {exact:true}).selectOption("us");
+  assert.equal(await page.locator("tbody tr").count(), 24);
+  await page.getByLabel("市场", {exact:true}).selectOption("hk");
+  assert.equal(await page.locator("tbody tr").count(), 27);
+  await page.getByLabel("主营行业").selectOption({label:"银行"});
+  assert.ok(await page.locator("tbody tr").count() > 0);
+  await page.getByLabel("市场", {exact:true}).selectOption("");
+  await page.getByLabel("主营行业").selectOption("");
+  await page.getByLabel("多项式 40/阶2 + 因果 SG 21/阶3").check();
+  await page.locator("tbody button").first().click();
+  await page.locator(".watch-detail").getByText("因果 SG 21/阶3", {exact:true}).waitFor();
+  await page.locator(".pair-builder summary").click();
+  await page.getByLabel("比较线 B窗口").fill("22");
+  assert.ok(await page.getByText("加入并刷新").isDisabled());
+  await page.getByLabel("比较线 B窗口").fill("23");
+  await page.getByLabel("基准线 A类型").selectOption("ema");
+  await page.getByLabel("基准线 A窗口").fill("36");
+  const saved = page.waitForResponse(r => r.url().includes("refresh?method=pair_ema_36_0_savgol_23_3"));
+  await page.getByText("加入并刷新").click();
+  assert.ok((await saved).ok());
+  await page.locator("tbody button").first().click();
+  await page.locator(".watch-detail").getByText("因果 SG 23/阶3", {exact:true}).waitFor();
+  const custom = page.waitForRequest(req => req.url().endsWith("/trendlines/compute"));
+  await page.getByRole("button", {name:"进入模拟交易",exact:true}).click();
+  assert.deepEqual((await custom).postDataJSON().selection, [
+    {id:"ema",params:{fast:36,single:1}}, {id:"savgol",params:{window:23,degree:3,causal:1}}
+  ]);
+  await open("/watchlist", "tbody tr");
+  await page.getByRole("button", {name:"移除EMA 36 + 因果 SG 23/阶3"}).click();
   await page.getByLabel("观察范围").selectOption("trend");
   await page.locator("tbody tr").nth(59).waitFor();
   await page.getByLabel("EMA 8 / 30").check();

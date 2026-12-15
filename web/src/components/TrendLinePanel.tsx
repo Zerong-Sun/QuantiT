@@ -1,4 +1,5 @@
 
+import { deskSelection, pairLabel } from "./WatchPair";
 import { useEffect, useMemo, useState } from "react";
 import type { CrossEvent, OverlaySeries } from "./KLineChart";
 
@@ -116,6 +117,7 @@ export function TrendLinePanel({
   watchPreset?: string;
   onResult: (result: ComputeResult | null, selection: TrendSelectionItem[]) => void;
 }) {
+  const [custom, setCustom] = useState(watchPreset.startsWith("pair_"));
   const [catalog, setCatalog] = useState<Catalog | null>(null);
   const [enabled, setEnabled] = useState<Record<string, boolean>>({});
   const [params, setParams] = useState<Record<string, Record<string, number>>>({});
@@ -157,10 +159,11 @@ export function TrendLinePanel({
 
   const selection = useMemo(() => {
     if (!catalog) return [] as TrendSelectionItem[];
+    if (custom) return deskSelection(watchPreset);
     return catalog.indicators
       .filter((ind) => enabled[ind.id])
       .map((ind) => ({ id: ind.id, params: params[ind.id] ?? defaultsFor(ind) }));
-  }, [catalog, enabled, params]);
+  }, [catalog, enabled, params, custom, watchPreset]);
 
   useEffect(() => {
     if (!catalog || !symbol) {
@@ -235,6 +238,13 @@ export function TrendLinePanel({
   if (!catalog) {
     return <div className="trend-panel">{error ? <p role="alert">{error}</p> : <p className="hint">正在加载趋势线目录…</p>}</div>;
   }
+
+  if (custom) return <div className="trend-panel">
+    <strong>{pairLabel(watchPreset)}</strong>
+    <button onClick={() => setCustom(false)}>切换到手动设置</button>
+    {busy && <p>计算中…</p>}{error && <p role="alert">{error}</p>}
+    {warnings.map(w => <p key={w}>{w}</p>)}
+  </div>;
 
   return (
     <div className="trend-panel">

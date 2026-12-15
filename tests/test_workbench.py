@@ -305,3 +305,44 @@ def test_skip_only_unchanged_watch_rows(setup, monkeypatch):
             break
         time.sleep(.01)
     assert not scanner.running and not scanner.errors
+
+
+@pytest.mark.parametrize("method", [
+    "pair_polyreg_40_2_savgol_20_3", "pair_polyreg_40_2_savgol_21_0",
+    "pair_sma_1000_0_ema_30_0", "pair_sma_30_0_sma_30_0",
+    "pair_polyreg_21_3_savgol_21_3", "pair_ema_8_1_sma_5_0",
+])
+def test_invalid_combinations_rejected(setup, method):
+    client = setup[0]
+    root = "/api/v1/watchlist/"
+    assert client.get(root+"snapshot", params={"method": method}).status_code == 422
+    assert client.post(root+"refresh", params={"method": method}).status_code == 422
+
+
+def test_short_preset_and_custom_gap(setup):
+    client, frame, _ = setup
+    frame["close"] = 100 + 5*np.sin(np.arange(len(frame))*.3)
+    root = "/api/v1/watchlist/"
+    params = {"market":"cn", "symbol":"000333.SZ"}
+    short = client.get(root+"chart", params=dict(params, method="short")).json()
+    ref = watch.polynomial_regression(frame.close, 40, 2)
+    sg = watch.savitzky_golay(frame.close, 21, 3, causal=True)
+    assert short["gap"] == pytest.approx(((sg-ref)/frame.close).iloc[-1])
+    assert [x["label"] for x in short["series"]] == ["多项式 40/阶2", "因果 SG 21/阶3"]
+    for method in ("pair_ema_36_0_savgol_23_3", "pair_savgol_23_3_ema_36_0"):
+        result = watch.compute_one(client.app.state.scanner.registry, "cn", "000333.SZ",
+                                   .015, .05, method=method, refresh=True)
+        expected = (watch.savitzky_golay(frame.close,23,3,causal=True)-watch.ema(frame.close,36))/frame.close
+        assert result["gap"] == pytest.approx(expected.iloc[-1] * (1 if method.startswith("pair_ema") else -1))
+        assert client.get(root+"snapshot", params={"method":method}).json()["items"][0]["rule_id"] == method
+
+
+def test_blue_chips_have_dated_cap_and_sector(setup):
+    client = setup[0]
+    root = "/api/v1/watchlist/snapshot"
+    data = client.get(root+"?blue=true").json()
+    assert data["total"] == len(data["pool"]) == 51
+    assert sum(x["market"] == "us" for x in data["pool"]) == 24
+    assert sum(x["market"] == "hk" for x in data["pool"]) == 27
+    assert all(x["cap"] >= 1000 and x["date"] and x["sector"] and x["name"] for x in data["pool"])
+    assert client.get(root+"?blue=true&trend=true").status_code == 422

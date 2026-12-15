@@ -486,3 +486,13 @@ tbody tr:hover { background: #f8faf9; }
 .trend-books table, .book-ledger table { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .trend-books .ledger-table, .book-ledger .ledger-table { max-width: 100%; }
 .trend-books th, .book-ledger th { position: sticky; top: 0; background: #f1f6f4; }
+
+.watch-page .watch-rule { padding: 10px 14px; background: #edf5f1; color: #285445; border-radius: 8px; line-height: 1.7; font-size: 13px; }
+.pair-builder { background: white; border: 1px solid var(--line); border-radius: 9px; padding: 12px 16px; margin-bottom: 12px; }
+.pair-builder summary { color: #17634e; font-weight: 600; }
+.pair-lines { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(420px,100%),1fr)); gap: 12px; margin-top: 14px; }
+.line-editor, .pair-choice { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.line-editor input, .line-editor select { border: 1px solid #ccdbd4; border-radius: 6px; background: white; padding: 7px; }
+.line-editor input { width: 74px; }
+.watch-page select { max-width: 100%; }
+.pair-choice label { display: inline-flex; align-items: center; gap: 4px; }
