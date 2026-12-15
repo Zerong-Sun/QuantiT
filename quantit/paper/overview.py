@@ -219,16 +219,16 @@ def build_overview(broker: PaperBroker, *, daily_store=None) -> dict[str, Any]:
         market_id, symbol, adapter = item
         if daily_store is not None:
             venue = venue_of(market_id)
-            local = daily_store.read(venue, symbol)
+            local = daily_store.read(venue, symbol, limit=45)
             if local is not None and local.index[-1] >= pd.Timestamp(now).normalize() - pd.Timedelta(days=4):
-                return market_id, symbol, local.tail(45)
+                return market_id, symbol, local
             # Old derivative quotes cannot price a current position. Do not hold
             # the entire overview open waiting for expired contracts.
             if asset_class(venue, symbol) in {"option", "warrant"}:
                 return market_id, symbol, _cached_frame(symbol)
         return market_id, symbol, _load_frame(adapter, symbol, now)
 
-    workers = min(8, max(1, len(jobs)))
+    workers = min(2 if daily_store is not None else 8, max(1, len(jobs)))
     loaded: list[tuple[str, str, pd.DataFrame | None]] = []
     if jobs:
         pool = ThreadPoolExecutor(max_workers=workers)

@@ -119,6 +119,7 @@ def test_store_dedup_fallback_and_source_isolation(tmp_path, monkeypatch):
     store.save("us","JNJ","second","qfq",frame.iloc[:1])
     store.save("us","JNJ","other","separate",frame.iloc[:1] * 5)
     assert store.read("us","JNJ").close.tolist() == [2.,3.]
+    assert store.read("us","JNJ",limit=1).close.tolist() == [3.]
     assert len(store.summary()) == 2
     assert store.read("hk","JNJ") is None
 

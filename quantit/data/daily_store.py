@@ -78,15 +78,15 @@ class DailyStore:
             db.execute("INSERT OR REPLACE INTO coverage VALUES(?,?,?,?,?,?,?,datetime('now'))",
                        (*keys, basis, days[0], days[-1], len(days)))
 
-    def read(self, venue, symbol, minimum=1):
+    def read(self, venue, symbol, minimum=1, *, limit=-1):
         with closing(self.connect()) as db:
             row = db.execute("""SELECT source,basis,updated FROM coverage WHERE venue=? AND symbol=? AND n>=?
                               ORDER BY last_day DESC,n DESC LIMIT 1""", (venue,symbol,minimum)).fetchone()
             if not row:
                 return None
             frame = pd.read_sql_query("""SELECT day,open,high,low,close,volume FROM daily
-                WHERE venue=? AND symbol=? AND source=? ORDER BY day""", db, params=(venue,symbol,row[0]),
-                index_col="day", parse_dates=["day"])
+                WHERE venue=? AND symbol=? AND source=? ORDER BY day DESC LIMIT ?""", db, params=(venue,symbol,row[0],limit),
+                index_col="day", parse_dates=["day"]).iloc[::-1]
             frame.attrs.update(source=row[0], basis=row[1], updated=row[2])
             return frame
 
