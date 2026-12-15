@@ -32,7 +32,18 @@ def _bars_frame(adapter, symbol: str, interval: str, start: str, end: str) -> pd
         start_ts = pd.Timestamp("2000-01-01")
     else:
         start_ts = end_ts - pd.Timedelta(days=365)
-    return adapter.fetch_bars(symbol, interval, start_ts, end_ts)
+    try:
+        return adapter.fetch_bars(symbol, interval, start_ts, end_ts)
+    except ValueError:
+        if interval != "1d" or start or end:
+            raise
+        from quantit.api.watchlist_signals import _load_history_bars, _drop_unfinished
+        df, _ = _load_history_bars(adapter.normalize_symbol(symbol))
+        if df is None:
+            raise
+        df = _drop_unfinished(adapter, df)
+        df.attrs["saved"] = True
+        return df
 
 
 def attach_trendline_routes(app: FastAPI, registry) -> None:
@@ -64,6 +75,8 @@ def attach_trendline_routes(app: FastAPI, registry) -> None:
                 if item["id"] in catalog["default_selection"]
             ]
         result = compute_selection(df, selection, interval=body.interval)
+        if df.attrs.get("saved"):
+            result.setdefault("warnings", []).append(f"使用已保存日线，截至 {df.index[-1].date()}")
         result["market"] = body.market
         result["symbol"] = body.symbol
         result["interval"] = body.interval

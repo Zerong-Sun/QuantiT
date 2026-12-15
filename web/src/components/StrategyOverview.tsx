@@ -34,12 +34,12 @@ export function StrategyOverview({ markets, accounts, runner, onOpen, onResearch
   const complete = books.filter((b) => runner?.recovery?.[b.id]?.status === "complete").length;
   return <main className="overview-page">
     <div className="page-heading">
-      <div><p className="eyebrow">STRATEGY MONITOR</p><h1>策略总览</h1>
+      <div><p className="eyebrow">STRATEGY MONITOR</p><h1>运行总览</h1>
         <p>先看运行状态，再进入账户查看行情、持仓和执行记录。</p></div>
       <span className="environment-label">模拟交易 · 资金按账户隔离</span>
     </div>
     <div className="overview-metrics">
-      <div><span>独立策略</span><strong>{books.length || "—"}</strong><small>另有因子账户与模型策略实验</small></div>
+      <div><span>模拟账户</span><strong>{books.length || "—"}</strong><small>自动调度 {runner?.auto_books?.length ?? "—"} · 本轮已评估 {runner ? Object.values(runner.books ?? {}).filter(b => b.state === "evaluated").length : "—"}</small></div>
       <div><span>历史恢复完成</span><strong>{runner ? complete : "—"}</strong><small>按各市场完整交易日补跑</small></div>
       <div><span>需要关注</span><strong className={blocked ? "warning-text" : ""}>{runner ? blocked : "—"}</strong><small>阻塞账户不影响其他策略</small></div>
     </div>

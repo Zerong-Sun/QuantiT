@@ -74,7 +74,7 @@ export function IndicesPage() {
   const meta = useMemo(() => list.find((x) => x.id === selected) ?? null, [list, selected]);
 
   return (
-    <div className="indices-page">
+    <main className="indices-page">
       <header className="indices-hero">
         <div>
           <p className="eyebrow">BENCHMARKS</p>
@@ -132,6 +132,6 @@ export function IndicesPage() {
           ) : null}
         </section>
       </div>
-    </div>
+    </main>
   );
 }

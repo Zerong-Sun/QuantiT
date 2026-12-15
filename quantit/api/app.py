@@ -122,7 +122,10 @@ def create_app(
             closeloop_worker.start_background()
         if owned and os.environ.get("QUANTIT_OBSERVATORY", "1") != "0":
             observatory.start()
+        if owned and os.environ.get("QUANTIT_WATCHLIST", "1") != "0":
+            _app.state.scanner.schedule()
         yield
+        _app.state.scanner.stop.set()
         observatory.stop()
         runner.stop()
         closeloop_worker.stop()
@@ -142,13 +145,38 @@ def create_app(
     attach_closeloop_routes(app, broker, closeloop_worker)
     attach_history_routes(app)
     attach_observatory_routes(app, observatory)
-    attach_trendline_routes(app, registry)
+    display = registry
+    store = None
+    if owned:
+        from quantit.data.daily_store import DailyStore, display_registry
+        store = DailyStore()
+        display = display_registry(registry, store)
+
+        @app.get("/api/v1/data/coverage")
+        def coverage():
+            return {"sources": store.summary()}
+
+        @app.get("/api/v1/data/compare")
+        def compare_signals(market: str, symbol: str, horizon: int = 5):
+            from quantit.research.trend_screen import compare
+            if market not in ("us", "hk", "cn"):
+                raise HTTPException(400, "请选择美股、港股或 A 股")
+            try:
+                canonical = display.get(market).normalize_symbol(symbol)
+                frame = store.read(market, canonical, minimum=300)
+                if frame is None:
+                    raise ValueError("本地库暂无足够日线，请先在工作台查看该标的")
+                return compare(frame, horizon)
+            except ValueError as exc:
+                raise HTTPException(400, str(exc)) from exc
+
+    attach_trendline_routes(app, display)
     attach_instrument_profile_routes(app, registry)
-    attach_watchlist_signal_routes(app, registry)
+    attach_watchlist_signal_routes(app, display)
 
     def _adapter(market_id: str):
         try:
-            return registry.get(venue_of(market_id))
+            return display.get(venue_of(market_id))
         except KeyError as exc:
             raise HTTPException(status_code=404, detail=str(exc)) from exc
 
@@ -384,7 +412,7 @@ def create_app(
 
     @app.get("/api/v1/portfolio", response_model=PortfolioOut)
     def portfolio() -> PortfolioOut:
-        return PortfolioOut(**build_overview(broker))
+        return PortfolioOut(**build_overview(broker, daily_store=store))
 
     @app.post("/api/v1/orders", response_model=OrderOut)
     def place_order(body: OrderIn) -> OrderOut:

@@ -163,6 +163,7 @@ export function TrendLinePanel({
       return;
     }
     if (!selection.length) {
+      setBusy(false); setWarnings([]); setError("");
       onResult({ series: [], crosses: [], warnings: [] }, selection);
       setDrawn([]);
       return;

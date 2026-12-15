@@ -186,7 +186,7 @@ def _marked(market_id: str, qty: dict[str, int], prices: dict[str, float]) -> fl
     return total
 
 
-def build_overview(broker: PaperBroker) -> dict[str, Any]:
+def build_overview(broker: PaperBroker, *, daily_store=None) -> dict[str, Any]:
     now = broker.now()
     starts = _period_starts(now)
     accounts = broker.list_accounts()
@@ -217,6 +217,15 @@ def build_overview(broker: PaperBroker) -> dict[str, Any]:
 
     def _job(item: tuple[str, str, Any]) -> tuple[str, str, pd.DataFrame | None]:
         market_id, symbol, adapter = item
+        if daily_store is not None:
+            venue = venue_of(market_id)
+            local = daily_store.read(venue, symbol)
+            if local is not None and local.index[-1] >= pd.Timestamp(now).normalize() - pd.Timedelta(days=4):
+                return market_id, symbol, local.tail(45)
+            # Old derivative quotes cannot price a current position. Do not hold
+            # the entire overview open waiting for expired contracts.
+            if asset_class(venue, symbol) in {"option", "warrant"}:
+                return market_id, symbol, _cached_frame(symbol)
         return market_id, symbol, _load_frame(adapter, symbol, now)
 
     workers = min(8, max(1, len(jobs)))

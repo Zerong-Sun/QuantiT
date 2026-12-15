@@ -53,9 +53,14 @@ export function PortfolioPage() {
   }
 
   useEffect(() => {
-    load();
-    const timer = window.setInterval(() => load({ quiet: true }).catch(() => undefined), 15_000);
-    return () => window.clearInterval(timer);
+    let active = true;
+    let timer: number;
+    async function refresh(first = false) {
+      if (!document.hidden) await load({quiet: !first});
+      if (active) timer = window.setTimeout(refresh, 60000);
+    }
+    void refresh(true);
+    return () => { active = false; window.clearTimeout(timer); };
   }, []);
 
   const book: PortfolioBook | undefined = data?.books.find((b) => b.market_id === market) ?? data?.books[0];
@@ -125,7 +130,7 @@ export function PortfolioPage() {
             </div>
           </div>
         ) : (
-          <p className="empty">暂无账户数据。</p>
+          <p className="empty">{loading ? "正在核对本地持仓和价格…" : "暂无账户数据。"}</p>
         )}
         {error ? <p className="banner error">{error}</p> : null}
         {book?.valuation_complete === false ? (

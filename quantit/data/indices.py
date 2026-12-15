@@ -213,11 +213,30 @@ def _is_cn_index(symbol: str) -> bool:
     return symbol.endswith((".SS", ".SZ")) and symbol[:3] in {"000", "399"}
 
 
+US_SINA = {"^GSPC": ".INX", "^IXIC": ".IXIC", "^NDX": ".NDX", "^DJI": ".DJI"}
+
+
+def _ak_sina_us_index(symbol):
+    import akshare as ak
+    raw = ak.index_us_stock_sina(symbol=US_SINA[symbol])
+    return _normalize_ohlcv(raw.set_index("date"))
+
+
 def _fetch_symbol(symbol: str, start: str, end: str, prefer: str = "yahoo") -> Tuple[pd.DataFrame, List[str]]:
     notes: List[str] = []
     attempts = []
-    if symbol.upper() == "^HSTECH":
-        attempts.append(("akshare-sina", lambda: _ak_sina_hk_index("HSTECH")))
+    import time
+    cached = _read_index_cache(symbol)
+    path = _cache_path(symbol)
+    if not cached.empty and path.exists() and time.time() - path.stat().st_mtime < 900:
+        subset = _slice(cached, start, end)
+        if len(subset) >= 5:
+            return subset, [f"{symbol} 本地指数缓存，截至 {subset.index[-1].date()}"]
+    if symbol in US_SINA:
+        attempts.append(("akshare-sina", lambda: _ak_sina_us_index(symbol)))
+        attempts.append(("yahoo", lambda: _yahoo_history(symbol, start, end)))
+    elif symbol.upper() in {"^HSTECH", "^HSI"}:
+        attempts.append(("akshare-sina", lambda: _ak_sina_hk_index(symbol[1:])))
         attempts.append(("yahoo", lambda: _yahoo_history(symbol, start, end)))
     elif _is_cn_index(symbol):
         attempts.append(("akshare-sina", lambda: _ak_sina_cn_index(symbol)))
@@ -238,16 +257,17 @@ def _fetch_symbol(symbol: str, start: str, end: str, prefer: str = "yahoo") -> T
             continue
         if len(df) > len(best):
             best, best_src = df, name
+        if len(df) >= 5 and not cached.empty and cached.index.min() <= df.index.min():
+            break
         if len(df) >= 5 and df.index.min() <= pd.Timestamp(start) + pd.Timedelta(days=10):
             break
         if len(df) >= 5:
             # Keep, but try other sources in case they reach further back.
             continue
 
-    cached = _read_index_cache(symbol)
     if len(best) >= 5:
         if not cached.empty:
-            merged = pd.concat([cached, best]).sort_index()
+            merged = pd.concat([cached, best]).sort_index(kind="stable")
             merged = merged[~merged.index.duplicated(keep="last")]
             best = _normalize_ohlcv(merged)
         _write_index_cache(symbol, best)

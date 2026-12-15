@@ -461,3 +461,17 @@ tbody tr:hover { background: #f8faf9; }
 .obs-watchlist-table td.sig-sell { color: #b44e43; font-weight: 600; }
 .obs-watchlist-table td.sig-none { color: #6a7670; }
 .obs-watchlist-table td.sig-basis { max-width: 420px; white-space: normal; font-size: 11px; line-height: 1.45; color: #4a5650; }
+
+.subpages, .watch-tools { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.subpages { padding:8px clamp(12px,3vw,40px); background:white; border-bottom:1px solid #dce4e1; }
+.subpages button { background:transparent; color:#526762; border:0; padding:8px 14px; }
+.subpages button[aria-current] { background:#e6f4ed; color:#135a40; font-weight:650; }
+.watch-tools { margin:16px 0; }
+.watch-tools select, .watch-tools input { padding:8px; border:1px solid #cedbd6; border-radius:6px; background:white; color:#20382f; }
+.watch-tools span { margin-left:auto; color:#526762; }
+.watch-page .obs-watchlist-table-wrap { max-height:65vh; background:white; }
+.watch-page .obs-watchlist-table td { font-size:13px; padding:9px 10px; }
+.watch-page summary { cursor:pointer; }
+.watch-detail { background:white; padding:12px 18px; border:1px solid #dce4e1; border-radius:10px; margin:16px 0; }
+.watch-detail .chart-host { height:360px; }
+.watch-detail strong { margin-right:auto; }

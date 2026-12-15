@@ -51,9 +51,9 @@ export function StrategyDesk({
               {selected.class_name} · {selected.horizon}
               {selected.book_id === market || selected.markets.includes(market)
                 ? selected.book_id
-                  ? ` · live on ${selected.book_id}`
-                  : " · applies to this market"
-                : " · other market"}
+                  ? ` · 关联账户 ${selected.book_id}`
+                  : " · 适用于当前市场"
+                : " · 其他市场"}
             </p>
           </div>
         </header>

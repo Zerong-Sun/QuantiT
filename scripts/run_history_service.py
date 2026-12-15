@@ -24,7 +24,8 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
-from quantit.paper.history_data import atomic_json, download, request_symbols
+from quantit.paper.history_data import atomic_json, download, request_symbols, cn_symbol, digest
+from closeloop.data.listing_events import DELISTED
 
 STOP = threading.Event()
 
@@ -74,6 +75,59 @@ def command(root: Path, argv: list[str], stage: str):
                     child.wait()
 
 
+def require_download(feed_info):
+    rows = feed_info["symbols"]
+    if not rows or all("error" in r for r in rows.values()):
+        reason = next((r["error"] for r in rows.values() if r.get("error")), "行情为空")
+        raise RuntimeError(f"本次 0/{len(rows)} 个标的下载成功，保留上次历史，稍后重试。{reason}")
+
+
+def download_cycle(feed, symbols, start, end):
+    """Probe a small batch before fan-out. Keep frozen execution sources intact."""
+    import pandas as pd
+    active = dict(symbols)
+    retired = {}
+    for code, cutoff in DELISTED.items():
+        symbol = cn_symbol(code)
+        if end >= cutoff and symbol in active:
+            retired[symbol] = cutoff
+            del active[symbol]
+    probe = {s: v for s, v in active.items() if v == "macro"}
+    if not probe:
+        probe = dict(list(active.items())[:1])
+    report = download(feed, probe, start, end)
+    require_download(report)
+    if probe != active:
+        remaining = {s: v for s, v in active.items() if s not in probe}
+        rest = download(feed, remaining, start, end)
+        require_download(rest)
+        report["symbols"].update(rest["symbols"])
+    for symbol, cutoff in retired.items():
+        # Only a hash-verified earlier snapshot may supply the historical segment.
+        info = {"venue": "cn", "error": "Missing pre-delisting archive"}
+        for path in sorted(feed.parent.glob(f"*/{symbol}.parquet"), reverse=True):
+            manifest = path.parent / "manifest.json"
+            if path.parent == feed or not manifest.exists():
+                continue
+            meta = json.loads(manifest.read_text())["symbols"].get(symbol, {})
+            if meta.get("sha256") != digest(path):
+                continue
+            frame = pd.read_parquet(path)
+            frame = frame[frame.index < pd.Timestamp(cutoff)]
+            if frame.empty or frame.index.min() > pd.Timestamp(start):
+                continue
+            target = feed / path.name
+            frame.to_parquet(target)
+            info = dict(venue="cn", file=target.name, sha256=digest(target), rows=len(frame),
+                        first=str(frame.index.min().date()), last=str(frame.index.max().date()),
+                        delisted=cutoff, archived_from=str(path), source_sha256=meta["sha256"])
+            break
+        report["symbols"][symbol] = info
+    feed.mkdir(parents=True, exist_ok=True)
+    atomic_json(feed / "manifest.json", report)
+    return report
+
+
 def cycle(root: Path, config: dict, *, now: datetime | None = None):
     import pandas as pd
 
@@ -91,7 +145,8 @@ def cycle(root: Path, config: dict, *, now: datetime | None = None):
     feed = root/'feeds'/version
     status(root,'running',stage='下载收盘行情')
     panel = pd.read_parquet(Path(config['source_data'])/'panel.parquet')
-    feed_info = download(feed,request_symbols(panel),config['start'],end)
+    feed_info = download_cycle(feed,request_symbols(panel),config['start'],end)
+    require_download(feed_info)
     signals = Path(state.get('signals',config['signals']))
     model_issue = None
     cn_info = feed_info['symbols'].get('510300.SS',{})

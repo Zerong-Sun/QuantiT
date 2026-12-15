@@ -11,6 +11,7 @@ from pathlib import Path
 import lightgbm as lgb
 import pandas as pd
 
+from closeloop.data.listing_events import DELISTED
 from closeloop.model.experiment import atomic_json, build_features, file_hash
 
 
@@ -56,6 +57,9 @@ def prepare(experiment: Path, data_dir: Path, destination: Path, start: str) -> 
             scores = (panel["close"] / panel["close"].shift(lookback) - 1).shift(1)
             scores = scores.where(panel["volume"].shift(1) > 0).loc[start:]
             model_info = {"rule": name, "lookback": lookback}
+        for code, cutoff in DELISTED.items():
+            if code in scores:
+                scores.loc[scores.index >= pd.Timestamp(cutoff), code] = float("nan")
         scores.to_parquet(destination / f"{name}.parquet")
         contracts[name] = {"name": strategy["name"], "portfolio": cfg, "model": model_info}
     result = {"start": start, "data_asof": str(calendar[-1].date()),

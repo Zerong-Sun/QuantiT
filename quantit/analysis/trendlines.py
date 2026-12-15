@@ -164,13 +164,17 @@ def linear_regression(close: pd.Series, window: int = 20) -> pd.Series:
 def polynomial_regression(close: pd.Series, window: int = 40, degree: int = 2) -> pd.Series:
     w = int(window)
     deg = max(1, min(int(degree), w - 1))
-    x = np.arange(w, dtype=float)
-
-    def _calc(y: np.ndarray) -> float:
-        coef = np.polyfit(x, y, deg)
-        return float(np.polyval(coef, w - 1))
-
-    return _finite(close).rolling(w, min_periods=w).apply(_calc, raw=True)
+    # The endpoint fit is a fixed linear combination of the trailing values.
+    # A centered design keeps the Vandermonde system well conditioned.
+    if w < 2:
+        raise ValueError("Polynomial window must be at least two")
+    design = np.vander(np.linspace(-1., 1., w), deg + 1)
+    weights = design[-1] @ np.linalg.pinv(design)
+    values = _finite(close).to_numpy(dtype=float)
+    result = np.full(len(values), np.nan)
+    if len(values) >= w:
+        result[w-1:] = np.correlate(values, weights, mode="valid")
+    return pd.Series(result, index=close.index, name=close.name)
 
 
 def savitzky_golay(close: pd.Series, window: int = 21, degree: int = 3, causal: bool = True) -> pd.Series:
