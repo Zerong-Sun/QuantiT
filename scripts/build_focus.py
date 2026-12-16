@@ -46,7 +46,9 @@ def decisions(score, flags, month, previous):
         raise ValueError("Missing signal or observation month")
     current = score.loc[month].where(flags.loc[month])
     old = pd.Series(previous, dtype=float).reindex(current.index, fill_value=0)
-    if set(previous) - set(current.dropna().index):
+    # A name that loses signal eligibility can still be sold at a verified open.
+    available = flags.loc[month].reindex(current.index, fill_value=False)
+    if set(previous) - set(available[available].index):
         raise ValueError("Review unavailable prior holdings")
     target = weights(current, old, flags.loc[month])
     eligible = current.dropna().index
@@ -203,6 +205,8 @@ def build(month, commit):
         json.dumps(dict(items=items, notes=notes), ensure_ascii=False, allow_nan=False)
     )
     dest.with_suffix(".tmp").replace(dest)
+    from scripts.update_focus import refresh
+    refresh()
 
 
 if __name__ == "__main__":

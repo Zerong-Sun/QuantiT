@@ -69,6 +69,12 @@ try {
       await card.click();
       assert.equal(await card.getAttribute("aria-pressed"),"true");
       await root.getByText(/影子研究目标/).waitFor();
+      if (process.env.QUANTIT_REQUIRE_NEXT==="1") {
+        await root.getByText("扩展研究",{exact:true}).waitFor();
+        const meter=root.getByLabel("已核实月度换仓");
+        assert.equal(await meter.getAttribute("max"),"12");
+        assert.ok(Number(await meter.getAttribute("value"))>=0);
+      }
       const variants = root.locator(".fl-variants button");
       assert.ok(await variants.count()>0);
       for (const variant of await variants.all()) {

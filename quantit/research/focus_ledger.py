@@ -96,6 +96,11 @@ def settle(path, month, model, prices, asof):
         if marks[0] >= marks[1]:
             raise ValueError("Overlapping price dates")
         result = {"dates": [str(t.date()) for t in marks]}
+        if month != FIRST:
+            prior = db.execute("SELECT raw FROM settlements WHERE month=? AND model=?",
+                               (str(month-1),model)).fetchone()
+            if not prior or json.loads(prior[0])["dates"][1] != result["dates"][0]:
+                raise ValueError("Missing prior settlement or inconsistent opening mark")
         rate = COST[MODELS[model]]
         for key, w in book.items():
             pair = prices.loc[marks, list(w)]
@@ -111,3 +116,19 @@ def settle(path, month, model, prices, asof):
             (str(month), model, json.dumps(result, allow_nan=False)),
         )
         return result
+
+
+def progress(months, history):
+    """Only adjacent, verified decision pairs count toward review eligibility."""
+    ordered = [pd.Period(m, freq="M") for m in months]
+    if not ordered or ordered[0] != FIRST or any(b != a+1 for a,b in zip(ordered,ordered[1:])):
+        raise ValueError("Decision history has a gap")
+    expected = [str(m) for m in ordered[:-1]]
+    actual = [row["month"] for row in history]
+    if actual != expected[:len(actual)]:
+        raise ValueError("Settlements must follow consecutive decisions")
+    for left, right in zip(history,history[1:]):
+        if left["dates"][1] != right["dates"][0]:
+            raise ValueError("Non-contiguous opening marks")
+    return dict(decisions=len(ordered), completed=len(actual), required=12,
+                pending=expected[len(actual):], ready=len(actual)>=12)

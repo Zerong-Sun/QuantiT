@@ -10,14 +10,17 @@ import pandas as pd
 
 from quantit.research.factor_lab import local_panel
 from quantit.research.factor_mining import candidates, ranks, select
-from quantit.research.focus_ledger import MODELS, previous, record, settle
-from scripts.build_focus import ROOT, STORE, decisions
+from quantit.research.focus_ledger import MODELS, previous, record, settle, progress
+from scripts.prepare_factor_lab import ROOT
+
+STORE = ROOT / "validation"
 from scripts.run_master_lab import predict
 
 DB = STORE / "focus.sqlite3"
 
 
 def advance(root, month):
+    from scripts.build_focus import decisions
     previous_books = previous(DB, month)
     books = {}
     for venue in ("us", "hk"):
@@ -52,6 +55,32 @@ def advance(root, month):
     record(DB, month, books)
 
 
+def enrich(item, store=STORE):
+    sources = {"mine_frozen_us":"us", "mine_frozen_hk":"hk", "master_hk":"master"}
+    path = store / ("next_" + sources[item["id"]] + ".json")
+    if not path.exists():
+        return
+    data = json.loads(path.read_text())
+    existing = [v for v in item["variants"] if not v["id"].startswith("next_")]
+    variants = []
+    for run in data["variants"]:
+        series = run["series"]
+        dates = [r["date"] for r in series]
+        if not dates or dates != sorted(set(dates)):
+            raise ValueError("Invalid monthly comparison")
+        for key in ("net", "base", "stress", "stressBase"):
+            values = pd.Series([r[key] for r in series],dtype=float)
+            if values.isna().any() or (values <= -1).any():
+                raise ValueError("Invalid monthly return")
+            annual = (1+values).prod()**(12/len(values))-1
+            if abs(annual-run["annual" if key=="net" else key])>1e-6:
+                raise ValueError("Annual performance mismatch")
+        variants.append({**run,"id":"next_"+run["id"]})
+    if len({v["id"] for v in variants}) != len(variants):
+        raise ValueError("Duplicate comparison")
+    item.update(variants=existing[:1]+variants+existing[1:],researchNotes=data["notes"])
+
+
 def refresh():
     path = ROOT / "results/focus.json"
     snapshot = json.loads(path.read_text())
@@ -59,7 +88,9 @@ def refresh():
         month, stamp, earliest, books = db.execute(
             "SELECT * FROM cohort ORDER BY month DESC LIMIT 1"
         ).fetchone()
+        months = [row[0] for row in db.execute("SELECT month FROM cohort ORDER BY month")]
         for item in snapshot["items"]:
+            enrich(item)
             key = item["id"]
             history = [
                 dict(month=m, **json.loads(raw))
@@ -69,6 +100,7 @@ def refresh():
                 )
             ]
             item.update(
+                progress=progress(months,history),
                 forwardMonths=len(history),
                 forward=history,
                 recordedAt=stamp,

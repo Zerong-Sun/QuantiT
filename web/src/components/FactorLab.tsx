@@ -178,6 +178,8 @@ type Variant = {
 };
 type FocusItem = {
   id: string; name: string; venue: string; asof: string; advice: string;
+  progress?: {decisions:number; completed:number; required:number; pending:string[]; ready:boolean};
+  researchNotes?: string[];
   forward?: {month:string; dates:string[]; holdings:number; baseline:number}[];
   recordedAt?: string; earliestTrade?: string; months: number; forwardMonths: number; variants: Variant[];
   sectors: {name: string; weight: number; base: number; contribution: number}[];
@@ -228,6 +230,11 @@ function FocusDetail({item}: {item:FocusItem}) {
     </div>
     <p>历史回放 {decimal(item.months)} 个月 · 前瞻记录 {decimal(item.forwardMonths)} 个月
       {item.forwardMonths===0 && "，尚无完整前瞻月份"}</p>
+    {item.progress && <div className="fl-block">
+      <h3>晋级评估进度 · {item.progress.completed} / {item.progress.required} 次</h3>
+      <progress aria-label="已核实月度换仓" max={item.progress.required} value={item.progress.completed} style={{width:"100%",accentColor:"#118574"}}/>
+      <p>已登记 {item.progress.decisions} 期目标 · {item.progress.pending.length} 期待结算 · {item.progress.ready?"可开展晋级评估，尚未自动晋级":"继续前瞻观察"}</p>
+    </div>}
     <p className="fl-caption">记录时间（UTC） {item.recordedAt || "待记录"} · 最早允许观察成交日期 {item.earliestTrade || "待确定"}，尚需核实成交。</p>
     {!!item.forward?.length && <div className="fl-table">
       <table aria-label="前瞻观察收益"><thead><tr><th>已核对开盘区间</th><th>目标组合</th><th>同池等权</th></tr></thead>
@@ -238,6 +245,8 @@ function FocusDetail({item}: {item:FocusItem}) {
     </div>}
     <Evidence source="" advice={item.advice}/>
     {active ? <>
+      {!!item.researchNotes?.length && <div className="fl-block"><h3>扩展研究</h3>
+        {item.researchNotes.map((note,i)=><p key={i}>{note}</p>)}</div>}
       <h3>历史方案对比</h3>
       <div className="fl-table fl-variants" tabIndex={0} role="region" aria-label="横向滚动查看风险数据">
         <table aria-label="历史方案对比">
