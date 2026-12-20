@@ -6,10 +6,10 @@ FRENCH_PAGE = "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Libr
 SERIES = {}
 
 
-def add(key, name, region, frequency, unit, provider, dataset, field="", transform="level", note="", kind="macro", source_url=""):
+def add(key, name, region, frequency, unit, provider, dataset, field="", transform="level", note="", kind="macro", source_url="", country=None):
     SERIES[key] = dict(id=key, name=name, region=region, frequency=frequency, unit=unit,
                        provider=provider, dataset=dataset, field=field, transform=transform,
-                       note=note, kind=kind, source_url=source_url)
+                       note=note, kind=kind, source_url=source_url, country=country)
 
 
 for key, name, code, freq, unit, transform, note in [
@@ -44,6 +44,16 @@ for key, name, code, note in [
     add(key, name, "CN", "Y", "%", "World Bank WDI", code, note=note,
         source_url=f"https://data.worldbank.org/indicator/{code}?locations=CN")
 
+for region, country, label in [("JP", "JPN", "日本"), ("EU", "EUU", "欧盟"), ("HK", "HKG", "香港")]:
+    for suffix, name, code, note in [
+        ("gdp_annual", "实际 GDP 增长（年度）", "NY.GDP.MKTP.KD.ZG", "年度实际 GDP 增长率。"),
+        ("cpi_annual", "消费价格通胀（年度）", "FP.CPI.TOTL.ZG", "年度消费价格通胀率；不是月度 CPI 同比。"),
+        ("unemployment_annual", "失业率（年度）", "SL.UEM.TOTL.ZS", "国际劳工组织模型估计的年度失业率；与本地官方月度失业率口径不同。"),
+    ]:
+        add(f"{region.lower()}_{suffix}", f"{label}{name}", region, "Y", "%", "World Bank WDI", code,
+            note=note + " 使用世界银行当前修订值；数据所属年不是首次公布时间。",
+            source_url=f"https://data.worldbank.org/indicator/{code}?locations={country}", country=country)
+
 for key, name, field, note in [
     ("ff_market", "市场超额收益 · Mkt−RF", "Mkt-RF", "美国股票市场收益减无风险利率。"),
     ("ff_size", "规模因子 · SMB", "SMB", "小市值组合减大市值组合收益。"),
@@ -71,4 +81,7 @@ NEWS_SOURCES = {
     "fed": {"name": "美联储公告", "url": "https://www.federalreserve.gov/feeds/press_all.xml", "region": "US"},
     "china": {"name": "中新网财经", "url": "https://www.chinanews.com.cn/rss/finance.xml", "region": "CN"},
     "world": {"name": "BBC 商业新闻", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "region": "GLOBAL"},
+    "boj": {"name": "日本央行动态", "url": "https://www.boj.or.jp/en/rss/whatsnew.xml", "region": "JP"},
+    "ecb": {"name": "欧洲央行公告", "url": "https://www.ecb.europa.eu/rss/press.html", "region": "EU"},
+    "hkma": {"name": "香港金管局新闻稿", "url": "https://api.hkma.gov.hk/public/press-releases?lang=en&pagesize=100", "region": "HK", "format": "hkma_json"},
 }

@@ -12,6 +12,7 @@ import signal
 import subprocess
 import sys
 import threading
+import time
 import urllib.request
 
 
@@ -48,14 +49,22 @@ def main() -> None:
             stdout=subprocess.DEVNULL, stderr=subprocess.STDOUT,
         )
         logging.info("Started backend pid=%s", child.pid)
+        # Cold imports can exceed a minute during simultaneous local model fits.
+        # A child that exits still restarts immediately. Once ready, retain the
+        # normal three consecutive probe failures for a wedged server.
+        startup_deadline = time.monotonic() + 180
         misses = 0
         try:
             while not stop.wait(20):
                 if child.poll() is not None:
                     logging.error("Backend exited code=%s", child.returncode)
                     break
-                misses = 0 if healthy(port) else misses + 1
-                if misses >= 3:
+                if healthy(port):
+                    startup_deadline = 0
+                    misses = 0
+                    continue
+                misses += 1
+                if misses >= 3 and time.monotonic() >= startup_deadline:
                     logging.error("Three HTTP health failures; restarting backend")
                     break
         finally:

@@ -1,0 +1,156 @@
+[
+  {
+    "date": "2025-10-24",
+    "symbol": "603000.SS",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.0635685026200966,
+    "floating_return": null,
+    "quality_ok": false,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-01-12",
+    "symbol": "603000.SS",
+    "action": "reduce",
+    "reason": "本轮持股分批兑现第1档",
+    "target": 0.045825856141145156,
+    "range_position": 0.7380581960674871,
+    "floating_return": 0.1837076262268631,
+    "quality_ok": false,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-01-13",
+    "symbol": "603000.SS",
+    "action": "exit",
+    "reason": "本轮持股分批兑现第3档",
+    "target": 0.0,
+    "range_position": 1.1023763550273626,
+    "floating_return": 0.30228281403776824,
+    "quality_ok": false,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-03-10",
+    "symbol": "603000.SS",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.2312045544833098,
+    "floating_return": null,
+    "quality_ok": false,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-03-20",
+    "symbol": "603000.SS",
+    "action": "add",
+    "reason": "实际成交后第2笔加仓",
+    "target": 0.10693586090655308,
+    "range_position": 0.10024263523163074,
+    "floating_return": -0.08402742579695677,
+    "quality_ok": false,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-03-26",
+    "symbol": "000756.SZ",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.2136573801218243,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-06-03",
+    "symbol": "603000.SS",
+    "action": "exit",
+    "reason": "平均成本止损",
+    "target": 0.0,
+    "range_position": -0.027798791160882363,
+    "floating_return": -0.16180869363349426,
+    "quality_ok": false,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-06-17",
+    "symbol": "000756.SZ",
+    "action": "exit",
+    "reason": "平均成本止损",
+    "target": 0.0,
+    "range_position": -0.030201164183383963,
+    "floating_return": -0.15904711104581848,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-07-10",
+    "symbol": "002241.SZ",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.11549992697507933,
+    "floating_return": null,
+    "quality_ok": false,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-09-18",
+    "symbol": "000756.SZ",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.2483509851469671,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-09-22",
+    "symbol": "000756.SZ",
+    "action": "reduce",
+    "reason": "本轮持股分批兑现第1档",
+    "target": 0.045028667083718436,
+    "range_position": 0.7050342277713918,
+    "floating_return": 0.13811539926022243,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-10-09",
+    "symbol": "603000.SS",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.15352713669308118,
+    "floating_return": null,
+    "quality_ok": false,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-10-09",
+    "symbol": "603888.SS",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.2376944832638142,
+    "floating_return": null,
+    "quality_ok": false,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-10-13",
+    "symbol": "002241.SZ",
+    "action": "add",
+    "reason": "实际成交后第2笔加仓",
+    "target": 0.10684508896972297,
+    "range_position": 0.011763845565755474,
+    "floating_return": -0.08180380561242373,
+    "quality_ok": false,
+    "financial_fresh": true
+  }
+]

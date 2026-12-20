@@ -1,0 +1,5499 @@
+{
+  "list": [
+    {
+      "art_code": "AN202609281829958162",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-09-28 16:17:35:350",
+      "eiTime": "2026-09-28 16:18:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-29 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2026年半年度权益分派实施公告",
+      "title_ch": "山东出版:山东出版2026年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609161829466079",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-09-16 17:39:55:374",
+      "eiTime": "2026-09-16 17:42:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-17 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2026年第一次临时股东会决议公告",
+      "title_ch": "山东出版:山东出版2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609161829466080",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-09-16 17:39:55:327",
+      "eiTime": "2026-09-16 17:40:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-17 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:国浩律师(济南)事务所关于山东出版2026年第一次临时股东会之法律意见书",
+      "title_ch": "山东出版:国浩律师(济南)事务所关于山东出版2026年第一次临时股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609081829134729",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-09-08 17:52:10:567",
+      "eiTime": "2026-09-08 17:53:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-09 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2026年第一次临时股东会会议资料",
+      "title_ch": "山东出版:山东出版2026年第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828488898",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-26 18:05:28:281",
+      "eiTime": "2026-08-26 18:06:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "山东出版:山东出版关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828488897",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-08-26 18:05:28:241",
+      "eiTime": "2026-08-26 18:06:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于召开2026年第一次临时股东会的通知",
+      "title_ch": "山东出版:山东出版关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828414641",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-08-25 17:22:28:242",
+      "eiTime": "2026-08-25 17:23:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2026年半年度主要经营数据的公告",
+      "title_ch": "山东出版:山东出版关于2026年半年度主要经营数据的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828414637",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-25 17:22:26:413",
+      "eiTime": "2026-08-25 17:23:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2026年半年度报告摘要",
+      "title_ch": "山东出版:山东出版2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828414635",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-25 17:22:26:395",
+      "eiTime": "2026-08-25 17:22:48:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601019%26fn%3D%E5%B1%B1%E4%B8%9C%E5%87%BA%E7%89%88%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601019%26fn%3D%E5%B1%B1%E4%B8%9C%E5%87%BA%E7%89%88%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2026年半年度报告",
+      "title_ch": "山东出版:山东出版2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828414639",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-08-25 17:22:26:403",
+      "eiTime": "2026-08-25 17:23:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2026年半年度利润分配方案的公告",
+      "title_ch": "山东出版:山东出版2026年半年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828414638",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-08-25 17:22:26:392",
+      "eiTime": "2026-08-25 17:22:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于变更会计师事务所的公告",
+      "title_ch": "山东出版:山东出版关于变更会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828414636",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2026-08-25 17:22:26:383",
+      "eiTime": "2026-08-25 17:22:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2026年上半年募集资金存放和使用情况专项报告的公告",
+      "title_ch": "山东出版:山东出版关于2026年上半年募集资金存放和使用情况专项报告的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828414640",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-25 17:22:26:301",
+      "eiTime": "2026-08-25 17:23:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届董事会第四十四次(定期)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届董事会第四十四次(定期)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607231827287475",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-07-23 16:19:27:260",
+      "eiTime": "2026-07-23 16:19:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-24 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于对全资子公司提供担保的实施公告",
+      "title_ch": "山东出版:山东出版关于对全资子公司提供担保的实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606171823636527",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-06-17 17:57:15:331",
+      "eiTime": "2026-06-17 17:57:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-18 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年年度权益分派实施公告",
+      "title_ch": "山东出版:山东出版2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606091823393687",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002002",
+          "column_name": "募集资金使用进展情况"
+        },
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-06-09 17:18:13:288",
+      "eiTime": "2026-06-09 17:18:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于使用闲置募集资金进行现金管理的进展公告",
+      "title_ch": "山东出版:山东出版关于使用闲置募集资金进行现金管理的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606091823393686",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-06-09 17:18:13:219",
+      "eiTime": "2026-06-09 17:19:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于使用闲置自有资金进行现金管理的进展公告",
+      "title_ch": "山东出版:山东出版关于使用闲置自有资金进行现金管理的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823297006",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-05 17:56:26:235",
+      "eiTime": "2026-06-05 17:57:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:国浩律师(济南)事务所关于山东出版传媒股份有限公司2025年年度股东会之法律意见书",
+      "title_ch": "山东出版:国浩律师(济南)事务所关于山东出版传媒股份有限公司2025年年度股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823297005",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-06-05 17:56:26:224",
+      "eiTime": "2026-06-05 17:56:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年年度股东会决议公告",
+      "title_ch": "山东出版:山东出版2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822683837",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-05-22 16:10:48:206",
+      "eiTime": "2026-05-22 16:10:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-23 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年年度股东会会议资料",
+      "title_ch": "山东出版:山东出版2025年年度股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605201822491972",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-05-20 16:43:00:651",
+      "eiTime": "2026-05-20 16:43:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-21 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于使用闲置募集资金进行现金管理到期赎回的公告",
+      "title_ch": "山东出版:山东出版关于使用闲置募集资金进行现金管理到期赎回的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605181822395968",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-18 16:04:03:191",
+      "eiTime": "2026-05-18 16:04:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-19 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于召开2025年年度业绩说明会的公告",
+      "title_ch": "山东出版:山东出版关于召开2025年年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605131822270224",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-05-13 16:58:37:242",
+      "eiTime": "2026-05-13 16:59:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-14 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版传媒股份有限公司薪酬管理制度",
+      "title_ch": "山东出版:山东出版传媒股份有限公司薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605131822270225",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-13 16:58:37:236",
+      "eiTime": "2026-05-13 16:59:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-14 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届董事会第四十三次(临时)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届董事会第四十三次(临时)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605131822270226",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-05-13 16:58:37:159",
+      "eiTime": "2026-05-13 16:59:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-14 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于召开2025年年度股东会的通知",
+      "title_ch": "山东出版:山东出版关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605071822026716",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-07 15:32:48:590",
+      "eiTime": "2026-05-07 15:33:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-08 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于参加2026年山东辖区上市公司投资者网上集体接待日活动的公告",
+      "title_ch": "山东出版:山东出版关于参加2026年山东辖区上市公司投资者网上集体接待日活动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821773756",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-04-29 21:31:40:457",
+      "eiTime": "2026-04-29 20:47:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2026年第一季度主要经营数据的公告",
+      "title_ch": "山东出版:山东出版关于2026年第一季度主要经营数据的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821773733",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-29 21:31:40:457",
+      "eiTime": "2026-04-29 20:46:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2026年第一季度报告",
+      "title_ch": "山东出版:山东出版2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122858",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:41:193",
+      "eiTime": "2026-04-10 18:56:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2025年度“提质增效重回报”行动方案评估报告及2026年“提质增效重回报”行动方案",
+      "title_ch": "山东出版:山东出版关于2025年度“提质增效重回报”行动方案评估报告及2026年“提质增效重回报”行动方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122853",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:41:173",
+      "eiTime": "2026-04-10 18:56:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版董事会审计委员会对会计师事务所2025年度履职情况评估及履行监督职责情况的报告",
+      "title_ch": "山东出版:山东出版董事会审计委员会对会计师事务所2025年度履职情况评估及履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122841",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:41:173",
+      "eiTime": "2026-04-10 18:55:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年内部控制评价报告",
+      "title_ch": "山东出版:山东出版2025年内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122861",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:41:166",
+      "eiTime": "2026-04-10 18:58:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年非经营性资金占用及其他关联资金往来情况专项说明",
+      "title_ch": "山东出版:山东出版2025年非经营性资金占用及其他关联资金往来情况专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122845",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:377",
+      "eiTime": "2026-04-10 18:56:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版对会计师事务所2025年度履职情况评估报告",
+      "title_ch": "山东出版:山东出版对会计师事务所2025年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122849",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:334",
+      "eiTime": "2026-04-10 18:58:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:信永中和会计师事务所关于山东出版传媒股份有限公司2025年度募集资金存放与实际使用情况鉴证报告",
+      "title_ch": "山东出版:信永中和会计师事务所关于山东出版传媒股份有限公司2025年度募集资金存放与实际使用情况鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122847",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:340",
+      "eiTime": "2026-04-10 18:58:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年度审计报告",
+      "title_ch": "山东出版:山东出版2025年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122851",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:333",
+      "eiTime": "2026-04-10 18:55:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2026年度对全资子公司提供担保额度的公告",
+      "title_ch": "山东出版:山东出版关于2026年度对全资子公司提供担保额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122850",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:332",
+      "eiTime": "2026-04-10 18:55:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:中银国际证券股份有限公司关于山东出版传媒股份有限公司2025年度募集资金存放与实际使用情况的核查意见",
+      "title_ch": "山东出版:中银国际证券股份有限公司关于山东出版传媒股份有限公司2025年度募集资金存放与实际使用情况的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122844",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:332",
+      "eiTime": "2026-04-10 18:56:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:中银国际证券股份有限公司关于山东出版传媒股份有限公司使用部分闲置募集资金进行现金管理的核查意见",
+      "title_ch": "山东出版:中银国际证券股份有限公司关于山东出版传媒股份有限公司使用部分闲置募集资金进行现金管理的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122864",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:307",
+      "eiTime": "2026-04-10 18:56:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于使用部分闲置自有资金进行现金管理的公告",
+      "title_ch": "山东出版:山东出版关于使用部分闲置自有资金进行现金管理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122848",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:294",
+      "eiTime": "2026-04-10 18:56:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2025年度主要经营数据的公告",
+      "title_ch": "山东出版:山东出版关于2025年度主要经营数据的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122852",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:330",
+      "eiTime": "2026-04-10 18:56:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年度利润分配方案的公告",
+      "title_ch": "山东出版:山东出版2025年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122859",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:332",
+      "eiTime": "2026-04-10 18:55:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版董事会审计委员会2025年度履职情况报告",
+      "title_ch": "山东出版:山东出版董事会审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122854",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:293",
+      "eiTime": "2026-04-10 18:55:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年度独立董事述职报告(张晓峰)",
+      "title_ch": "山东出版:山东出版2025年度独立董事述职报告(张晓峰)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122865",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:282",
+      "eiTime": "2026-04-10 18:55:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年度独立董事述职报告(蔡卫忠)",
+      "title_ch": "山东出版:山东出版2025年度独立董事述职报告(蔡卫忠)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122840",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:267",
+      "eiTime": "2026-04-10 18:58:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:信永中和会计师事务所关于山东出版传媒股份有限公司2025年度内部控制审计报告",
+      "title_ch": "山东出版:信永中和会计师事务所关于山东出版传媒股份有限公司2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122843",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:264",
+      "eiTime": "2026-04-10 18:55:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2025年度募集资金存放和使用情况专项报告的公告",
+      "title_ch": "山东出版:山东出版关于2025年度募集资金存放和使用情况专项报告的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122855",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:261",
+      "eiTime": "2026-04-10 18:55:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2025年度日常性关联交易执行情况与2026年度日常性关联交易预计情况的公告",
+      "title_ch": "山东出版:山东出版关于2025年度日常性关联交易执行情况与2026年度日常性关联交易预计情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122863",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:270",
+      "eiTime": "2026-04-10 18:56:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年度社会责任报告",
+      "title_ch": "山东出版:山东出版2025年度社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122846",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:250",
+      "eiTime": "2026-04-10 18:56:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年年度报告摘要",
+      "title_ch": "山东出版:山东出版2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122857",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:239",
+      "eiTime": "2026-04-10 18:55:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年度独立董事述职报告(朱炜)",
+      "title_ch": "山东出版:山东出版2025年度独立董事述职报告(朱炜)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122862",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:34:243",
+      "eiTime": "2026-04-10 18:56:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届董事会第四十一次(定期)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届董事会第四十一次(定期)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122860",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:31:192",
+      "eiTime": "2026-04-10 18:56:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版独立董事2025年度独立性情况评估报告",
+      "title_ch": "山东出版:山东出版独立董事2025年度独立性情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122842",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:31:187",
+      "eiTime": "2026-04-10 18:56:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于使用部分闲置募集资金进行现金管理的公告",
+      "title_ch": "山东出版:山东出版关于使用部分闲置募集资金进行现金管理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821122856",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-10 18:55:31:176",
+      "eiTime": "2026-04-10 18:55:54:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601019%26fn%3D%E5%B1%B1%E4%B8%9C%E5%87%BA%E7%89%88%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601019%26fn%3D%E5%B1%B1%E4%B8%9C%E5%87%BA%E7%89%88%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年年度报告",
+      "title_ch": "山东出版:山东出版2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603061820341327",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-06 16:02:25:498",
+      "eiTime": "2026-03-06 16:03:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-07 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于全资子公司2026年开展纸浆套期保值业务的公告",
+      "title_ch": "山东出版:山东出版关于全资子公司2026年开展纸浆套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811337000",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002001",
+          "column_name": "变更募集资金投资项目"
+        }
+      ],
+      "display_time": "2025-12-30 16:56:55:356",
+      "eiTime": "2025-12-30 16:57:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于部分募投项目延期的公告",
+      "title_ch": "山东出版:山东出版关于部分募投项目延期的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811336999",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-30 16:56:55:355",
+      "eiTime": "2025-12-30 16:57:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届董事会第三十九次(临时)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届董事会第三十九次(临时)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811337001",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2025-12-30 16:56:55:342",
+      "eiTime": "2025-12-30 16:57:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:中银国际证券股份有限公司关于山东出版传媒股份有限公司部分募投项目延期之核查意见",
+      "title_ch": "山东出版:中银国际证券股份有限公司关于山东出版传媒股份有限公司部分募投项目延期之核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796372159",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-08 17:37:17:183",
+      "eiTime": "2025-12-08 17:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年第三次临时股东会决议公告",
+      "title_ch": "山东出版:山东出版2025年第三次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796372158",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-08 17:37:17:176",
+      "eiTime": "2025-12-08 17:37:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:国浩律师(济南)事务所关于山东出版传媒股份有限公司2025年第三次临时股东会之法律意见书",
+      "title_ch": "山东出版:国浩律师(济南)事务所关于山东出版传媒股份有限公司2025年第三次临时股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787489792",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-11-24 17:29:26:229",
+      "eiTime": "2025-11-24 17:30:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-25 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年第三次临时股东会会议资料",
+      "title_ch": "山东出版:山东出版2025年第三次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201784927861",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-11-20 15:33:55:563",
+      "eiTime": "2025-11-20 15:34:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于召开2025年第三次临时股东会的通知",
+      "title_ch": "山东出版:山东出版关于召开2025年第三次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511121779990099",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-12 17:42:45:546",
+      "eiTime": "2025-11-12 17:42:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-12 12:00:00",
+      "source_type": "311",
+      "title": "山东出版:投资者关系活动记录表(2025年第三季度业绩说明会)(2025年11月12日)",
+      "title_ch": "山东出版:投资者关系活动记录表(2025年第三季度业绩说明会)(2025年11月12日)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511031774398024",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-03 16:26:12:290",
+      "eiTime": "2025-11-03 16:27:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-04 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "山东出版:山东出版关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913626",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:463",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2025年前三季度主要经营数据的公告",
+      "title_ch": "山东出版:山东出版关于2025年前三季度主要经营数据的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913639",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:447",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版重大信息内部报告制度",
+      "title_ch": "山东出版:山东出版重大信息内部报告制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913622",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:444",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版信息披露事务管理制度",
+      "title_ch": "山东出版:山东出版信息披露事务管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913641",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:433",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版董事会审计委员会年报工作规程",
+      "title_ch": "山东出版:山东出版董事会审计委员会年报工作规程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913623",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        },
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:425",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版委托理财管理办法",
+      "title_ch": "山东出版:山东出版委托理财管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913635",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:421",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版募集资金管理制度",
+      "title_ch": "山东出版:山东出版募集资金管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913636",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:416",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版出资企业收益分配管理办法",
+      "title_ch": "山东出版:山东出版出资企业收益分配管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913621",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:408",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版董事和高级管理人员持股及持股变化管理办法",
+      "title_ch": "山东出版:山东出版董事和高级管理人员持股及持股变化管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913632",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:401",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版董事会秘书工作细则",
+      "title_ch": "山东出版:山东出版董事会秘书工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913625",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:397",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版董事会审计委员会工作细则",
+      "title_ch": "山东出版:山东出版董事会审计委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913627",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:384",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于补选第四届董事会提名、薪酬与考核委员会委员的公告",
+      "title_ch": "山东出版:山东出版关于补选第四届董事会提名、薪酬与考核委员会委员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913631",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:385",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版董事会战略与投资委员会工作细则",
+      "title_ch": "山东出版:山东出版董事会战略与投资委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913624",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:396",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601019%26fn%3D%E5%B1%B1%E4%B8%9C%E5%87%BA%E7%89%88%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601019%26fn%3D%E5%B1%B1%E4%B8%9C%E5%87%BA%E7%89%88%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年第三季度报告",
+      "title_ch": "山东出版:山东出版2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913618",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:384",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版总经理工作细则",
+      "title_ch": "山东出版:山东出版总经理工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913629",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:365",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版独立董事年报工作制度",
+      "title_ch": "山东出版:山东出版独立董事年报工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913643",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:362",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于修订公司部分治理制度的公告",
+      "title_ch": "山东出版:山东出版关于修订公司部分治理制度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913642",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:359",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关联交易管理办法",
+      "title_ch": "山东出版:山东出版关联交易管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913634",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:343",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版独立董事工作制度",
+      "title_ch": "山东出版:山东出版独立董事工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913617",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:348",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版投资者关系管理制度",
+      "title_ch": "山东出版:山东出版投资者关系管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913638",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:347",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版筹资管理办法",
+      "title_ch": "山东出版:山东出版筹资管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913633",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:359",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版内幕信息知情人登记管理制度",
+      "title_ch": "山东出版:山东出版内幕信息知情人登记管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913614",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:342",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版董事会提名、薪酬与考核委员会工作细则",
+      "title_ch": "山东出版:山东出版董事会提名、薪酬与考核委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913619",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:326",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版投资管理办法",
+      "title_ch": "山东出版:山东出版投资管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913637",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:295",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届董事会第三十八次(临时)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届董事会第三十八次(临时)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913640",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:292",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版子公司管理办法",
+      "title_ch": "山东出版:山东出版子公司管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913628",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:292",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版累积投票制实施细则",
+      "title_ch": "山东出版:山东出版累积投票制实施细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913630",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:286",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版内部审计制度",
+      "title_ch": "山东出版:山东出版内部审计制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913616",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:283",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版中小投资者单独计票管理办法",
+      "title_ch": "山东出版:山东出版中小投资者单独计票管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913615",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:251",
+      "eiTime": "2025-10-30 16:17:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版对外担保管理制度",
+      "title_ch": "山东出版:山东出版对外担保管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771913620",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:17:12:293",
+      "eiTime": "2025-10-30 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版信息披露暂缓与豁免事务管理制度",
+      "title_ch": "山东出版:山东出版信息披露暂缓与豁免事务管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751012793",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-09-26 17:41:54:469",
+      "eiTime": "2025-09-26 17:42:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年半年度权益分派实施公告",
+      "title_ch": "山东出版:山东出版2025年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509181746024590",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-18 15:31:46:417",
+      "eiTime": "2025-09-18 15:32:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-19 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "山东出版:山东出版关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744850194",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-16 17:59:11:209",
+      "eiTime": "2025-09-16 18:00:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年第二次临时股东大会决议公告",
+      "title_ch": "山东出版:山东出版2025年第二次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744850195",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-16 17:59:11:187",
+      "eiTime": "2025-09-16 17:59:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:国浩律师(济南)事务所关于山东出版传媒股份有限公司2025年第二次临时股东大会之法律意见书",
+      "title_ch": "山东出版:国浩律师(济南)事务所关于山东出版传媒股份有限公司2025年第二次临时股东大会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509081740343987",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-09-08 15:41:33:255",
+      "eiTime": "2025-09-08 15:42:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-09 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年第二次临时股东大会会议资料",
+      "title_ch": "山东出版:山东出版2025年第二次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436446",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:13:484",
+      "eiTime": "2025-08-29 15:32:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版传媒股份有限公司章程",
+      "title_ch": "山东出版:山东出版传媒股份有限公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436404",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:13:483",
+      "eiTime": "2025-08-29 15:32:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年上半年募集资金存放和使用情况专项报告",
+      "title_ch": "山东出版:山东出版2025年上半年募集资金存放和使用情况专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436407",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:13:483",
+      "eiTime": "2025-08-29 15:32:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版传媒股份有限公司董事会议事规则",
+      "title_ch": "山东出版:山东出版传媒股份有限公司董事会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436399",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:13:471",
+      "eiTime": "2025-08-29 15:33:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于召开2025年第二次临时股东大会的通知",
+      "title_ch": "山东出版:山东出版关于召开2025年第二次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436403",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:07:647",
+      "eiTime": "2025-08-29 15:32:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于续聘会计师事务所的公告",
+      "title_ch": "山东出版:山东出版关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436439",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:07:600",
+      "eiTime": "2025-08-29 15:32:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于开展“提质增效重回报”行动方案落实情况2025年半年度评估报告的公告",
+      "title_ch": "山东出版:山东出版关于开展“提质增效重回报”行动方案落实情况2025年半年度评估报告的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436388",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:07:599",
+      "eiTime": "2025-08-29 15:32:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于修订《公司章程》及其附件并相应调整公司组织架构的公告",
+      "title_ch": "山东出版:山东出版关于修订《公司章程》及其附件并相应调整公司组织架构的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436424",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:07:592",
+      "eiTime": "2025-08-29 15:32:26:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601019%26fn%3D%E5%B1%B1%E4%B8%9C%E5%87%BA%E7%89%88%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601019%26fn%3D%E5%B1%B1%E4%B8%9C%E5%87%BA%E7%89%88%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年半年度报告",
+      "title_ch": "山东出版:山东出版2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436392",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:07:541",
+      "eiTime": "2025-08-29 15:32:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年半年度报告摘要",
+      "title_ch": "山东出版:山东出版2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436400",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:07:540",
+      "eiTime": "2025-08-29 15:32:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版传媒股份有限公司股东会议事规则",
+      "title_ch": "山东出版:山东出版传媒股份有限公司股东会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436450",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:07:548",
+      "eiTime": "2025-08-29 15:32:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届监事会第十九次(定期)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届监事会第十九次(定期)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436385",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:07:427",
+      "eiTime": "2025-08-29 15:32:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届董事会第三十六次(定期)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届董事会第三十六次(定期)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436393",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:07:436",
+      "eiTime": "2025-08-29 15:32:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2025年半年度主要经营数据的公告",
+      "title_ch": "山东出版:山东出版关于2025年半年度主要经营数据的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436436",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:07:397",
+      "eiTime": "2025-08-29 15:32:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2025年半年度利润分配方案的公告",
+      "title_ch": "山东出版:山东出版关于2025年半年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736436409",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 15:32:07:379",
+      "eiTime": "2025-08-29 15:32:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版传媒股份有限公司舆情管理制度",
+      "title_ch": "山东出版:山东出版传媒股份有限公司舆情管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507281717165799",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-07-28 16:01:29:847",
+      "eiTime": "2025-07-28 16:02:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-29 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于总经理辞任及聘任公司总经理的公告",
+      "title_ch": "山东出版:山东出版关于总经理辞任及聘任公司总经理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507281717165798",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-07-28 16:01:29:313",
+      "eiTime": "2025-07-28 16:02:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-29 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于选举李涛先生为公司董事的公告",
+      "title_ch": "山东出版:山东出版关于选举李涛先生为公司董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507281717165797",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-07-28 16:01:29:281",
+      "eiTime": "2025-07-28 16:02:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-29 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届董事会第三十五次(临时)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届董事会第三十五次(临时)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507211713020379",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2025-07-21 16:57:58:323",
+      "eiTime": "2025-07-21 16:58:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-22 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于对全资子公司提供担保的实施公告",
+      "title_ch": "山东出版:山东出版关于对全资子公司提供担保的实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681867146",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:53:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于使用闲置募集资金进行现金管理到期赎回并继续进行现金管理的公告",
+      "title_ch": "山东出版:山东出版关于使用闲置募集资金进行现金管理到期赎回并继续进行现金管理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681867143",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:53:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于使用闲置自有资金进行现金管理的进展公告",
+      "title_ch": "山东出版:山东出版关于使用闲置自有资金进行现金管理的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505201675992482",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-20 15:32:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-21 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年度暨2025年第一季度业绩说明会公告",
+      "title_ch": "山东出版:山东出版2024年度暨2025年第一季度业绩说明会公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505151673343718",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-15 18:32:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-16 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年年度权益分派实施公告",
+      "title_ch": "山东出版:山东出版2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505131672193376",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-13 16:25:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-14 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于参加2025年山东辖区上市公司投资者网上集体接待日活动的公告",
+      "title_ch": "山东出版:山东出版关于参加2025年山东辖区上市公司投资者网上集体接待日活动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505071668963644",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-07 18:06:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-08 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:国浩律师(济南)事务所关于山东出版传媒股份有限公司2024年年度股东大会之法律意见书",
+      "title_ch": "山东出版:国浩律师(济南)事务所关于山东出版传媒股份有限公司2024年年度股东大会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505071668963648",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-07 18:06:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-08 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年年度股东大会决议公告",
+      "title_ch": "山东出版:山东出版2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664483922",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 16:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年第一季度报告",
+      "title_ch": "山东出版:山东出版2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664483919",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 16:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于公司高级管理人员辞职的公告",
+      "title_ch": "山东出版:山东出版关于公司高级管理人员辞职的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664483928",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 16:50:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2025年第一季度主要经营数据的公告",
+      "title_ch": "山东出版:山东出版关于2025年第一季度主要经营数据的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504151656894706",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-15 17:11:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-16 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年年度股东大会会议资料",
+      "title_ch": "山东出版:山东出版2024年年度股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504101654171168",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-10 17:34:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年年度股东大会通知",
+      "title_ch": "山东出版:山东出版2024年年度股东大会通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955726",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版对会计师事务所2024年度履职情况的评估报告",
+      "title_ch": "山东出版:山东出版对会计师事务所2024年度履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955715",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年度独立董事述职报告(朱炜)",
+      "title_ch": "山东出版:山东出版2024年度独立董事述职报告(朱炜)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955725",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届监事会第十七次(定期)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届监事会第十七次(定期)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955714",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年年度报告摘要",
+      "title_ch": "山东出版:山东出版2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955732",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:10:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:信永中和会计师事务所关于山东出版传媒股份有限公司2024年度内部控制审计报告",
+      "title_ch": "山东出版:信永中和会计师事务所关于山东出版传媒股份有限公司2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955729",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:16:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601019%26fn%3D%E5%B1%B1%E4%B8%9C%E5%87%BA%E7%89%88%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601019%26fn%3D%E5%B1%B1%E4%B8%9C%E5%87%BA%E7%89%88%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年年度报告",
+      "title_ch": "山东出版:山东出版2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955705",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届董事会第三十三次(定期)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届董事会第三十三次(定期)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955723",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002001",
+          "column_name": "变更募集资金投资项目"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于变更部分募集资金投资项目的公告",
+      "title_ch": "山东出版:山东出版关于变更部分募集资金投资项目的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955722",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于使用部分闲置自有资金进行现金管理的公告",
+      "title_ch": "山东出版:山东出版关于使用部分闲置自有资金进行现金管理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955711",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:10:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:信永中和会计师事务所关于山东出版传媒股份有限公司2024年度募集资金存放与实际使用情况鉴证报告",
+      "title_ch": "山东出版:信永中和会计师事务所关于山东出版传媒股份有限公司2024年度募集资金存放与实际使用情况鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955724",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年度内部控制评价报告",
+      "title_ch": "山东出版:山东出版2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955707",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:10:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年度审计报告",
+      "title_ch": "山东出版:山东出版2024年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955706",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于使用部分闲置募集资金进行现金管理的公告",
+      "title_ch": "山东出版:山东出版关于使用部分闲置募集资金进行现金管理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955720",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版传媒股份有限公司合规管理办法",
+      "title_ch": "山东出版:山东出版传媒股份有限公司合规管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955713",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2024年度日常性关联交易执行情况与2025年度日常性关联交易预计情况的公告",
+      "title_ch": "山东出版:山东出版关于2024年度日常性关联交易执行情况与2025年度日常性关联交易预计情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955721",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年度独立董事述职报告(蔡卫忠)",
+      "title_ch": "山东出版:山东出版2024年度独立董事述职报告(蔡卫忠)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955717",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年度独立董事述职报告(张晓峰)",
+      "title_ch": "山东出版:山东出版2024年度独立董事述职报告(张晓峰)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955731",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2024年度主要经营数据的公告",
+      "title_ch": "山东出版:山东出版关于2024年度主要经营数据的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955730",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年度社会责任报告",
+      "title_ch": "山东出版:山东出版2024年度社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955733",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2024年度募集资金存放和使用情况专项报告的公告",
+      "title_ch": "山东出版:山东出版关于2024年度募集资金存放和使用情况专项报告的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955718",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年度利润分配方案的公告",
+      "title_ch": "山东出版:山东出版2024年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955708",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版董事会审计委员会对会计师事务所2024年度履职情况评估及履行监督职责情况的报告",
+      "title_ch": "山东出版:山东出版董事会审计委员会对会计师事务所2024年度履职情况评估及履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955712",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:信永中和会计师事务所关于山东出版传媒股份有限公司2024年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_ch": "山东出版:信永中和会计师事务所关于山东出版传媒股份有限公司2024年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955728",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版独立董事2024年度独立性情况评估报告",
+      "title_ch": "山东出版:山东出版独立董事2024年度独立性情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955709",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版智慧教育平台项目(二期)可行性研究报告",
+      "title_ch": "山东出版:山东出版智慧教育平台项目(二期)可行性研究报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955727",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:中银国际证券股份有限公司关于山东出版传媒股份有限公司2024年度募集资金存放与实际使用情况之专项核查报告",
+      "title_ch": "山东出版:中银国际证券股份有限公司关于山东出版传媒股份有限公司2024年度募集资金存放与实际使用情况之专项核查报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955710",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:中银国际证券股份有限公司关于山东出版传媒股份有限公司变更部分募集资金投资项目的核查意见",
+      "title_ch": "山东出版:中银国际证券股份有限公司关于山东出版传媒股份有限公司变更部分募集资金投资项目的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955716",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2025年度对全资子公司提供担保额度的公告",
+      "title_ch": "山东出版:山东出版关于2025年度对全资子公司提供担保额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955719",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届董事会审计委员会2024年度履职情况报告",
+      "title_ch": "山东出版:山东出版第四届董事会审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653955734",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 23:08:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:中银国际证券股份有限公司关于山东出版传媒股份有限公司使用部分闲置募集资金进行现金管理的核查意见",
+      "title_ch": "山东出版:中银国际证券股份有限公司关于山东出版传媒股份有限公司使用部分闲置募集资金进行现金管理的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644377229",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 18:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:国浩律师(济南)事务所关于山东出版传媒股份有限公司2025年第一次临时股东大会之法律意见书",
+      "title_ch": "山东出版:国浩律师(济南)事务所关于山东出版传媒股份有限公司2025年第一次临时股东大会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644377227",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 18:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于选举肖刚先生为公司监事会副主席的公告",
+      "title_ch": "山东出版:山东出版关于选举肖刚先生为公司监事会副主席的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644377228",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 18:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届监事会第十六次(临时)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届监事会第十六次(临时)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644377230",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 18:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年第一次临时股东大会决议公告",
+      "title_ch": "山东出版:山东出版2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644377224",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 18:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于全资子公司2025年开展纸浆套期保值业务的公告",
+      "title_ch": "山东出版:山东出版关于全资子公司2025年开展纸浆套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644377226",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 18:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届董事会第三十二次(临时)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届董事会第三十二次(临时)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503111644266778",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-11 16:24:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-12 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于股东大会开设网络投票提示服务的公告",
+      "title_ch": "山东出版:山东出版关于股东大会开设网络投票提示服务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503051644075670",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-05 16:37:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-06 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2025年第一次临时股东大会会议资料",
+      "title_ch": "山东出版:山东出版2025年第一次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502261643525363",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-26 17:44:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-27 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届监事会第十五次(临时)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届监事会第十五次(临时)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502261643525364",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-26 17:44:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-27 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于提名公司第四届监事会非职工监事候选人的公告",
+      "title_ch": "山东出版:山东出版关于提名公司第四届监事会非职工监事候选人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502261643525362",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-26 17:44:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-27 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于召开2025年第一次临时股东大会的通知",
+      "title_ch": "山东出版:山东出版关于召开2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501171642099581",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-17 16:44:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-18 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于聘任财务总监的公告",
+      "title_ch": "山东出版:山东出版关于聘任财务总监的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501171642099475",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-17 16:44:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-18 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届董事会第三十一次(临时)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届董事会第三十一次(临时)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501171642099472",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-17 16:44:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-18 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于变更董事会秘书的公告",
+      "title_ch": "山东出版:山东出版关于变更董事会秘书的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412201641380098",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-20 18:02:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-21 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:国浩律师(济南)事务所关于山东出版传媒股份有限公司2024年第三次临时股东大会之法律意见书",
+      "title_ch": "山东出版:国浩律师(济南)事务所关于山东出版传媒股份有限公司2024年第三次临时股东大会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412201641380099",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-20 18:02:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-21 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于开展“提质增效重回报”行动方案落实情况半年度评估报告",
+      "title_ch": "山东出版:山东出版关于开展“提质增效重回报”行动方案落实情况半年度评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412201641380100",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-20 18:02:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-21 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届董事会第三十次(临时)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届董事会第三十次(临时)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412201641380096",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-20 18:02:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-21 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年第三次临时股东大会决议公告",
+      "title_ch": "山东出版:山东出版2024年第三次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412101641241884",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-10 15:32:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-11 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年第三次临时股东大会会议资料",
+      "title_ch": "山东出版:山东出版2024年第三次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412041641177614",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-04 16:33:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-05 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于召开2024年第三次临时股东大会的通知",
+      "title_ch": "山东出版:山东出版关于召开2024年第三次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411181640937040",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-18 15:49:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-19 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "山东出版:山东出版关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640601274",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:17:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于修订《公司章程》的公告",
+      "title_ch": "山东出版:山东出版关于修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640601270",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:17:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版传媒股份有限公司章程",
+      "title_ch": "山东出版:山东出版传媒股份有限公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640601273",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:17:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版2024年第三季度报告",
+      "title_ch": "山东出版:山东出版2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640601272",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:17:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版第四届董事会第二十九次(临时)会议决议公告",
+      "title_ch": "山东出版:山东出版第四届董事会第二十九次(临时)会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640601269",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "19857982953541",
+          "market_code": "1",
+          "short_name": "山东出版",
+          "stock_code": "601019"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:17:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "山东出版:山东出版关于2024年前三季度主要经营数据的公告",
+      "title_ch": "山东出版:山东出版关于2024年前三季度主要经营数据的公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 186,
+  "last_query_fetched": 186
+}

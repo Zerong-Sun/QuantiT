@@ -186,7 +186,7 @@ def _marked(market_id: str, qty: dict[str, int], prices: dict[str, float]) -> fl
     return total
 
 
-def build_overview(broker: PaperBroker) -> dict[str, Any]:
+def build_overview(broker: PaperBroker, *, daily_store=None) -> dict[str, Any]:
     now = broker.now()
     starts = _period_starts(now)
     accounts = broker.list_accounts()
@@ -202,7 +202,10 @@ def build_overview(broker: PaperBroker) -> dict[str, Any]:
     month_start = starts["month"]
     for pos in positions:
         symbols_needed.setdefault(pos.market_id, set()).add(pos.symbol)
+    latest_fill = {}
     for trade in trades:
+        key = (trade.market_id, trade.side)
+        latest_fill[key] = max(latest_fill.get(key, trade.timestamp), trade.timestamp)
         if trade.timestamp >= month_start:
             symbols_needed.setdefault(trade.market_id, set()).add(trade.symbol)
 
@@ -217,9 +220,18 @@ def build_overview(broker: PaperBroker) -> dict[str, Any]:
 
     def _job(item: tuple[str, str, Any]) -> tuple[str, str, pd.DataFrame | None]:
         market_id, symbol, adapter = item
+        if daily_store is not None:
+            venue = venue_of(market_id)
+            local = daily_store.read(venue, symbol, limit=45)
+            if local is not None and local.index[-1] >= pd.Timestamp(now).normalize() - pd.Timedelta(days=4):
+                return market_id, symbol, local
+            # Old derivative quotes cannot price a current position. Do not hold
+            # the entire overview open waiting for expired contracts.
+            if asset_class(venue, symbol) in {"option", "warrant"}:
+                return market_id, symbol, _cached_frame(symbol)
         return market_id, symbol, _load_frame(adapter, symbol, now)
 
-    workers = min(8, max(1, len(jobs)))
+    workers = min(2 if daily_store is not None else 8, max(1, len(jobs)))
     loaded: list[tuple[str, str, pd.DataFrame | None]] = []
     if jobs:
         pool = ThreadPoolExecutor(max_workers=workers)
@@ -283,6 +295,8 @@ def build_overview(broker: PaperBroker) -> dict[str, Any]:
             {
                 "market_id": market_id,
                 "currency": account.currency,
+                "last_buy": latest_fill.get((market_id, "buy")),
+                "last_sell": latest_fill.get((market_id, "sell")),
                 "cash": float(account.cash),
                 "invested": invested,
                 "equity": equity,
@@ -328,6 +342,7 @@ def build_overview(broker: PaperBroker) -> dict[str, Any]:
                     "cost_value": cost,
                     "unrealized": unrealized,
                     "unrealized_pct": (unrealized / cost) if quoted and cost else None,
+                    "mark_day": str(frames[(market_id, pos.symbol)].index[-1].date()) if quoted else None,
                     "mark_source": "quote" if quoted else "cost_estimate",
                     "day_pnl": day_move,
                     "weight": (value / invested) if invested else 0.0,

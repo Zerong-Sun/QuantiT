@@ -197,7 +197,6 @@ def _spy_us_ticks(runner: PaperRunner, monkeypatch: pytest.MonkeyPatch) -> list[
         "_tick_hk_theme",
         "_tick_hk_warrants",
         "_tick_cn_quality",
-        "_tick_cn_etf",
     ):
         monkeypatch.setattr(runner, name, lambda force=False: [])
     return called
@@ -695,7 +694,7 @@ class TestRunner:
         last_noisy = float(frames["0005.HK"]["close"].iloc[-1])
         assert calm_pos.quantity * last_calm > noisy_pos.quantity * last_noisy
 
-    def test_cn_quality_book_buys_quality_not_csi300(self) -> None:
+    def test_cn_quality_book_requires_financials_before_buying(self) -> None:
         from quantit.research.params import write_active_params
         from quantit.research.universes import CN_QUALITY
 
@@ -723,7 +722,8 @@ class TestRunner:
         runner = PaperRunner(broker, us_watch=(), hk_warrants=(), hk_scores=None)
         filled = runner.tick(markets=("cn",), force=True)
         bought = {a["symbol"] for a in filled if a["side"] == "buy" and a["status"] == "filled"}
-        assert bought & set(CN_QUALITY)
+        assert not bought
+        assert runner.book_status["cn"]["state"] == "error"
         assert "510300.SS" not in bought
 
     def test_us_quality_watchlist_buys_quality_not_nasdaq(self) -> None:
@@ -832,3 +832,31 @@ class TestDerivativesPick:
             }
         )
         assert pick_atm_call(calls, 151.0) == "AAPL250117C00150000"
+
+
+def test_cn_value_state_survives_restart_and_does_not_repeat_tranche(monkeypatch):
+    import json
+    from quantit.paper.models import StrategyState
+    from quantit.strategy.cn_book import VERSION
+    frame = _ohlcv(n=120, start_price=60, step=0)
+    frame = frame.assign(signal_close=60., quality_ok=True, financial_fresh=True, quality_reason="pass",
+        discount=.4, upside=.6, volatility=.25, valuation_spread=.5, stable=True, hot=False, liquid=True, price_valid=True)
+    last = frame.index[-1]
+    monkeypatch.setattr("quantit.data.cn_quality.load_panels", lambda: {"000333.SZ": frame})
+    broker = PaperBroker(create_session("sqlite:///:memory:"), registry=_registry({"000333.SZ": frame}),
+        now=lambda: last.to_pydatetime().replace(hour=9))
+    broker.ensure_accounts()
+    runner = PaperRunner(broker, us_watch=(), hk_warrants=())
+    orders = runner.tick(markets=("cn",), force=True)
+    buys = [o for o in orders if o["side"] == "buy" and o["status"] == "filled"]
+    assert len(buys) == 1
+    assert buys[0]["quantity"] % 100 == 0
+    state = json.loads(broker.session.get(StrategyState, ("cn", VERSION)).payload)
+    assert state["names"]["000333.SZ"]["stage"] == 1
+    quantity = broker.get_position("cn", "000333.SZ").quantity
+    new_runner = PaperRunner(broker, us_watch=(), hk_warrants=())
+    assert new_runner.tick(markets=("cn",), force=True) == []
+    # No-op instructions must not round a held position down by a board lot.
+    assert new_runner._rebalance_hk({"000333.SZ": 0}, {"000333.SZ": 60.}, last,
+                                  market_id="cn", trade_symbols=set()) == []
+    assert broker.get_position("cn", "000333.SZ").quantity == quantity

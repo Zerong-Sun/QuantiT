@@ -146,25 +146,6 @@ def _load_hk(start: str, end: str) -> tuple[dict[str, pd.DataFrame], pd.DataFram
     return ohlcv, scores
 
 
-def _load_cn(start: str, end: str) -> tuple[dict[str, pd.DataFrame], pd.DataFrame]:
-    from quantit.data.cn_csv import CompositeCNProvider
-    from quantit.data.loader import DataLoader
-    from quantit.data.macro import MacroLoader
-    from quantit.features.cn_regime import compute_cn_etf_scores
-    from quantit.markets.cn import CN_ETF_FALLBACK, all_cn_etf_symbols
-    from quantit.policy.calendar import PolicyCalendar
-
-    symbols = list(dict.fromkeys([*all_cn_etf_symbols(), CN_ETF_FALLBACK]))
-    loader = DataLoader(provider=CompositeCNProvider())
-    ohlcv = loader.load_multi(symbols, start, end, skip_missing=True)
-    calendar = None
-    for df in ohlcv.values():
-        calendar = df.index if calendar is None else calendar.union(df.index)
-    macros = MacroLoader().load(start, end, calendar=calendar, skip_missing=True)
-    scores = compute_cn_etf_scores(ohlcv, macros, calendar=PolicyCalendar.load_cn())
-    return ohlcv, scores
-
-
 def run_research(
     strategy_id: str,
     symbols: list[str] | None = None,
@@ -181,16 +162,23 @@ def run_research(
     extra: dict[str, Any] | None = None
     if spec.kind == "multi":
         extra_wf: dict[str, Any] | None = None
-        if strategy_id == "cn_etf_rotation":
-            ohlcv, scores = _load_cn(start, end)
-            label = "CN-ETF-ROTATION"
-            extra_wf = {"scores": scores}
-        elif strategy_id == "hk_quality_book":
+        if strategy_id == "hk_quality_book":
             ohlcv = _load_frames(names, start, end)
             label = "HK-QUALITY-BOOK"
         elif strategy_id == "cn_quality_book":
-            ohlcv = _load_frames(names, start, end)
-            label = "CN-QUALITY-BOOK"
+            from quantit.research.params import strategy_params
+            if strategy_params("cn_quality_book").get("strategy_mode")=="durable_range_v2":
+                raise SystemExit("The active CN book is durable_range_v2. Use scripts/research_cn_durable.py for the actual-fill, risk-evidence replay; the legacy valuation search cannot represent this mode.")
+            from quantit.data.cn_quality import load_panels
+            panels = load_panels()
+            if not panels:
+                raise SystemExit("Run python -m quantit.research.cn_quality --refresh first")
+            ohlcv = {s: f.loc[start:end] for s, f in panels.items() if s in names and not f.loc[start:end].empty}
+            availability = pd.concat({s: f.financial_fresh.astype(float) for s, f in ohlcv.items()}, axis=1).fillna(0).mean(axis=1)
+            if availability.empty or availability.mean() < .8:
+                raise SystemExit("Requested window lacks historical financial vintages; use python -m quantit.research.cn_quality to inspect coverage before interpreting returns")
+            extra_wf = {"panels": panels}
+            label = "CN-QUALITY-VALUE (current pool / vendor-vintage limitations)"
         else:
             ohlcv, scores = _load_hk(start, end)
             label = "HSTECH-ROTATION"

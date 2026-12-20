@@ -161,6 +161,7 @@ export interface RunnerAction {
 
 export interface Runner {
   books?: Record<string, { state: string; last_tick: string; error?: string | null; orders?: number }>;
+  paused_strategies?: Record<string, string>;
   auto_books?: string[];
   recovery?: Record<string, { day: string; status: string; detail: string; equity?: number | null }>;
   running: boolean;
@@ -175,6 +176,8 @@ export interface Runner {
 }
 
 export interface PortfolioPosition {
+  mark_source?: string;
+  mark_day?: string | null;
   market_id: MarketId;
   symbol: string;
   name?: string;
@@ -194,6 +197,8 @@ export interface PortfolioPosition {
 }
 
 export interface PortfolioBook {
+  last_buy?: string | null;
+  last_sell?: string | null;
   valuation_complete?: boolean;
   unpriced_symbols?: string[];
   market_id: MarketId;
@@ -276,6 +281,7 @@ export interface StrategyExperimentReport {
   strategies: {
     id: string;
     name: string;
+    mode?: "archived" | "shadow";
     portfolio: { top_k: number; rebalance: number };
     test: ExperimentMetrics;
     double_cost_test: ExperimentMetrics;

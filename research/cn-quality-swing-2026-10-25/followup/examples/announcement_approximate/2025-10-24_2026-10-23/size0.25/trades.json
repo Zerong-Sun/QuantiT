@@ -1,0 +1,122 @@
+[
+  {
+    "date": "2026-03-27",
+    "signal_day": "2026-03-26",
+    "symbol": "000756.SZ",
+    "side": "buy",
+    "quantity": 7000,
+    "closed_cycle": false,
+    "price": 14.277135457992554,
+    "fee": 29.98198446178436,
+    "notional": 99939.94820594788,
+    "slippage": 49.94500160217285
+  },
+  {
+    "date": "2026-04-01",
+    "signal_day": "2026-03-31",
+    "symbol": "000756.SZ",
+    "side": "sell",
+    "quantity": 7000,
+    "closed_cycle": true,
+    "price": 14.992500000000001,
+    "fee": 83.95800000000001,
+    "notional": 104947.50000000001,
+    "slippage": 52.5
+  },
+  {
+    "date": "2026-05-08",
+    "signal_day": "2026-05-07",
+    "symbol": "000756.SZ",
+    "side": "buy",
+    "quantity": 7000,
+    "closed_cycle": false,
+    "price": 14.347170152664184,
+    "fee": 30.129057320594786,
+    "notional": 100430.19106864929,
+    "slippage": 50.19000053405762
+  },
+  {
+    "date": "2026-06-04",
+    "signal_day": "2026-06-03",
+    "symbol": "000756.SZ",
+    "side": "buy",
+    "quantity": 6600,
+    "closed_cycle": false,
+    "price": 13.156574618339539,
+    "fee": 26.05001774431228,
+    "notional": 86833.39248104095,
+    "slippage": 43.394998741149905
+  },
+  {
+    "date": "2026-06-18",
+    "signal_day": "2026-06-17",
+    "symbol": "000756.SZ",
+    "side": "buy",
+    "quantity": 5000,
+    "closed_cycle": false,
+    "price": 12.026010457992554,
+    "fee": 18.03901568698883,
+    "notional": 60130.05228996277,
+    "slippage": 30.05000114440918
+  },
+  {
+    "date": "2026-07-02",
+    "signal_day": "2026-07-01",
+    "symbol": "000756.SZ",
+    "side": "sell",
+    "quantity": 800,
+    "closed_cycle": false,
+    "price": 14.442774809360506,
+    "fee": 10.777109923744202,
+    "notional": 11554.219847488404,
+    "slippage": 5.779999923706055
+  },
+  {
+    "date": "2026-07-14",
+    "signal_day": "2026-07-13",
+    "symbol": "000756.SZ",
+    "side": "buy",
+    "quantity": 400,
+    "closed_cycle": false,
+    "price": 14.10705038166046,
+    "fee": 5.0,
+    "notional": 5642.820152664184,
+    "slippage": 2.8200000762939452
+  },
+  {
+    "date": "2026-07-16",
+    "signal_day": "2026-07-15",
+    "symbol": "000756.SZ",
+    "side": "sell",
+    "quantity": 6000,
+    "closed_cycle": false,
+    "price": 14.972509542465211,
+    "fee": 71.86804580383301,
+    "notional": 89835.05725479126,
+    "slippage": 44.939998626708984
+  },
+  {
+    "date": "2026-08-20",
+    "signal_day": "2026-08-19",
+    "symbol": "000756.SZ",
+    "side": "sell",
+    "quantity": 400,
+    "closed_cycle": false,
+    "price": 14.382805343151093,
+    "fee": 7.8765610686302185,
+    "notional": 5753.122137260437,
+    "slippage": 2.878000068664551
+  },
+  {
+    "date": "2026-09-24",
+    "signal_day": "2026-09-23",
+    "symbol": "000756.SZ",
+    "side": "sell",
+    "quantity": 11800,
+    "closed_cycle": true,
+    "price": 14.282854961872102,
+    "fee": 134.83015084007263,
+    "notional": 168537.6885500908,
+    "slippage": 84.31099977493287
+  }
+]

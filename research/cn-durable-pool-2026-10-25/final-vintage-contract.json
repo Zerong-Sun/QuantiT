@@ -1,0 +1,12 @@
+{
+  "case": [
+    "announcement_approximate",
+    "healthcare_vintage_sensitivity",
+    {
+      "aggregate_healthcare": true
+    },
+    252,
+    1
+  ],
+  "purpose": "Expose sensitivity to incomplete historical financial vintages; not a validated live-available result"
+}

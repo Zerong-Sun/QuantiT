@@ -22,6 +22,15 @@ class RunnerMark(Base):
     day: Mapped[str] = mapped_column(String(10), primary_key=True)
 
 
+class StrategyState(Base):
+    """Book-local decision state, independent of positions and research accounts."""
+
+    __tablename__ = "strategy_states"
+    market_id: Mapped[str] = mapped_column(String(16), primary_key=True)
+    strategy_id: Mapped[str] = mapped_column(String(64), primary_key=True)
+    payload: Mapped[str] = mapped_column(Text, default="{}")
+
+
 class RecoveryDay(Base):
     """Audit trail for historical paper reconstruction, including no-trade days."""
 

@@ -46,17 +46,17 @@ function formatApiError(detail: string, status: number): string {
 
 export const api = {
   markets: () => getJson<Market[]>("/api/v1/markets"),
-  search: (market: string, q: string) =>
-    getJson<Instrument[]>(`/api/v1/search?market=${encodeURIComponent(market)}&q=${encodeURIComponent(q)}`),
-  instrument: (market: string, symbol: string) =>
+  search: (market: string, q: string, signal?: AbortSignal) =>
+    getJson<Instrument[]>(`/api/v1/search?market=${encodeURIComponent(market)}&q=${encodeURIComponent(q)}`, signal),
+  instrument: (market: string, symbol: string, signal?: AbortSignal) =>
     getJson<Instrument>(
-      `/api/v1/instrument?market=${encodeURIComponent(market)}&symbol=${encodeURIComponent(symbol)}`,
+      `/api/v1/instrument?market=${encodeURIComponent(market)}&symbol=${encodeURIComponent(symbol)}`, signal,
     ),
-  quote: (market: string, symbol: string) =>
-    getJson<Quote>(`/api/v1/quote?market=${encodeURIComponent(market)}&symbol=${encodeURIComponent(symbol)}`),
-  bars: (market: string, symbol: string, interval: string) =>
+  quote: (market: string, symbol: string, signal?: AbortSignal) =>
+    getJson<Quote>(`/api/v1/quote?market=${encodeURIComponent(market)}&symbol=${encodeURIComponent(symbol)}`, signal),
+  bars: (market: string, symbol: string, interval: string, signal?: AbortSignal) =>
     getJson<Bar[]>(
-      `/api/v1/bars?market=${encodeURIComponent(market)}&symbol=${encodeURIComponent(symbol)}&interval=${encodeURIComponent(interval)}`,
+      `/api/v1/bars?market=${encodeURIComponent(market)}&symbol=${encodeURIComponent(symbol)}&interval=${encodeURIComponent(interval)}`, signal,
     ),
   accounts: () => getJson<Account[]>("/api/v1/accounts"),
   positions: (market?: string) =>
@@ -70,9 +70,9 @@ export const api = {
     getJson<Strategy[]>(
       market ? `/api/v1/strategies?market=${encodeURIComponent(market)}` : "/api/v1/strategies",
     ),
-  signals: (market: string, symbol: string) =>
+  signals: (market: string, symbol: string, signal?: AbortSignal) =>
     getJson<SignalBundle>(
-      `/api/v1/signals?market=${encodeURIComponent(market)}&symbol=${encodeURIComponent(symbol)}`,
+      `/api/v1/signals?market=${encodeURIComponent(market)}&symbol=${encodeURIComponent(symbol)}`, signal,
     ),
   notes: () => getJson<Note[]>("/api/v1/notes"),
   addNote: async (body: { body: string; market_id?: string | null; symbol?: string | null }) => {

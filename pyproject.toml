@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "quantit"
 version = "0.1.0"
-description = "A research-oriented quantitative trading platform for US equities and HK long-horizon strategies"
+description = "Local equity and volatility futures research, backtesting and paper trading"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -23,6 +23,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+strategy-lab = ["exchange-calendars>=4.6,<5", "scikit-learn>=1.3", "pandas>=2.2", "xlrd>=2"]
+hk-auto = ["openpyxl>=3.1", "exchange-calendars>=4.6,<5", "scipy>=1.10"]
 dev = [
     "pytest>=7.4",
     "pytest-cov>=4.1",
@@ -71,8 +73,9 @@ where = ["."]
 include = ["quantit*", "closeloop*"]
 
 [tool.setuptools.package-data]
+"quantit.api" = ["watch_universe.json", "blue_chips.json"]
 "quantit.policy.data" = ["*.yaml"]
-"quantit.paper" = ["history_hk_lots.json", "history_actions.json"]
+"quantit.paper" = ["history_hk_lots.json", "history_actions.json", "trend_pool.json"]
 "closeloop.artifacts.inbox" = ["*.yaml"]
 
 [tool.pytest.ini_options]

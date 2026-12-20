@@ -1,0 +1,4406 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610221830798393",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006010",
+          "column_name": "股份质押、冻结"
+        }
+      ],
+      "display_time": "2026-10-22 16:14:18:363",
+      "eiTime": "2026-10-22 16:15:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-23 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于控股股东部分股权质押的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于控股股东部分股权质押的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610081830209023",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-10-08 16:21:17:305",
+      "eiTime": "2026-10-08 16:22:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-09 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2026年半年度权益分派实施公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2026年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828367434",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-08-24 18:02:25:477",
+      "eiTime": "2026-08-24 18:03:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于使用部分闲置自有资金投资低风险理财产品的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于使用部分闲置自有资金投资低风险理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828367435",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-24 18:02:23:311",
+      "eiTime": "2026-08-24 18:02:37:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601100%26fn%3D%E6%81%92%E7%AB%8B%E6%B6%B2%E5%8E%8B%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601100%26fn%3D%E6%81%92%E7%AB%8B%E6%B6%B2%E5%8E%8B%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2026年半年度报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828367431",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-24 18:02:23:311",
+      "eiTime": "2026-08-24 18:03:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828367432",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-24 18:02:23:297",
+      "eiTime": "2026-08-24 18:03:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司第六届董事会第五次会议决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司第六届董事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828367438",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-08-24 18:02:23:296",
+      "eiTime": "2026-08-24 18:03:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于对外担保额度预计的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于对外担保额度预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828367440",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2026-08-24 18:02:23:291",
+      "eiTime": "2026-08-24 18:03:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于2026年半年度募集资金存放与使用情况的专项报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于2026年半年度募集资金存放与使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828367437",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-08-24 18:02:23:293",
+      "eiTime": "2026-08-24 18:03:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于2026年中期利润分配预案的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于2026年中期利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828367406",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-24 18:02:12:436",
+      "eiTime": "2026-08-24 18:02:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2026年半年度报告摘要",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828367407",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-08-24 18:02:12:385",
+      "eiTime": "2026-08-24 18:03:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于增加2026年度日常关联交易预计额度的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于增加2026年度日常关联交易预计额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607021826659656",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-07-02 16:16:42:353",
+      "eiTime": "2026-07-02 16:17:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-03 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年年度权益分派实施公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822685556",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-22 16:51:30:710",
+      "eiTime": "2026-05-22 16:52:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-23 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年年度股东会决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822685555",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-22 16:51:30:733",
+      "eiTime": "2026-05-22 16:52:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-23 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏世纪同仁律师事务所关于江苏恒立液压股份有限公司2025年年度股东会法律意见书",
+      "title_ch": "恒立液压:江苏世纪同仁律师事务所关于江苏恒立液压股份有限公司2025年年度股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821617101",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-27 17:47:15:453",
+      "eiTime": "2026-04-27 17:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司信息披露暂缓与豁免业务管理制度",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司信息披露暂缓与豁免业务管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821617088",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 17:47:07:345",
+      "eiTime": "2026-04-27 17:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于2026年度“提质增效重回报”行动方案的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于2026年度“提质增效重回报”行动方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821617091",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-27 17:47:07:376",
+      "eiTime": "2026-04-27 17:47:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年度可持续发展(ESG)报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年度可持续发展(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821617094",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 17:47:07:375",
+      "eiTime": "2026-04-27 17:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于召开2025年度暨2026第一季度业绩说明会的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于召开2025年度暨2026第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821617095",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-27 17:47:07:423",
+      "eiTime": "2026-04-27 17:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年度可持续发展(ESG)报告摘要",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年度可持续发展(ESG)报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821617092",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-27 17:47:07:375",
+      "eiTime": "2026-04-27 17:47:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2026年第一季度报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821617090",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002002",
+          "column_name": "募集资金使用进展情况"
+        }
+      ],
+      "display_time": "2026-04-27 17:47:07:344",
+      "eiTime": "2026-04-27 17:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于部分募投项目结项的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于部分募投项目结项的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821617089",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-27 17:47:07:345",
+      "eiTime": "2026-04-27 17:48:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司第六届董事会第四次会议决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司第六届董事会第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821617093",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 17:47:07:344",
+      "eiTime": "2026-04-27 17:47:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:JiangsuHengliHydraulicCo.,Ltd.2025AnnualSustainabilityReport",
+      "title_ch": "恒立液压:JiangsuHengliHydraulicCo.,Ltd.2025AnnualSustainabilityReport",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340732",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:42:493",
+      "eiTime": "2026-04-20 17:50:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年年度报告摘要",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340717",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:520",
+      "eiTime": "2026-04-20 17:50:01:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601100%26fn%3D%E6%81%92%E7%AB%8B%E6%B6%B2%E5%8E%8B%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601100%26fn%3D%E6%81%92%E7%AB%8B%E6%B6%B2%E5%8E%8B%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年年度报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340727",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:677",
+      "eiTime": "2026-04-20 17:50:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年度审计报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340731",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:462",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司董事会审计委员会对会计师事务所2025年度履行监督职责情况的报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司董事会审计委员会对会计师事务所2025年度履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340718",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:677",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司董事、高级管理人员薪酬管理制度",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司董事、高级管理人员薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340728",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:678",
+      "eiTime": "2026-04-20 17:50:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于会计师事务所2025年度履职情况评估报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于会计师事务所2025年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340736",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:462",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340723",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:417",
+      "eiTime": "2026-04-20 17:50:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司第六届董事会第三次会议决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司第六届董事会第三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340733",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:462",
+      "eiTime": "2026-04-20 17:50:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于2025年度日常关联交易执行情况及2026年度日常关联交易预计的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于2025年度日常关联交易执行情况及2026年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340720",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:403",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司独立董事2025年度述职报告(权龙)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司独立董事2025年度述职报告(权龙)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340713",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:417",
+      "eiTime": "2026-04-20 17:52:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司2025年度募集资金存放与使用情况的专项核查报告(签字盖章)",
+      "title_ch": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司2025年度募集资金存放与使用情况的专项核查报告(签字盖章)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340724",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:417",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司独立董事2025年度述职报告(方攸同)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司独立董事2025年度述职报告(方攸同)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340729",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:403",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司董事会审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340726",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:681",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年度募集资金存放与实际使用情况的专项报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年度募集资金存放与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340734",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:672",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年度募集资金存放与实际使用情况鉴证报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年度募集资金存放与实际使用情况鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340716",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:677",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司独立董事2025年度述职报告(王学浩)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司独立董事2025年度述职报告(王学浩)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340722",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:403",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年度董事会关于独立董事独立性情况的专项意见",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年度董事会关于独立董事独立性情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340730",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:672",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司独立董事2025年度述职报告(陈柏-已离任)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司独立董事2025年度述职报告(陈柏-已离任)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340735",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:435",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于公司2025年度利润分配预案及2026年中期分红授权的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于公司2025年度利润分配预案及2026年中期分红授权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340737",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:417",
+      "eiTime": "2026-04-20 17:50:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于召开2025年年度股东大会的通知",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于召开2025年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340715",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:678",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:关于江苏恒立液压股份有限公司非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_ch": "恒立液压:关于江苏恒立液压股份有限公司非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340725",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:416",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340721",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:403",
+      "eiTime": "2026-04-20 17:50:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年内部控制评价报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340719",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:404",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于开展外汇衍生品交易业务的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于开展外汇衍生品交易业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821340714",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-20 17:49:34:311",
+      "eiTime": "2026-04-20 17:50:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年度内部控制审计报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604131821157443",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-13 18:34:37:296",
+      "eiTime": "2026-04-13 18:35:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-14 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于公司实际控制人、董事长正常履职的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于公司实际控制人、董事长正常履职的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603201820667528",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006013006",
+          "column_name": "违法违规"
+        }
+      ],
+      "display_time": "2026-03-20 16:29:31:378",
+      "eiTime": "2026-03-20 16:30:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于公司实际控制人、董事长被留置的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于公司实际控制人、董事长被留置的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511281790041098",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2025-11-28 18:34:58:460",
+      "eiTime": "2025-11-28 18:36:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于持股5%以上股东减持股份结果公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于持股5%以上股东减持股份结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201784927882",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-11-20 15:34:55:485",
+      "eiTime": "2025-11-20 15:36:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于持股5%以上的股东权益变动触及5%刻度的提示性公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于持股5%以上的股东权益变动触及5%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201784927881",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-11-20 15:34:55:485",
+      "eiTime": "2025-11-20 15:35:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:简式权益变动报告书",
+      "title_ch": "恒立液压:简式权益变动报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511101778710617",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008001",
+          "column_name": "保荐代表人（机构）变更"
+        }
+      ],
+      "display_time": "2025-11-10 16:17:35:436",
+      "eiTime": "2025-11-10 16:18:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-11 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于变更保荐代表人的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于变更保荐代表人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511051775691101",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-11-05 18:18:37:294",
+      "eiTime": "2025-11-05 18:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-06 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年半年度权益分派实施公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511051775691102",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-05 18:18:37:294",
+      "eiTime": "2025-11-05 18:19:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-06 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770021220",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-27 16:49:37:300",
+      "eiTime": "2025-10-27 16:50:08:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601100%26fn%3D%E6%81%92%E7%AB%8B%E6%B6%B2%E5%8E%8B%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601100%26fn%3D%E6%81%92%E7%AB%8B%E6%B6%B2%E5%8E%8B%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年第三季度报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770021222",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-27 16:49:37:299",
+      "eiTime": "2025-10-27 16:50:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司第六届董事会第二次会议决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司第六届董事会第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770021219",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2025-10-27 16:49:37:335",
+      "eiTime": "2025-10-27 16:50:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于对外担保额度预计的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于对外担保额度预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509251750399708",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-09-25 18:00:00:992",
+      "eiTime": "2025-09-25 18:01:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于持股5%以上的股东权益变动触及1%刻度的提示性公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于持股5%以上的股东权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509191746675446",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-19 16:41:59:369",
+      "eiTime": "2025-09-19 16:44:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-20 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏世纪同仁律师事务所关于江苏恒立液压股份有限公司2025年第一次临时股东大会法律意见书",
+      "title_ch": "恒立液压:江苏世纪同仁律师事务所关于江苏恒立液压股份有限公司2025年第一次临时股东大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509191746675447",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-19 16:41:59:369",
+      "eiTime": "2025-09-19 16:42:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-20 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司第六届董事会第一次会议决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司第六届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509191746675445",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-19 16:41:59:317",
+      "eiTime": "2025-09-19 16:42:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-20 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年第一次临时股东会决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211040",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:603",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司独立董事工作制度(2025年8月)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司独立董事工作制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211052",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:567",
+      "eiTime": "2025-08-25 17:59:17:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601100%26fn%3D%E6%81%92%E7%AB%8B%E6%B6%B2%E5%8E%8B%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601100%26fn%3D%E6%81%92%E7%AB%8B%E6%B6%B2%E5%8E%8B%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年半年度报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211659",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002002",
+          "column_name": "募集资金使用进展情况"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:575",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于公司及全资子公司使用信用证、自有资金及外汇等方式支付募投项目所需资金并以募集资金等额置换的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于公司及全资子公司使用信用证、自有资金及外汇等方式支付募投项目所需资金并以募集资金等额置换的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211662",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:602",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于选举职工代表董事的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于选举职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211054",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:567",
+      "eiTime": "2025-08-25 17:59:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司第五届董事会第十五次会议决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司第五届董事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211043",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:575",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司股东会议事规则(2025年8月)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司股东会议事规则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211051",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:598",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司对外担保管理制度(2025年8月)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司对外担保管理制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211048",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:602",
+      "eiTime": "2025-08-25 17:59:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司独立董事候选人声明与承诺(方攸同、王学浩、权龙)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司独立董事候选人声明与承诺(方攸同、王学浩、权龙)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211665",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:394",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司董事会审计委员会议事规则(2025年8月)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司董事会审计委员会议事规则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211053",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:599",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于2025年半年度募集资金存放与使用情况的专项报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于2025年半年度募集资金存放与使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211660",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:603",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司募集资金管理制度(2025年8月)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司募集资金管理制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211044",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:603",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年半年度报告摘要",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211050",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:428",
+      "eiTime": "2025-08-25 18:02:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司独立董事提名人声明与承诺(方攸同、王学浩、权龙)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司独立董事提名人声明与承诺(方攸同、王学浩、权龙)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211056",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:428",
+      "eiTime": "2025-08-25 17:59:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于取消监事会并修订《公司章程》等制度的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于取消监事会并修订《公司章程》等制度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211664",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:604",
+      "eiTime": "2025-08-25 17:59:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于召开2025年第一次临时股东会的通知",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于召开2025年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211041",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:603",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于2025年中期利润分配预案的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于2025年中期利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211045",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:390",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司董事会战略委员会议事规则(2025年8月)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司董事会战略委员会议事规则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211657",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:576",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司董事会薪酬与考核委员会议事规则(2025年8月)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司董事会薪酬与考核委员会议事规则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211658",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:602",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司使用信用证、自有资金及外汇等方式支付募投项目所需资金并以募集资金等额置换之核查意见",
+      "title_ch": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司使用信用证、自有资金及外汇等方式支付募投项目所需资金并以募集资金等额置换之核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211055",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:394",
+      "eiTime": "2025-08-25 17:59:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关联交易管理制度(2025年8月)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关联交易管理制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211661",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:371",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211663",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:314",
+      "eiTime": "2025-08-25 17:59:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司章程(2025年8月)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司章程(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211049",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:314",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于使用部分闲置自有资金投资低风险理财产品的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于使用部分闲置自有资金投资低风险理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211042",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:49:314",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司第五届监事会第十四次会议决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司第五届监事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211046",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:42:387",
+      "eiTime": "2025-08-25 17:59:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司董事会提名委员会议事规则(2025年8月)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司董事会提名委员会议事规则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734211047",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-25 17:58:42:360",
+      "eiTime": "2025-08-25 17:59:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司董事会议事规则(2025年8月)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司董事会议事规则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508071723223522",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2025-08-07 19:10:24:367",
+      "eiTime": "2025-08-07 19:11:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-08 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于持股5%以上股东减持股份计划公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于持股5%以上股东减持股份计划公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507151709347517",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005004",
+          "column_name": "公司关联方基本资料变更"
+        }
+      ],
+      "display_time": "2025-07-15 15:31:31:446",
+      "eiTime": "2025-07-15 15:32:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-16 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于控股股东变更名称及完成工商变更登记的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于控股股东变更名称及完成工商变更登记的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506191693829128",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-19 17:11:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-20 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年年度权益分派实施公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505231677788428",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-23 17:14:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-24 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏世纪同仁律师事务所关于江苏恒立液压股份有限公司2024年年度股东会法律意见书",
+      "title_ch": "恒立液压:江苏世纪同仁律师事务所关于江苏恒立液压股份有限公司2024年年度股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505231677788427",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-23 17:10:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-24 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年年度股东会决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505131672177960",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-13 15:43:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-14 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司2021年度非公开发行A股股票持续督导保荐总结报告书",
+      "title_ch": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司2021年度非公开发行A股股票持续督导保荐总结报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505081669470073",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-08 16:13:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-09 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司2024年度持续督导年度报告书",
+      "title_ch": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司2024年度持续督导年度报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005538",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:01:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于召开2024年年度股东大会的通知",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005553",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司第五届董事会审计委员会2024年度履职情况报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司第五届董事会审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005535",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于会计师事务所2024年度履职情况评估报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于会计师事务所2024年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664006157",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司董事会审计委员会对会计师事务所2024年度履行监督职责情况的报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司董事会审计委员会对会计师事务所2024年度履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005539",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年度募集资金存放与实际使用情况的专项报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年度募集资金存放与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005556",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司第五届监事会第十三次会议决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司第五届监事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005533",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:15:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601100%26fn%3D%E6%81%92%E7%AB%8B%E6%B6%B2%E5%8E%8B%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601100%26fn%3D%E6%81%92%E7%AB%8B%E6%B6%B2%E5%8E%8B%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年年度报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005532",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年年度报告摘要",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005545",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司2024年度募集资金存放与使用情况的专项核查报告",
+      "title_ch": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司2024年度募集资金存放与使用情况的专项核查报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005541",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005554",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于2024年度日常关联交易执行情况及2025年度日常关联交易预计的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于2024年度日常关联交易执行情况及2025年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664006165",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司开展外汇衍生品交易业务的核查意见",
+      "title_ch": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司开展外汇衍生品交易业务的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005542",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司募集资金管理制度(2025年4月)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司募集资金管理制度(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664006158",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年度募集资金存放与实际使用情况鉴证报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年度募集资金存放与实际使用情况鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005534",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664006161",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:01:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于开展外汇衍生品交易业务的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于开展外汇衍生品交易业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664006164",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司独立董事2024年度述职报告(方攸同)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司独立董事2024年度述职报告(方攸同)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005552",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司独立董事2024年度述职报告(陈柏)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司独立董事2024年度述职报告(陈柏)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005546",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司独立董事2024年度述职报告(王学浩)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司独立董事2024年度述职报告(王学浩)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005551",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年度社会责任报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年度社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005555",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2025年第一季度报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005544",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司市值管理制度",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司市值管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005537",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于会计政策变更的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664006163",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司第五届董事会第十四次会议决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司第五届董事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664006159",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:Jiangsu Hengli Hydraulic Co., Ltd. 2024 Annual Social Responsibility Report",
+      "title_ch": "恒立液压:Jiangsu Hengli Hydraulic Co., Ltd. 2024 Annual Social Responsibility Report",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664006160",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司信息披露差错责任追究管理办法",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司信息披露差错责任追究管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005536",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:关于江苏恒立液压股份有限公司非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_ch": "恒立液压:关于江苏恒立液压股份有限公司非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005543",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年度董事会关于独立董事独立性情况的专项意见",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年度董事会关于独立董事独立性情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005550",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于公司2024年年度利润分配预案的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于公司2024年年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664006162",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:00:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年内部控制评价报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005548",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年度监事会工作报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年度监事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005540",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 21:02:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年度内部控制审计报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005547",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年度审计报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281664005549",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 20:59:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504101654155283",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-10 17:02:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-11 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司2024年度持续督导现场检查报告",
+      "title_ch": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司2024年度持续督导现场检查报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504081653168173",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-08 11:39:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于持续开展“提质增效重回报”行动的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于持续开展“提质增效重回报”行动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412201641374976",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-20 15:31:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司部分募投项目结项及延期的核查意见",
+      "title_ch": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司部分募投项目结项及延期的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412201641374978",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-20 15:31:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-21 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于部分募投项目结项及延期的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于部分募投项目结项及延期的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411221641028708",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-22 17:19:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-23 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年第一次临时股东大会决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411221641028707",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-22 17:18:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-23 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411221641028706",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-22 17:22:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-23 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏世纪同仁律师事务所关于江苏恒立液压股份有限公司2024年第一次临时股东大会法律意见书",
+      "title_ch": "恒立液压:江苏世纪同仁律师事务所关于江苏恒立液压股份有限公司2024年第一次临时股东大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640539986",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 16:34:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于召开2024年第一次临时股东大会的通知",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于召开2024年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640539995",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 16:34:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司第五届监事会第十一次会议决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司第五届监事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640539991",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 16:34:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司对外担保额度预计的核查意见",
+      "title_ch": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司对外担保额度预计的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640539981",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 16:34:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司ESG管理制度",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司ESG管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640539984",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 16:35:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司使用暂时闲置募集资金进行现金管理的核查意见",
+      "title_ch": "恒立液压:中国国际金融股份有限公司关于江苏恒立液压股份有限公司使用暂时闲置募集资金进行现金管理的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640539980",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 16:34:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于对外担保额度预计的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于对外担保额度预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640539988",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 16:34:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于续聘会计师事务所的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640539993",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 16:34:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于使用暂时闲置募集资金进行现金管理的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于使用暂时闲置募集资金进行现金管理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640539992",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 16:34:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司2024年第三季度报告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640539979",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 16:34:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司章程(2024年10月)",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司章程(2024年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640539989",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 16:34:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司第五届董事会第十二次会议决议公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司第五届董事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640539990",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "40686273330763",
+          "market_code": "1",
+          "short_name": "恒立液压",
+          "stock_code": "601100"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 16:34:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "恒立液压:江苏恒立液压股份有限公司关于修订《公司章程》的公告",
+      "title_ch": "恒立液压:江苏恒立液压股份有限公司关于修订《公司章程》的公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 149,
+  "last_query_fetched": 149
+}

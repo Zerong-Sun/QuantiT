@@ -27,7 +27,7 @@ $$
 \text{Cost} \approx \text{Commission} + \text{StampDuty}_{\text{equity sell}} + \text{Slippage}
 $$
 
-佣金默认 3 bp。正股卖出另加 5 bp 印花税；**ETF 买卖均不加印花税**。滑点 5 bp。回测示例 `examples/cn_etf_rotation.py` 只用佣金，与 ETF 纸面费率对齐。
+佣金默认 3 bp。正股卖出另加 5 bp 印花税；**ETF 买卖均不加印花税**。滑点 5 bp。行业 ETF 组合已[退役](../../research/RETIREMENT_20261220.md)。
 
 ## 4. 交易日历
 

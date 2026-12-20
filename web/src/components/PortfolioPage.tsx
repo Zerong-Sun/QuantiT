@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { TrendBooks } from "./TrendBooks";
 import { api } from "../api";
 import { BarChart, DonutChart, colorAt } from "./AllocationCharts";
 import { ResizableCard } from "./ResizableCard";
@@ -26,36 +27,41 @@ export function PortfolioPage() {
   const [error, setError] = useState("");
   const [market, setMarket] = useState("us");
 
-  async function load(opts?: { quiet?: boolean }) {
-    if (!opts?.quiet) {
-      setLoading(true);
-      setError("");
-    }
-    const ctrl = new AbortController();
-    const timer = window.setTimeout(() => ctrl.abort(), 25_000);
-    try {
-      const next = await api.portfolio(ctrl.signal);
-      setData(next);
-      setMarket((prev) => (next.books.some((b) => b.market_id === prev) ? prev : next.books[0]?.market_id ?? "us"));
-      setError("");
-    } catch (err) {
-      if (!opts?.quiet) {
-        const message = err instanceof Error ? err.message : String(err);
-        const aborted = (err instanceof DOMException && err.name === "AbortError") || /abort/i.test(message);
-        setError(aborted ? "持仓数据加载超时，请刷新重试。" : message);
-      }
-    } finally {
-      window.clearTimeout(timer);
-      if (!opts?.quiet) {
-        setLoading(false);
-      }
-    }
-  }
-
   useEffect(() => {
-    load();
-    const timer = window.setInterval(() => load({ quiet: true }).catch(() => undefined), 15_000);
-    return () => window.clearInterval(timer);
+    let active = true;
+    let timer: number;
+    let request: AbortController | undefined;
+    async function refresh() {
+      if (!active || request || document.hidden) return;
+      window.clearTimeout(timer);
+      const ctrl = new AbortController();
+      request = ctrl;
+      const timeout = window.setTimeout(() => ctrl.abort(), 25000);
+      try {
+        const next = await api.portfolio(ctrl.signal);
+        if (!active) return;
+        setData(next);
+        setMarket(prev => next.books.some(b => b.market_id === prev) ? prev : next.books[0]?.market_id ?? "us");
+        setError("");
+      } catch (err) {
+        if (active) setError(ctrl.signal.aborted ? "持仓数据加载超时，将自动重试。" : String(err));
+      } finally {
+        window.clearTimeout(timeout);
+        request = undefined;
+        if (active) {
+          setLoading(false);
+          timer = window.setTimeout(refresh, ctrl.signal.aborted ? 5000 : 60000);
+        }
+      }
+    }
+    document.addEventListener("visibilitychange", refresh);
+    void refresh();
+    return () => {
+      active = false;
+      request?.abort();
+      window.clearTimeout(timer);
+      document.removeEventListener("visibilitychange", refresh);
+    };
   }, []);
 
   const book: PortfolioBook | undefined = data?.books.find((b) => b.market_id === market) ?? data?.books[0];
@@ -84,6 +90,7 @@ export function PortfolioPage() {
   return (
     <main className="dashboard portfolio-dashboard">
       <div className="page-heading"><div><p className="eyebrow">PORTFOLIO</p><h1>资产组合</h1><p>按独立账户查看净值、盈亏与持仓分布。</p></div></div>
+      <TrendBooks />
       <div className="desk-tabs">
         {(data?.books ?? []).map((b) => (
           <button key={b.market_id} className={b.market_id === book?.market_id ? "active" : ""} onClick={() => setMarket(b.market_id)}>
@@ -125,7 +132,7 @@ export function PortfolioPage() {
             </div>
           </div>
         ) : (
-          <p className="empty">暂无账户数据。</p>
+          <p className="empty">{loading ? "正在核对本地持仓和价格…" : "暂无账户数据。"}</p>
         )}
         {error ? <p className="banner error">{error}</p> : null}
         {book?.valuation_complete === false ? (
@@ -133,7 +140,7 @@ export function PortfolioPage() {
             缺少有效行情：{book.unpriced_symbols?.join(", ")}。净值含成本估值，盈亏暂不可用。
           </p>
         ) : null}
-        {data?.asof ? <p className="hint asof">as of {data.asof.replace("T", " ").slice(0, 19)} · delayed marks</p> : null}
+        {data?.asof ? <p className="hint asof">报表生成 {data.asof.replace("T", " ").slice(0, 19)} UTC · 最近买入 {book?.last_buy?.slice(0, 10) ?? "—"} · 最近卖出 {book?.last_sell?.slice(0, 10) ?? "—"}（UTC）</p> : null}
       </ResizableCard>
 
       <ResizableCard id="pf-donut" title="持仓分布" className="pane" loading={loading} minWidth={280} minHeight={240}>
@@ -154,7 +161,7 @@ export function PortfolioPage() {
             <tr>
               <th>标的</th>
               <th>数量</th>
-              <th>最新价</th>
+              <th>估值价</th><th>估值日</th>
               <th>均价</th>
               <th>市值</th>
               <th>占比</th>
@@ -164,12 +171,12 @@ export function PortfolioPage() {
           </thead>
           <tbody>
             {rows.length === 0 ? (
-              <tr><td colSpan={8}>暂无持仓</td></tr>
+              <tr><td colSpan={9}>暂无持仓</td></tr>
             ) : rows.map((p) => (
               <tr key={`${p.market_id}-${p.symbol}`}>
                 <td>{instrumentLabel(p.market_id, p.symbol, p.name)}</td>
                 <td>{p.quantity}</td>
-                <td>{fmt(p.last)}</td>
+                <td>{fmt(p.last)}</td><td>{p.mark_day ?? "成本估值"}</td>
                 <td>{fmt(p.avg_cost)}</td>
                 <td>{fmt(p.market_value, 0)}</td>
                 <td>{(p.weight * 100).toFixed(1)}%</td>

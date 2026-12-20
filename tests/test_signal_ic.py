@@ -74,7 +74,7 @@ def test_diagnose_cached_rejects_unknown_market() -> None:
         diagnose_cached_quality("jp")
 
 
-def test_diagnose_cached_reads_live_skip(tmp_path, monkeypatch: pytest.MonkeyPatch) -> None:
+def test_cn_diagnostic_uses_valuation_and_requires_financials(tmp_path, monkeypatch: pytest.MonkeyPatch) -> None:
     from quantit.research.params import write_active_params
     from quantit.research.signal_ic import diagnose_cached_quality
 
@@ -91,8 +91,10 @@ def test_diagnose_cached_reads_live_skip(tmp_path, monkeypatch: pytest.MonkeyPat
     report = diagnose_cached_quality(
         "cn", start="2020-01-01", end="2020-12-31", cache=cache
     )
-    assert report["skip"] == 0
-    assert report["lookback"] == 252
+    assert report["skip"] is None
+    assert report["lookback"] is None
+    assert report["signal_kind"] == "quality_conditioned_valuation_discount"
+    assert report["n"] == 0
 
 
 def test_cached_quality_ic_runs_when_bars_exist() -> None:

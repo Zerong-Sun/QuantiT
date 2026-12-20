@@ -1,0 +1,742 @@
+{
+  "results": [
+    {
+      "方案": "原版：保守财务日期",
+      "收益": "-0.48%",
+      "组合最大回撤": "-4.22%",
+      "平均仓位": "19.1%",
+      "成交笔数": 18
+    },
+    {
+      "方案": "区间＋估值：保守财务日期",
+      "收益": "1.80%",
+      "组合最大回撤": "-8.42%",
+      "平均仓位": "31.8%",
+      "成交笔数": 29
+    },
+    {
+      "方案": "区间＋估值：公告日近似",
+      "收益": "2.69%",
+      "组合最大回撤": "-8.24%",
+      "平均仓位": "34.9%",
+      "成交笔数": 31
+    },
+    {
+      "方案": "单股上限15%，浮亏线15%",
+      "收益": "5.33%",
+      "组合最大回撤": "-3.43%",
+      "平均仓位": "16.2%",
+      "成交笔数": 27
+    },
+    {
+      "方案": "单股上限25%，浮亏线15%",
+      "收益": "9.08%",
+      "组合最大回撤": "-5.75%",
+      "平均仓位": "27.0%",
+      "成交笔数": 28
+    },
+    {
+      "方案": "四股等权买入持有（95%仓位）",
+      "收益": "-15.55%",
+      "组合最大回撤": "-36.90%",
+      "平均仓位": "93.4%",
+      "成交笔数": 4
+    }
+  ],
+  "examples_buy_hold": {
+    "total_return": -0.15553287089667733,
+    "cagr": -0.15602296460896947,
+    "max_drawdown": -0.36904982398707376,
+    "sharpe": -0.4201703084992436,
+    "annual_volatility": 0.2983081204181025,
+    "fills": 4,
+    "completed_cycles": 0,
+    "average_exposure": 0.9341249355434798,
+    "costs": 756.1233266701746,
+    "turnover_annual": 1.0263360116446356,
+    "begin": "2025-10-24",
+    "end": "2026-10-23"
+  },
+  "example_attribution_15": {
+    "attribution": [
+      {
+        "symbol": "000756.SZ",
+        "name": "新华制药",
+        "pnl": 17825.44547987409,
+        "closed_cycles": 1,
+        "ending_value": 0.0
+      },
+      {
+        "symbol": "002241.SZ",
+        "name": "歌尔股份",
+        "pnl": 17410.303193154563,
+        "closed_cycles": 1,
+        "ending_value": 122483.00323486328
+      },
+      {
+        "symbol": "603000.SS",
+        "name": "人民网",
+        "pnl": 9617.408542707723,
+        "closed_cycles": 2,
+        "ending_value": 43705.998611450195
+      },
+      {
+        "symbol": "603888.SS",
+        "name": "新华网",
+        "pnl": 8488.277510938264,
+        "closed_cycles": 0,
+        "ending_value": 77879.5979309082
+      }
+    ],
+    "cycles": [
+      {
+        "symbol": "000756.SZ",
+        "name": "新华制药",
+        "entry": "2026-03-27",
+        "exit": "2026-09-24",
+        "buy_cost": 146541.16572199302,
+        "sell_cash": 163526.6112018671,
+        "dividends": 840.0,
+        "buys": 3,
+        "sells": 5,
+        "ending_value": 0.0,
+        "pnl": 17825.44547987409,
+        "pnl_over_total_buy_cost": 0.1216412152315698
+      },
+      {
+        "symbol": "002241.SZ",
+        "name": "歌尔股份",
+        "entry": "2026-04-02",
+        "exit": "2026-06-05",
+        "buy_cost": 59067.226838229784,
+        "sell_cash": 67872.67794535584,
+        "dividends": 128.0,
+        "buys": 1,
+        "sells": 3,
+        "ending_value": 0.0,
+        "pnl": 8933.451107126057,
+        "pnl_over_total_buy_cost": 0.1512420945644278
+      },
+      {
+        "symbol": "002241.SZ",
+        "name": "歌尔股份",
+        "entry": "2026-07-13",
+        "exit": null,
+        "buy_cost": 114006.15114883478,
+        "sell_cash": 0.0,
+        "dividends": 0.0,
+        "buys": 2,
+        "sells": 0,
+        "ending_value": 122483.00323486328,
+        "pnl": 8476.852086028506,
+        "pnl_over_total_buy_cost": 0.07435433966156786
+      },
+      {
+        "symbol": "603000.SS",
+        "name": "人民网",
+        "entry": "2025-10-27",
+        "exit": "2026-01-14",
+        "buy_cost": 58696.926506850235,
+        "sell_cash": 77059.72080674057,
+        "dividends": 0.0,
+        "buys": 1,
+        "sells": 2,
+        "ending_value": 0.0,
+        "pnl": 18362.794299890338,
+        "pnl_over_total_buy_cost": 0.3128408145483956
+      },
+      {
+        "symbol": "603000.SS",
+        "name": "人民网",
+        "entry": "2026-03-11",
+        "exit": "2026-06-05",
+        "buy_cost": 149880.83323410878,
+        "sell_cash": 135104.1843211957,
+        "dividends": 0.0,
+        "buys": 3,
+        "sells": 1,
+        "ending_value": 0.0,
+        "pnl": -14776.648912913079,
+        "pnl_over_total_buy_cost": -0.09858931655278734
+      },
+      {
+        "symbol": "603000.SS",
+        "name": "人民网",
+        "entry": "2026-07-02",
+        "exit": null,
+        "buy_cost": 60576.43326590681,
+        "sell_cash": 22486.737810187075,
+        "dividends": 414.96000000000004,
+        "buys": 1,
+        "sells": 1,
+        "ending_value": 43705.998611450195,
+        "pnl": 6031.263155730463,
+        "pnl_over_total_buy_cost": 0.09956451429313411
+      },
+      {
+        "symbol": "603888.SS",
+        "name": "新华网",
+        "entry": "2026-06-02",
+        "exit": null,
+        "buy_cost": 111967.51518451617,
+        "sell_cash": 41774.16276454624,
+        "dividends": 802.032,
+        "buys": 2,
+        "sells": 2,
+        "ending_value": 77879.5979309082,
+        "pnl": 8488.277510938264,
+        "pnl_over_total_buy_cost": 0.07581018027371653
+      }
+    ],
+    "pnl_reconciled": 53341.43472667464,
+    "worst_sell_fill_vs_average_cost": -0.09858931655278735
+  },
+  "example_attribution_20": {
+    "attribution": [
+      {
+        "symbol": "000756.SZ",
+        "name": "新华制药",
+        "pnl": 17651.032028916787,
+        "closed_cycles": 1,
+        "ending_value": 0.0
+      },
+      {
+        "symbol": "002241.SZ",
+        "name": "歌尔股份",
+        "pnl": 17346.099545224402,
+        "closed_cycles": 1,
+        "ending_value": 120172.00317382812
+      },
+      {
+        "symbol": "603000.SS",
+        "name": "人民网",
+        "pnl": -10612.481871488075,
+        "closed_cycles": 2,
+        "ending_value": 63877.997970581055
+      },
+      {
+        "symbol": "603888.SS",
+        "name": "新华网",
+        "pnl": 8488.277510938264,
+        "closed_cycles": 0,
+        "ending_value": 77879.5979309082
+      }
+    ],
+    "cycles": [
+      {
+        "symbol": "000756.SZ",
+        "name": "新华制药",
+        "entry": "2026-03-27",
+        "exit": "2026-09-24",
+        "buy_cost": 146541.16572199302,
+        "sell_cash": 163364.1977509098,
+        "dividends": 828.0,
+        "buys": 3,
+        "sells": 6,
+        "ending_value": 0.0,
+        "pnl": 17651.032028916787,
+        "pnl_over_total_buy_cost": 0.12045101417033224
+      },
+      {
+        "symbol": "002241.SZ",
+        "name": "歌尔股份",
+        "entry": "2026-04-02",
+        "exit": "2026-06-05",
+        "buy_cost": 59067.226838229784,
+        "sell_cash": 67872.67794535584,
+        "dividends": 128.0,
+        "buys": 1,
+        "sells": 3,
+        "ending_value": 0.0,
+        "pnl": 8933.451107126057,
+        "pnl_over_total_buy_cost": 0.1512420945644278
+      },
+      {
+        "symbol": "002241.SZ",
+        "name": "歌尔股份",
+        "entry": "2026-07-13",
+        "exit": null,
+        "buy_cost": 111759.35473572978,
+        "sell_cash": 0.0,
+        "dividends": 0.0,
+        "buys": 2,
+        "sells": 0,
+        "ending_value": 120172.00317382812,
+        "pnl": 8412.648438098346,
+        "pnl_over_total_buy_cost": 0.07527466902427273
+      },
+      {
+        "symbol": "603000.SS",
+        "name": "人民网",
+        "entry": "2025-10-27",
+        "exit": "2026-01-14",
+        "buy_cost": 58696.926506850235,
+        "sell_cash": 77059.72080674057,
+        "dividends": 0.0,
+        "buys": 1,
+        "sells": 2,
+        "ending_value": 0.0,
+        "pnl": 18362.794299890338,
+        "pnl_over_total_buy_cost": 0.3128408145483956
+      },
+      {
+        "symbol": "603000.SS",
+        "name": "人民网",
+        "entry": "2026-03-11",
+        "exit": "2026-06-25",
+        "buy_cost": 149880.83323410878,
+        "sell_cash": 117115.60082352173,
+        "dividends": 0.0,
+        "buys": 3,
+        "sells": 1,
+        "ending_value": 0.0,
+        "pnl": -32765.23241058705,
+        "pnl_over_total_buy_cost": -0.21860855523406963
+      },
+      {
+        "symbol": "603000.SS",
+        "name": "人民网",
+        "entry": "2026-07-17",
+        "exit": null,
+        "buy_cost": 60088.04173137242,
+        "sell_cash": 0.0,
+        "dividends": 0.0,
+        "buys": 1,
+        "sells": 0,
+        "ending_value": 63877.997970581055,
+        "pnl": 3789.9562392086373,
+        "pnl_over_total_buy_cost": 0.06307338581862741
+      },
+      {
+        "symbol": "603888.SS",
+        "name": "新华网",
+        "entry": "2026-06-02",
+        "exit": null,
+        "buy_cost": 111967.51518451617,
+        "sell_cash": 41774.16276454624,
+        "dividends": 802.032,
+        "buys": 2,
+        "sells": 2,
+        "ending_value": 77879.5979309082,
+        "pnl": 8488.277510938264,
+        "pnl_over_total_buy_cost": 0.07581018027371653
+      }
+    ],
+    "pnl_reconciled": 32872.92721359138,
+    "worst_sell_fill_vs_average_cost": -0.21860855523406963
+  },
+  "quality_bounce_attribution": {
+    "attribution": [
+      {
+        "symbol": "000333.SZ",
+        "name": "美的集团",
+        "pnl": 0,
+        "closed_cycles": 0,
+        "ending_value": 0
+      },
+      {
+        "symbol": "000651.SZ",
+        "name": "格力电器",
+        "pnl": 0,
+        "closed_cycles": 0,
+        "ending_value": 0
+      },
+      {
+        "symbol": "600690.SS",
+        "name": "海尔智家",
+        "pnl": 5088.455732063652,
+        "closed_cycles": 0,
+        "ending_value": 68774.99866485596
+      },
+      {
+        "symbol": "600660.SS",
+        "name": "福耀玻璃",
+        "pnl": 4639.904500519115,
+        "closed_cycles": 0,
+        "ending_value": 68457.99980163574
+      },
+      {
+        "symbol": "000338.SZ",
+        "name": "潍柴动力",
+        "pnl": 0,
+        "closed_cycles": 0,
+        "ending_value": 0
+      },
+      {
+        "symbol": "600741.SS",
+        "name": "华域汽车",
+        "pnl": -3066.3648391664465,
+        "closed_cycles": 0,
+        "ending_value": 64972.99852371216
+      },
+      {
+        "symbol": "002032.SZ",
+        "name": "苏泊尔",
+        "pnl": 2221.6651405054654,
+        "closed_cycles": 0,
+        "ending_value": 33423.9990234375
+      },
+      {
+        "symbol": "002372.SZ",
+        "name": "伟星新材",
+        "pnl": 7751.232670305835,
+        "closed_cycles": 1,
+        "ending_value": 0.0
+      },
+      {
+        "symbol": "600519.SS",
+        "name": "贵州茅台",
+        "pnl": 0,
+        "closed_cycles": 0,
+        "ending_value": 0
+      },
+      {
+        "symbol": "000858.SZ",
+        "name": "五粮液",
+        "pnl": -3695.518772777228,
+        "closed_cycles": 0,
+        "ending_value": 132948.0010986328
+      },
+      {
+        "symbol": "600600.SS",
+        "name": "青岛啤酒",
+        "pnl": -11526.842171877986,
+        "closed_cycles": 0,
+        "ending_value": 111078.00369262695
+      },
+      {
+        "symbol": "600887.SS",
+        "name": "伊利股份",
+        "pnl": 0,
+        "closed_cycles": 0,
+        "ending_value": 0
+      },
+      {
+        "symbol": "000895.SZ",
+        "name": "双汇发展",
+        "pnl": 1140.023096972658,
+        "closed_cycles": 1,
+        "ending_value": 4745.999908447266
+      },
+      {
+        "symbol": "603288.SS",
+        "name": "海天味业",
+        "pnl": 957.7092893272347,
+        "closed_cycles": 0,
+        "ending_value": 62153.997802734375
+      },
+      {
+        "symbol": "600900.SS",
+        "name": "长江电力",
+        "pnl": 0,
+        "closed_cycles": 0,
+        "ending_value": 0
+      },
+      {
+        "symbol": "600025.SS",
+        "name": "华能水电",
+        "pnl": 0,
+        "closed_cycles": 0,
+        "ending_value": 0
+      },
+      {
+        "symbol": "600886.SS",
+        "name": "国投电力",
+        "pnl": 0,
+        "closed_cycles": 0,
+        "ending_value": 0
+      },
+      {
+        "symbol": "600036.SS",
+        "name": "招商银行",
+        "pnl": 4267.016472913463,
+        "closed_cycles": 1,
+        "ending_value": 0.0
+      },
+      {
+        "symbol": "601398.SS",
+        "name": "工商银行",
+        "pnl": 0,
+        "closed_cycles": 0,
+        "ending_value": 0
+      },
+      {
+        "symbol": "600276.SS",
+        "name": "恒瑞医药",
+        "pnl": 14319.980207023356,
+        "closed_cycles": 1,
+        "ending_value": 112848.00109863281
+      },
+      {
+        "symbol": "000538.SZ",
+        "name": "云南白药",
+        "pnl": 0,
+        "closed_cycles": 0,
+        "ending_value": 0
+      },
+      {
+        "symbol": "600085.SS",
+        "name": "同仁堂",
+        "pnl": -29502.216464506622,
+        "closed_cycles": 1,
+        "ending_value": 59135.99853515625
+      },
+      {
+        "symbol": "600406.SS",
+        "name": "国电南瑞",
+        "pnl": 992.6514764614112,
+        "closed_cycles": 0,
+        "ending_value": 56208.00018310547
+      },
+      {
+        "symbol": "601006.SS",
+        "name": "大秦铁路",
+        "pnl": 1040.9073120399407,
+        "closed_cycles": 0,
+        "ending_value": 106259.9983215332
+      }
+    ],
+    "cycles": [
+      {
+        "symbol": "600690.SS",
+        "name": "海尔智家",
+        "entry": "2026-04-15",
+        "exit": null,
+        "buy_cost": 107528.96749279232,
+        "sell_cash": 41346.196560000004,
+        "dividends": 2496.2280000000005,
+        "buys": 2,
+        "sells": 1,
+        "ending_value": 68774.99866485596,
+        "pnl": 5088.455732063652,
+        "pnl_over_total_buy_cost": 0.047321720376462574
+      },
+      {
+        "symbol": "600660.SS",
+        "name": "福耀玻璃",
+        "entry": "2026-03-27",
+        "exit": null,
+        "buy_cost": 106505.15013048018,
+        "sell_cash": 40687.05482936355,
+        "dividends": 2000.0,
+        "buys": 2,
+        "sells": 1,
+        "ending_value": 68457.99980163574,
+        "pnl": 4639.904500519115,
+        "pnl_over_total_buy_cost": 0.04356507168746991
+      },
+      {
+        "symbol": "600741.SS",
+        "name": "华域汽车",
+        "entry": "2026-06-02",
+        "exit": null,
+        "buy_cost": 73072.7637628786,
+        "sell_cash": 1593.4004,
+        "dividends": 3440.0,
+        "buys": 2,
+        "sells": 1,
+        "ending_value": 64972.99852371216,
+        "pnl": -3066.3648391664465,
+        "pnl_over_total_buy_cost": -0.04196317042443901
+      },
+      {
+        "symbol": "002032.SZ",
+        "name": "苏泊尔",
+        "entry": "2026-01-07",
+        "exit": null,
+        "buy_cost": 57753.173461958075,
+        "sell_cash": 24867.639579026036,
+        "dividends": 1683.2,
+        "buys": 1,
+        "sells": 1,
+        "ending_value": 33423.9990234375,
+        "pnl": 2221.6651405054654,
+        "pnl_over_total_buy_cost": 0.03846827814524985
+      },
+      {
+        "symbol": "002372.SZ",
+        "name": "伟星新材",
+        "entry": "2025-10-27",
+        "exit": "2026-01-29",
+        "buy_cost": 59156.29541351482,
+        "sell_cash": 66451.52808382065,
+        "dividends": 456.0,
+        "buys": 1,
+        "sells": 3,
+        "ending_value": 0.0,
+        "pnl": 7751.232670305835,
+        "pnl_over_total_buy_cost": 0.13102971739733033
+      },
+      {
+        "symbol": "000858.SZ",
+        "name": "五粮液",
+        "entry": "2026-06-01",
+        "exit": null,
+        "buy_cost": 139326.39227141003,
+        "sell_cash": 0.0,
+        "dividends": 2682.8724,
+        "buys": 3,
+        "sells": 0,
+        "ending_value": 132948.0010986328,
+        "pnl": -3695.518772777228,
+        "pnl_over_total_buy_cost": -0.02652418334049947
+      },
+      {
+        "symbol": "600600.SS",
+        "name": "青岛啤酒",
+        "entry": "2025-12-15",
+        "exit": null,
+        "buy_cost": 132023.554218242,
+        "sell_cash": 5282.708353737068,
+        "dividends": 4136.0,
+        "buys": 3,
+        "sells": 1,
+        "ending_value": 111078.00369262695,
+        "pnl": -11526.842171877986,
+        "pnl_over_total_buy_cost": -0.08730898240190912
+      },
+      {
+        "symbol": "000895.SZ",
+        "name": "双汇发展",
+        "entry": "2026-06-29",
+        "exit": "2026-08-10",
+        "buy_cost": 13697.842679405212,
+        "sell_cash": 14775.203700000002,
+        "dividends": 0.0,
+        "buys": 1,
+        "sells": 2,
+        "ending_value": 0.0,
+        "pnl": 1077.3610205947898,
+        "pnl_over_total_buy_cost": 0.07865187575957552
+      },
+      {
+        "symbol": "000895.SZ",
+        "name": "双汇发展",
+        "entry": "2026-09-23",
+        "exit": null,
+        "buy_cost": 4683.337832069397,
+        "sell_cash": 0.0,
+        "dividends": 0.0,
+        "buys": 1,
+        "sells": 0,
+        "ending_value": 4745.999908447266,
+        "pnl": 62.66207637786829,
+        "pnl_over_total_buy_cost": 0.013379789932894973
+      },
+      {
+        "symbol": "603288.SS",
+        "name": "海天味业",
+        "entry": "2025-10-28",
+        "exit": null,
+        "buy_cost": 107782.172862774,
+        "sell_cash": 44673.88434936686,
+        "dividends": 1912.0,
+        "buys": 2,
+        "sells": 2,
+        "ending_value": 62153.997802734375,
+        "pnl": 957.7092893272347,
+        "pnl_over_total_buy_cost": 0.008885600131169838
+      },
+      {
+        "symbol": "600036.SS",
+        "name": "招商银行",
+        "entry": "2026-07-08",
+        "exit": "2026-10-13",
+        "buy_cost": 33650.90479335594,
+        "sell_cash": 37195.7612662694,
+        "dividends": 722.16,
+        "buys": 1,
+        "sells": 3,
+        "ending_value": 0.0,
+        "pnl": 4267.016472913463,
+        "pnl_over_total_buy_cost": 0.12680242921004448
+      },
+      {
+        "symbol": "600276.SS",
+        "name": "恒瑞医药",
+        "entry": "2026-05-28",
+        "exit": "2026-08-07",
+        "buy_cost": 101487.14167543882,
+        "sell_cash": 110829.3637849254,
+        "dividends": 0.0,
+        "buys": 2,
+        "sells": 3,
+        "ending_value": 0.0,
+        "pnl": 9342.222109486582,
+        "pnl_over_total_buy_cost": 0.09205325872082885
+      },
+      {
+        "symbol": "600276.SS",
+        "name": "恒瑞医药",
+        "entry": "2026-08-31",
+        "exit": null,
+        "buy_cost": 107870.24300109604,
+        "sell_cash": 0.0,
+        "dividends": 0.0,
+        "buys": 2,
+        "sells": 0,
+        "ending_value": 112848.00109863281,
+        "pnl": 4977.758097536775,
+        "pnl_over_total_buy_cost": 0.0461457947905633
+      },
+      {
+        "symbol": "600085.SS",
+        "name": "同仁堂",
+        "entry": "2025-11-03",
+        "exit": "2026-05-29",
+        "buy_cost": 143818.98332012614,
+        "sell_cash": 113931.7381270395,
+        "dividends": 0.0,
+        "buys": 3,
+        "sells": 1,
+        "ending_value": 0.0,
+        "pnl": -29887.245193086637,
+        "pnl_over_total_buy_cost": -0.20781154547978364
+      },
+      {
+        "symbol": "600085.SS",
+        "name": "同仁堂",
+        "entry": "2026-08-27",
+        "exit": null,
+        "buy_cost": 58750.969806576235,
+        "sell_cash": 0.0,
+        "dividends": 0.0,
+        "buys": 1,
+        "sells": 0,
+        "ending_value": 59135.99853515625,
+        "pnl": 385.028728580015,
+        "pnl_over_total_buy_cost": 0.006553572304382917
+      },
+      {
+        "symbol": "600406.SS",
+        "name": "国电南瑞",
+        "entry": "2026-06-15",
+        "exit": null,
+        "buy_cost": 56421.10870664406,
+        "sell_cash": 0.0,
+        "dividends": 1205.76,
+        "buys": 1,
+        "sells": 0,
+        "ending_value": 56208.00018310547,
+        "pnl": 992.6514764614112,
+        "pnl_over_total_buy_cost": 0.017593618757522186
+      },
+      {
+        "symbol": "601006.SS",
+        "name": "大秦铁路",
+        "entry": "2026-01-07",
+        "exit": null,
+        "buy_cost": 109122.24300949326,
+        "sell_cash": 0.0,
+        "dividends": 3903.152000000001,
+        "buys": 2,
+        "sells": 0,
+        "ending_value": 106259.9983215332,
+        "pnl": 1040.9073120399407,
+        "pnl_over_total_buy_cost": 0.009538910522114042
+      }
+    ],
+    "pnl_reconciled": -5371.396350196152,
+    "worst_sell_fill_vs_average_cost": -0.20781154547978364
+  }
+}

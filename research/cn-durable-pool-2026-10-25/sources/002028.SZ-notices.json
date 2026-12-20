@@ -1,0 +1,5563 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610251830891417",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-10-25 15:31:00:262",
+      "eiTime": "2026-10-25 15:30:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-25 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2026年10月24日投资者关系活动记录表",
+      "title_ch": "思源电气:2026年10月24日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610231830843335",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2026-10-23 16:41:14:375",
+      "eiTime": "2026-10-23 16:41:46:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002028%26fn%3D%E6%80%9D%E6%BA%90%E7%94%B5%E6%B0%94%26reportDate%3D2026-09-30%26reportType%3D2026%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002028%26fn%3D%E6%80%9D%E6%BA%90%E7%94%B5%E6%B0%94%26reportDate%3D2026-09-30%26reportType%3D2026%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-24 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2026年三季度报告",
+      "title_ch": "思源电气:2026年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610231830843340",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-10-23 16:41:14:358",
+      "eiTime": "2026-10-23 16:42:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-24 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2026-048第九届董事会第五次会议决议公告",
+      "title_ch": "思源电气:2026-048第九届董事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610151830513425",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2026-10-15 17:10:05:469",
+      "eiTime": "2026-10-15 17:11:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于董事兼高级管理人员减持计划期限届满暨实施情况的公告",
+      "title_ch": "思源电气:关于董事兼高级管理人员减持计划期限届满暨实施情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609041829019576",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2026-09-04 16:57:06:395",
+      "eiTime": "2026-09-04 16:58:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-05 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于高级管理人员减持计划期限届满暨实施情况的公告",
+      "title_ch": "思源电气:关于高级管理人员减持计划期限届满暨实施情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608311828825634",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-31 19:07:08:491",
+      "eiTime": "2026-08-31 19:08:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-01 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第九届董事会第四次会议决议公告",
+      "title_ch": "思源电气:第九届董事会第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608311828825637",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "2026-08-31 19:07:08:471",
+      "eiTime": "2026-08-31 19:08:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-01 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于公司使用自有资金投资建设生产及办公综合大楼的公告",
+      "title_ch": "思源电气:关于公司使用自有资金投资建设生产及办公综合大楼的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608311828825636",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-08-31 19:07:08:345",
+      "eiTime": "2026-08-31 19:08:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-01 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:独立董事关于公司第九届董事会第四次会议相关事项的独立意见",
+      "title_ch": "思源电气:独立董事关于公司第九届董事会第四次会议相关事项的独立意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608311828825226",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003005",
+          "column_name": "股权转让"
+        }
+      ],
+      "display_time": "2026-08-31 19:04:14:542",
+      "eiTime": "2026-08-31 19:05:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-01 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于向全资子公司思源清能电气电子有限公司划转股权的公告",
+      "title_ch": "思源电气:关于向全资子公司思源清能电气电子有限公司划转股权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608311828834639",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-31 22:43:00:727",
+      "eiTime": "2026-08-31 22:42:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-31 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2026年8月31日投资者关系活动记录表",
+      "title_ch": "思源电气:2026年8月31日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828485422",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2026-08-26 17:09:10:871",
+      "eiTime": "2026-08-26 17:10:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于2023年股票期权激励计划第三个行权期采用自主行权模式的提示性公告",
+      "title_ch": "思源电气:关于2023年股票期权激励计划第三个行权期采用自主行权模式的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827987511",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-08-14 16:59:17:367",
+      "eiTime": "2026-08-14 17:02:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:上市公司非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "思源电气:上市公司非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827987510",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-14 16:59:17:334",
+      "eiTime": "2026-08-14 17:00:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2026年半年度报告摘要",
+      "title_ch": "思源电气:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827987515",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-14 16:59:17:336",
+      "eiTime": "2026-08-14 16:59:42:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002028%26fn%3D%E6%80%9D%E6%BA%90%E7%94%B5%E6%B0%94%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002028%26fn%3D%E6%80%9D%E6%BA%90%E7%94%B5%E6%B0%94%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2026年半年度报告",
+      "title_ch": "思源电气:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827987435",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-14 16:57:08:376",
+      "eiTime": "2026-08-14 16:58:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第九届董事会第三次会议决议公告",
+      "title_ch": "思源电气:第九届董事会第三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608131827940354",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2026-08-13 16:41:07:262",
+      "eiTime": "2026-08-13 16:42:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-14 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于2023年股票期权激励计划部分股票期权注销完成的公告",
+      "title_ch": "思源电气:关于2023年股票期权激励计划部分股票期权注销完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608041827629604",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        }
+      ],
+      "display_time": "2026-08-04 19:55:17:431",
+      "eiTime": "2026-08-04 19:56:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-05 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于对全资子公司江苏思源新能源科技有限公司增资的公告",
+      "title_ch": "思源电气:关于对全资子公司江苏思源新能源科技有限公司增资的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608041827629610",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001006",
+          "column_name": "股权激励行权价（数量）调整"
+        }
+      ],
+      "display_time": "2026-08-04 19:55:17:431",
+      "eiTime": "2026-08-04 19:56:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-05 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于调整2023年股票期权激励计划激励对象、期权数量、行权价格及注销部分期权的公告",
+      "title_ch": "思源电气:关于调整2023年股票期权激励计划激励对象、期权数量、行权价格及注销部分期权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608041827629617",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2026-08-04 19:55:17:406",
+      "eiTime": "2026-08-04 19:56:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-05 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于公司2023年股票期权激励计划第三个行权期行权条件成就的公告",
+      "title_ch": "思源电气:关于公司2023年股票期权激励计划第三个行权期行权条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608041827629606",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-08-04 19:55:17:431",
+      "eiTime": "2026-08-04 19:56:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-05 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:独立董事关于公司第九届董事会第二次会议相关事项的独立意见",
+      "title_ch": "思源电气:独立董事关于公司第九届董事会第二次会议相关事项的独立意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608041827629609",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-04 19:55:17:294",
+      "eiTime": "2026-08-04 19:56:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-05 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第九届董事会第二次会议决议公告",
+      "title_ch": "思源电气:第九届董事会第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607201827125933",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        }
+      ],
+      "display_time": "2026-07-20 08:59:04:417",
+      "eiTime": "2026-07-20 09:00:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-20 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:思源电气股份有限公司计划对下属子公司增资并扩建产能的提示性公告",
+      "title_ch": "思源电气:思源电气股份有限公司计划对下属子公司增资并扩建产能的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607101826880002",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "2026-07-10 19:29:06:360",
+      "eiTime": "2026-07-10 19:30:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-11 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2026年半年度业绩快报",
+      "title_ch": "思源电气:2026年半年度业绩快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607091826848007",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005004",
+          "column_name": "公司关联方基本资料变更"
+        }
+      ],
+      "display_time": "2026-07-09 18:07:13:289",
+      "eiTime": "2026-07-09 18:08:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-10 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:思源电气股份有限公司关于控股子公司常州思源东芝变压器有限公司完成股权变更登记的公告",
+      "title_ch": "思源电气:思源电气股份有限公司关于控股子公司常州思源东芝变压器有限公司完成股权变更登记的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607091826844304",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-07-09 16:05:45:662",
+      "eiTime": "2026-07-09 16:05:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2026年7月8日投资者关系活动记录表",
+      "title_ch": "思源电气:2026年7月8日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606301826593813",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-06-30 17:41:07:299",
+      "eiTime": "2026-06-30 17:42:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-01 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年度权益分派实施公告",
+      "title_ch": "思源电气:2025年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606291826540668",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-06-29 17:35:06:693",
+      "eiTime": "2026-06-29 17:34:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-29 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2026年6月25日投资者关系活动记录表",
+      "title_ch": "思源电气:2026年6月25日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261825060773",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-26 21:37:20:648",
+      "eiTime": "2026-06-26 21:38:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:思源电气股份有限公司关于董事会完成换届选举及聘任高级管理人员等相关事宜的公告",
+      "title_ch": "思源电气:思源电气股份有限公司关于董事会完成换届选举及聘任高级管理人员等相关事宜的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261825060777",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-26 21:37:20:648",
+      "eiTime": "2026-06-26 21:38:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第九届董事会第一次会议决议公告",
+      "title_ch": "思源电气:第九届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261825060776",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-26 21:37:20:682",
+      "eiTime": "2026-06-26 21:38:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:思源电气2025年度股东会法律意见书",
+      "title_ch": "思源电气:思源电气2025年度股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261825060775",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-06-26 21:37:20:648",
+      "eiTime": "2026-06-26 21:38:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:独立董事关于公司九届董事会第一次会议相关事项的独立意见",
+      "title_ch": "思源电气:独立董事关于公司九届董事会第一次会议相关事项的独立意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261825060774",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-26 21:37:20:649",
+      "eiTime": "2026-06-26 21:38:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年度股东会决议公告",
+      "title_ch": "思源电气:2025年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606241823815722",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2026-06-24 18:31:11:488",
+      "eiTime": "2026-06-24 18:32:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-25 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:高级管理人员股份减持计划的预披露公告",
+      "title_ch": "思源电气:高级管理人员股份减持计划的预披露公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606161823607695",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-16 18:19:07:410",
+      "eiTime": "2026-06-16 18:20:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-17 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于扩建变压器类业务生产能力的公告",
+      "title_ch": "思源电气:关于扩建变压器类业务生产能力的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606161823607690",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-16 18:19:07:361",
+      "eiTime": "2026-06-16 18:20:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-17 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届董事会第三十次会议决议公告",
+      "title_ch": "思源电气:第八届董事会第三十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606151823572212",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        },
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-06-15 17:25:13:395",
+      "eiTime": "2026-06-15 17:26:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于回购期届满暨股份回购实施结果的公告",
+      "title_ch": "思源电气:关于回购期届满暨股份回购实施结果的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606111823464674",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-06-11 20:24:14:961",
+      "eiTime": "2026-06-11 20:25:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-12 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于召开2025年度股东会的通知(更正后)",
+      "title_ch": "思源电气:关于召开2025年度股东会的通知(更正后)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606111823464676",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003002008",
+          "column_name": "股东大会通知更正公告"
+        }
+      ],
+      "display_time": "2026-06-11 20:24:14:975",
+      "eiTime": "2026-06-11 20:25:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-12 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于召开2025年度股东会通知的更正公告",
+      "title_ch": "思源电气:关于召开2025年度股东会通知的更正公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606111823464677",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-06-11 20:24:14:924",
+      "eiTime": "2026-06-11 20:24:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-12 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:思源电气股份有限公司2025年度股东大会会议资料",
+      "title_ch": "思源电气:思源电气股份有限公司2025年度股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823213942",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-03 19:31:13:540",
+      "eiTime": "2026-06-03 19:32:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于控股子公司江苏省如高高压电器有限公司-产能扩充建设项目投资的公告",
+      "title_ch": "思源电气:关于控股子公司江苏省如高高压电器有限公司-产能扩充建设项目投资的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823213936",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-03 19:31:13:512",
+      "eiTime": "2026-06-03 19:32:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届董事会第二十九次会议决议公告",
+      "title_ch": "思源电气:第八届董事会第二十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823213937",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-03 19:31:13:518",
+      "eiTime": "2026-06-03 19:32:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于开展商品期货套期保值业务的公告",
+      "title_ch": "思源电气:关于开展商品期货套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823213946",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-06-03 19:31:13:464",
+      "eiTime": "2026-06-03 19:32:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于修订《公司章程》的公告",
+      "title_ch": "思源电气:关于修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823213818",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-06-03 19:29:11:530",
+      "eiTime": "2026-06-03 19:30:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于召开2025年度股东会的通知",
+      "title_ch": "思源电气:关于召开2025年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606021823162602",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-06-02 17:15:16:336",
+      "eiTime": "2026-06-02 17:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-03 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于回购公司股份的进展公告",
+      "title_ch": "思源电气:关于回购公司股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605201822501340",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-20 19:49:06:701",
+      "eiTime": "2026-05-20 19:48:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-20 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2026年5月20日投资者关系活动记录表",
+      "title_ch": "思源电气:2026年5月20日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605141822317929",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2026-05-14 17:54:14:393",
+      "eiTime": "2026-05-14 17:55:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-15 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:高级管理人员股份减持计划的预披露公告",
+      "title_ch": "思源电气:高级管理人员股份减持计划的预披露公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605111822166913",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-11 18:53:51:397",
+      "eiTime": "2026-05-11 18:53:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-11 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2026年5月11日2025年年度报告网上业绩说明会投资者关系活动记录表",
+      "title_ch": "思源电气:2026年5月11日2025年年度报告网上业绩说明会投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605061821987382",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-05-06 16:31:07:440",
+      "eiTime": "2026-05-06 16:32:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-07 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于回购公司股份的进展公告",
+      "title_ch": "思源电气:关于回购公司股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821544803",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-24 16:57:14:654",
+      "eiTime": "2026-04-24 16:58:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2026年一季度报告",
+      "title_ch": "思源电气:2026年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821544801",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-24 16:57:14:356",
+      "eiTime": "2026-04-24 16:58:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届董事会第二十八次会议决议公告",
+      "title_ch": "思源电气:第八届董事会第二十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304371",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:450",
+      "eiTime": "2026-04-17 19:58:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年度独立董事述职报告(邱宇峰)",
+      "title_ch": "思源电气:2025年度独立董事述职报告(邱宇峰)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304368",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:445",
+      "eiTime": "2026-04-17 19:57:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年可持续发展报告",
+      "title_ch": "思源电气:2025年可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304374",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:484",
+      "eiTime": "2026-04-17 19:58:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年年度报告摘要",
+      "title_ch": "思源电气:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304369",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:500",
+      "eiTime": "2026-04-17 19:58:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于举行2025年年度报告网上说明会的通知",
+      "title_ch": "思源电气:关于举行2025年年度报告网上说明会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304372",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:445",
+      "eiTime": "2026-04-17 19:58:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年度独立董事述职报告(赵世君)",
+      "title_ch": "思源电气:2025年度独立董事述职报告(赵世君)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304380",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:445",
+      "eiTime": "2026-04-17 19:58:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:上市公司非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "思源电气:上市公司非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304383",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:484",
+      "eiTime": "2026-04-17 19:57:29:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002028%26fn%3D%E6%80%9D%E6%BA%90%E7%94%B5%E6%B0%94%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002028%26fn%3D%E6%80%9D%E6%BA%90%E7%94%B5%E6%B0%94%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年年度报告",
+      "title_ch": "思源电气:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304379",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:445",
+      "eiTime": "2026-04-17 19:57:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年度内部控制评价报告",
+      "title_ch": "思源电气:2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304384",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:484",
+      "eiTime": "2026-04-17 19:58:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届董事会第二十七次会议决议公告",
+      "title_ch": "思源电气:第八届董事会第二十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304377",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:450",
+      "eiTime": "2026-04-17 19:58:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年度独立董事述职报告(叶锋)",
+      "title_ch": "思源电气:2025年度独立董事述职报告(叶锋)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304375",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:445",
+      "eiTime": "2026-04-17 19:58:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:董事会关于独立董事独立性自查情况的专项报告",
+      "title_ch": "思源电气:董事会关于独立董事独立性自查情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304376",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:444",
+      "eiTime": "2026-04-17 19:58:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:董事会审计委员会关于会计师事务所履职情况的评估报告",
+      "title_ch": "思源电气:董事会审计委员会关于会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304382",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:450",
+      "eiTime": "2026-04-17 20:01:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:思源电气2025年关联方资金占用专项报告",
+      "title_ch": "思源电气:思源电气2025年关联方资金占用专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304373",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:443",
+      "eiTime": "2026-04-17 19:58:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:思源电气股份有限公司关于2025年度利润分配预案的公告",
+      "title_ch": "思源电气:思源电气股份有限公司关于2025年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304381",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:457",
+      "eiTime": "2026-04-17 20:01:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年年度审计报告",
+      "title_ch": "思源电气:2025年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304370",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:445",
+      "eiTime": "2026-04-17 19:58:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:上市公司关于会计师事务所履职情况的评估报告",
+      "title_ch": "思源电气:上市公司关于会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821304378",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-17 19:56:55:443",
+      "eiTime": "2026-04-17 20:01:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:思源电气2025年内部控制审计报告",
+      "title_ch": "思源电气:思源电气2025年内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820985072",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-04-02 17:55:19:486",
+      "eiTime": "2026-04-02 17:56:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于回购公司股份的进展公告",
+      "title_ch": "思源电气:关于回购公司股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603031820231105",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-03-03 19:01:15:482",
+      "eiTime": "2026-03-03 19:02:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-04 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于回购公司股份的进展公告",
+      "title_ch": "思源电气:关于回购公司股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602111819883219",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-02-11 19:00:15:397",
+      "eiTime": "2026-02-11 19:01:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-12 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于向香港联合交易所有限公司递交H股发行上市的申请并刊发申请资料的公告",
+      "title_ch": "思源电气:关于向香港联合交易所有限公司递交H股发行上市的申请并刊发申请资料的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602031819639254",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-02-03 18:21:07:354",
+      "eiTime": "2026-02-03 18:22:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-04 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于回购公司股份的进展公告",
+      "title_ch": "思源电气:关于回购公司股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601211818205285",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-01-21 15:58:03:591",
+      "eiTime": "2026-01-21 15:57:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-21 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2026年1月19日投资者关系活动记录表",
+      "title_ch": "思源电气:2026年1月19日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601191818116212",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "2026-01-19 18:57:11:348",
+      "eiTime": "2026-01-19 18:58:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-20 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于公司股价异常波动的公告",
+      "title_ch": "思源电气:关于公司股价异常波动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601191818105352",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-01-19 15:40:03:415",
+      "eiTime": "2026-01-19 15:39:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-19 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:思源电气：2026年1月16日投资者关系活动记录表",
+      "title_ch": "思源电气:思源电气：2026年1月16日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601151817051405",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "2026-01-15 17:14:08:332",
+      "eiTime": "2026-01-15 17:21:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年度业绩快报",
+      "title_ch": "思源电气:2025年度业绩快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601051815432299",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-01-05 17:34:07:505",
+      "eiTime": "2026-01-05 17:35:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-06 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于回购公司股份的进展公告",
+      "title_ch": "思源电气:关于回购公司股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512311812184540",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-31 22:13:06:460",
+      "eiTime": "2025-12-31 22:16:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:思源电气2025年第一次临时股东会法律意见书",
+      "title_ch": "思源电气:思源电气2025年第一次临时股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512311812184541",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-31 22:13:06:432",
+      "eiTime": "2025-12-31 22:13:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年第一次临时股东会决议公告",
+      "title_ch": "思源电气:2025年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112320",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:402",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关联(连)交易管理制度",
+      "title_ch": "思源电气:关联(连)交易管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112308",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:358",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:高级管理人员薪酬与绩效考核制度",
+      "title_ch": "思源电气:高级管理人员薪酬与绩效考核制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112316",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:350",
+      "eiTime": "2025-12-15 19:47:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:证券投资控制制度",
+      "title_ch": "思源电气:证券投资控制制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112311",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:358",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:对外担保管理制度",
+      "title_ch": "思源电气:对外担保管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112328",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:359",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:会计师事务所选聘制度",
+      "title_ch": "思源电气:会计师事务所选聘制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112315",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:411",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:董事和高级管理人员所持公司股份及其变动管理办法",
+      "title_ch": "思源电气:董事和高级管理人员所持公司股份及其变动管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112312",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:382",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:境外发行证券及上市相关的保密和档案管理制度",
+      "title_ch": "思源电气:境外发行证券及上市相关的保密和档案管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112324",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:349",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:股东会议事规则",
+      "title_ch": "思源电气:股东会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112318",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:351",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:集团内资金划拨管理制度",
+      "title_ch": "思源电气:集团内资金划拨管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112327",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:350",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:董事会议事规则",
+      "title_ch": "思源电气:董事会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112309",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:358",
+      "eiTime": "2025-12-15 19:47:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届董事会第二十六次会议决议公告",
+      "title_ch": "思源电气:第八届董事会第二十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112306",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:382",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于公司首次公开发行境外上市外资股(H股)并在香港联合交易所有限公司主板上市方案的公告",
+      "title_ch": "思源电气:关于公司首次公开发行境外上市外资股(H股)并在香港联合交易所有限公司主板上市方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112323",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:402",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:累积投票制度实施细则",
+      "title_ch": "思源电气:累积投票制度实施细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112314",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:358",
+      "eiTime": "2025-12-15 19:46:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:独立董事工作制度",
+      "title_ch": "思源电气:独立董事工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112307",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:276",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:募集资金管理制度",
+      "title_ch": "思源电气:募集资金管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112317",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:357",
+      "eiTime": "2025-12-15 19:46:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于召开2025年第一次临时股东会的公告",
+      "title_ch": "思源电气:关于召开2025年第一次临时股东会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112325",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:350",
+      "eiTime": "2025-12-15 19:46:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:投资和融资管理制度",
+      "title_ch": "思源电气:投资和融资管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112321",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:350",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于取消监事会并修订公司章程的公告",
+      "title_ch": "思源电气:关于取消监事会并修订公司章程的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112319",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:350",
+      "eiTime": "2025-12-15 19:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:风险投资管理制度",
+      "title_ch": "思源电气:风险投资管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112326",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:351",
+      "eiTime": "2025-12-15 19:47:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:思源电气股份有限公司2025年度第一次临时股东大会会议资料",
+      "title_ch": "思源电气:思源电气股份有限公司2025年度第一次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112313",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:275",
+      "eiTime": "2025-12-15 19:46:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于制定及修订公司部分治理制度的公告",
+      "title_ch": "思源电气:关于制定及修订公司部分治理制度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512151801112322",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-12-15 19:46:17:178",
+      "eiTime": "2025-12-15 19:46:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:思源电气公司章程(H股章程草案)",
+      "title_ch": "思源电气:思源电气公司章程(H股章程草案)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799076175",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-12-12 19:23:04:183",
+      "eiTime": "2025-12-12 19:24:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于股份回购期限过半暨回购进展公告",
+      "title_ch": "思源电气:关于股份回购期限过半暨回购进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511101778723447",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-10 16:48:00:497",
+      "eiTime": "2025-11-10 16:47:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-10 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2025年11月6日投资者关系活动记录表",
+      "title_ch": "思源电气:2025年11月6日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768136094",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-24 15:20:54:692",
+      "eiTime": "2025-10-24 15:20:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-24 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2025年10月23日投资者关系活动记录表",
+      "title_ch": "思源电气:2025年10月23日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510221766899982",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-22 15:32:48:656",
+      "eiTime": "2025-10-22 15:32:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-22 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2025年10月20日投资者关系活动记录表",
+      "title_ch": "思源电气:2025年10月20日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510171763953124",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-17 20:23:09:401",
+      "eiTime": "2025-10-17 20:23:45:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002028%26fn%3D%E6%80%9D%E6%BA%90%E7%94%B5%E6%B0%94%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002028%26fn%3D%E6%80%9D%E6%BA%90%E7%94%B5%E6%B0%94%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年三季度报告",
+      "title_ch": "思源电气:2025年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510171763953123",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-17 20:23:09:399",
+      "eiTime": "2025-10-17 20:24:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届董事会第二十五次会议决议公告",
+      "title_ch": "思源电气:第八届董事会第二十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510171763953125",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-17 20:23:09:234",
+      "eiTime": "2025-10-17 20:24:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届监事会第十七次会议决议公告",
+      "title_ch": "思源电气:第八届监事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751059089",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "2025-09-26 19:29:11:371",
+      "eiTime": "2025-09-26 19:30:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于和第三方共同成立合资公司的公告",
+      "title_ch": "思源电气:关于和第三方共同成立合资公司的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751059096",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-26 19:29:11:257",
+      "eiTime": "2025-09-26 19:30:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届董事会第二十四次会议决议公告",
+      "title_ch": "思源电气:第八届董事会第二十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744833632",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-16 17:23:16:377",
+      "eiTime": "2025-09-16 17:24:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于参加2025年上海辖区上市公司集体接待日暨中报业绩说明会活动的公告",
+      "title_ch": "思源电气:关于参加2025年上海辖区上市公司集体接待日暨中报业绩说明会活动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732392398",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-08-22 18:30:15:641",
+      "eiTime": "2025-08-22 18:29:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2025年8月20日投资者关系活动记录表",
+      "title_ch": "思源电气:2025年8月20日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728084308",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002005",
+          "column_name": "半年度财务报告"
+        }
+      ],
+      "display_time": "2025-08-15 18:41:12:903",
+      "eiTime": "2025-08-15 18:41:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年半年度财务报告",
+      "title_ch": "思源电气:2025年半年度财务报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728084316",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2025-08-15 18:41:12:896",
+      "eiTime": "2025-08-15 18:41:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "思源电气:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728084311",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-15 18:41:12:895",
+      "eiTime": "2025-08-15 18:41:43:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002028%26fn%3D%E6%80%9D%E6%BA%90%E7%94%B5%E6%B0%94%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002028%26fn%3D%E6%80%9D%E6%BA%90%E7%94%B5%E6%B0%94%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年半年度报告",
+      "title_ch": "思源电气:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728084305",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-15 18:41:12:890",
+      "eiTime": "2025-08-15 18:41:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年半年度报告摘要",
+      "title_ch": "思源电气:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728084314",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-15 18:41:12:883",
+      "eiTime": "2025-08-15 18:41:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:半年报董事会决议公告",
+      "title_ch": "思源电气:半年报董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728084310",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002005",
+          "column_name": "半年度财务报告"
+        }
+      ],
+      "display_time": "2025-08-15 18:41:12:868",
+      "eiTime": "2025-08-15 18:41:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:半年报财务报表",
+      "title_ch": "思源电气:半年报财务报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728084306",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-15 18:41:12:855",
+      "eiTime": "2025-08-15 18:41:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:半年报监事会决议公告",
+      "title_ch": "思源电气:半年报监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508101724900011",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-08-10 15:31:49:466",
+      "eiTime": "2025-08-10 15:32:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-11 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于2023年股票期权激励计划第二个行权期采用自主行权模式的提示性公告",
+      "title_ch": "思源电气:关于2023年股票期权激励计划第二个行权期采用自主行权模式的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507251715439578",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-07-25 17:43:06:312",
+      "eiTime": "2025-07-25 17:44:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-26 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于2023年股票期权激励计划部分股票期权注销完成的公告",
+      "title_ch": "思源电气:关于2023年股票期权激励计划部分股票期权注销完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507221713628279",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-07-22 17:13:11:257",
+      "eiTime": "2025-07-22 17:13:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-23 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届监事会第十五次会议决议公告",
+      "title_ch": "思源电气:第八届监事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507221713628285",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-07-22 17:13:11:241",
+      "eiTime": "2025-07-22 17:14:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-23 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于注销2023年股票期权激励计划第一个行权期届满未行权的股票期权的公告",
+      "title_ch": "思源电气:关于注销2023年股票期权激励计划第一个行权期届满未行权的股票期权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507221713628290",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-07-22 17:13:11:225",
+      "eiTime": "2025-07-22 17:16:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-23 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:北京大成(上海)律师事务所关于公司2023年股票期权激励计划之注销部分股票期权的法律意见书",
+      "title_ch": "思源电气:北京大成(上海)律师事务所关于公司2023年股票期权激励计划之注销部分股票期权的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507221713628289",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-07-22 17:13:11:210",
+      "eiTime": "2025-07-22 17:14:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-23 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届董事会第二十二次会议决议公告",
+      "title_ch": "思源电气:第八届董事会第二十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507111707034354",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-07-11 18:27:06:350",
+      "eiTime": "2025-07-11 18:28:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-12 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于2023年股票期权激励计划部分股票期权注销完成的公告",
+      "title_ch": "思源电气:关于2023年股票期权激励计划部分股票期权注销完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507111707034356",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "2025-07-11 18:27:06:328",
+      "eiTime": "2025-07-11 18:28:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-12 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年半年度业绩快报",
+      "title_ch": "思源电气:2025年半年度业绩快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507081705232630",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2025-07-08 18:03:09:484",
+      "eiTime": "2025-07-08 18:04:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-09 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:独立董事关于公司第八届董事会第二十一次会议相关事项的独立意见",
+      "title_ch": "思源电气:独立董事关于公司第八届董事会第二十一次会议相关事项的独立意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507081705232635",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-07-08 18:03:09:430",
+      "eiTime": "2025-07-08 18:03:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-09 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届董事会第二十一次会议决议公告",
+      "title_ch": "思源电气:第八届董事会第二十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507081705232632",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-07-08 18:03:09:438",
+      "eiTime": "2025-07-08 18:06:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-09 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:北京大成(上海)律师事务所关于公司2023年股票期权激励计划调整、行权价格调整及第二个行权期行权条件成就的法律意见书",
+      "title_ch": "思源电气:北京大成(上海)律师事务所关于公司2023年股票期权激励计划调整、行权价格调整及第二个行权期行权条件成就的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507081705232638",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001006",
+          "column_name": "股权激励行权价（数量）调整"
+        }
+      ],
+      "display_time": "2025-07-08 18:03:09:364",
+      "eiTime": "2025-07-08 18:04:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-09 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于调整2023年股票期权激励计划激励对象、期权数量、行权价格及注销部分期权的公告",
+      "title_ch": "思源电气:关于调整2023年股票期权激励计划激励对象、期权数量、行权价格及注销部分期权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507081705232642",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-08 18:03:09:315",
+      "eiTime": "2025-07-08 18:04:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-09 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于开展铜期货套期保值业务的公告",
+      "title_ch": "思源电气:关于开展铜期货套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507081705232628",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-07-08 18:03:09:282",
+      "eiTime": "2025-07-08 18:04:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-09 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届监事会第十四次会议决议公告",
+      "title_ch": "思源电气:第八届监事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507081705232621",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-07-08 18:03:09:266",
+      "eiTime": "2025-07-08 18:03:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-09 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于公司2023年股票期权激励计划第二个行权期行权条件成就的公告",
+      "title_ch": "思源电气:关于公司2023年股票期权激励计划第二个行权期行权条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507011701049076",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009002001",
+          "column_name": "回购报告书"
+        }
+      ],
+      "display_time": "2025-07-01 18:01:13:500",
+      "eiTime": "2025-07-01 18:01:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-02 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:回购报告书",
+      "title_ch": "思源电气:回购报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506261698093630",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-06-26 20:33:08:422",
+      "eiTime": "2025-06-26 20:34:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-27 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2024年度权益分派实施公告",
+      "title_ch": "思源电气:2024年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506171692649428",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-17 17:58:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于回购股份用于注销并减少注册资本暨通知债权人的公告",
+      "title_ch": "思源电气:关于回购股份用于注销并减少注册资本暨通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690271259",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 18:06:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:北京大成(上海)律师事务所关于思源电气股份有限公司2024年度股东大会的法律意见书",
+      "title_ch": "思源电气:北京大成(上海)律师事务所关于思源电气股份有限公司2024年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690270327",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 18:03:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2024年度股东大会决议公告",
+      "title_ch": "思源电气:2024年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506091687704886",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-09 17:45:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-10 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+      "title_ch": "思源电气:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505231677837443",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-23 19:05:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-24 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+      "title_ch": "思源电气:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673974054",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 22:14:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于修订《公司章程》的公告",
+      "title_ch": "思源电气:关于修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673974053",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 22:13:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届监事会第十三次会议决议公告",
+      "title_ch": "思源电气:第八届监事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673974051",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 22:13:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于为控股子公司银行融资提供担保的公告",
+      "title_ch": "思源电气:关于为控股子公司银行融资提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673978057",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 22:13:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于向全资子公司上海思源高压划转股权的公告",
+      "title_ch": "思源电气:关于向全资子公司上海思源高压划转股权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673974055",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 22:13:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:思源电气股份有限公司2024年度股东大会会议资料",
+      "title_ch": "思源电气:思源电气股份有限公司2024年度股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673974056",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 22:13:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于召开2024年度股东大会的通知",
+      "title_ch": "思源电气:关于召开2024年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673974050",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001001",
+          "column_name": "回购预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 22:13:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于回购公司股份方案的公告",
+      "title_ch": "思源电气:关于回购公司股份方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673974052",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 22:13:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于公司第八届董事会第二十次会议相关事项的独立意见",
+      "title_ch": "思源电气:关于公司第八届董事会第二十次会议相关事项的独立意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673974049",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 22:14:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届董事会第二十次会议决议公告",
+      "title_ch": "思源电气:第八届董事会第二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504301665106580",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-30 17:39:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2025年4月30日2024年年度报告网上业绩说明会投资者关系活动记录表",
+      "title_ch": "思源电气:2025年4月30日2024年年度报告网上业绩说明会投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504261662476874",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-26 02:49:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:董事会决议公告",
+      "title_ch": "思源电气:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504261662476894",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-26 02:50:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025年一季度报告",
+      "title_ch": "思源电气:2025年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504261662476880",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-26 02:50:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:监事会决议公告",
+      "title_ch": "思源电气:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662324063",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 20:31:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2025年4月23投资者关系活动记录表",
+      "title_ch": "思源电气:2025年4月23投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505419",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:独立董事年度述职报告",
+      "title_ch": "思源电气:独立董事年度述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505429",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:34:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:内部控制审计报告",
+      "title_ch": "思源电气:内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505424",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:34:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:年度关联方资金占用专项审计报告",
+      "title_ch": "思源电气:年度关联方资金占用专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505423",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:34:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2024年年度审计报告",
+      "title_ch": "思源电气:2024年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505428",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:内部控制自我评价报告",
+      "title_ch": "思源电气:内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505421",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:董事会对独立董事独立性评估的专项意见",
+      "title_ch": "思源电气:董事会对独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505430",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:32:34:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002028%26fn%3D%E6%80%9D%E6%BA%90%E7%94%B5%E6%B0%94%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002028%26fn%3D%E6%80%9D%E6%BA%90%E7%94%B5%E6%B0%94%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2024年年度报告",
+      "title_ch": "思源电气:2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505417",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:独立董事关于公司第八届董事会第十八次会议相关事项的专项说明和独立意见",
+      "title_ch": "思源电气:独立董事关于公司第八届董事会第十八次会议相关事项的专项说明和独立意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505425",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:监事会对公司内部控制评价报告的意见",
+      "title_ch": "思源电气:监事会对公司内部控制评价报告的意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505418",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于举行2024年年度报告网上说明会的通知",
+      "title_ch": "思源电气:关于举行2024年年度报告网上说明会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505422",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:思源电气股份有限公司董事会审计委员会对会计师事务所履行监督职责情况的报告",
+      "title_ch": "思源电气:思源电气股份有限公司董事会审计委员会对会计师事务所履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505432",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2024年度监事会工作报告",
+      "title_ch": "思源电气:2024年度监事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505426",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于2024年度计提资产减值准备及资产核销的公告",
+      "title_ch": "思源电气:关于2024年度计提资产减值准备及资产核销的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505420",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:33:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:监事会决议公告",
+      "title_ch": "思源电气:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505427",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:董事会决议公告",
+      "title_ch": "思源电气:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504181658505431",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-18 19:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-19 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2024年年度报告摘要",
+      "title_ch": "思源电气:2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504081653119747",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-08 09:27:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于董事长提议回购公司股份的提示性公告",
+      "title_ch": "思源电气:关于董事长提议回购公司股份的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648716310",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 18:22:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:独立董事关于聘任高级管理人员的独立意见",
+      "title_ch": "思源电气:独立董事关于聘任高级管理人员的独立意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648716305",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 18:22:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2025-003关于聘任高级管理人员的公告",
+      "title_ch": "思源电气:2025-003关于聘任高级管理人员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648716307",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 18:23:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届董事会第十七次会议决议公告",
+      "title_ch": "思源电气:第八届董事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503121644306830",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-12 18:59:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-12 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2025年3月11日投资者关系活动记录表",
+      "title_ch": "思源电气:2025年3月11日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501231642493082",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-23 20:05:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-23 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2025年1月21日投资者关系活动记录表",
+      "title_ch": "思源电气:2025年1月21日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501171642301763",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-17 20:27:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-18 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2024年度业绩快报",
+      "title_ch": "思源电气:2024年度业绩快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412261641437749",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-26 18:14:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-26 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2024年12月25日投资者关系活动记录表",
+      "title_ch": "思源电气:2024年12月25日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412241641414749",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005004",
+          "column_name": "公司关联方基本资料变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-24 16:51:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-25 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于子公司江苏思源电池技术有限公司完成工商变更登记的公告",
+      "title_ch": "思源电气:关于子公司江苏思源电池技术有限公司完成工商变更登记的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411191640965513",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-19 18:28:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-20 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:第八届董事会第十六次会议决议公告",
+      "title_ch": "思源电气:第八届董事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411191640965511",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-19 18:27:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-20 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于变更子公司江苏思源电池技术有限公司增资方案的公告",
+      "title_ch": "思源电气:关于变更子公司江苏思源电池技术有限公司增资方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411041640704437",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-04 18:26:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-05 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:北京大成(上海)律师事务所关于思源电气股份有限公司2024年第一次临时股东大会法律意见书",
+      "title_ch": "思源电气:北京大成(上海)律师事务所关于思源电气股份有限公司2024年第一次临时股东大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411041640704438",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-04 18:26:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-05 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2024年第一次临时股东大会决议公告",
+      "title_ch": "思源电气:2024年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410311640640104",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-31 16:05:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "324",
+      "title": "思源电气:2024年10月30日投资者关系活动记录表",
+      "title_ch": "思源电气:2024年10月30日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410251640511453",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-25 19:00:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-26 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:关于控股子公司江苏思源高压开关有限公司高压智能组合电器(GIS)生产基地建设项目投资的公告",
+      "title_ch": "思源电气:关于控股子公司江苏思源高压开关有限公司高压智能组合电器(GIS)生产基地建设项目投资的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410251640511451",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-25 19:00:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-26 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:监事会决议公告",
+      "title_ch": "思源电气:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410251640511445",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-25 19:00:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-26 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:2024年三季度报告",
+      "title_ch": "思源电气:2024年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410251640511454",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39057499768566",
+          "market_code": "0",
+          "short_name": "思源电气",
+          "stock_code": "002028"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-25 19:00:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-26 12:00:00",
+      "source_type": "331",
+      "title": "思源电气:董事会决议公告",
+      "title_ch": "思源电气:董事会决议公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 189,
+  "last_query_fetched": 189
+}

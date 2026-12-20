@@ -1,0 +1,5743 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610201830716805",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-20 16:27:18:261",
+      "eiTime": "2026-10-20 16:28:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-21 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-032中国汽研关于召开2026年第三季度业绩说明会的公告",
+      "title_ch": "中国汽研:临2026-032中国汽研关于召开2026年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609291829997755",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2026-09-29 17:12:05:356",
+      "eiTime": "2026-09-29 17:12:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-30 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-031中国汽研关于控股股东增持公司股份计划的公告",
+      "title_ch": "中国汽研:临2026-031中国汽研关于控股股东增持公司股份计划的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609221829759455",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "2026-09-22 16:50:53:174",
+      "eiTime": "2026-09-22 16:51:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-030中国汽研关于限制性股票激励计划(第三期)第三个解锁期部分解锁暨上市的公告",
+      "title_ch": "中国汽研:临2026-030中国汽研关于限制性股票激励计划(第三期)第三个解锁期部分解锁暨上市的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609221829759454",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-09-22 16:50:51:475",
+      "eiTime": "2026-09-22 16:51:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-029中国汽研第六届董事会第七次会议决议公告",
+      "title_ch": "中国汽研:临2026-029中国汽研第六届董事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609221829759456",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-09-22 16:50:50:661",
+      "eiTime": "2026-09-22 16:54:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司限制性股票激励计划(第三期)第三个解锁期部分解锁相关事项的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司限制性股票激励计划(第三期)第三个解锁期部分解锁相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609171829507170",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-17 15:32:26:312",
+      "eiTime": "2026-09-17 15:33:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-18 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-028中国汽研关于参加“重庆辖区上市公司2026年投资者网上集体接待日活动”的公告",
+      "title_ch": "中国汽研:临2026-028中国汽研关于参加“重庆辖区上市公司2026年投资者网上集体接待日活动”的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608261828485692",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-26 17:13:13:210",
+      "eiTime": "2026-08-26 17:13:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-27 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-027中国汽研关于2026年半年度业绩说明会召开情况的公告",
+      "title_ch": "中国汽研:临2026-027中国汽研关于2026年半年度业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828407028",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-25 16:20:21:207",
+      "eiTime": "2026-08-25 16:21:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-026中国汽研第六届董事会第六次会议决议公告",
+      "title_ch": "中国汽研:临2026-026中国汽研第六届董事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828407026",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-25 16:20:21:210",
+      "eiTime": "2026-08-25 16:21:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2026年半年度报告摘要",
+      "title_ch": "中国汽研:中国汽研2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828407027",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-25 16:20:20:518",
+      "eiTime": "2026-08-25 16:21:01:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601965%26fn%3D%E4%B8%AD%E5%9B%BD%E6%B1%BD%E7%A0%94%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601965%26fn%3D%E4%B8%AD%E5%9B%BD%E6%B1%BD%E7%A0%94%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2026年半年度报告",
+      "title_ch": "中国汽研:中国汽研2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608181828107469",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-18 15:40:00:677",
+      "eiTime": "2026-08-18 15:41:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-19 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-025中国汽研关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "中国汽研:临2026-025中国汽研关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607221827259060",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "2026-07-22 17:25:20:662",
+      "eiTime": "2026-07-22 17:26:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-024中国汽研2026年半年度业绩快报公告",
+      "title_ch": "中国汽研:临2026-024中国汽研2026年半年度业绩快报公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606301826590393",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-06-30 17:02:06:390",
+      "eiTime": "2026-06-30 17:02:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-01 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-023中国汽研2025年年度权益分派实施公告",
+      "title_ch": "中国汽研:临2026-023中国汽研2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824698168",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-26 18:14:43:252",
+      "eiTime": "2026-06-26 18:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824698169",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-06-26 18:14:43:238",
+      "eiTime": "2026-06-26 18:15:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-022中国汽研2026年第一次临时股东会决议公告",
+      "title_ch": "中国汽研:临2026-022中国汽研2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606151823572678",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-06-15 17:37:14:503",
+      "eiTime": "2026-06-15 17:38:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-16 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-021中国汽研股权激励限制性股票回购注销实施公告",
+      "title_ch": "中国汽研:临2026-021中国汽研股权激励限制性股票回购注销实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606151823572676",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-15 17:37:14:398",
+      "eiTime": "2026-06-15 17:40:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-16 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司回购注销部分限制性股票实施相关事项的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司回购注销部分限制性股票实施相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606101823424992",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-10 17:21:58:263",
+      "eiTime": "2026-06-10 17:22:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-11 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-019中国汽研第六届董事会第五次会议决议公告",
+      "title_ch": "中国汽研:临2026-019中国汽研第六届董事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606101823424990",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-06-10 17:21:58:266",
+      "eiTime": "2026-06-10 17:22:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-11 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-020中国汽研关于召开2026年第一次临时股东会的通知",
+      "title_ch": "中国汽研:临2026-020中国汽研关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606101823424991",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-06-10 17:21:58:255",
+      "eiTime": "2026-06-10 17:22:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-11 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:《中国汽车工程研究院股份有限公司董事、高级管理人员薪酬管理制度》",
+      "title_ch": "中国汽研:《中国汽车工程研究院股份有限公司董事、高级管理人员薪酬管理制度》",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606101823424993",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-06-10 17:21:58:317",
+      "eiTime": "2026-06-10 17:22:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-11 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2026年第一次临时股东会资料",
+      "title_ch": "中国汽研:中国汽研2026年第一次临时股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605131822273947",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-13 18:03:17:218",
+      "eiTime": "2026-05-13 18:03:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-14 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-018中国汽研2025年年度股东会决议公告",
+      "title_ch": "中国汽研:临2026-018中国汽研2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605131822273946",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-13 18:03:16:271",
+      "eiTime": "2026-05-13 18:06:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-14 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2025年年度股东会的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2025年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605081822075369",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-08 17:52:04:357",
+      "eiTime": "2026-05-08 17:52:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-09 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-017中国汽研关于接待投资者调研情况的公告",
+      "title_ch": "中国汽研:临2026-017中国汽研关于接待投资者调研情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821673409",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-28 18:00:14:803",
+      "eiTime": "2026-04-28 17:09:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-016中国汽研关于2025年年度暨2026年一季度业绩说明会召开情况的公告",
+      "title_ch": "中国汽研:临2026-016中国汽研关于2025年年度暨2026年一季度业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821450994",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:527",
+      "eiTime": "2026-04-22 17:46:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年度非经营性资金占用及其他关联资金往来情况",
+      "title_ch": "中国汽研:中国汽研2025年度非经营性资金占用及其他关联资金往来情况",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821450993",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:491",
+      "eiTime": "2026-04-22 17:46:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年度审计报告",
+      "title_ch": "中国汽研:中国汽研2025年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451010",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:481",
+      "eiTime": "2026-04-22 17:46:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年度内部控制评价报告",
+      "title_ch": "中国汽研:中国汽研2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451009",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:466",
+      "eiTime": "2026-04-22 17:46:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-012中国汽研关于拟回购注销限制性股票激励计划(第三期)部分已获授但尚未解锁的限制性股票的公告",
+      "title_ch": "中国汽研:临2026-012中国汽研关于拟回购注销限制性股票激励计划(第三期)部分已获授但尚未解锁的限制性股票的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821450991",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:472",
+      "eiTime": "2026-04-22 17:46:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研独立董事2025年度述职报告(黄荔)",
+      "title_ch": "中国汽研:中国汽研独立董事2025年度述职报告(黄荔)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451004",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:461",
+      "eiTime": "2026-04-22 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研董事会关于独立董事独立性的专项评估意见",
+      "title_ch": "中国汽研:中国汽研董事会关于独立董事独立性的专项评估意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451012",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:454",
+      "eiTime": "2026-04-22 17:46:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年年度股东会资料",
+      "title_ch": "中国汽研:中国汽研2025年年度股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821450999",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:447",
+      "eiTime": "2026-04-22 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-010中国汽研关于使用闲置自有资金进行结构性存款的公告",
+      "title_ch": "中国汽研:临2026-010中国汽研关于使用闲置自有资金进行结构性存款的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821450990",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:451",
+      "eiTime": "2026-04-22 17:46:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2026年第一季度报告",
+      "title_ch": "中国汽研:中国汽研2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451014",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:431",
+      "eiTime": "2026-04-22 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研董事会审计委员会对会计师事务所2025年度履行监督职责情况报告",
+      "title_ch": "中国汽研:中国汽研董事会审计委员会对会计师事务所2025年度履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451011",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:401",
+      "eiTime": "2026-04-22 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-015中国汽研关于召开2025年年度股东会的通知",
+      "title_ch": "中国汽研:临2026-015中国汽研关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451016",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:425",
+      "eiTime": "2026-04-22 17:46:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年年度报告摘要",
+      "title_ch": "中国汽研:中国汽研2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821450996",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:390",
+      "eiTime": "2026-04-22 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年度内部控制审计报告",
+      "title_ch": "中国汽研:中国汽研2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451002",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:397",
+      "eiTime": "2026-04-22 17:46:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研独立董事2025年度述职报告(赵福全)",
+      "title_ch": "中国汽研:中国汽研独立董事2025年度述职报告(赵福全)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451005",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:374",
+      "eiTime": "2026-04-22 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-008中国汽研日常关联交易公告",
+      "title_ch": "中国汽研:临2026-008中国汽研日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821450998",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:364",
+      "eiTime": "2026-04-22 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研独立董事2025年度述职报告(金锦萍)",
+      "title_ch": "中国汽研:中国汽研独立董事2025年度述职报告(金锦萍)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451017",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:351",
+      "eiTime": "2026-04-22 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-011中国汽研关于持续开展“提质增效重回报”行动方案的公告",
+      "title_ch": "中国汽研:临2026-011中国汽研关于持续开展“提质增效重回报”行动方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451013",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:365",
+      "eiTime": "2026-04-22 17:46:24:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601965%26fn%3D%E4%B8%AD%E5%9B%BD%E6%B1%BD%E7%A0%94%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601965%26fn%3D%E4%B8%AD%E5%9B%BD%E6%B1%BD%E7%A0%94%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年年度报告",
+      "title_ch": "中国汽研:中国汽研2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821450995",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:320",
+      "eiTime": "2026-04-22 17:46:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研独立董事2025年度述职报告(田冠军)",
+      "title_ch": "中国汽研:中国汽研独立董事2025年度述职报告(田冠军)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821450997",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:22:252",
+      "eiTime": "2026-04-22 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年度环境、社会和公司治理(ESG)报告摘要",
+      "title_ch": "中国汽研:中国汽研2025年度环境、社会和公司治理(ESG)报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451018",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:16:287",
+      "eiTime": "2026-04-22 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-007中国汽研关于2025年度利润分配方案的公告",
+      "title_ch": "中国汽研:临2026-007中国汽研关于2025年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451000",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:16:280",
+      "eiTime": "2026-04-22 17:46:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-006中国汽研第六届董事会第四次会议决议公告",
+      "title_ch": "中国汽研:临2026-006中国汽研第六届董事会第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821450992",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007003",
+          "column_name": "通知债权人公告"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:16:276",
+      "eiTime": "2026-04-22 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-013中国汽研关于拟回购注销限制性股票通知债权人的公告",
+      "title_ch": "中国汽研:临2026-013中国汽研关于拟回购注销限制性股票通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451008",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:16:259",
+      "eiTime": "2026-04-22 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-014中国汽研关于会计政策变更的公告",
+      "title_ch": "中国汽研:临2026-014中国汽研关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451007",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:16:256",
+      "eiTime": "2026-04-22 17:46:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研董事会审计委员会2025年度履职情况报告",
+      "title_ch": "中国汽研:中国汽研董事会审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451001",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:16:265",
+      "eiTime": "2026-04-22 17:46:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研对立信会计师事务所(特殊普通合伙)履职情况评估的报告",
+      "title_ch": "中国汽研:中国汽研对立信会计师事务所(特殊普通合伙)履职情况评估的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451003",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:16:244",
+      "eiTime": "2026-04-22 17:46:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年度环境、社会和公司治理(ESG)报告",
+      "title_ch": "中国汽研:中国汽研2025年度环境、社会和公司治理(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451006",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:16:241",
+      "eiTime": "2026-04-22 17:48:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司回购注销部分限制性股票(第三期)实施相关事项的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司回购注销部分限制性股票(第三期)实施相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821451015",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011001",
+          "column_name": "担保年度额度预计"
+        }
+      ],
+      "display_time": "2026-04-22 17:46:16:213",
+      "eiTime": "2026-04-22 17:46:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-009中国汽研关于2026年度担保预计的公告",
+      "title_ch": "中国汽研:临2026-009中国汽研关于2026年度担保预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821337233",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-20 16:48:57:215",
+      "eiTime": "2026-04-20 16:49:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-005中国汽研关于召开2025年年度暨2026年一季度业绩说明会的公告",
+      "title_ch": "中国汽研:临2026-005中国汽研关于召开2025年年度暨2026年一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820861639",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-30 17:52:18:292",
+      "eiTime": "2026-03-30 17:53:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-004中国汽研第六届董事会第三次会议决议公告",
+      "title_ch": "中国汽研:临2026-004中国汽研第六届董事会第三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601161817736646",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "2026-01-16 15:57:49:181",
+      "eiTime": "2026-01-16 15:58:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-17 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-003中国汽研2025年度业绩快报公告",
+      "title_ch": "中国汽研:临2026-003中国汽研2025年度业绩快报公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816947663",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-01-12 17:39:45:441",
+      "eiTime": "2026-01-12 17:40:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-001中国汽研第六届董事会第二次会议决议公告",
+      "title_ch": "中国汽研:临2026-001中国汽研第六届董事会第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816947664",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "2026-01-12 17:39:45:400",
+      "eiTime": "2026-01-12 17:40:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2026-002中国汽研关于限制性股票激励计划(第三期)第二个解锁期部分解锁暨上市的公告",
+      "title_ch": "中国汽研:临2026-002中国汽研关于限制性股票激励计划(第三期)第二个解锁期部分解锁暨上市的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601121816947665",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-01-12 17:39:45:388",
+      "eiTime": "2026-01-12 17:42:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-13 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司限制性股票激励计划(第三期)第二个解锁期部分解锁相关事项的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司限制性股票激励计划(第三期)第二个解锁期部分解锁相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512251807976870",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-25 18:43:09:342",
+      "eiTime": "2025-12-25 18:43:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-061中国汽研第六届董事会第一次会议决议公告",
+      "title_ch": "中国汽研:临2025-061中国汽研第六届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512251807976869",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-25 18:43:09:317",
+      "eiTime": "2025-12-25 18:44:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-062中国汽研关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告",
+      "title_ch": "中国汽研:临2025-062中国汽研关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512251807976868",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-25 18:43:09:309",
+      "eiTime": "2025-12-25 18:44:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-060中国汽研2025年第四次临时股东会决议公告",
+      "title_ch": "中国汽研:临2025-060中国汽研2025年第四次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512251807976867",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-25 18:43:09:238",
+      "eiTime": "2025-12-25 18:46:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2025年第四次临时股东会的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2025年第四次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512171802431211",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-17 17:45:05:327",
+      "eiTime": "2025-12-17 17:46:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-18 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-059中国汽研关于选举职工代表董事的公告",
+      "title_ch": "中国汽研:临2025-059中国汽研关于选举职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512091796993333",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-12-09 16:45:10:584",
+      "eiTime": "2025-12-09 16:45:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-10 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-058中国汽研2025年前三季度权益分派实施公告",
+      "title_ch": "中国汽研:临2025-058中国汽研2025年前三季度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796370479",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-12-08 17:33:38:366",
+      "eiTime": "2025-12-08 17:36:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研独立董事提名人声明与承诺",
+      "title_ch": "中国汽研:中国汽研独立董事提名人声明与承诺",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796370481",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-12-08 17:33:38:333",
+      "eiTime": "2025-12-08 17:34:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研独立董事候选人声明与承诺",
+      "title_ch": "中国汽研:中国汽研独立董事候选人声明与承诺",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796370484",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-12-08 17:33:38:308",
+      "eiTime": "2025-12-08 17:34:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-057中国汽研关于召开2025年第四次临时股东会的通知",
+      "title_ch": "中国汽研:临2025-057中国汽研关于召开2025年第四次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796370480",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-08 17:33:38:311",
+      "eiTime": "2025-12-08 17:34:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-056中国汽研关于董事会换届选举的公告",
+      "title_ch": "中国汽研:临2025-056中国汽研关于董事会换届选举的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796370478",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-08 17:33:38:308",
+      "eiTime": "2025-12-08 17:34:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-055中国汽研第五届董事会第二十五次会议决议公告",
+      "title_ch": "中国汽研:临2025-055中国汽研第五届董事会第二十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796370482",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-12-08 17:33:38:270",
+      "eiTime": "2025-12-08 17:34:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年第四次临时股东会资料",
+      "title_ch": "中国汽研:中国汽研2025年第四次临时股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511141781231368",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-11-14 17:32:18:335",
+      "eiTime": "2025-11-14 17:33:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-15 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-054中国汽研2025年第三次临时股东大会决议公告",
+      "title_ch": "中国汽研:临2025-054中国汽研2025年第三次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511141781231369",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-11-14 17:32:18:247",
+      "eiTime": "2025-11-14 17:36:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-15 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2025年第三次临时股东大会的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2025年第三次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510311772589509",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-31 17:35:15:376",
+      "eiTime": "2025-10-31 17:36:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-01 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-053中国汽研关于2025年第三季度业绩说明会召开情况的公告",
+      "title_ch": "中国汽研:临2025-053中国汽研关于2025年第三季度业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064469",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:51:237",
+      "eiTime": "2025-10-27 18:22:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽车工程研究院股份有限公司对外担保管理制度",
+      "title_ch": "中国汽研:中国汽车工程研究院股份有限公司对外担保管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770063754",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:51:209",
+      "eiTime": "2025-10-27 18:23:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽车工程研究院股份有限公司股东会议事规则",
+      "title_ch": "中国汽研:中国汽车工程研究院股份有限公司股东会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064462",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:51:196",
+      "eiTime": "2025-10-27 18:22:39:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601965%26fn%3D%E4%B8%AD%E5%9B%BD%E6%B1%BD%E7%A0%94%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601965%26fn%3D%E4%B8%AD%E5%9B%BD%E6%B1%BD%E7%A0%94%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年第三季度报告",
+      "title_ch": "中国汽研:中国汽研2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064473",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:42:618",
+      "eiTime": "2025-10-27 18:22:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-049中国汽研关于2025年前三季度利润分配方案的公告",
+      "title_ch": "中国汽研:临2025-049中国汽研关于2025年前三季度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064467",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:42:616",
+      "eiTime": "2025-10-27 18:22:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-051中国汽研关于限制性股票激励计划(第三期)第二个解锁期部分解锁暨上市的公告",
+      "title_ch": "中国汽研:临2025-051中国汽研关于限制性股票激励计划(第三期)第二个解锁期部分解锁暨上市的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064468",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:42:372",
+      "eiTime": "2025-10-27 18:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-052中国汽研关于召开2025年第三次临时股东大会的通知",
+      "title_ch": "中国汽研:临2025-052中国汽研关于召开2025年第三次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064474",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:42:619",
+      "eiTime": "2025-10-27 18:23:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-047中国汽研第五届董事会第二十四次会议决议公告",
+      "title_ch": "中国汽研:临2025-047中国汽研第五届董事会第二十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064457",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:42:626",
+      "eiTime": "2025-10-27 18:23:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽车工程研究院股份有限公司董事会议事规则",
+      "title_ch": "中国汽研:中国汽车工程研究院股份有限公司董事会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064472",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:42:622",
+      "eiTime": "2025-10-27 18:22:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽车工程研究院股份有限公司章程",
+      "title_ch": "中国汽研:中国汽车工程研究院股份有限公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770063756",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:41:290",
+      "eiTime": "2025-10-27 18:22:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽车工程研究院股份有限公司投资者关系管理制度",
+      "title_ch": "中国汽研:中国汽车工程研究院股份有限公司投资者关系管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064460",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:41:282",
+      "eiTime": "2025-10-27 18:23:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽车工程研究院股份有限公司募集资金管理制度",
+      "title_ch": "中国汽研:中国汽车工程研究院股份有限公司募集资金管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064466",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:41:271",
+      "eiTime": "2025-10-27 18:22:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽车工程研究院股份有限公司董事、高级管理人员所持公司股份及其变动管理实施细则",
+      "title_ch": "中国汽研:中国汽车工程研究院股份有限公司董事、高级管理人员所持公司股份及其变动管理实施细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064470",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:41:262",
+      "eiTime": "2025-10-27 18:22:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年第三次临时股东大会资料",
+      "title_ch": "中国汽研:中国汽研2025年第三次临时股东大会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064464",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:41:266",
+      "eiTime": "2025-10-27 18:23:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽车工程研究院股份有限公司内幕信息知情人登记管理制度",
+      "title_ch": "中国汽研:中国汽车工程研究院股份有限公司内幕信息知情人登记管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064459",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:41:261",
+      "eiTime": "2025-10-27 18:23:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽车工程研究院股份有限公司独立董事工作制度",
+      "title_ch": "中国汽研:中国汽车工程研究院股份有限公司独立董事工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064461",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:41:248",
+      "eiTime": "2025-10-27 18:24:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司限制性股票激励计划(第三期)第二个解锁期部分解锁相关事项的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司限制性股票激励计划(第三期)第二个解锁期部分解锁相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064463",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:41:236",
+      "eiTime": "2025-10-27 18:22:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽车工程研究院股份有限公司关联交易管理制度",
+      "title_ch": "中国汽研:中国汽车工程研究院股份有限公司关联交易管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770063755",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:41:232",
+      "eiTime": "2025-10-27 18:22:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽车工程研究院股份有限公司内部审计制度",
+      "title_ch": "中国汽研:中国汽车工程研究院股份有限公司内部审计制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064471",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:41:232",
+      "eiTime": "2025-10-27 18:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-050中国汽研关于变更公司注册资本、修订《公司章程》及取消监事会的公告",
+      "title_ch": "中国汽研:临2025-050中国汽研关于变更公司注册资本、修订《公司章程》及取消监事会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064465",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:41:224",
+      "eiTime": "2025-10-27 18:22:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-048中国汽研第五届监事会第十八次会议决议公告",
+      "title_ch": "中国汽研:临2025-048中国汽研第五届监事会第十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770064458",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-27 18:19:41:203",
+      "eiTime": "2025-10-27 18:22:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽车工程研究院股份有限公司信息披露管理制度",
+      "title_ch": "中国汽研:中国汽车工程研究院股份有限公司信息披露管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768200127",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-24 17:41:11:316",
+      "eiTime": "2025-10-24 17:42:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-046中国汽研关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "中国汽研:临2025-046中国汽研关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509181746093230",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-18 18:07:45:366",
+      "eiTime": "2025-09-18 18:08:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-19 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-045中国汽研关于参加“重庆辖区上市公司2025年投资者网上集体接待日活动”的公告",
+      "title_ch": "中国汽研:临2025-045中国汽研关于参加“重庆辖区上市公司2025年投资者网上集体接待日活动”的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509121742430063",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-12 18:28:04:310",
+      "eiTime": "2025-09-12 18:30:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-13 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-044中国汽研2025年第二次临时股东大会决议公告",
+      "title_ch": "中国汽研:临2025-044中国汽研2025年第二次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509121742430061",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-12 18:28:04:268",
+      "eiTime": "2025-09-12 18:32:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-13 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2025年第二次临时股东大会的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2025年第二次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736469707",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2025-08-29 17:03:29:337",
+      "eiTime": "2025-08-29 17:03:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-043中国汽研关于为子公司开展票据池业务提供担保的公告",
+      "title_ch": "中国汽研:临2025-043中国汽研关于为子公司开展票据池业务提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508261734841184",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-26 18:03:05:423",
+      "eiTime": "2025-08-26 18:03:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-27 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-042中国汽研关于2025年半年度业绩说明会召开情况的公告",
+      "title_ch": "中国汽研:临2025-042中国汽研关于2025年半年度业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734233211",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2025-08-25 18:44:11:975",
+      "eiTime": "2025-08-25 18:44:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-040中国汽研关于续聘会计师事务所的公告",
+      "title_ch": "中国汽研:临2025-040中国汽研关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734233216",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-25 18:44:11:336",
+      "eiTime": "2025-08-25 18:45:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-038中国汽研第五届监事会第十七次会议决议公告",
+      "title_ch": "中国汽研:临2025-038中国汽研第五届监事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734233214",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-25 18:44:11:974",
+      "eiTime": "2025-08-25 18:45:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-037中国汽研第五届董事会第二十三次会议决议公告",
+      "title_ch": "中国汽研:临2025-037中国汽研第五届董事会第二十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734233215",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-08-25 18:44:11:955",
+      "eiTime": "2025-08-25 18:45:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年第二次临时股东大会资料",
+      "title_ch": "中国汽研:中国汽研2025年第二次临时股东大会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734233212",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-25 18:44:11:346",
+      "eiTime": "2025-08-25 18:44:49:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601965%26fn%3D%E4%B8%AD%E5%9B%BD%E6%B1%BD%E7%A0%94%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601965%26fn%3D%E4%B8%AD%E5%9B%BD%E6%B1%BD%E7%A0%94%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年半年度报告",
+      "title_ch": "中国汽研:中国汽研2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734233213",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-25 18:44:11:975",
+      "eiTime": "2025-08-25 18:44:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-041中国汽研关于召开2025年第二次临时股东大会的通知",
+      "title_ch": "中国汽研:临2025-041中国汽研关于召开2025年第二次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734233176",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-25 18:44:03:436",
+      "eiTime": "2025-08-25 18:45:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年半年度报告摘要",
+      "title_ch": "中国汽研:中国汽研2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734233175",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-08-25 18:44:03:409",
+      "eiTime": "2025-08-25 18:45:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-039中国汽研关于董事会秘书变更的公告",
+      "title_ch": "中国汽研:临2025-039中国汽研关于董事会秘书变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508181729821576",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-18 15:31:27:330",
+      "eiTime": "2025-08-18 15:32:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-19 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-036中国汽研关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "中国汽研:临2025-036中国汽研关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508011719565300",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-08-01 15:43:00:822",
+      "eiTime": "2025-08-01 15:42:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-01 12:00:00",
+      "source_type": "311",
+      "title": "中国汽研:(601965)机构调研纪要(2025年7月)",
+      "title_ch": "中国汽研:(601965)机构调研纪要(2025年7月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700409213",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-06-30 17:05:42:343",
+      "eiTime": "2025-06-30 17:07:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-01 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-035中国汽研2024年年度权益分派实施公告",
+      "title_ch": "中国汽研:临2025-035中国汽研2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506191693820252",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-19 16:50:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-20 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-032中国汽研第五届监事会第十六次会议决议公告",
+      "title_ch": "中国汽研:临2025-032中国汽研第五届监事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506191693820255",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-19 16:50:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-20 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-031中国汽研第五届董事会第二十二次会议决议公告",
+      "title_ch": "中国汽研:临2025-031中国汽研第五届董事会第二十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506191693820251",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-19 16:50:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-20 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-033中国汽研关于增补选举董事的公告",
+      "title_ch": "中国汽研:临2025-033中国汽研关于增补选举董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506191693820256",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-19 16:50:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-20 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-034中国汽研关于限制性股票激励计划(第三期)第一个解锁期部分解锁暨上市的公告",
+      "title_ch": "中国汽研:临2025-034中国汽研关于限制性股票激励计划(第三期)第一个解锁期部分解锁暨上市的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506191693821257",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-19 16:52:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-20 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司限制性股票激励计划(第三期)第一个解锁期部分解锁相关事项的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司限制性股票激励计划(第三期)第一个解锁期部分解锁相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506151691389763",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-15 15:34:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-16 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司回购注销部分限制性股票(第二期)实施相关事项的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司回购注销部分限制性股票(第二期)实施相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506151691389762",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-15 15:32:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-16 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-030中国汽研股权激励限制性股票回购注销实施公告",
+      "title_ch": "中国汽研:临2025-030中国汽研股权激励限制性股票回购注销实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506151691389770",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-15 15:34:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-16 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司回购注销部分限制性股票(第三期)实施相关事项的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司回购注销部分限制性股票(第三期)实施相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505261679517173",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-26 17:16:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-27 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-029中国汽研关于董事离任的公告",
+      "title_ch": "中国汽研:临2025-029中国汽研关于董事离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673901789",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 18:50:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-028中国汽研2024年年度股东大会决议公告",
+      "title_ch": "中国汽研:临2025-028中国汽研2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673901780",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 18:54:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2024年年度股东大会的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2024年年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505091670065999",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-09 18:08:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-10 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-027中国汽研关于接待投资者调研情况的公告",
+      "title_ch": "中国汽研:临2025-027中国汽研关于接待投资者调研情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664483309",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 16:48:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-026中国汽研关于2024年度业绩说明会召开情况的公告",
+      "title_ch": "中国汽研:临2025-026中国汽研关于2024年度业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235134",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2024年度ESG报告",
+      "title_ch": "中国汽研:中国汽研2024年度ESG报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235130",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研独立董事2024年度述职报告(赵福全)",
+      "title_ch": "中国汽研:中国汽研独立董事2024年度述职报告(赵福全)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235138",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研独立董事2024年度述职报告(金锦萍)",
+      "title_ch": "中国汽研:中国汽研独立董事2024年度述职报告(金锦萍)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235136",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:16:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研董事会审计委员会对会计师事务所2024年度履行监督职责情况报告",
+      "title_ch": "中国汽研:中国汽研董事会审计委员会对会计师事务所2024年度履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235150",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-017中国汽研关于2024年度利润分配方案的公告",
+      "title_ch": "中国汽研:临2025-017中国汽研关于2024年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235152",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011001",
+          "column_name": "担保年度额度预计"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-019中国汽研关于2025年度担保预计的公告",
+      "title_ch": "中国汽研:临2025-019中国汽研关于2025年度担保预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235137",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-025中国汽研关于召开2024年年度股东大会的通知",
+      "title_ch": "中国汽研:临2025-025中国汽研关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235131",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研独立董事2024年度述职报告(田冠军)",
+      "title_ch": "中国汽研:中国汽研独立董事2024年度述职报告(田冠军)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235135",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-021中国汽研关于持续开展“提质增效重回报”的行动方案的公告",
+      "title_ch": "中国汽研:临2025-021中国汽研关于持续开展“提质增效重回报”的行动方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235144",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:18:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2024年度内部控制审计报告",
+      "title_ch": "中国汽研:中国汽研2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235133",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:18:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司回购注销部分限制性股票相关事项的法律意见书(第三期)",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司回购注销部分限制性股票相关事项的法律意见书(第三期)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235132",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-022中国汽研关于拟回购注销限制性股票激励计划(第二期)部分已获授但尚未解锁的限制性股票的公告",
+      "title_ch": "中国汽研:临2025-022中国汽研关于拟回购注销限制性股票激励计划(第二期)部分已获授但尚未解锁的限制性股票的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235139",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-020中国汽研关于使用闲置自有资金进行结构性存款的公告",
+      "title_ch": "中国汽研:临2025-020中国汽研关于使用闲置自有资金进行结构性存款的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235141",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-023中国汽研关于拟回购注销限制性股票激励计划(第三期)部分已获授但尚未解锁的限制性股票的公告",
+      "title_ch": "中国汽研:临2025-023中国汽研关于拟回购注销限制性股票激励计划(第三期)部分已获授但尚未解锁的限制性股票的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235122",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:18:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司回购注销部分限制性股票相关事项的法律意见书(第二期)",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司回购注销部分限制性股票相关事项的法律意见书(第二期)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235126",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601965%26fn%3D%E4%B8%AD%E5%9B%BD%E6%B1%BD%E7%A0%94%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D601965%26fn%3D%E4%B8%AD%E5%9B%BD%E6%B1%BD%E7%A0%94%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2024年年度报告",
+      "title_ch": "中国汽研:中国汽研2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235148",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:16:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研董事会关于独立董事独立性的专项评估意见",
+      "title_ch": "中国汽研:中国汽研董事会关于独立董事独立性的专项评估意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235129",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2024年度非经营性资金占用及其他关联资金往来情况",
+      "title_ch": "中国汽研:中国汽研2024年度非经营性资金占用及其他关联资金往来情况",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235124",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年一季度报告",
+      "title_ch": "中国汽研:中国汽研2025年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235123",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007003",
+          "column_name": "通知债权人公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-024中国汽研关于拟回购注销限制性股票通知债权人的公告",
+      "title_ch": "中国汽研:临2025-024中国汽研关于拟回购注销限制性股票通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235125",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研独立董事2024年度述职报告(黄荔)",
+      "title_ch": "中国汽研:中国汽研独立董事2024年度述职报告(黄荔)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235151",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-015中国汽研第五届董事会第二十一次会议决议公告",
+      "title_ch": "中国汽研:临2025-015中国汽研第五届董事会第二十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235142",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2024年年度报告摘要",
+      "title_ch": "中国汽研:中国汽研2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235140",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研董事会审计委员会2024年度履职情况报告",
+      "title_ch": "中国汽研:中国汽研董事会审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235149",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2024年度审计报告",
+      "title_ch": "中国汽研:中国汽研2024年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235146",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研对会计师事务所履职情况评估的报告",
+      "title_ch": "中国汽研:中国汽研对会计师事务所履职情况评估的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235147",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-016中国汽研第五届监事会第十五次会议决议公告",
+      "title_ch": "中国汽研:临2025-016中国汽研第五届监事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235128",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-018中国汽研日常关联交易公告",
+      "title_ch": "中国汽研:临2025-018中国汽研日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235145",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研未来三年股东回报规划(2025-2027年)",
+      "title_ch": "中国汽研:中国汽研未来三年股东回报规划(2025-2027年)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235127",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2024年度内部控制评价报告",
+      "title_ch": "中国汽研:中国汽研2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662235143",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:15:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2024年年度股东大会资料",
+      "title_ch": "中国汽研:中国汽研2024年年度股东大会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211659960342",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 16:24:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-014中国汽研关于召开2024年度业绩说明会的公告",
+      "title_ch": "中国汽研:临2025-014中国汽研关于召开2024年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650390267",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:31:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-013中国汽研2025年第一次临时股东大会决议公告",
+      "title_ch": "中国汽研:临2025-013中国汽研2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650390266",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:31:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-012中国汽研关于聘任公司高管的公告",
+      "title_ch": "中国汽研:临2025-012中国汽研关于聘任公司高管的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650390265",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:34:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650390264",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:31:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-011中国汽研第五届董事会第二十次会议决议公告",
+      "title_ch": "中国汽研:临2025-011中国汽研第五届董事会第二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503171644450237",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-17 17:15:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-18 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-008中国汽研第五届董事会第十九次会议决议公告",
+      "title_ch": "中国汽研:临2025-008中国汽研第五届董事会第十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503171644450240",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-17 17:16:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-18 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-010中国汽研关于召开2025年第一次临时股东大会的通知",
+      "title_ch": "中国汽研:临2025-010中国汽研关于召开2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503171644450239",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-17 17:15:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-18 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2025年第一次临时股东大会资料",
+      "title_ch": "中国汽研:中国汽研2025年第一次临时股东大会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503171644450235",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-17 17:16:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-18 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-009中国汽研关于增补选举董事的公告",
+      "title_ch": "中国汽研:临2025-009中国汽研关于增补选举董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502251643483027",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-25 17:24:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-007中国汽研关于股东减持计划时间届满未减持股份的结果公告",
+      "title_ch": "中国汽研:临2025-007中国汽研关于股东减持计划时间届满未减持股份的结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501221642453522",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-22 17:50:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-006中国汽研2024年度业绩快报公告",
+      "title_ch": "中国汽研:临2025-006中国汽研2024年度业绩快报公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501221642453520",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-22 17:50:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-005中国汽研关于2024年度计提资产减值准备的公告",
+      "title_ch": "中国汽研:临2025-005中国汽研关于2024年度计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501221642453519",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-22 17:50:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-004中国汽研关于限制性股票激励计划(第二期)预留部分第二次授予的限制性股票第三个解锁期解锁暨上市的公告",
+      "title_ch": "中国汽研:临2025-004中国汽研关于限制性股票激励计划(第二期)预留部分第二次授予的限制性股票第三个解锁期解锁暨上市的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501221642453517",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-22 17:51:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-003中国汽研第五届监事会第十四次会议决议公告",
+      "title_ch": "中国汽研:临2025-003中国汽研第五届监事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501221642453516",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-22 17:51:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-002中国汽研第五届董事会第十八次会议决议公告",
+      "title_ch": "中国汽研:临2025-002中国汽研第五届董事会第十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501221642453518",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-22 17:54:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-23 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司限制性股票激励计划(第二期)预留部分第二次授予的限制性股票第三个解锁期解锁相关事项的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司限制性股票激励计划(第二期)预留部分第二次授予的限制性股票第三个解锁期解锁相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501131641904767",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-13 17:21:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-14 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2025-001中国汽研2024年前三季度权益分派实施公告",
+      "title_ch": "中国汽研:临2025-001中国汽研2024年前三季度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412261641437362",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-26 17:36:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-27 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2024年第二次临时股东大会的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司2024年第二次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412261641437364",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-26 17:33:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-27 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2024-053中国汽研2024年第二次临时股东大会决议公告",
+      "title_ch": "中国汽研:临2024-053中国汽研2024年第二次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412101641248959",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-10 19:21:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-11 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2024-048中国汽研第五届董事会第十七次会议决议公告",
+      "title_ch": "中国汽研:临2024-048中国汽研第五届董事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412101641248963",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-10 19:20:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-11 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2024-051中国汽研关于与关联方共同投资暨关联交易的公告",
+      "title_ch": "中国汽研:临2024-051中国汽研关于与关联方共同投资暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412101641248960",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-10 19:20:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-11 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2024-050中国汽研关于2024年前三季度利润分配预案的公告",
+      "title_ch": "中国汽研:临2024-050中国汽研关于2024年前三季度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412101641248961",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-10 19:24:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-11 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:南方试验场资产评估报告",
+      "title_ch": "中国汽研:南方试验场资产评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412101641248957",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-10 19:24:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-11 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:南方试验场2023年度财务审计报告",
+      "title_ch": "中国汽研:南方试验场2023年度财务审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412101641248958",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-10 19:20:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-11 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2024年第二次临时股东大会资料",
+      "title_ch": "中国汽研:中国汽研2024年第二次临时股东大会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412101641248965",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-10 19:20:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-11 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2024-049中国汽研第五届监事会第十三次会议决议公告",
+      "title_ch": "中国汽研:临2024-049中国汽研第五届监事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412101641248964",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-10 19:24:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-11 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:南方试验场2024年半年度财务审计报告",
+      "title_ch": "中国汽研:南方试验场2024年半年度财务审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412101641248962",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-10 19:20:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-11 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2024-052中国汽研关于召开2024年第二次临时股东大会的通知",
+      "title_ch": "中国汽研:临2024-052中国汽研关于召开2024年第二次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411211641007536",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-21 17:11:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-22 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2024-047中国汽研关于参加“重庆辖区上市公司2024年投资者网上集体接待日活动”的公告",
+      "title_ch": "中国汽研:临2024-047中国汽研关于参加“重庆辖区上市公司2024年投资者网上集体接待日活动”的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411051640726227",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-05 18:06:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-05 12:00:00",
+      "source_type": "311",
+      "title": "中国汽研:(601965)机构调研纪要(2024年11月)",
+      "title_ch": "中国汽研:(601965)机构调研纪要(2024年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411041640704141",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-04 18:09:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-05 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2024-046中国汽研股东减持股份计划公告",
+      "title_ch": "中国汽研:临2024-046中国汽研股东减持股份计划公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640541969",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 17:13:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-29 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2024-045中国汽研关于2024年第三季度业绩说明会召开情况的公告",
+      "title_ch": "中国汽研:临2024-045中国汽研关于2024年第三季度业绩说明会召开情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410251640507552",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-25 17:16:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2024-043中国汽研第五届监事会第十二次会议决议公告",
+      "title_ch": "中国汽研:临2024-043中国汽研第五届监事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410251640507553",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-25 17:16:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2024-042中国汽研第五届董事会第十六次会议决议公告",
+      "title_ch": "中国汽研:临2024-042中国汽研第五届董事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410251640507554",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-25 17:15:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:临2024-044中国汽研关于限制性股票激励计划(第三期)第一个解锁期部分解锁暨上市的公告",
+      "title_ch": "中国汽研:临2024-044中国汽研关于限制性股票激励计划(第三期)第一个解锁期部分解锁暨上市的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410251640507555",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-25 17:18:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司限制性股票激励计划(第三期)第一个解锁期部分解锁相关事项的法律意见书",
+      "title_ch": "中国汽研:北京市嘉源律师事务所关于中国汽车工程研究院股份有限公司限制性股票激励计划(第三期)第一个解锁期部分解锁相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410251640507551",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "33059131649445",
+          "market_code": "1",
+          "short_name": "中国汽研",
+          "stock_code": "601965"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-25 17:15:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-26 12:00:00",
+      "source_type": "31",
+      "title": "中国汽研:中国汽研2024年第三季度报告",
+      "title_ch": "中国汽研:中国汽研2024年第三季度报告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 194,
+  "last_query_fetched": 194
+}

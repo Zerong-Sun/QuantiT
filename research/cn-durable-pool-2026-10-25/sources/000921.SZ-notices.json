@@ -1,0 +1,6559 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610211830764561",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-21 17:57:39:849",
+      "eiTime": "2026-10-21 17:57:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-22 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830267662",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-09 17:39:42:467",
+      "eiTime": "2026-10-09 17:39:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-董事会会议通知",
+      "title_ch": "海信家电:H股公告-董事会会议通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609111829281962",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-09-11 20:46:33:453",
+      "eiTime": "2026-09-11 20:45:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-12 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届董事会2026年第四次临时会议决议公告",
+      "title_ch": "海信家电:第十二届董事会2026年第四次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609111829281964",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-09-11 20:46:33:491",
+      "eiTime": "2026-09-11 20:45:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-12 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于出售土地暨关联交易公告",
+      "title_ch": "海信家电:关于出售土地暨关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609091829177617",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-09 17:57:51:619",
+      "eiTime": "2026-09-09 17:55:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-10 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608201828208904",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-20 17:41:06:515",
+      "eiTime": "2026-08-20 17:40:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-21 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608191828157384",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-19 17:16:42:560",
+      "eiTime": "2026-08-19 17:16:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-20 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-变更香港主要营业地点之地址",
+      "title_ch": "海信家电:H股公告-变更香港主要营业地点之地址",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828059015",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-17 19:08:06:671",
+      "eiTime": "2026-08-17 19:07:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届董事会2026年第三次会议决议公告",
+      "title_ch": "海信家电:第十二届董事会2026年第三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828059040",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-17 19:07:57:675",
+      "eiTime": "2026-08-17 19:07:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于海信集团财务有限公司的风险评估报告",
+      "title_ch": "海信家电:关于海信集团财务有限公司的风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828058981",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-17 19:07:57:587",
+      "eiTime": "2026-08-17 19:07:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "海信家电:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828058975",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-17 19:07:57:538",
+      "eiTime": "2026-08-17 19:07:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2026年半年度报告摘要",
+      "title_ch": "海信家电:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828058979",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-08-17 19:07:57:544",
+      "eiTime": "2026-08-17 19:07:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "海信家电:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828059025",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-17 19:07:21:619",
+      "eiTime": "2026-08-17 19:06:47:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000921%26fn%3D%E6%B5%B7%E4%BF%A1%E5%AE%B6%E7%94%B5%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000921%26fn%3D%E6%B5%B7%E4%BF%A1%E5%AE%B6%E7%94%B5%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2026年半年度报告",
+      "title_ch": "海信家电:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608171828050884",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-08-17 16:24:33:506",
+      "eiTime": "2026-08-17 16:24:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-18 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于变更职工董事的公告",
+      "title_ch": "海信家电:关于变更职工董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608061827714386",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-08-06 17:12:34:243",
+      "eiTime": "2026-08-06 17:12:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-07 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年度A股权益分派实施公告",
+      "title_ch": "海信家电:2025年度A股权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608031827590545",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-03 18:01:36:509",
+      "eiTime": "2026-08-03 18:01:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-04 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-董事会会议通知",
+      "title_ch": "海信家电:H股公告-董事会会议通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607281827421312",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-07-28 17:38:39:658",
+      "eiTime": "2026-07-28 17:38:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2026年第二次临时股东会决议公告",
+      "title_ch": "海信家电:2026年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607281827421249",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-07-28 17:36:15:692",
+      "eiTime": "2026-07-28 17:35:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2026年第二次临时股东会的法律意见书",
+      "title_ch": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2026年第二次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607211827212197",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "2026-07-21 17:24:12:814",
+      "eiTime": "2026-07-21 17:23:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-22 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于2022年A股限制性股票激励计划第三个解除限售期解除限售股份上市流通的提示性公告",
+      "title_ch": "海信家电:关于2022年A股限制性股票激励计划第三个解除限售期解除限售股份上市流通的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607141826961051",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-14 18:01:06:714",
+      "eiTime": "2026-07-14 18:00:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-15 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826821058",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001006",
+          "column_name": "股权激励行权价（数量）调整"
+        },
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        },
+        {
+          "column_code": "001002007003009001002",
+          "column_name": "回购方案修订"
+        }
+      ],
+      "display_time": "2026-07-08 19:27:36:555",
+      "eiTime": "2026-07-08 19:27:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于调整A股限制性股票激励计划回购价格的公告",
+      "title_ch": "海信家电:关于调整A股限制性股票激励计划回购价格的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826821059",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "2026-07-08 19:26:57:486",
+      "eiTime": "2026-07-08 19:26:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于2022年A股限制性股票激励计划第三个解除限售期解除限售条件成就的公告",
+      "title_ch": "海信家电:关于2022年A股限制性股票激励计划第三个解除限售期解除限售条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826821002",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-07-08 19:26:51:500",
+      "eiTime": "2026-07-08 19:26:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于回购注销部分A股限制性股票的公告",
+      "title_ch": "海信家电:关于回购注销部分A股限制性股票的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826821003",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006002",
+          "column_name": "获得补贴（资助）"
+        },
+        {
+          "column_code": "001002007003005",
+          "column_name": "股权转让"
+        }
+      ],
+      "display_time": "2026-07-08 19:26:12:527",
+      "eiTime": "2026-07-08 19:25:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于控股子公司转让下属子公司股权被动形成财务资助的公告",
+      "title_ch": "海信家电:关于控股子公司转让下属子公司股权被动形成财务资助的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826820992",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-07-08 19:25:33:538",
+      "eiTime": "2026-07-08 19:25:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届董事会2026年第三次临时会议决议公告",
+      "title_ch": "海信家电:第十二届董事会2026年第三次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826820997",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-07-08 19:25:33:530",
+      "eiTime": "2026-07-08 19:25:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2026年第二次临时股东会会议资料",
+      "title_ch": "海信家电:2026年第二次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826820990",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-07-08 19:25:33:527",
+      "eiTime": "2026-07-08 19:25:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于召开2026年第二次临时股东会的通知",
+      "title_ch": "海信家电:关于召开2026年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826820991",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-07-08 19:25:33:543",
+      "eiTime": "2026-07-08 19:25:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于2022年A股员工持股计划第三个锁定期及剩余预留部分第二个锁定期即将届满暨解锁条件成就的公告",
+      "title_ch": "海信家电:关于2022年A股员工持股计划第三个锁定期及剩余预留部分第二个锁定期即将届满暨解锁条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826820995",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-07-08 19:25:33:535",
+      "eiTime": "2026-07-08 19:25:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于2024年A股员工持股计划第二个锁定期即将届满暨解锁条件成就的公告",
+      "title_ch": "海信家电:关于2024年A股员工持股计划第二个锁定期即将届满暨解锁条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826820987",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-07-08 19:25:33:523",
+      "eiTime": "2026-07-08 19:25:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:董事会薪酬与考核委员会关于2022年A股限制性股票激励计划第三个解除限售期解除限售条件成就及回购注销部分A股限制性股票相关事项的核查意见",
+      "title_ch": "海信家电:董事会薪酬与考核委员会关于2022年A股限制性股票激励计划第三个解除限售期解除限售条件成就及回购注销部分A股限制性股票相关事项的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826820994",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002007001007003",
+          "column_name": "通知债权人公告"
+        }
+      ],
+      "display_time": "2026-07-08 19:25:03:499",
+      "eiTime": "2026-07-08 19:24:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于回购注销部分A股限制性股票减少注册资本暨通知债权人的公告",
+      "title_ch": "海信家电:关于回购注销部分A股限制性股票减少注册资本暨通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826820989",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-07-08 19:25:03:496",
+      "eiTime": "2026-07-08 19:24:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2022年A股限制性股票激励计划第三期解锁条件成就、回购价格调整、回购注销部分A股限制性股票相关事项的法律意见书",
+      "title_ch": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2022年A股限制性股票激励计划第三期解锁条件成就、回购价格调整、回购注销部分A股限制性股票相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607061826752268",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005004",
+          "column_name": "公司关联方基本资料变更"
+        }
+      ],
+      "display_time": "2026-07-06 19:28:39:392",
+      "eiTime": "2026-07-06 19:28:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-07 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于控股子公司名称变更的公告",
+      "title_ch": "海信家电:关于控股子公司名称变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607061826748328",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-06 17:48:09:228",
+      "eiTime": "2026-07-06 17:47:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-07 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607031826699252",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-03 17:31:54:771",
+      "eiTime": "2026-07-03 17:31:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-04 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824751909",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-26 18:45:51:729",
+      "eiTime": "2026-06-26 18:45:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于召开2025年度暨2026年第一季度业绩说明会的公告",
+      "title_ch": "海信家电:关于召开2025年度暨2026年第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824751915",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-26 18:45:18:764",
+      "eiTime": "2026-06-26 18:44:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606251823855278",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-06-25 18:38:15:677",
+      "eiTime": "2026-06-25 18:37:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-26 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年度股东周年大会决议公告",
+      "title_ch": "海信家电:2025年度股东周年大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606251823855282",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-25 18:38:09:755",
+      "eiTime": "2026-06-25 18:37:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-26 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2025年度股东周年大会的法律意见书",
+      "title_ch": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2025年度股东周年大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606251823855184",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001006",
+          "column_name": "公司办公地址变更"
+        }
+      ],
+      "display_time": "2026-06-25 18:36:48:653",
+      "eiTime": "2026-06-25 18:36:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-26 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于变更办公地址及投资者联系方式的公告",
+      "title_ch": "海信家电:关于变更办公地址及投资者联系方式的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823022474",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-29 18:14:42:649",
+      "eiTime": "2026-05-29 18:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届董事会2026年第二次临时会议决议公告",
+      "title_ch": "海信家电:第十二届董事会2026年第二次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823022448",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-05-29 18:14:42:602",
+      "eiTime": "2026-05-29 18:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于拟续聘会计师事务所的公告",
+      "title_ch": "海信家电:关于拟续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823022464",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-05-29 18:14:42:710",
+      "eiTime": "2026-05-29 18:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于召开2025年度股东周年大会的通知",
+      "title_ch": "海信家电:关于召开2025年度股东周年大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823022435",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-05-29 18:14:03:701",
+      "eiTime": "2026-05-29 18:13:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年度股东周年大会会议资料",
+      "title_ch": "海信家电:2025年度股东周年大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605191822449357",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-19 18:14:39:505",
+      "eiTime": "2026-05-19 18:14:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-20 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683791",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-28 18:40:16:000",
+      "eiTime": "2026-04-28 18:39:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年环境、社会与管治报告",
+      "title_ch": "海信家电:2025年环境、社会与管治报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821672355",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-04-28 18:00:54:095",
+      "eiTime": "2026-04-28 17:02:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于完成工商登记变更的公告",
+      "title_ch": "海信家电:关于完成工商登记变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821672262",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-28 18:01:18:951",
+      "eiTime": "2026-04-28 17:02:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届董事会2026年第二次会议决议公告",
+      "title_ch": "海信家电:第十二届董事会2026年第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821672351",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-28 18:01:43:038",
+      "eiTime": "2026-04-28 17:01:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2026年一季度报告",
+      "title_ch": "海信家电:2026年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821452510",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-04-22 18:06:57:741",
+      "eiTime": "2026-04-22 18:06:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2026年第一次临时股东会决议公告",
+      "title_ch": "海信家电:2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821452507",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2026-04-22 18:06:18:757",
+      "eiTime": "2026-04-22 18:05:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:《公司章程》(2026年4月)",
+      "title_ch": "海信家电:《公司章程》(2026年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821452508",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-04-22 18:06:18:808",
+      "eiTime": "2026-04-22 18:05:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_ch": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604201821341661",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001003",
+          "column_name": "召开股东大会提示性公告"
+        }
+      ],
+      "display_time": "2026-04-20 18:07:33:691",
+      "eiTime": "2026-04-20 18:07:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-21 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于召开2026年第一次临时股东会的提示性公告",
+      "title_ch": "海信家电:关于召开2026年第一次临时股东会的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604131821154147",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-13 17:18:33:353",
+      "eiTime": "2026-04-13 17:18:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-14 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-董事会会议通知",
+      "title_ch": "海信家电:H股公告-董事会会议通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876092",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:54:496",
+      "eiTime": "2026-03-30 21:22:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:独立非执行董事2025年度述职报告(徐国君)",
+      "title_ch": "海信家电:独立非执行董事2025年度述职报告(徐国君)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876163",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:45:653",
+      "eiTime": "2026-03-30 21:22:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:独立非执行董事2025年度述职报告(李志刚)",
+      "title_ch": "海信家电:独立非执行董事2025年度述职报告(李志刚)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876111",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:45:561",
+      "eiTime": "2026-03-30 21:22:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于海信集团财务有限公司的风险评估报告",
+      "title_ch": "海信家电:关于海信集团财务有限公司的风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876139",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:45:594",
+      "eiTime": "2026-03-30 21:22:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:公司对会计师事务所2025年度履职情况的评估报告",
+      "title_ch": "海信家电:公司对会计师事务所2025年度履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876126",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:39:486",
+      "eiTime": "2026-03-30 21:22:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于开展外汇衍生品业务的公告",
+      "title_ch": "海信家电:关于开展外汇衍生品业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876088",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:39:442",
+      "eiTime": "2026-03-30 21:22:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于海信家电集团股份有限公司2025年度涉及财务公司关联交易的存贷款等金融业务专项说明",
+      "title_ch": "海信家电:关于海信家电集团股份有限公司2025年度涉及财务公司关联交易的存贷款等金融业务专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876113",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:30:541",
+      "eiTime": "2026-03-30 21:22:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:独立非执行董事2025年度述职报告(蔡荣星)",
+      "title_ch": "海信家电:独立非执行董事2025年度述职报告(蔡荣星)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876122",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:30:519",
+      "eiTime": "2026-03-30 21:22:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年度内部控制评价报告",
+      "title_ch": "海信家电:2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876077",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:30:447",
+      "eiTime": "2026-03-30 21:22:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于海信家电集团股份有限公司2025年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_ch": "海信家电:关于海信家电集团股份有限公司2025年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876116",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:30:558",
+      "eiTime": "2026-03-30 21:22:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2026年第一次临时股东会会议资料",
+      "title_ch": "海信家电:2026年第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876165",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:30:545",
+      "eiTime": "2026-03-30 21:22:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于2025年度利润分配预案的公告",
+      "title_ch": "海信家电:关于2025年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876132",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:30:508",
+      "eiTime": "2026-03-30 21:22:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:董事会关于独立董事独立性情况的专项意见",
+      "title_ch": "海信家电:董事会关于独立董事独立性情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876148",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:30:529",
+      "eiTime": "2026-03-30 21:22:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于开展外汇衍生品业务的可行性报告",
+      "title_ch": "海信家电:关于开展外汇衍生品业务的可行性报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876104",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:30:526",
+      "eiTime": "2026-03-30 21:22:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "海信家电:2025年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876142",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:30:551",
+      "eiTime": "2026-03-30 21:22:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:内部控制审计报告",
+      "title_ch": "海信家电:内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876161",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:30:558",
+      "eiTime": "2026-03-30 21:22:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:董事会审计委员会对会计师事务所2025年度履职情况评估及履行监督职责情况的报告",
+      "title_ch": "海信家电:董事会审计委员会对会计师事务所2025年度履职情况评估及履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876103",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:24:631",
+      "eiTime": "2026-03-30 21:22:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于购买董事、高级管理人员责任险的公告",
+      "title_ch": "海信家电:关于购买董事、高级管理人员责任险的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876108",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:09:541",
+      "eiTime": "2026-03-30 21:22:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届董事会2026年第一次会议决议公告",
+      "title_ch": "海信家电:第十二届董事会2026年第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876149",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:09:594",
+      "eiTime": "2026-03-30 21:22:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年年度审计报告",
+      "title_ch": "海信家电:2025年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876125",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:09:580",
+      "eiTime": "2026-03-30 21:22:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年年度报告摘要",
+      "title_ch": "海信家电:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876096",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:09:546",
+      "eiTime": "2026-03-30 21:22:20:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000921%26fn%3D%E6%B5%B7%E4%BF%A1%E5%AE%B6%E7%94%B5%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000921%26fn%3D%E6%B5%B7%E4%BF%A1%E5%AE%B6%E7%94%B5%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年年度报告",
+      "title_ch": "海信家电:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876150",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:00:610",
+      "eiTime": "2026-03-30 21:22:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于召开2026年第一次临时股东会的通知",
+      "title_ch": "海信家电:关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876167",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:00:575",
+      "eiTime": "2026-03-30 21:22:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于修订《公司章程》的公告",
+      "title_ch": "海信家电:关于修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876078",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:00:618",
+      "eiTime": "2026-03-30 21:22:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-截至二零二五年十二月三十一日止年度之业绩公布",
+      "title_ch": "海信家电:H股公告-截至二零二五年十二月三十一日止年度之业绩公布",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820876095",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-30 21:23:00:620",
+      "eiTime": "2026-03-30 21:22:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:董事、高级管理人员薪酬管理制度(2026年3月)",
+      "title_ch": "海信家电:董事、高级管理人员薪酬管理制度(2026年3月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820871878",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        }
+      ],
+      "display_time": "2026-03-30 20:21:03:494",
+      "eiTime": "2026-03-30 20:20:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于以自有闲置资金购买中低风险固定收益类产品的公告",
+      "title_ch": "海信家电:关于以自有闲置资金购买中低风险固定收益类产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820601473",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-17 17:59:12:669",
+      "eiTime": "2026-03-17 17:58:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820601431",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-17 17:58:33:689",
+      "eiTime": "2026-03-17 17:58:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-董事会会议通知",
+      "title_ch": "海信家电:H股公告-董事会会议通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602111819881114",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-02-11 17:38:15:572",
+      "eiTime": "2026-02-11 17:37:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-12 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601221818278896",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-01-22 17:45:30:691",
+      "eiTime": "2026-01-22 17:44:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-23 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601201818156474",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-01-20 17:14:27:558",
+      "eiTime": "2026-01-20 17:14:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-21 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601061816129238",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-01-06 17:48:33:578",
+      "eiTime": "2026-01-06 17:48:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-07 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512191803845339",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-19 17:54:12:630",
+      "eiTime": "2025-12-19 17:53:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-20 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799018216",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-12 17:30:21:854",
+      "eiTime": "2025-12-12 17:29:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511211785618087",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-21 18:08:06:894",
+      "eiTime": "2025-11-21 18:07:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-22 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770657792",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-28 16:28:49:009",
+      "eiTime": "2025-10-28 16:28:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届董事会2025年第四次会议决议公告",
+      "title_ch": "海信家电:第十二届董事会2025年第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510281770657807",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-28 16:28:18:847",
+      "eiTime": "2025-10-28 16:28:01:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000921%26fn%3D%E6%B5%B7%E4%BF%A1%E5%AE%B6%E7%94%B5%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000921%26fn%3D%E6%B5%B7%E4%BF%A1%E5%AE%B6%E7%94%B5%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年三季度报告",
+      "title_ch": "海信家电:2025年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510131761450304",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-13 19:07:36:514",
+      "eiTime": "2025-10-13 19:07:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-14 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510131761450301",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-13 19:07:36:495",
+      "eiTime": "2025-10-13 19:07:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-14 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-董事会会议通知",
+      "title_ch": "海信家电:H股公告-董事会会议通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751075818",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-26 20:15:39:329",
+      "eiTime": "2025-09-26 20:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届董事会2025年第五次临时会议决议公告",
+      "title_ch": "海信家电:第十二届董事会2025年第五次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751075816",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-09-26 20:15:01:325",
+      "eiTime": "2025-09-26 20:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于购买股权、出售资产暨关联交易公告",
+      "title_ch": "海信家电:关于购买股权、出售资产暨关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509191746707988",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-19 17:51:27:340",
+      "eiTime": "2025-09-19 17:50:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-19 12:00:00",
+      "source_type": "324",
+      "title": "海信家电:000921海信家电投资者关系管理信息20250919",
+      "title_ch": "海信家电:000921海信家电投资者关系管理信息20250919",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509181746091700",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-18 18:03:09:401",
+      "eiTime": "2025-09-18 18:02:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-19 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2025年第二次临时股东会的法律意见书",
+      "title_ch": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2025年第二次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509181746091666",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-18 18:02:51:512",
+      "eiTime": "2025-09-18 18:02:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-19 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年第二次临时股东会决议公告",
+      "title_ch": "海信家电:2025年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744898692",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-16 19:52:01:386",
+      "eiTime": "2025-09-16 19:51:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736462953",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-08-29 16:47:39:475",
+      "eiTime": "2025-08-29 16:47:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年第二次临时股东会会议资料",
+      "title_ch": "海信家电:2025年第二次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736462952",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-29 16:47:39:375",
+      "eiTime": "2025-08-29 16:47:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届董事会2025年第四次临时会议决议公告",
+      "title_ch": "海信家电:第十二届董事会2025年第四次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736462951",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-29 16:47:39:635",
+      "eiTime": "2025-08-29 16:47:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于召开2025年第二次临时股东会的通知",
+      "title_ch": "海信家电:关于召开2025年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508071723223544",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-08-07 19:13:09:388",
+      "eiTime": "2025-08-07 19:12:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-08 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2024年度A股权益分派实施公告",
+      "title_ch": "海信家电:2024年度A股权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508041721409626",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-08-04 18:40:15:430",
+      "eiTime": "2025-08-04 18:39:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-05 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:北京德和衡律师事务所关于青岛海信通信有限公司及一致行动人免于发出要约相关事项的法律意见书",
+      "title_ch": "海信家电:北京德和衡律师事务所关于青岛海信通信有限公司及一致行动人免于发出要约相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508041721409622",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2025-08-04 18:40:12:319",
+      "eiTime": "2025-08-04 18:39:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-05 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于控股股东一致行动人增持股份计划实施完成暨触及1%整数倍的公告",
+      "title_ch": "海信家电:关于控股股东一致行动人增持股份计划实施完成暨触及1%整数倍的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507301718387943",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-07-30 16:52:48:571",
+      "eiTime": "2025-07-30 16:52:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年半年度报告摘要",
+      "title_ch": "海信家电:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507301718387951",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-07-30 16:52:15:555",
+      "eiTime": "2025-07-30 16:51:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于拟变更董事、变更总裁并选举职工董事的公告",
+      "title_ch": "海信家电:关于拟变更董事、变更总裁并选举职工董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507301718387940",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2025-07-30 16:52:12:443",
+      "eiTime": "2025-07-30 16:51:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "海信家电:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507301718387946",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002005",
+          "column_name": "半年度财务报告"
+        }
+      ],
+      "display_time": "2025-07-30 16:52:12:442",
+      "eiTime": "2025-07-30 16:51:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年半年度财务报告",
+      "title_ch": "海信家电:2025年半年度财务报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507301718387945",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-07-30 16:52:12:441",
+      "eiTime": "2025-07-30 16:51:39:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000921%26fn%3D%E6%B5%B7%E4%BF%A1%E5%AE%B6%E7%94%B5%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000921%26fn%3D%E6%B5%B7%E4%BF%A1%E5%AE%B6%E7%94%B5%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年半年度报告",
+      "title_ch": "海信家电:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507301718387941",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-30 16:52:12:424",
+      "eiTime": "2025-07-30 16:51:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于海信集团财务有限公司的风险评估报告",
+      "title_ch": "海信家电:关于海信集团财务有限公司的风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507301718387891",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-07-30 16:50:36:427",
+      "eiTime": "2025-07-30 16:50:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:半年报董事会决议公告",
+      "title_ch": "海信家电:半年报董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507291717796793",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-07-29 17:11:15:551",
+      "eiTime": "2025-07-29 17:10:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-30 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2022年A股限制性股票激励计划回购注销部分A股限制性股票并减少注册资本相关事项的法律意见书",
+      "title_ch": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2022年A股限制性股票激励计划回购注销部分A股限制性股票并减少注册资本相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507291717796799",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        },
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2025-07-29 17:11:15:554",
+      "eiTime": "2025-07-29 17:10:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-30 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于部分A股限制性股票回购注销完成的公告",
+      "title_ch": "海信家电:关于部分A股限制性股票回购注销完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507151709415297",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-15 17:45:36:453",
+      "eiTime": "2025-07-15 17:45:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-16 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-董事会会议通知",
+      "title_ch": "海信家电:H股公告-董事会会议通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507151709415275",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-15 17:45:06:597",
+      "eiTime": "2025-07-15 17:44:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-16 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507141708827072",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        },
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2025-07-14 19:16:01:491",
+      "eiTime": "2025-07-14 19:15:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-15 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于2024年A股员工持股计划非交易过户完成暨董事股份变动的公告",
+      "title_ch": "海信家电:关于2024年A股员工持股计划非交易过户完成暨董事股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507081705208670",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2025-07-08 17:08:33:340",
+      "eiTime": "2025-07-08 17:08:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-09 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于控股股东一致行动人增持股份及后续增持计划的公告",
+      "title_ch": "海信家电:关于控股股东一致行动人增持股份及后续增持计划的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700428485",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-06-30 17:48:36:938",
+      "eiTime": "2025-06-30 17:48:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-01 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506261698045842",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-26 18:37:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-27 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697450456",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:54:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2024年度股东周年大会决议公告",
+      "title_ch": "海信家电:2024年度股东周年大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697451559",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:53:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2024年度股东周年大会的法律意见书",
+      "title_ch": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2024年度股东周年大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697451567",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:53:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:股东会议事规则(2025年6月)",
+      "title_ch": "海信家电:股东会议事规则(2025年6月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697451564",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:53:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:《公司章程》(2025年6月)",
+      "title_ch": "海信家电:《公司章程》(2025年6月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697451561",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:53:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:董事会议事规则(2025年6月)",
+      "title_ch": "海信家电:董事会议事规则(2025年6月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507071704688499",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2025-07-07 20:15:42:356",
+      "eiTime": "2025-07-07 20:15:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-21 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于控股股东一致行动人增持股份计划实施完成暨触及1%整数倍的公告",
+      "title_ch": "海信家电:关于控股股东一致行动人增持股份计划实施完成暨触及1%整数倍的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506201694483157",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-20 19:14:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-21 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于公司董事股份减持计划期限届满未实施减持的公告",
+      "title_ch": "海信家电:关于公司董事股份减持计划期限届满未实施减持的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506201694456884",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-20 18:12:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-20 12:00:00",
+      "source_type": "324",
+      "title": "海信家电:000921海信家电投资者关系管理信息20250620",
+      "title_ch": "海信家电:000921海信家电投资者关系管理信息20250620",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690230571",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 16:30:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_ch": "海信家电:关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506091687700369",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-09 17:33:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-10 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于2022年A股限制性股票激励计划第二个解除限售期解除限售股份上市流通的提示性公告",
+      "title_ch": "海信家电:关于2022年A股限制性股票激励计划第二个解除限售期解除限售股份上市流通的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527777",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:提名委员会工作细则(2025年5月)",
+      "title_ch": "海信家电:提名委员会工作细则(2025年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527835",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:董事、高级管理人员所持本公司股份及其变动管理制度(2025年5月)",
+      "title_ch": "海信家电:董事、高级管理人员所持本公司股份及其变动管理制度(2025年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527888",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:信息披露管理办法(2025年5月)",
+      "title_ch": "海信家电:信息披露管理办法(2025年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528116",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2024年度股东周年大会会议资料",
+      "title_ch": "海信家电:2024年度股东周年大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527929",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:投资者关系管理制度(2025年5月)",
+      "title_ch": "海信家电:投资者关系管理制度(2025年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528048",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:薪酬与考核委员会工作细则(2025年5月)",
+      "title_ch": "海信家电:薪酬与考核委员会工作细则(2025年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528003",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:舆情管理制度",
+      "title_ch": "海信家电:舆情管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527855",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:独立董事工作制度(2025年5月)",
+      "title_ch": "海信家电:独立董事工作制度(2025年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527994",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:内幕信息及知情人管理制度(2025年5月)",
+      "title_ch": "海信家电:内幕信息及知情人管理制度(2025年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528055",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2022年A股限制性股票激励计划第二期解锁条件成就、回购注销部分A股限制性股票相关事项的法律意见书",
+      "title_ch": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2022年A股限制性股票激励计划第二期解锁条件成就、回购注销部分A股限制性股票相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527860",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:累积投票制实施细则(2025年5月)",
+      "title_ch": "海信家电:累积投票制实施细则(2025年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527813",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:上海荣正企业咨询服务(集团)股份有限公司关于海信家电集团股份有限公司2022年A股限制性股票激励计划第二个解除限售期解除限售条件成就相关事项之独立财务顾问报告",
+      "title_ch": "海信家电:上海荣正企业咨询服务(集团)股份有限公司关于海信家电集团股份有限公司2022年A股限制性股票激励计划第二个解除限售期解除限售条件成就相关事项之独立财务顾问报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527913",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关联交易管理办法(2025年5月)",
+      "title_ch": "海信家电:关联交易管理办法(2025年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528096",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:董事会多元化政策",
+      "title_ch": "海信家电:董事会多元化政策",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528014",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:信息披露暂缓与豁免业务管理制度",
+      "title_ch": "海信家电:信息披露暂缓与豁免业务管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528216",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:审计委员会工作细则(2025年5月)",
+      "title_ch": "海信家电:审计委员会工作细则(2025年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528057",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:高级管理人员薪酬管理制度",
+      "title_ch": "海信家电:高级管理人员薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527932",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届监事会2025年第三次会议决议公告",
+      "title_ch": "海信家电:第十二届监事会2025年第三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528000",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:33:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于回购注销部分A股限制性股票的公告",
+      "title_ch": "海信家电:关于回购注销部分A股限制性股票的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528172",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届董事会2025年第三次临时会议决议公告",
+      "title_ch": "海信家电:第十二届董事会2025年第三次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528235",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于修订《公司章程》及相关议事规则的公告",
+      "title_ch": "海信家电:关于修订《公司章程》及相关议事规则的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527787",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:33:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于调整董事会提名委员会委员的公告",
+      "title_ch": "海信家电:关于调整董事会提名委员会委员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527987",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于聘任证券事务代表的公告",
+      "title_ch": "海信家电:关于聘任证券事务代表的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528200",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于召开2024年度股东周年大会的通知",
+      "title_ch": "海信家电:关于召开2024年度股东周年大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528139",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:33:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于回购注销部分A股限制性股票减少注册资本暨通知债权人的公告",
+      "title_ch": "海信家电:关于回购注销部分A股限制性股票减少注册资本暨通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527844",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011001",
+          "column_name": "担保年度额度预计"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于预计2026年度担保额度的公告",
+      "title_ch": "海信家电:关于预计2026年度担保额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527901",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于2022年A股限制性股票激励计划第二个解除限售期解除限售条件成就的公告",
+      "title_ch": "海信家电:关于2022年A股限制性股票激励计划第二个解除限售期解除限售条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527988",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于2022年A股员工持股计划第二个锁定期及剩余预留部分第一个锁定期即将届满暨解锁条件成就的公告",
+      "title_ch": "海信家电:关于2022年A股员工持股计划第二个锁定期及剩余预留部分第一个锁定期即将届满暨解锁条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528220",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于2024年A股员工持股计划第一个锁定期即将届满暨解锁条件成就的公告",
+      "title_ch": "海信家电:关于2024年A股员工持股计划第一个锁定期即将届满暨解锁条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683527970",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006006",
+          "column_name": "借贷"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于向关联方借款的关联交易公告",
+      "title_ch": "海信家电:关于向关联方借款的关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505261679579865",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-26 19:46:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-27 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2022年A股限制性股票激励计划回购注销部分A股限制性股票并减少注册资本相关事项的法律意见书",
+      "title_ch": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2022年A股限制性股票激励计划回购注销部分A股限制性股票并减少注册资本相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505261679579857",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        },
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-26 19:45:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-27 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于部分A股限制性股票回购注销完成的公告",
+      "title_ch": "海信家电:关于部分A股限制性股票回购注销完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505191675487291",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-19 17:34:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-20 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505071668990366",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-07 19:16:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-08 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于控股股东一致行动人增持股份及后续增持计划的公告",
+      "title_ch": "海信家电:关于控股股东一致行动人增持股份及后续增持计划的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663881827",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 16:35:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2024年环境、社会与管治报告",
+      "title_ch": "海信家电:2024年环境、社会与管治报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663881782",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 16:34:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:董事会决议公告",
+      "title_ch": "海信家电:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663881805",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 16:34:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年一季度报告",
+      "title_ch": "海信家电:2025年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657949066",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 18:03:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504161657440793",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-16 18:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-17 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656412780",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 18:13:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654866260",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 19:11:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-董事会会议通知",
+      "title_ch": "海信家电:H股公告-董事会会议通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758023",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:海信家电集团股份有限公司2024年度涉及财务公司关联交易的存贷款等金融业务专项说明",
+      "title_ch": "海信家电:海信家电集团股份有限公司2024年度涉及财务公司关联交易的存贷款等金融业务专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758017",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2024年年度审计报告",
+      "title_ch": "海信家电:2024年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758040",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:海信家电集团股份有限公司市值管理制度",
+      "title_ch": "海信家电:海信家电集团股份有限公司市值管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758038",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:独立非执行董事2024年度述职报告(徐国君)",
+      "title_ch": "海信家电:独立非执行董事2024年度述职报告(徐国君)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758012",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:独立非执行董事2024年度述职报告(李志刚)",
+      "title_ch": "海信家电:独立非执行董事2024年度述职报告(李志刚)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758015",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000921%26fn%3D%E6%B5%B7%E4%BF%A1%E5%AE%B6%E7%94%B5%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000921%26fn%3D%E6%B5%B7%E4%BF%A1%E5%AE%B6%E7%94%B5%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2024年年度报告",
+      "title_ch": "海信家电:2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758006",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于2024年度利润分配预案的公告",
+      "title_ch": "海信家电:关于2024年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758000",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2024年年度报告摘要",
+      "title_ch": "海信家电:2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758005",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-截至二零二四年十二月三十一日止年度之业绩公布",
+      "title_ch": "海信家电:H股公告-截至二零二四年十二月三十一日止年度之业绩公布",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758031",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:董事会决议公告",
+      "title_ch": "海信家电:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758010",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:监事会决议公告",
+      "title_ch": "海信家电:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758035",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:监事会对本公司2024年度内部控制评价报告的意见",
+      "title_ch": "海信家电:监事会对本公司2024年度内部控制评价报告的意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758043",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于开展外汇衍生品业务的公告",
+      "title_ch": "海信家电:关于开展外汇衍生品业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758011",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于海信集团财务有限公司的风险评估报告",
+      "title_ch": "海信家电:关于海信集团财务有限公司的风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758018",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于购买董监高责任险的公告",
+      "title_ch": "海信家电:关于购买董监高责任险的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758032",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:内部控制审计报告",
+      "title_ch": "海信家电:内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648757995",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:独立非执行董事2024年度述职报告(蔡荣星)",
+      "title_ch": "海信家电:独立非执行董事2024年度述职报告(蔡荣星)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758024",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:年度关联方资金占用专项审计报告",
+      "title_ch": "海信家电:年度关联方资金占用专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758029",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        },
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于以自有闲置资金进行委托理财的公告",
+      "title_ch": "海信家电:关于以自有闲置资金进行委托理财的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758039",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:董事会审计委员会对会计师事务所2024年度履职情况评估及履行监督职责情况的报告",
+      "title_ch": "海信家电:董事会审计委员会对会计师事务所2024年度履职情况评估及履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648757998",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于开展外汇衍生品业务的可行性报告",
+      "title_ch": "海信家电:关于开展外汇衍生品业务的可行性报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758041",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:董事会对独立董事独立性评估的专项意见",
+      "title_ch": "海信家电:董事会对独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648758013",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 20:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:内部控制自我评价报告",
+      "title_ch": "海信家电:内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503281648702487",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-28 17:33:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于拟续聘会计师事务所的公告",
+      "title_ch": "海信家电:关于拟续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644489088",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 17:55:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503171644453221",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-17 18:27:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-18 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-董事会会议通知",
+      "title_ch": "海信家电:H股公告-董事会会议通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503101644236942",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-10 18:18:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-11 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_ch": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503101644236872",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-10 18:17:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-11 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年第一次临时股东大会决议公告",
+      "title_ch": "海信家电:2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503041644042916",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-04 18:21:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-05 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502251643488588",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-25 19:35:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-26 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于公司董事股份减持计划的预披露公告",
+      "title_ch": "海信家电:关于公司董事股份减持计划的预披露公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502241643440895",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-24 17:51:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-25 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502201643327842",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-20 17:35:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-21 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2025年第一次临时股东大会会议资料",
+      "title_ch": "海信家电:2025年第一次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502201643327840",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-20 17:35:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-21 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届董事会2025年第一次临时会议决议公告",
+      "title_ch": "海信家电:第十二届董事会2025年第一次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502201643327833",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-20 17:35:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-21 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于召开2025年第一次临时股东大会的通知",
+      "title_ch": "海信家电:关于召开2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501161641953900",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-16 18:23:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-17 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412301641470968",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-30 16:45:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-30 12:00:00",
+      "source_type": "324",
+      "title": "海信家电:000921海信家电投资者关系管理信息20241230",
+      "title_ch": "海信家电:000921海信家电投资者关系管理信息20241230",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412131641298584",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-13 19:09:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-14 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于回购注销部分A股限制性股票的公告",
+      "title_ch": "海信家电:关于回购注销部分A股限制性股票的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412131641298418",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-13 19:08:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-14 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届监事会2024年第四次会议决议公告",
+      "title_ch": "海信家电:第十二届监事会2024年第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412131641298410",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-13 19:07:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-14 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2022年A股限制性股票激励计划回购价格调整、回购注销部分A股限制性股票相关事项的法律意见书",
+      "title_ch": "海信家电:北京德和衡律师事务所关于海信家电集团股份有限公司2022年A股限制性股票激励计划回购价格调整、回购注销部分A股限制性股票相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412131641298421",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011001",
+          "column_name": "担保年度额度预计"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-13 19:07:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-14 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于预计2025年度担保额度的公告",
+      "title_ch": "海信家电:关于预计2025年度担保额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412131641298413",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001006",
+          "column_name": "股权激励行权价（数量）调整"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-13 19:07:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-14 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于调整2022年A股限制性股票激励计划回购价格的公告",
+      "title_ch": "海信家电:关于调整2022年A股限制性股票激励计划回购价格的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412131641298408",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-13 19:07:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-14 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届董事会2024年第五次临时会议决议公告",
+      "title_ch": "海信家电:第十二届董事会2024年第五次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412131641298409",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-13 19:07:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-14 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于回购注销部分A股限制性股票减少注册资本暨通知债权人的公告",
+      "title_ch": "海信家电:关于回购注销部分A股限制性股票减少注册资本暨通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412111641263352",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-11 18:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-12 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641211043",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 18:15:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-06 12:00:00",
+      "source_type": "324",
+      "title": "海信家电:000921海信家电投资者关系管理信息20241206",
+      "title_ch": "海信家电:000921海信家电投资者关系管理信息20241206",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411281641105869",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-28 17:47:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-29 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411261641075226",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-26 18:17:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-27 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411211641012415",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-21 19:00:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-22 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:第十二届董事会2024年第四次临时会议决议公告",
+      "title_ch": "海信家电:第十二届董事会2024年第四次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411211641012417",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-21 19:00:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-22 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:关于变更董事长、财务负责人及调整董事会专门委员会的公告",
+      "title_ch": "海信家电:关于变更董事长、财务负责人及调整董事会专门委员会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411151640916137",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-15 17:33:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-16 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:H股公告-认购理财产品",
+      "title_ch": "海信家电:H股公告-认购理财产品",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640599958",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "14623586328522",
+          "market_code": "0",
+          "short_name": "海信家电",
+          "stock_code": "000921"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 16:56:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "331",
+      "title": "海信家电:2024年三季度报告",
+      "title_ch": "海信家电:2024年三季度报告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 222,
+  "last_query_fetched": 222
+}

@@ -12,8 +12,12 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from quantit.api.closeloop_bridge import LoopWorker, attach_closeloop_routes, make_worker
 from quantit.api.frontend import mount_frontend
+from quantit.api.factor_lab import factor_lab
 from quantit.api.history import attach_history_routes
 from quantit.api.observatory import attach_observatory_routes
+from quantit.api.trendlines import attach_trendline_routes
+from quantit.api.instrument_profile import attach_instrument_profile_routes
+from quantit.api.watchlist_signals import attach_watchlist_signal_routes
 from quantit.observatory.service import ObservatoryWorker
 from quantit.api.schemas import (
     AccountOut,
@@ -35,12 +39,12 @@ from quantit.api.schemas import (
 from quantit.markets.assets import allowed_list
 from quantit.markets.display import lookup_name
 from quantit.markets.registry import MarketRegistry, get_registry
-from quantit.paper.books import PAPER_BOOKS, venue_of
+from quantit.paper.books import PAPER_BOOKS, PAUSED_STRATEGIES, venue_of
 from quantit.paper.broker import PaperBroker
 from quantit.paper.db import create_session, session_on
 from quantit.paper.notes import NoteBook
 from quantit.paper.overview import build_overview
-from quantit.paper.runner import PaperRunner, load_cn_theme_scores, load_hk_theme_scores
+from quantit.paper.runner import PaperRunner, load_hk_theme_scores
 from quantit.markets.derivatives import yahoo_atm_call
 from quantit.strategy.catalog import get_strategy, list_strategies
 from quantit.strategy.signals import evaluate_signals
@@ -102,7 +106,6 @@ def create_app(
             runner.eval_interval_sec = 1800.0
         if owned:
             runner.hk_score_loader = load_hk_theme_scores
-            runner.cn_score_loader = load_cn_theme_scores
             runner.us_option_picker = yahoo_atm_call
 
     if closeloop_worker is None:
@@ -119,7 +122,10 @@ def create_app(
             closeloop_worker.start_background()
         if owned and os.environ.get("QUANTIT_OBSERVATORY", "1") != "0":
             observatory.start()
+        if owned and os.environ.get("QUANTIT_WATCHLIST", "1") != "0":
+            _app.state.scanner.schedule()
         yield
+        _app.state.scanner.stop.set()
         observatory.stop()
         runner.stop()
         closeloop_worker.stop()
@@ -139,10 +145,38 @@ def create_app(
     attach_closeloop_routes(app, broker, closeloop_worker)
     attach_history_routes(app)
     attach_observatory_routes(app, observatory)
+    display = registry
+    store = None
+    if owned:
+        from quantit.data.daily_store import DailyStore, display_registry
+        store = DailyStore()
+        display = display_registry(registry, store)
+
+        @app.get("/api/v1/data/coverage")
+        def coverage():
+            return {"sources": store.summary()}
+
+        @app.get("/api/v1/data/compare")
+        def compare_signals(market: str, symbol: str, horizon: int = 5):
+            from quantit.research.trend_screen import compare
+            if market not in ("us", "hk", "cn"):
+                raise HTTPException(400, "请选择美股、港股或 A 股")
+            try:
+                canonical = display.get(market).normalize_symbol(symbol)
+                frame = store.read(market, canonical, minimum=300)
+                if frame is None:
+                    raise ValueError("本地库暂无足够日线，请先在工作台查看该标的")
+                return compare(frame, horizon)
+            except ValueError as exc:
+                raise HTTPException(400, str(exc)) from exc
+
+    attach_trendline_routes(app, display)
+    attach_instrument_profile_routes(app, registry)
+    attach_watchlist_signal_routes(app, display, store)
 
     def _adapter(market_id: str):
         try:
-            return registry.get(venue_of(market_id))
+            return display.get(venue_of(market_id))
         except KeyError as exc:
             raise HTTPException(status_code=404, detail=str(exc)) from exc
 
@@ -201,13 +235,23 @@ def create_app(
     ) -> List[BarOut]:
         adapter = _adapter(market)
         end_ts = pd.Timestamp(end) if end else pd.Timestamp.utcnow()
-        start_ts = pd.Timestamp(start) if start else end_ts - pd.Timedelta(days=365)
+        if start:
+            start_ts = pd.Timestamp(start)
+        elif interval == "1d":
+            # Desk daily chart defaults to 2000-01-01; instruments listed later start at their first real bar.
+            start_ts = pd.Timestamp("2000-01-01")
+        else:
+            start_ts = end_ts - pd.Timedelta(days=365)
         try:
             df = adapter.fetch_bars(symbol, interval, start_ts, end_ts)
         except ValueError as exc:
             raise HTTPException(status_code=400, detail=str(exc)) from exc
         out: List[BarOut] = []
         for idx, row in df.iterrows():
+            prices = [row["open"], row["high"], row["low"], row["close"]]
+            if any(pd.isna(v) for v in prices):
+                # Source returned a bar without prices; skip it rather than invent or fail the chart.
+                continue
             out.append(
                 BarOut(
                     time=_bar_time(idx, interval),
@@ -219,6 +263,9 @@ def create_app(
                 )
             )
         return out
+
+    from quantit.api.cn_quality import attach_cn_quality_routes
+    attach_cn_quality_routes(app)
 
     @app.get("/api/v1/strategies", response_model=List[StrategyOut])
     def strategies(market: Optional[str] = None) -> List[StrategyOut]:
@@ -243,7 +290,8 @@ def create_app(
             df = adapter.fetch_bars(canonical, "1d", start_ts, end_ts)
         except ValueError as exc:
             raise HTTPException(status_code=400, detail=str(exc)) from exc
-        bundle = evaluate_signals(venue_of(market), canonical, df)
+        scope = market if market in PAUSED_STRATEGIES else venue_of(market)
+        bundle = evaluate_signals(scope, canonical, df)
         return SignalBundleOut(**bundle)
 
     @app.get("/api/v1/notes", response_model=List[NoteOut])
@@ -288,7 +336,7 @@ def create_app(
         snap = runner.snapshot()
         for action in snap.get("actions") or []:
             action["name"] = _name(action.get("market_id"), action.get("symbol"))
-        return RunnerOut(**snap)
+        return RunnerOut(**snap, paused_strategies=PAUSED_STRATEGIES)
 
     @app.get("/api/v1/runner", response_model=RunnerOut)
     def runner_status() -> RunnerOut:
@@ -309,6 +357,8 @@ def create_app(
         market: Optional[str] = None,
         force: bool = False,
     ) -> RunnerOut:
+        if market in PAUSED_STRATEGIES:
+            raise HTTPException(409, PAUSED_STRATEGIES[market])
         markets = (market,) if market else None
         try:
             runner.tick(markets=markets, force=force)
@@ -365,7 +415,7 @@ def create_app(
 
     @app.get("/api/v1/portfolio", response_model=PortfolioOut)
     def portfolio() -> PortfolioOut:
-        return PortfolioOut(**build_overview(broker))
+        return PortfolioOut(**build_overview(broker, daily_store=store))
 
     @app.post("/api/v1/orders", response_model=OrderOut)
     def place_order(body: OrderIn) -> OrderOut:
@@ -383,9 +433,10 @@ def create_app(
         return _order_out(order)
 
     @app.get("/api/health")
-    def health() -> dict:
+    async def health() -> dict:
         return {"status": "ok"}
 
+    app.get("/api/v1/factor-lab")(factor_lab)
     mount_frontend(app)
     return app
 

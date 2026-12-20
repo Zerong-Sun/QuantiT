@@ -1,0 +1,4985 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610231830838625",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-23 15:43:00:821",
+      "eiTime": "2026-10-23 15:43:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-24 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于认购私募基金份额的进展公告",
+      "title_ch": "国茂股份:国茂股份关于认购私募基金份额的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609271829936902",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-09-27 15:30:47:218",
+      "eiTime": "2026-09-27 15:31:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年半年度权益分派实施公告",
+      "title_ch": "国茂股份:国茂股份2026年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609161829466498",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-09-16 17:49:13:188",
+      "eiTime": "2026-09-16 17:52:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-17 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国浩律师(北京)事务所关于江苏国茂减速机股份有限公司2026年第二次临时股东会之法律意见书",
+      "title_ch": "国茂股份:国浩律师(北京)事务所关于江苏国茂减速机股份有限公司2026年第二次临时股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609161829466499",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-09-16 17:49:10:689",
+      "eiTime": "2026-09-16 17:49:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-17 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年第二次临时股东会决议公告",
+      "title_ch": "国茂股份:国茂股份2026年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609141829372298",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "2026-09-14 16:56:12:230",
+      "eiTime": "2026-09-14 16:56:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-15 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于认购私募基金份额的公告",
+      "title_ch": "国茂股份:国茂股份关于认购私募基金份额的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609071829097116",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-09-07 15:45:51:187",
+      "eiTime": "2026-09-07 15:46:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-08 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年第二次临时股东会会议资料",
+      "title_ch": "国茂股份:国茂股份2026年第二次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828543485",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-08-27 16:57:49:193",
+      "eiTime": "2026-08-27 16:58:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于变更注册资本及修订《公司章程》的公告",
+      "title_ch": "国茂股份:国茂股份关于变更注册资本及修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828543479",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-08-27 16:57:47:253",
+      "eiTime": "2026-08-27 16:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于2026年半年度利润分配方案的公告",
+      "title_ch": "国茂股份:国茂股份关于2026年半年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828543487",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-27 16:57:47:233",
+      "eiTime": "2026-08-27 16:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年半年度报告摘要",
+      "title_ch": "国茂股份:国茂股份2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828543470",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-27 16:57:47:187",
+      "eiTime": "2026-08-27 16:58:10:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603915%26fn%3D%E5%9B%BD%E8%8C%82%E8%82%A1%E4%BB%BD%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603915%26fn%3D%E5%9B%BD%E8%8C%82%E8%82%A1%E4%BB%BD%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年半年度报告",
+      "title_ch": "国茂股份:国茂股份2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828543484",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-08-27 16:57:45:440",
+      "eiTime": "2026-08-27 16:58:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份公司章程(2026年8月修订)",
+      "title_ch": "国茂股份:国茂股份公司章程(2026年8月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828543483",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-27 16:57:45:413",
+      "eiTime": "2026-08-27 16:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于召开2026年半年度业绩暨现金分红说明会的公告",
+      "title_ch": "国茂股份:国茂股份关于召开2026年半年度业绩暨现金分红说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828543486",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-27 16:57:45:407",
+      "eiTime": "2026-08-27 16:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份第四届董事会第七次会议决议公告",
+      "title_ch": "国茂股份:国茂股份第四届董事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828543476",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-08-27 16:57:45:397",
+      "eiTime": "2026-08-27 16:58:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于召开2026年第二次临时股东会的通知",
+      "title_ch": "国茂股份:国茂股份关于召开2026年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828543480",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-27 16:57:45:378",
+      "eiTime": "2026-08-27 16:58:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于会计政策变更的公告",
+      "title_ch": "国茂股份:国茂股份关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823291892",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-06-05 16:29:05:379",
+      "eiTime": "2026-06-05 16:30:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年年度权益分派实施公告",
+      "title_ch": "国茂股份:国茂股份2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605251822854470",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2026-05-25 16:43:48:313",
+      "eiTime": "2026-05-25 16:44:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-26 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年限制性股票激励计划首次授予结果公告",
+      "title_ch": "国茂股份:国茂股份2026年限制性股票激励计划首次授予结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605251822854467",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001002",
+          "column_name": "分配方案调整"
+        }
+      ],
+      "display_time": "2026-05-25 16:43:48:312",
+      "eiTime": "2026-05-25 16:44:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-26 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于调整2025年度利润分配总额的公告",
+      "title_ch": "国茂股份:国茂股份关于调整2025年度利润分配总额的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605191822449676",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-05-19 18:20:09:163",
+      "eiTime": "2026-05-19 18:21:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-20 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事、高级管理人员薪酬管理制度(2026年5月)",
+      "title_ch": "国茂股份:国茂股份董事、高级管理人员薪酬管理制度(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605191822449673",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-19 18:20:03:296",
+      "eiTime": "2026-05-19 18:21:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-20 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年年度股东会决议公告",
+      "title_ch": "国茂股份:国茂股份2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605191822449674",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-19 18:20:03:296",
+      "eiTime": "2026-05-19 18:21:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-20 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国浩律师(北京)事务所关于江苏国茂减速机股份有限公司2025年年度股东会之法律意见书",
+      "title_ch": "国茂股份:国浩律师(北京)事务所关于江苏国茂减速机股份有限公司2025年年度股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605111822155762",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-05-11 15:40:55:317",
+      "eiTime": "2026-05-11 15:41:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-12 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年年度股东会会议资料",
+      "title_ch": "国茂股份:国茂股份2025年年度股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605051821969551",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-05 15:30:51:510",
+      "eiTime": "2026-05-05 15:31:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-06 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:上海君澜律师事务所关于江苏国茂减速机股份有限公司2026年限制性股票激励计划首次授予相关事项之法律意见书",
+      "title_ch": "国茂股份:上海君澜律师事务所关于江苏国茂减速机股份有限公司2026年限制性股票激励计划首次授予相关事项之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605051821969553",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001003",
+          "column_name": "股权激励对象名单"
+        }
+      ],
+      "display_time": "2026-05-05 15:30:51:382",
+      "eiTime": "2026-05-05 15:31:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-06 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年限制性股票激励计划首次授予激励对象名单(授予日)",
+      "title_ch": "国茂股份:国茂股份2026年限制性股票激励计划首次授予激励对象名单(授予日)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605051821969528",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2026-05-05 15:30:51:330",
+      "eiTime": "2026-05-05 15:31:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-06 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于向2026年限制性股票激励计划激励对象首次授予限制性股票的公告",
+      "title_ch": "国茂股份:国茂股份关于向2026年限制性股票激励计划激励对象首次授予限制性股票的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605051821969545",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        },
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-05-05 15:30:51:292",
+      "eiTime": "2026-05-05 15:31:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-06 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会薪酬与考核委员会关于公司2026年限制性股票激励计划首次授予事宜的核查意见",
+      "title_ch": "国茂股份:国茂股份董事会薪酬与考核委员会关于公司2026年限制性股票激励计划首次授予事宜的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619733",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:57:255",
+      "eiTime": "2026-04-27 18:16:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年度独立董事述职报告(邹成效)",
+      "title_ch": "国茂股份:国茂股份2025年度独立董事述职报告(邹成效)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619730",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:49:257",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会审计委员会对会计师事务所2025年度履行监督职责的情况报告",
+      "title_ch": "国茂股份:国茂股份董事会审计委员会对会计师事务所2025年度履行监督职责的情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619732",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:49:255",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会对独立董事独立性自查情况的专项报告",
+      "title_ch": "国茂股份:国茂股份董事会对独立董事独立性自查情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619731",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:50:750",
+      "eiTime": "2026-04-27 18:19:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年度审计报告及财务报表",
+      "title_ch": "国茂股份:国茂股份2025年度审计报告及财务报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619714",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:939",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年度利润分配方案的公告",
+      "title_ch": "国茂股份:国茂股份2025年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619700",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:411",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年度独立董事述职报告(李芸达)",
+      "title_ch": "国茂股份:国茂股份2025年度独立董事述职报告(李芸达)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619713",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:939",
+      "eiTime": "2026-04-27 18:16:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年度独立董事述职报告(王建华)",
+      "title_ch": "国茂股份:国茂股份2025年度独立董事述职报告(王建华)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619705",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:407",
+      "eiTime": "2026-04-27 18:19:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年度募集资金存放、管理与使用情况专项报告的鉴证报告",
+      "title_ch": "国茂股份:国茂股份2025年度募集资金存放、管理与使用情况专项报告的鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619701",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:921",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事、高级管理人员薪酬管理制度",
+      "title_ch": "国茂股份:国茂股份董事、高级管理人员薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619712",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:930",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份对会计师事务所2025年度履职情况的评估报告",
+      "title_ch": "国茂股份:国茂股份对会计师事务所2025年度履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619719",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:921",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于会计政策变更的公告",
+      "title_ch": "国茂股份:国茂股份关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619722",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:920",
+      "eiTime": "2026-04-27 18:16:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年年度报告摘要",
+      "title_ch": "国茂股份:国茂股份2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619710",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:921",
+      "eiTime": "2026-04-27 18:16:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于召开2025年年度股东会的通知",
+      "title_ch": "国茂股份:国茂股份关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619709",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:939",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年度“提质增效重回报”行动方案的评估报告暨2026年度“提质增效重回报”行动方案",
+      "title_ch": "国茂股份:国茂股份2025年度“提质增效重回报”行动方案的评估报告暨2026年度“提质增效重回报”行动方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619721",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:367",
+      "eiTime": "2026-04-27 18:19:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年度内部控制审计报告",
+      "title_ch": "国茂股份:国茂股份2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619711",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:364",
+      "eiTime": "2026-04-27 18:16:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年第一季度报告",
+      "title_ch": "国茂股份:国茂股份2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619707",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:921",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于2025年度计提资产减值准备的公告",
+      "title_ch": "国茂股份:国茂股份关于2025年度计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619724",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:921",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年度非经营性资金占用及其他关联资金往来情况的专项报告",
+      "title_ch": "国茂股份:国茂股份2025年度非经营性资金占用及其他关联资金往来情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619718",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:360",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于召开2025年度暨2026年第一季度业绩说明会的公告",
+      "title_ch": "国茂股份:国茂股份关于召开2025年度暨2026年第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619715",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:344",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于确定董事、高级管理人员2025年度薪酬及拟定2026年度薪酬方案的公告",
+      "title_ch": "国茂股份:国茂股份关于确定董事、高级管理人员2025年度薪酬及拟定2026年度薪酬方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619703",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:941",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于续聘会计师事务所的公告",
+      "title_ch": "国茂股份:国茂股份关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619716",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:337",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于控股子公司未完成业绩承诺及有关业绩补偿的公告",
+      "title_ch": "国茂股份:国茂股份关于控股子公司未完成业绩承诺及有关业绩补偿的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619704",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:332",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国泰海通证券股份有限公司关于江苏国茂减速机股份有限公司2025年度募集资金存放与实际使用情况的专项核查意见",
+      "title_ch": "国茂股份:国泰海通证券股份有限公司关于江苏国茂减速机股份有限公司2025年度募集资金存放与实际使用情况的专项核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619706",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:920",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年度募集资金存放、管理与实际使用情况的专项报告",
+      "title_ch": "国茂股份:国茂股份2025年度募集资金存放、管理与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619720",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:920",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于2026年度日常关联交易预计的公告",
+      "title_ch": "国茂股份:国茂股份关于2026年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619699",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:928",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份第四届董事会第五次会议决议公告",
+      "title_ch": "国茂股份:国茂股份第四届董事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619717",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        },
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:337",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于使用部分闲置自有资金进行委托理财的公告",
+      "title_ch": "国茂股份:国茂股份关于使用部分闲置自有资金进行委托理财的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619723",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:940",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年度独立董事述职报告(陈文化)",
+      "title_ch": "国茂股份:国茂股份2025年度独立董事述职报告(陈文化)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619725",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:919",
+      "eiTime": "2026-04-27 18:16:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会审计委员会2025年度履职情况报告",
+      "title_ch": "国茂股份:国茂股份董事会审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619708",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:914",
+      "eiTime": "2026-04-27 18:16:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年度内部控制评价报告",
+      "title_ch": "国茂股份:国茂股份2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619702",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:931",
+      "eiTime": "2026-04-27 18:19:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:关于摩多利智能传动(江苏)有限公司2025年度业绩承诺完成情况专项审核报告",
+      "title_ch": "国茂股份:关于摩多利智能传动(江苏)有限公司2025年度业绩承诺完成情况专项审核报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821619726",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-27 18:15:44:237",
+      "eiTime": "2026-04-27 18:16:08:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603915%26fn%3D%E5%9B%BD%E8%8C%82%E8%82%A1%E4%BB%BD%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603915%26fn%3D%E5%9B%BD%E8%8C%82%E8%82%A1%E4%BB%BD%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年年度报告",
+      "title_ch": "国茂股份:国茂股份2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604131821155894",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "2026-04-13 17:51:45:444",
+      "eiTime": "2026-04-13 17:52:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-14 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于公司2026年限制性股票激励计划内幕信息知情人买卖公司股票情况的自查报告",
+      "title_ch": "国茂股份:国茂股份关于公司2026年限制性股票激励计划内幕信息知情人买卖公司股票情况的自查报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604131821155893",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-04-13 17:51:45:443",
+      "eiTime": "2026-04-13 17:52:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-14 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年第一次临时股东会决议公告",
+      "title_ch": "国茂股份:国茂股份2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604131821155895",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-04-13 17:51:45:449",
+      "eiTime": "2026-04-13 17:52:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-14 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国浩律师(北京)事务所关于江苏国茂减速机股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_ch": "国茂股份:国浩律师(北京)事务所关于江苏国茂减速机股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821115238",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        },
+        {
+          "column_code": "001002005004",
+          "column_name": "公司关联方基本资料变更"
+        }
+      ],
+      "display_time": "2026-04-10 15:33:11:304",
+      "eiTime": "2026-04-10 15:34:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:江苏国茂减速机股份有限公司关于审计机构签字注册会计师变更的公告",
+      "title_ch": "国茂股份:江苏国茂减速机股份有限公司关于审计机构签字注册会计师变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604091821086349",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008001",
+          "column_name": "保荐代表人（机构）变更"
+        }
+      ],
+      "display_time": "2026-04-09 15:44:18:251",
+      "eiTime": "2026-04-09 15:45:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-10 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于更换持续督导保荐代表人的公告",
+      "title_ch": "国茂股份:国茂股份关于更换持续督导保荐代表人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604071821041940",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        },
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-07 15:39:03:234",
+      "eiTime": "2026-04-07 15:43:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-08 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会薪酬与考核委员会关于公司2026年限制性股票激励计划首次授予激励对象名单的核查意见及公示情况说明的公告",
+      "title_ch": "国茂股份:国茂股份董事会薪酬与考核委员会关于公司2026年限制性股票激励计划首次授予激励对象名单的核查意见及公示情况说明的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820980008",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-04-02 15:51:47:208",
+      "eiTime": "2026-04-02 15:52:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年第一次临时股东会会议资料",
+      "title_ch": "国茂股份:国茂股份2026年第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820804312",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-03-27 18:29:32:274",
+      "eiTime": "2026-03-27 18:29:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:上海君澜律师事务所关于江苏国茂减速机股份有限公司2026年限制性股票激励计划(草案)之法律意见书",
+      "title_ch": "国茂股份:上海君澜律师事务所关于江苏国茂减速机股份有限公司2026年限制性股票激励计划(草案)之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820804320",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001002",
+          "column_name": "股权激励计划摘要"
+        }
+      ],
+      "display_time": "2026-03-27 18:29:22:406",
+      "eiTime": "2026-03-27 18:29:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年限制性股票激励计划(草案)摘要公告",
+      "title_ch": "国茂股份:国茂股份2026年限制性股票激励计划(草案)摘要公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820804316",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001001",
+          "column_name": "股权激励计划"
+        }
+      ],
+      "display_time": "2026-03-27 18:29:22:325",
+      "eiTime": "2026-03-27 18:29:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年限制性股票激励计划(草案)",
+      "title_ch": "国茂股份:国茂股份2026年限制性股票激励计划(草案)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820804317",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-03-27 18:29:22:363",
+      "eiTime": "2026-03-27 18:29:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于召开2026年第一次临时股东会的通知",
+      "title_ch": "国茂股份:国茂股份关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820804318",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        },
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-03-27 18:29:22:346",
+      "eiTime": "2026-03-27 18:30:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会薪酬与考核委员会关于公司2026年限制性股票激励计划相关事项的核查意见",
+      "title_ch": "国茂股份:国茂股份董事会薪酬与考核委员会关于公司2026年限制性股票激励计划相关事项的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820804314",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-27 18:29:22:301",
+      "eiTime": "2026-03-27 18:30:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份第四届董事会第四次会议决议公告",
+      "title_ch": "国茂股份:国茂股份第四届董事会第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820804319",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001003",
+          "column_name": "股权激励对象名单"
+        }
+      ],
+      "display_time": "2026-03-27 18:29:22:300",
+      "eiTime": "2026-03-27 18:30:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年限制性股票激励计划首次授予激励对象名单",
+      "title_ch": "国茂股份:国茂股份2026年限制性股票激励计划首次授予激励对象名单",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603271820804315",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-27 18:29:22:264",
+      "eiTime": "2026-03-27 18:29:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-28 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2026年限制性股票激励计划实施考核管理办法",
+      "title_ch": "国茂股份:国茂股份2026年限制性股票激励计划实施考核管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512031793165341",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-12-03 15:51:54:357",
+      "eiTime": "2025-12-03 15:52:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-04 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于放弃参股公司股权优先购买权暨关联交易的公告",
+      "title_ch": "国茂股份:国茂股份关于放弃参股公司股权优先购买权暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771266741",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-29 15:43:15:388",
+      "eiTime": "2025-10-29 15:44:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "国茂股份:国茂股份关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771266740",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-29 15:43:15:364",
+      "eiTime": "2025-10-29 15:44:14:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603915%26fn%3D%E5%9B%BD%E8%8C%82%E8%82%A1%E4%BB%BD%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603915%26fn%3D%E5%9B%BD%E8%8C%82%E8%82%A1%E4%BB%BD%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年第三季度报告",
+      "title_ch": "国茂股份:国茂股份2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763245728",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-10-16 16:52:01:791",
+      "eiTime": "2025-10-16 16:52:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年半年度权益分派实施公告",
+      "title_ch": "国茂股份:国茂股份2025年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510081758294094",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2025-10-08 15:33:21:360",
+      "eiTime": "2025-10-08 15:33:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-09 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份实际控制人减持股份结果公告",
+      "title_ch": "国茂股份:国茂股份实际控制人减持股份结果公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509151744247884",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-15 18:37:27:238",
+      "eiTime": "2025-09-15 18:38:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-16 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年第一次临时股东会决议公告",
+      "title_ch": "国茂股份:国茂股份2025年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509151744247883",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-15 18:37:27:235",
+      "eiTime": "2025-09-15 18:38:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-16 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份第四届董事会第一次会议决议公告",
+      "title_ch": "国茂股份:国茂股份第四届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509151744247886",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-15 18:37:27:219",
+      "eiTime": "2025-09-15 18:38:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-16 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于选举职工代表董事的公告",
+      "title_ch": "国茂股份:国茂股份关于选举职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509151744247885",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-15 18:37:27:222",
+      "eiTime": "2025-09-15 18:38:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-16 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国浩律师(北京)事务所关于江苏国茂减速机股份有限公司2025年第一次临时股东会的法律意见书",
+      "title_ch": "国茂股份:国浩律师(北京)事务所关于江苏国茂减速机股份有限公司2025年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509081740375090",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-09-08 17:29:35:317",
+      "eiTime": "2025-09-08 17:30:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-09 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份简式权益变动报告书",
+      "title_ch": "国茂股份:国茂股份简式权益变动报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509081740375091",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-09-08 17:29:35:304",
+      "eiTime": "2025-09-08 17:31:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-09 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于实际控制人及其一致行动人权益变动触及5%刻度的提示性公告",
+      "title_ch": "国茂股份:国茂股份关于实际控制人及其一致行动人权益变动触及5%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509051739209847",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-09-05 15:32:36:458",
+      "eiTime": "2025-09-05 15:33:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-06 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年第一次临时股东会会议资料",
+      "title_ch": "国茂股份:国茂股份2025年第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049479",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:464",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "国茂股份:国茂股份关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049474",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:470",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年半年度报告摘要",
+      "title_ch": "国茂股份:国茂股份2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049480",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:465",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份股东会议事规则(2025年8月修订)",
+      "title_ch": "国茂股份:国茂股份股东会议事规则(2025年8月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049463",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:460",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份第三届董事会第十次会议决议公告",
+      "title_ch": "国茂股份:国茂股份第三届董事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049481",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:455",
+      "eiTime": "2025-08-28 18:15:37:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603915%26fn%3D%E5%9B%BD%E8%8C%82%E8%82%A1%E4%BB%BD%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603915%26fn%3D%E5%9B%BD%E8%8C%82%E8%82%A1%E4%BB%BD%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年半年度报告",
+      "title_ch": "国茂股份:国茂股份2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049471",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:435",
+      "eiTime": "2025-08-28 18:15:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份信息披露管理制度",
+      "title_ch": "国茂股份:国茂股份信息披露管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049489",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:455",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份独立董事候选人声明与承诺(陈文化)",
+      "title_ch": "国茂股份:国茂股份独立董事候选人声明与承诺(陈文化)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049475",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:436",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份独立董事候选人声明与承诺(王建华)",
+      "title_ch": "国茂股份:国茂股份独立董事候选人声明与承诺(王建华)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049465",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:432",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份独立董事提名人声明与承诺",
+      "title_ch": "国茂股份:国茂股份独立董事提名人声明与承诺",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049485",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:433",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份独立董事候选人声明与承诺(邹成效)",
+      "title_ch": "国茂股份:国茂股份独立董事候选人声明与承诺(邹成效)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049482",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:429",
+      "eiTime": "2025-08-28 18:15:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份内幕信息知情人登记管理制度",
+      "title_ch": "国茂股份:国茂股份内幕信息知情人登记管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049464",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:408",
+      "eiTime": "2025-08-28 18:15:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会议事规则(2025年8月修订)",
+      "title_ch": "国茂股份:国茂股份董事会议事规则(2025年8月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049488",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:411",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于召开2025年第一次临时股东会的通知",
+      "title_ch": "国茂股份:国茂股份关于召开2025年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049469",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:400",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会秘书工作细则",
+      "title_ch": "国茂股份:国茂股份董事会秘书工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049473",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:405",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份第三届监事会第十次会议决议公告",
+      "title_ch": "国茂股份:国茂股份第三届监事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049477",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:472",
+      "eiTime": "2025-08-28 18:15:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份募集资金管理制度",
+      "title_ch": "国茂股份:国茂股份募集资金管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049478",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:453",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年半年度募集资金存放与实际使用情况的专项报告",
+      "title_ch": "国茂股份:国茂股份2025年半年度募集资金存放与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049467",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:472",
+      "eiTime": "2025-08-28 18:15:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于取消监事会并修订《公司章程》及部分制度文件的公告",
+      "title_ch": "国茂股份:国茂股份关于取消监事会并修订《公司章程》及部分制度文件的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049468",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:453",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年度“提质增效重回报”行动方案的半年度评估报告",
+      "title_ch": "国茂股份:国茂股份2025年度“提质增效重回报”行动方案的半年度评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049472",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:454",
+      "eiTime": "2025-08-28 18:15:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会审计委员会工作制度",
+      "title_ch": "国茂股份:国茂股份董事会审计委员会工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049483",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:441",
+      "eiTime": "2025-08-28 18:16:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于2025年半年度利润分配方案的公告",
+      "title_ch": "国茂股份:国茂股份关于2025年半年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736049476",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-08-28 18:15:32:334",
+      "eiTime": "2025-08-28 18:15:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份公司章程(2025年8月修订)",
+      "title_ch": "国茂股份:国茂股份公司章程(2025年8月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507311719000077",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-07-31 17:10:27:254",
+      "eiTime": "2025-07-31 17:10:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-01 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于实际控制人及其一致行动人权益变动触及1%刻度的提示性公告",
+      "title_ch": "国茂股份:国茂股份关于实际控制人及其一致行动人权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507151709374774",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-07-15 16:23:15:561",
+      "eiTime": "2025-07-15 16:24:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-16 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于实际控制人及其一致行动人权益变动触及1%刻度的提示性公告",
+      "title_ch": "国茂股份:国茂股份关于实际控制人及其一致行动人权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507141708777489",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2025-07-14 17:17:51:344",
+      "eiTime": "2025-07-14 17:18:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-15 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于股权激励限制性股票回购注销实施的公告",
+      "title_ch": "国茂股份:国茂股份关于股权激励限制性股票回购注销实施的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507141708777487",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-07-14 17:17:51:309",
+      "eiTime": "2025-07-14 17:18:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-15 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:上海君澜律师事务所关于江苏国茂减速机股份有限公司2020年限制性股票激励计划回购注销部分限制性股票实施相关事项之法律意见书",
+      "title_ch": "国茂股份:上海君澜律师事务所关于江苏国茂减速机股份有限公司2020年限制性股票激励计划回购注销部分限制性股票实施相关事项之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506151691389757",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-15 15:31:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-16 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份实际控制人减持股份计划公告",
+      "title_ch": "国茂股份:国茂股份实际控制人减持股份计划公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506051685319681",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-05 17:07:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-06 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年年度权益分派实施公告",
+      "title_ch": "国茂股份:国茂股份2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505201676112237",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-20 20:22:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-21 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年年度股东大会决议公告",
+      "title_ch": "国茂股份:国茂股份2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505201676112233",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-20 20:22:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-21 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国浩律师(北京)事务所关于江苏国茂减速机股份有限公司2024年年度股东会的法律意见书",
+      "title_ch": "国茂股份:国浩律师(北京)事务所关于江苏国茂减速机股份有限公司2024年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505201676112234",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-20 20:22:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-21 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于回购注销部分限制性股票通知债权人的公告",
+      "title_ch": "国茂股份:国茂股份关于回购注销部分限制性股票通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673820198",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001003",
+          "column_name": "召开股东大会提示性公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 15:32:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于股东大会开设网络投票提示服务的公告",
+      "title_ch": "国茂股份:国茂股份关于股东大会开设网络投票提示服务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505121671630781",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-12 15:53:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-13 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年年度股东大会会议资料",
+      "title_ch": "国茂股份:国茂股份2024年年度股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961360",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002004",
+          "column_name": "募集资金补充流动资金"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:23:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于部分募集资金投资项目结项并将节余募集资金永久补充流动资金的公告",
+      "title_ch": "国茂股份:国茂股份关于部分募集资金投资项目结项并将节余募集资金永久补充流动资金的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961373",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_ch": "国茂股份:国茂股份关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961357",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:24:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份信息披露管理制度(2025年4月修订)",
+      "title_ch": "国茂股份:国茂股份信息披露管理制度(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961379",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年年度报告摘要",
+      "title_ch": "国茂股份:国茂股份2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961375",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份募集资金管理制度(2025年4月修订)",
+      "title_ch": "国茂股份:国茂股份募集资金管理制度(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961363",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        },
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:23:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于使用部分闲置自有资金进行委托理财的公告",
+      "title_ch": "国茂股份:国茂股份关于使用部分闲置自有资金进行委托理财的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961372",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001002",
+          "column_name": "回购方案修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于回购注销部分限制性股票及调整回购价格和回购数量的公告",
+      "title_ch": "国茂股份:国茂股份关于回购注销部分限制性股票及调整回购价格和回购数量的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961392",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年度独立董事述职报告(王建华)",
+      "title_ch": "国茂股份:国茂股份2024年度独立董事述职报告(王建华)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961377",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年度内部控制评价报告",
+      "title_ch": "国茂股份:国茂股份2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961362",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年度利润分配方案的公告",
+      "title_ch": "国茂股份:国茂股份2024年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663960854",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份股东会议事规则(2025年4月修订)",
+      "title_ch": "国茂股份:国茂股份股东会议事规则(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961385",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份公司章程(2025年4月修订)",
+      "title_ch": "国茂股份:国茂股份公司章程(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961387",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:24:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年度审计报告及财务报表",
+      "title_ch": "国茂股份:国茂股份2024年度审计报告及财务报表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663960855",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会审计委员会2024年度履职情况报告",
+      "title_ch": "国茂股份:国茂股份董事会审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961366",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会议事规则(2025年4月修订)",
+      "title_ch": "国茂股份:国茂股份董事会议事规则(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961391",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年度“提质增效重回报”行动方案的评估报告暨2025年度“提质增效重回报”行动方案",
+      "title_ch": "国茂股份:国茂股份2024年度“提质增效重回报”行动方案的评估报告暨2025年度“提质增效重回报”行动方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961374",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:24:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年度募集资金存放与使用情况专项报告的鉴证报告",
+      "title_ch": "国茂股份:国茂股份2024年度募集资金存放与使用情况专项报告的鉴证报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663960850",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份内幕信息知情人登记管理制度(2025年4月修订)",
+      "title_ch": "国茂股份:国茂股份内幕信息知情人登记管理制度(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961359",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于会计政策变更的公告",
+      "title_ch": "国茂股份:国茂股份关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961365",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于2025年度日常关联交易预计的公告",
+      "title_ch": "国茂股份:国茂股份关于2025年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961368",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于变更公司注册资本及修订《公司章程》及其附件的公告",
+      "title_ch": "国茂股份:国茂股份关于变更公司注册资本及修订《公司章程》及其附件的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961378",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012002003",
+          "column_name": "募集资金使用情况报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年度募集资金存放与实际使用情况的专项报告",
+      "title_ch": "国茂股份:国茂股份2024年度募集资金存放与实际使用情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961364",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份对会计师事务所2024年度履职情况的评估报告",
+      "title_ch": "国茂股份:国茂股份对会计师事务所2024年度履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961361",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年度独立董事述职报告(邹成效)",
+      "title_ch": "国茂股份:国茂股份2024年度独立董事述职报告(邹成效)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961380",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:上海君澜律师事务所关于江苏国茂减速机股份有限公司2020年限制性股票激励计划调整回购价格、数量及回购注销部分限制性股票之法律意见书",
+      "title_ch": "国茂股份:上海君澜律师事务所关于江苏国茂减速机股份有限公司2020年限制性股票激励计划调整回购价格、数量及回购注销部分限制性股票之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961376",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于控股子公司未完成业绩承诺及有关业绩补偿方案的公告",
+      "title_ch": "国茂股份:国茂股份关于控股子公司未完成业绩承诺及有关业绩补偿方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663960856",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份第三届监事会第九次会议决议公告",
+      "title_ch": "国茂股份:国茂股份第三届监事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961383",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会审计委员会对会计师事务所2024年度履行监督职责的情况报告",
+      "title_ch": "国茂股份:国茂股份董事会审计委员会对会计师事务所2024年度履行监督职责的情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663960851",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年度独立董事述职报告(李芸达)",
+      "title_ch": "国茂股份:国茂股份2024年度独立董事述职报告(李芸达)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961382",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:41:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603915%26fn%3D%E5%9B%BD%E8%8C%82%E8%82%A1%E4%BB%BD%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D603915%26fn%3D%E5%9B%BD%E8%8C%82%E8%82%A1%E4%BB%BD%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年年度报告",
+      "title_ch": "国茂股份:国茂股份2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961388",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份监事会议事规则(2025年4月修订)",
+      "title_ch": "国茂股份:国茂股份监事会议事规则(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961389",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:24:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年度内部控制审计报告",
+      "title_ch": "国茂股份:国茂股份2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961386",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国泰海通证券股份有限公司关于江苏国茂减速机股份有限公司部分募集资金投资项目结项并将节余募集资金永久补充流动资金的核查意见",
+      "title_ch": "国茂股份:国泰海通证券股份有限公司关于江苏国茂减速机股份有限公司部分募集资金投资项目结项并将节余募集资金永久补充流动资金的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961369",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:24:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年度非经营性资金占用及其他关联资金往来情况的专项报告",
+      "title_ch": "国茂股份:国茂股份2024年度非经营性资金占用及其他关联资金往来情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961367",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于2024年度计提资产减值准备的公告",
+      "title_ch": "国茂股份:国茂股份关于2024年度计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961370",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会对独立董事独立性自查情况的专项报告",
+      "title_ch": "国茂股份:国茂股份董事会对独立董事独立性自查情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961390",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:22:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国泰海通证券股份有限公司关于江苏国茂减速机股份有限公司2024年度募集资金存放与实际使用情况的专项核查意见",
+      "title_ch": "国茂股份:国泰海通证券股份有限公司关于江苏国茂减速机股份有限公司2024年度募集资金存放与实际使用情况的专项核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961381",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2025年第一季度报告",
+      "title_ch": "国茂股份:国茂股份2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961358",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份董事会秘书工作细则(2025年4月修订)",
+      "title_ch": "国茂股份:国茂股份董事会秘书工作细则(2025年4月修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663960852",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于续聘会计师事务所的公告",
+      "title_ch": "国茂股份:国茂股份关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663961384",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:23:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份第三届董事会第九次会议决议公告",
+      "title_ch": "国茂股份:国茂股份第三届董事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663960853",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:21:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于召开2024年年度股东大会的通知",
+      "title_ch": "国茂股份:国茂股份关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502251643484848",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002011001002",
+          "column_name": "回复问询函公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-25 17:50:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-26 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:《关于江苏国茂减速机股份有限公司股票交易异常波动的问询函》之回复",
+      "title_ch": "国茂股份:《关于江苏国茂减速机股份有限公司股票交易异常波动的问询函》之回复",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502251643484849",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-25 17:46:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-26 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份股票交易异常波动公告",
+      "title_ch": "国茂股份:国茂股份股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411201640984200",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002011001002",
+          "column_name": "回复问询函公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-20 17:20:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-21 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:《关于江苏国茂减速机股份有限公司股票交易异常波动的问询函》之回复",
+      "title_ch": "国茂股份:《关于江苏国茂减速机股份有限公司股票交易异常波动的问询函》之回复",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411201640984198",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-20 17:18:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-21 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份股票交易异常波动公告",
+      "title_ch": "国茂股份:国茂股份股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640564856",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 15:31:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份舆情管理制度",
+      "title_ch": "国茂股份:国茂股份舆情管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640564891",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 15:31:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "国茂股份:国茂股份关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640564848",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 15:31:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份2024年第三季度报告",
+      "title_ch": "国茂股份:国茂股份2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640564892",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "30219417023563",
+          "market_code": "1",
+          "short_name": "国茂股份",
+          "stock_code": "603915"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 15:32:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "国茂股份:国茂股份第三届董事会第八次会议决议公告",
+      "title_ch": "国茂股份:国茂股份第三届董事会第八次会议决议公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 168,
+  "last_query_fetched": 168
+}

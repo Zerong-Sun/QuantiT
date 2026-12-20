@@ -1,0 +1,145 @@
+[
+  {
+    "date": "2025-01-16",
+    "symbol": "002372.SZ",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.24884147175488988,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2025-01-16",
+    "symbol": "600025.SS",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.2039371833071408,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2025-02-28",
+    "symbol": "600886.SS",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.12423585066754365,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2025-03-14",
+    "symbol": "600406.SS",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.1515391495179446,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2025-04-07",
+    "symbol": "002372.SZ",
+    "action": "add",
+    "reason": "实际成交后第2笔加仓",
+    "target": 0.10763599671285595,
+    "range_position": 0.09892532853550498,
+    "floating_return": -0.08583784484576029,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2025-04-11",
+    "symbol": "600690.SS",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.2175763556288788,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2025-05-22",
+    "symbol": "600025.SS",
+    "action": "reduce",
+    "reason": "本轮持股分批兑现第1档",
+    "target": 0.04373111977776745,
+    "range_position": 0.42780736134218417,
+    "floating_return": 0.12368374474906241,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2025-06-23",
+    "symbol": "002372.SZ",
+    "action": "add",
+    "reason": "实际成交后第3笔加仓",
+    "target": 0.13528341633376284,
+    "range_position": 0.04331905754540871,
+    "floating_return": -0.12572870671307268,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2025-09-22",
+    "symbol": "600886.SS",
+    "action": "add",
+    "reason": "实际成交后第2笔加仓",
+    "target": 0.10643118028890289,
+    "range_position": -0.06934093604615156,
+    "floating_return": -0.08871794041676073,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2025-10-09",
+    "symbol": "000651.SZ",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.23485220379396193,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2025-10-14",
+    "symbol": "000858.SZ",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.18250293669776357,
+    "floating_return": null,
+    "quality_ok": false,
+    "financial_fresh": true
+  },
+  {
+    "date": "2025-10-14",
+    "symbol": "600085.SS",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.227705959178285,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2025-10-15",
+    "symbol": "603288.SS",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.14714890656507634,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  }
+]

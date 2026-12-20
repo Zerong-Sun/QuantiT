@@ -1,0 +1,2 @@
+total_return,cagr,max_drawdown,sharpe,annual_volatility,fills,completed_cycles,average_exposure,costs,turnover_annual,begin,end,mode,case,stop,window,cost,traded_names,worst_position_float,path
+-0.08132198745449437,-0.08158953738816166,-0.14555384174516695,-0.6121420525311786,0.12616792700387536,265,55,0.8356144512963082,5808.65941479543,5.648293488441663,2025-10-24,2026-10-23,announcement_approximate,healthcare_vintage_sensitivity,0.15,252,1,52,-0.17634579277349238,research/cn-durable-pool-2026-10-25/runs/announcement_approximate-healthcare_vintage_sensitivity

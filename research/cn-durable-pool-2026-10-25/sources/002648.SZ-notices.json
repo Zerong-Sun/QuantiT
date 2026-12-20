@@ -1,0 +1,4291 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610161830621717",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2026-10-16 19:12:14:320",
+      "eiTime": "2026-10-16 19:13:18:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002648%26fn%3D%E5%8D%AB%E6%98%9F%E5%8C%96%E5%AD%A6%26reportDate%3D2026-09-30%26reportType%3D2026%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002648%26fn%3D%E5%8D%AB%E6%98%9F%E5%8C%96%E5%AD%A6%26reportDate%3D2026-09-30%26reportType%3D2026%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-17 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2026年三季度报告",
+      "title_ch": "卫星化学:2026年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610141830468809",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "2026-10-14 19:39:06:339",
+      "eiTime": "2026-10-14 19:40:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-15 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2026年前三季度业绩预告",
+      "title_ch": "卫星化学:2026年前三季度业绩预告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827992322",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-14 19:10:13:441",
+      "eiTime": "2026-08-14 19:11:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2026年半年度报告摘要",
+      "title_ch": "卫星化学:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827992283",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-14 19:10:08:986",
+      "eiTime": "2026-08-14 19:11:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "卫星化学:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827992284",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-14 19:10:08:989",
+      "eiTime": "2026-08-14 19:10:36:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002648%26fn%3D%E5%8D%AB%E6%98%9F%E5%8C%96%E5%AD%A6%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002648%26fn%3D%E5%8D%AB%E6%98%9F%E5%8C%96%E5%AD%A6%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2026年半年度报告",
+      "title_ch": "卫星化学:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827992277",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-14 19:10:08:985",
+      "eiTime": "2026-08-14 19:11:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:第五届董事会第十七次会议决议的公告",
+      "title_ch": "卫星化学:第五届董事会第十七次会议决议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608141827992279",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-08-14 19:10:08:319",
+      "eiTime": "2026-08-14 19:11:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-15 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "卫星化学:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606221823738881",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "2026-06-22 16:57:10:693",
+      "eiTime": "2026-06-22 16:58:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-23 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2026年半年度业绩预告",
+      "title_ch": "卫星化学:2026年半年度业绩预告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823212005",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-06-03 18:48:11:388",
+      "eiTime": "2026-06-03 18:49:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年度分红派息实施公告",
+      "title_ch": "卫星化学:2025年度分红派息实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823211885",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-06-03 18:46:11:247",
+      "eiTime": "2026-06-03 18:47:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于2026年员工持股计划非交易过户完成的公告",
+      "title_ch": "卫星化学:关于2026年员工持股计划非交易过户完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823022361",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-29 18:12:12:361",
+      "eiTime": "2026-05-29 18:13:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2026年第一次临时股东会决议公告",
+      "title_ch": "卫星化学:2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823022310",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-29 18:11:12:338",
+      "eiTime": "2026-05-29 18:12:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2026年第一次临时股东会的法律意见书",
+      "title_ch": "卫星化学:2026年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605251822859068",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-25 18:15:25:768",
+      "eiTime": "2026-05-25 18:15:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-26 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2026年员工持股计划的法律意见书",
+      "title_ch": "卫星化学:2026年员工持股计划的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605131822280489",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        },
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-05-13 20:10:09:441",
+      "eiTime": "2026-05-13 20:10:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-14 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2026年员工持股计划管理办法",
+      "title_ch": "卫星化学:2026年员工持股计划管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605131822280482",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-05-13 20:10:09:429",
+      "eiTime": "2026-05-13 20:10:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-14 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于召开2026年第一次临时股东会的通知",
+      "title_ch": "卫星化学:关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605131822280484",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-05-13 20:10:09:430",
+      "eiTime": "2026-05-13 20:10:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-14 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2026年员工持股计划(草案)",
+      "title_ch": "卫星化学:2026年员工持股计划(草案)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605131822280486",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-05-13 20:10:09:415",
+      "eiTime": "2026-05-13 20:10:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-14 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:董事会薪酬与考核委员会关于公司2026年员工持股计划相关事项的意见",
+      "title_ch": "卫星化学:董事会薪酬与考核委员会关于公司2026年员工持股计划相关事项的意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605131822280487",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-05-13 20:10:09:419",
+      "eiTime": "2026-05-13 20:10:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-14 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2026年员工持股计划(草案)摘要",
+      "title_ch": "卫星化学:2026年员工持股计划(草案)摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605131822280488",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-13 20:10:09:300",
+      "eiTime": "2026-05-13 20:10:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-14 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:第五届董事会第十六次会议决议的公告",
+      "title_ch": "卫星化学:第五届董事会第十六次会议决议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605131822280391",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-05-13 20:07:12:400",
+      "eiTime": "2026-05-13 20:08:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-14 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:董事会关于公司2026年员工持股计划(草案)的合规性说明",
+      "title_ch": "卫星化学:董事会关于公司2026年员工持股计划(草案)的合规性说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604131821156793",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-04-13 18:17:09:365",
+      "eiTime": "2026-04-13 18:17:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-14 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年年度股东会决议公告",
+      "title_ch": "卫星化学:2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604131821156787",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-13 18:17:09:351",
+      "eiTime": "2026-04-13 18:17:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-14 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2026年一季度报告",
+      "title_ch": "卫星化学:2026年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604131821156794",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-13 18:17:09:368",
+      "eiTime": "2026-04-13 18:17:43:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2026-04-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-14 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年环境、社会和公司治理(ESG)报告(英文)",
+      "title_ch": "",
+      "title_en": "卫星化学:2025年环境、社会和公司治理(ESG)报告(英文)"
+    },
+    {
+      "art_code": "AN202604131821156799",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-04-13 18:17:09:279",
+      "eiTime": "2026-04-13 18:18:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-14 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年年度股东会的法律意见书",
+      "title_ch": "卫星化学:2025年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604131821156801",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-13 18:17:09:280",
+      "eiTime": "2026-04-13 18:18:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-14 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:第五届董事会第十五次会议决议的公告",
+      "title_ch": "卫星化学:第五届董事会第十五次会议决议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820728504",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-03-24 21:18:06:696",
+      "eiTime": "2026-03-24 21:17:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "324",
+      "title": "卫星化学:002648卫星化学投资者关系管理信息20260324",
+      "title_ch": "卫星化学:002648卫星化学投资者关系管理信息20260324",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705812",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:939",
+      "eiTime": "2026-03-23 20:14:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年环境、社会和公司治理(ESG)报告",
+      "title_ch": "卫星化学:2025年环境、社会和公司治理(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705790",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:858",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年年度内部控制审计报告",
+      "title_ch": "卫星化学:2025年年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705773",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:724",
+      "eiTime": "2026-03-23 20:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:独立董事2025年度述职报告-童建华",
+      "title_ch": "卫星化学:独立董事2025年度述职报告-童建华",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705753",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:754",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "卫星化学:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705769",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:754",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于2025年度利润分配方案的公告",
+      "title_ch": "卫星化学:关于2025年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705774",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:851",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于对外担保额度预计的公告",
+      "title_ch": "卫星化学:关于对外担保额度预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705779",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:749",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:董事和高级管理人员2026年度薪酬方案",
+      "title_ch": "卫星化学:董事和高级管理人员2026年度薪酬方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705756",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:750",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于使用部分闲置自有资金进行现金管理的公告",
+      "title_ch": "卫星化学:关于使用部分闲置自有资金进行现金管理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705802",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:617",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:董事和高级管理人员薪酬管理制度",
+      "title_ch": "卫星化学:董事和高级管理人员薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705761",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:591",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年年度非经营性资金占用及其他关联资金往来情况的专项审计说明",
+      "title_ch": "卫星化学:2025年年度非经营性资金占用及其他关联资金往来情况的专项审计说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705784",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:616",
+      "eiTime": "2026-03-23 20:14:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:第五届董事会第十四次会议决议的公告",
+      "title_ch": "卫星化学:第五届董事会第十四次会议决议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705811",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:648",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年年度报告摘要",
+      "title_ch": "卫星化学:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705788",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:615",
+      "eiTime": "2026-03-23 20:14:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:独立董事2025年度述职报告-郭百涛",
+      "title_ch": "卫星化学:独立董事2025年度述职报告-郭百涛",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705785",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:618",
+      "eiTime": "2026-03-23 20:14:49:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002648%26fn%3D%E5%8D%AB%E6%98%9F%E5%8C%96%E5%AD%A6%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002648%26fn%3D%E5%8D%AB%E6%98%9F%E5%8C%96%E5%AD%A6%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年年度报告",
+      "title_ch": "卫星化学:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705800",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:626",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:董事会关于独立董事2025年度独立性情况评估的专项意见",
+      "title_ch": "卫星化学:董事会关于独立董事2025年度独立性情况评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705777",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:626",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于开展商品衍生品套期保值业务的可行性分析报告",
+      "title_ch": "卫星化学:关于开展商品衍生品套期保值业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705746",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:625",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:董事会审计委员会关于2025年度会计师事务所履行监督职责情况的报告",
+      "title_ch": "卫星化学:董事会审计委员会关于2025年度会计师事务所履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705762",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:625",
+      "eiTime": "2026-03-23 20:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年度内部控制自我评价报告",
+      "title_ch": "卫星化学:2025年度内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705744",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:626",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于开展外汇套期保值业务的公告",
+      "title_ch": "卫星化学:关于开展外汇套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705794",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:626",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于续聘会计师事务所的公告",
+      "title_ch": "卫星化学:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705748",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:617",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于2025年度会计师事务所履职情况的评估报告",
+      "title_ch": "卫星化学:关于2025年度会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705758",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:616",
+      "eiTime": "2026-03-23 20:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:独立董事2025年度述职报告-冯连芳",
+      "title_ch": "卫星化学:独立董事2025年度述职报告-冯连芳",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705805",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:615",
+      "eiTime": "2026-03-23 20:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于召开2025年年度股东会的通知",
+      "title_ch": "卫星化学:关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705770",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:524",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于事业合伙人持股计划之第一期持股计划存续期展期的公告",
+      "title_ch": "卫星化学:关于事业合伙人持股计划之第一期持股计划存续期展期的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705783",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:528",
+      "eiTime": "2026-03-23 20:14:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于2026年度日常关联交易预计的公告",
+      "title_ch": "卫星化学:关于2026年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705742",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:509",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:卫星化学股份有限公司章程修正案",
+      "title_ch": "卫星化学:卫星化学股份有限公司章程修正案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705752",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:497",
+      "eiTime": "2026-03-23 20:14:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年年度审计报告",
+      "title_ch": "卫星化学:2025年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705797",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:468",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于开展外汇套期保值业务的可行性分析报告",
+      "title_ch": "卫星化学:关于开展外汇套期保值业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705757",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:468",
+      "eiTime": "2026-03-23 20:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于举行2025年度报告网上业绩说明会的公告",
+      "title_ch": "卫星化学:关于举行2025年度报告网上业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705792",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:528",
+      "eiTime": "2026-03-23 20:15:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于开展商品衍生品套期保值业务的公告",
+      "title_ch": "卫星化学:关于开展商品衍生品套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705807",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:507",
+      "eiTime": "2026-03-23 20:14:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:独立董事2025年度述职报告-吴依",
+      "title_ch": "卫星化学:独立董事2025年度述职报告-吴依",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603231820705780",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-03-23 20:14:08:361",
+      "eiTime": "2026-03-23 20:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "卫星化学:2025年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603201820673801",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-20 19:34:04:666",
+      "eiTime": "2026-03-20 19:35:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-21 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于部分装置检修的公告",
+      "title_ch": "卫星化学:关于部分装置检修的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511211785579270",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-11-21 16:41:05:521",
+      "eiTime": "2025-11-21 16:42:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-22 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于事业合伙人持股计划之第一期持股计划存续期届满的提示性公告",
+      "title_ch": "卫星化学:关于事业合伙人持股计划之第一期持股计划存续期届满的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511101778788671",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-11-10 19:13:05:581",
+      "eiTime": "2025-11-10 19:14:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-11 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于选举职工代表董事的公告",
+      "title_ch": "卫星化学:关于选举职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511101778788673",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-11-10 19:13:05:514",
+      "eiTime": "2025-11-10 19:14:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-11 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年第一次临时股东大会的法律意见书",
+      "title_ch": "卫星化学:2025年第一次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511101778788677",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-11-10 19:13:05:515",
+      "eiTime": "2025-11-10 19:14:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-11 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:第五届董事会第十三次会议决议的公告",
+      "title_ch": "卫星化学:第五届董事会第十三次会议决议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511101778788682",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-11-10 19:13:05:471",
+      "eiTime": "2025-11-10 19:13:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-11 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年第一次临时股东大会决议公告",
+      "title_ch": "卫星化学:2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768252384",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-10-24 19:37:16:536",
+      "eiTime": "2025-10-24 19:38:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:章程修订对照表",
+      "title_ch": "卫星化学:章程修订对照表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768252387",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-24 19:37:16:506",
+      "eiTime": "2025-10-24 19:38:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:股东会议事规则(2025年10月)",
+      "title_ch": "卫星化学:股东会议事规则(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768252385",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-24 19:37:16:504",
+      "eiTime": "2025-10-24 19:38:22:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002648%26fn%3D%E5%8D%AB%E6%98%9F%E5%8C%96%E5%AD%A6%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002648%26fn%3D%E5%8D%AB%E6%98%9F%E5%8C%96%E5%AD%A6%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年三季度报告",
+      "title_ch": "卫星化学:2025年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768252364",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-10-24 19:36:07:440",
+      "eiTime": "2025-10-24 19:36:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于召开2025年第一次临时股东大会的通知",
+      "title_ch": "卫星化学:关于召开2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768252366",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2025-10-24 19:36:07:421",
+      "eiTime": "2025-10-24 19:37:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于续聘会计师事务所的公告",
+      "title_ch": "卫星化学:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768251905",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-24 19:35:07:716",
+      "eiTime": "2025-10-24 19:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:董事会议事规则(2025年10月)",
+      "title_ch": "卫星化学:董事会议事规则(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768251894",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-10-24 19:35:07:592",
+      "eiTime": "2025-10-24 19:35:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:卫星化学股份有限公司章程(2025年10月)",
+      "title_ch": "卫星化学:卫星化学股份有限公司章程(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768251871",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-24 19:35:07:451",
+      "eiTime": "2025-10-24 19:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:第五届董事会第十二次会议决议的公告",
+      "title_ch": "卫星化学:第五届董事会第十二次会议决议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763285468",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-16 18:18:13:312",
+      "eiTime": "2025-10-16 18:19:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于部分装置复产的公告",
+      "title_ch": "卫星化学:关于部分装置复产的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509041738845682",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-04 16:50:12:334",
+      "eiTime": "2025-09-04 16:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-05 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于部分装置检修的公告",
+      "title_ch": "卫星化学:关于部分装置检修的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509021738066612",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        },
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2025-09-02 16:37:04:438",
+      "eiTime": "2025-09-02 16:38:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-03 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于回购公司股份实施完成暨股份变动的公告",
+      "title_ch": "卫星化学:关于回购公司股份实施完成暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508111725583537",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-11 18:10:09:606",
+      "eiTime": "2025-08-11 18:10:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-12 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年半年度报告摘要",
+      "title_ch": "卫星化学:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508111725583512",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2025-08-11 18:10:09:535",
+      "eiTime": "2025-08-11 18:10:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-12 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "卫星化学:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508111725583532",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-11 18:10:09:461",
+      "eiTime": "2025-08-11 18:10:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-12 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:半年报董事会决议公告",
+      "title_ch": "卫星化学:半年报董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508111725583525",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002005",
+          "column_name": "半年度财务报告"
+        }
+      ],
+      "display_time": "2025-08-11 18:10:09:425",
+      "eiTime": "2025-08-11 18:10:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-12 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年半年度财务报告",
+      "title_ch": "卫星化学:2025年半年度财务报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508111725583533",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-11 18:10:09:447",
+      "eiTime": "2025-08-11 18:10:43:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002648%26fn%3D%E5%8D%AB%E6%98%9F%E5%8C%96%E5%AD%A6%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002648%26fn%3D%E5%8D%AB%E6%98%9F%E5%8C%96%E5%AD%A6%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-12 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年半年度报告",
+      "title_ch": "卫星化学:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508111725583535",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-11 18:10:09:399",
+      "eiTime": "2025-08-11 18:10:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-12 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:半年报监事会决议公告",
+      "title_ch": "卫星化学:半年报监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508041721381104",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-08-04 17:33:04:286",
+      "eiTime": "2025-08-04 17:34:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-05 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于回购公司股份的进展公告",
+      "title_ch": "卫星化学:关于回购公司股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507151709393728",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "2025-07-15 17:01:17:321",
+      "eiTime": "2025-07-15 17:02:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-16 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年半年度业绩预告",
+      "title_ch": "卫星化学:2025年半年度业绩预告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507011701040712",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2025-07-01 17:44:08:335",
+      "eiTime": "2025-07-01 17:45:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-02 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于回购公司股份的进展公告",
+      "title_ch": "卫星化学:关于回购公司股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528112",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于回购公司股份的进展公告",
+      "title_ch": "卫星化学:关于回购公司股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528046",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2024年度分红派息实施公告",
+      "title_ch": "卫星化学:2024年度分红派息实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505071668985411",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-07 19:02:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-08 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于回购公司股份的进展公告",
+      "title_ch": "卫星化学:关于回购公司股份的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504271663304198",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-27 15:39:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-28 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:股票交易异常波动公告",
+      "title_ch": "卫星化学:股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504271663304011",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-27 15:38:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-28 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于首次回购公司股份的公告",
+      "title_ch": "卫星化学:关于首次回购公司股份的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661651473",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 17:04:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年一季度报告",
+      "title_ch": "卫星化学:2025年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504231661131360",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006006",
+          "column_name": "借贷"
+        },
+        {
+          "column_code": "001002007003009001001",
+          "column_name": "回购预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-23 18:47:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-24 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于取得金融机构股票回购专项贷款承诺书的公告",
+      "title_ch": "卫星化学:关于取得金融机构股票回购专项贷款承诺书的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504171657917165",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-17 16:41:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-18 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+      "title_ch": "卫星化学:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656457988",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 20:22:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2024年度股东大会决议公告",
+      "title_ch": "卫星化学:2024年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504141656457987",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 20:22:37:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2024年环境、社会及管治(ESG)报告(英文)",
+      "title_ch": "",
+      "title_en": "卫星化学:2024年环境、社会及管治(ESG)报告(英文)"
+    },
+    {
+      "art_code": "AN202504141656457982",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-14 20:21:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-15 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2024年度股东大会的法律意见书",
+      "title_ch": "卫星化学:2024年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504101654227695",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-10 19:37:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-11 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:第五届董事会第九次会议决议的公告",
+      "title_ch": "卫星化学:第五届董事会第九次会议决议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504101654227694",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002012",
+          "column_name": "延期披露定报公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-10 19:37:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-11 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于延期披露2025年第一季度报告的公告",
+      "title_ch": "卫星化学:关于延期披露2025年第一季度报告的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504101654227693",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001001",
+          "column_name": "回购预案"
+        },
+        {
+          "column_code": "001002007003009002001",
+          "column_name": "回购报告书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-10 19:37:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-11 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于回购公司股份方案的公告暨回购报告书",
+      "title_ch": "卫星化学:关于回购公司股份方案的公告暨回购报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504101654225646",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-10 19:33:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-11 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:股票交易异常波动公告",
+      "title_ch": "卫星化学:股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504071652635535",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-07 08:48:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-07 12:00:00",
+      "source_type": "324",
+      "title": "卫星化学:002648卫星化学投资者关系管理信息20250406",
+      "title_ch": "卫星化学:002648卫星化学投资者关系管理信息20250406",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503311649619707",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-31 17:25:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-01 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2025年第一季度业绩预告",
+      "title_ch": "卫星化学:2025年第一季度业绩预告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647777342",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 17:10:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "324",
+      "title": "卫星化学:002648卫星化学投资者关系管理信息20250325",
+      "title_ch": "卫星化学:002648卫星化学投资者关系管理信息20250325",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647776782",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 17:08:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "324",
+      "title": "卫星化学:002648卫星化学投资者关系管理信息20250325",
+      "title_ch": "卫星化学:002648卫星化学投资者关系管理信息20250325",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646909058",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:独立董事2024年度述职报告-冯连芳",
+      "title_ch": "卫星化学:独立董事2024年度述职报告-冯连芳",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908426",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于使用部分闲置自有资金进行现金管理的公告",
+      "title_ch": "卫星化学:关于使用部分闲置自有资金进行现金管理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908449",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:年度关联方资金占用专项审计报告",
+      "title_ch": "卫星化学:年度关联方资金占用专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908415",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:独立董事2024年度述职报告-费锦红(已届满离任)",
+      "title_ch": "卫星化学:独立董事2024年度述职报告-费锦红(已届满离任)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908441",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:董事会对独立董事独立性评估的专项意见",
+      "title_ch": "卫星化学:董事会对独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908409",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:独立董事2024年度述职报告-吴依",
+      "title_ch": "卫星化学:独立董事2024年度述职报告-吴依",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908432",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2024年度监事会工作报告",
+      "title_ch": "卫星化学:2024年度监事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646909064",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:独立董事2024年度述职报告-潘煜双(已届满离任)",
+      "title_ch": "卫星化学:独立董事2024年度述职报告-潘煜双(已届满离任)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908436",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002648%26fn%3D%E5%8D%AB%E6%98%9F%E5%8C%96%E5%AD%A6%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002648%26fn%3D%E5%8D%AB%E6%98%9F%E5%8C%96%E5%AD%A6%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2024年年度报告",
+      "title_ch": "卫星化学:2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908455",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于提取事业合伙人持股计划专项基金的公告",
+      "title_ch": "卫星化学:关于提取事业合伙人持股计划专项基金的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908456",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2024年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "卫星化学:2024年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646909066",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于2025年度日常关联交易预计的公告",
+      "title_ch": "卫星化学:关于2025年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908440",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:董事会审计委员会关于2024年度会计师事务所履行监督职责情况的报告",
+      "title_ch": "卫星化学:董事会审计委员会关于2024年度会计师事务所履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646909067",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:公司第五届董事会第一次独立董事专门会议决议",
+      "title_ch": "卫星化学:公司第五届董事会第一次独立董事专门会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908445",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:独立董事2024年度述职报告-高长有(已届满离任)",
+      "title_ch": "卫星化学:独立董事2024年度述职报告-高长有(已届满离任)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908406",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:独立董事2024年度述职报告-郭百涛",
+      "title_ch": "卫星化学:独立董事2024年度述职报告-郭百涛",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908453",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于开展外汇套期保值业务的公告",
+      "title_ch": "卫星化学:关于开展外汇套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908422",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于开展商品衍生品套期保值业务的可行性分析报告",
+      "title_ch": "卫星化学:关于开展商品衍生品套期保值业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646909060",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:独立董事2024年度述职报告-童建华",
+      "title_ch": "卫星化学:独立董事2024年度述职报告-童建华",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908448",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2024年年度审计报告",
+      "title_ch": "卫星化学:2024年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908418",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:未来三年(2025-2027年)股东回报规划",
+      "title_ch": "卫星化学:未来三年(2025-2027年)股东回报规划",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908443",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:市值管理制度",
+      "title_ch": "卫星化学:市值管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908410",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于开展外汇套期保值业务的可行性分析报告",
+      "title_ch": "卫星化学:关于开展外汇套期保值业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646909069",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:内部控制审计报告",
+      "title_ch": "卫星化学:内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908439",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:内部控制自我评价报告",
+      "title_ch": "卫星化学:内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646909068",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于2024年度会计师事务所履职情况的评估报告",
+      "title_ch": "卫星化学:关于2024年度会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908425",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:26:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2024年环境、社会及管治(ESG)报告",
+      "title_ch": "卫星化学:2024年环境、社会及管治(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646909065",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于对外担保额度预计的公告",
+      "title_ch": "卫星化学:关于对外担保额度预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646909072",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于开展商品衍生品套期保值业务的公告",
+      "title_ch": "卫星化学:关于开展商品衍生品套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908405",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于举行2024年度报告网上业绩说明会的公告",
+      "title_ch": "卫星化学:关于举行2024年度报告网上业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908419",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:年度股东大会通知",
+      "title_ch": "卫星化学:年度股东大会通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908428",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:董事会决议公告",
+      "title_ch": "卫星化学:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908412",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:监事会决议公告",
+      "title_ch": "卫星化学:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908431",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2024年年度报告摘要",
+      "title_ch": "卫星化学:2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646909070",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于2024年度利润分配方案的公告",
+      "title_ch": "卫星化学:关于2024年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503241646908454",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-24 18:25:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-25 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "卫星化学:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502251643486630",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-25 18:43:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-26 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:2024年度业绩快报",
+      "title_ch": "卫星化学:2024年度业绩快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412171641330366",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-17 16:42:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-18 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于2021年限制性股票激励计划预留部分第三个解除限售期解除限售股份上市流通的提示性公告",
+      "title_ch": "卫星化学:关于2021年限制性股票激励计划预留部分第三个解除限售期解除限售股份上市流通的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412091641229613",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-09 18:16:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-10 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:第五届监事会第五次会议决议的公告",
+      "title_ch": "卫星化学:第五届监事会第五次会议决议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412091641229617",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-09 18:16:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-10 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于2021年限制性股票激励计划预留部分第三期解除限售相关事项的法律意见书",
+      "title_ch": "卫星化学:关于2021年限制性股票激励计划预留部分第三期解除限售相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412091641229619",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-09 18:16:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-10 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:第五届董事会第七次会议决议的公告",
+      "title_ch": "卫星化学:第五届董事会第七次会议决议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412091641229636",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "18528162182858",
+          "market_code": "0",
+          "short_name": "卫星化学",
+          "stock_code": "002648"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-09 18:16:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-10 12:00:00",
+      "source_type": "331",
+      "title": "卫星化学:关于2021年限制性股票激励计划预留部分第三个解除限售期解除限售条件成就的公告",
+      "title_ch": "卫星化学:关于2021年限制性股票激励计划预留部分第三个解除限售期解除限售条件成就的公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 145,
+  "last_query_fetched": 145
+}

@@ -1,0 +1,92 @@
+.sp .page-heading, .sp-row, .sp-list header, .sp-list button, .sp-start {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+.sp .page-heading, .sp-row, .sp-start { flex-wrap:wrap; }
+.sp .page-heading { gap:16px; }
+.sp small, .sp-list header span { font-size:12px; color:var(--ink-muted); }
+.sp-layout { display:grid; grid-template-columns: minmax(280px, 27%) minmax(0, 1fr); gap:20px; align-items:start; }
+.sp-picker { min-width:0; position:sticky; top:94px; }
+.sp label.sp-select { display:none; }
+.sp-list {
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:12px;
+  overflow:auto;
+  max-height:calc(100vh - 116px);
+}
+.sp-list header { padding:11px 16px; background:#f7f9f8; border-bottom:1px solid var(--line); }
+.sp-list header h2 { font-size:15px; margin:0; }
+.sp .sp-list button {
+  font-size:14px;
+  text-align:left;
+  width:100%;
+  padding:13px 16px 13px 13px;
+  color:var(--ink);
+  border:0;
+  border-radius:0;
+  border-bottom:1px solid var(--line-light);
+  border-left:3px solid transparent;
+  font-weight:600;
+}
+.sp-list button:focus-visible { outline-offset:-3px; }
+.sp .sp-list button[aria-pressed="true"] { background:#e9f3ee; border-left-color:#21745a; color:#124632; }
+.sp-list button small { display:block; margin-top:2px; font-weight:400; }
+.sp-list button strong { font-weight:550; color:#13694f; white-space:nowrap; }
+.sp-list button .sp-negative { color:#a74537; }
+.sp-main { min-width:0; display:grid; grid-template-columns:minmax(0,1fr); gap:16px; }
+.sp .sp-main .fl-detail { padding:clamp(16px, 2vw, 25px); }
+.sp .sp-main .fl-detail h2 { margin:6px 0; }
+.sp-label { font-size:12px; color:var(--sky); font-weight:600; }
+.sp-research { font-size:12px; color:#596a62; background:#f1f4f2; border-radius:5px; padding:3px 9px; }
+.sp .sp-warning { padding:10px 14px; background:#fff1de; color:#904418; border-radius:7px; }
+.sp .sp-main p { margin:8px 0 14px; }
+.sp .sp-main p:last-child { margin-bottom:0; }
+.sp-forward { border-top:1px solid var(--line); padding-top:14px; }
+.sp .sp-main h3 { margin:0; font-size:16px; }
+.sp .sp-forward .fl-stats { border:0; margin:12px 0; padding:0; }
+.sp-start { background:#f2f7f4; font-size:13px; color:#49675a; padding:9px 13px; border-radius:7px; }
+.sp-start span:first-child { font-weight:550; color:var(--forest); }
+.sp-next { color:var(--ink-muted); padding-top:12px; font-size:13px; }
+.sp .sp-next button { border:none; padding:5px; font-size:inherit; color:var(--forest); text-decoration:underline; text-underline-offset:3px; }
+.sp .fl-plot svg > text { font-size:10px; }
+.sp-history svg > text[text-anchor="start"] { transform:translateX(-8px); }
+.sp-history svg > text[text-anchor="end"] { transform:translateX(8px); }
+/* Short series leave a half-period on each side. Center dates on those observations. */
+.sp-short .fl-plot svg > text { text-anchor:middle; }
+@media(max-width:480px) {
+  .sp-short .fl-plot svg > text[text-anchor="middle"] { display:none; }
+}
+.sp .sp-history h2 { margin:0 0 4px; font-size:19px; }
+.sp-history .fl-stats { margin-bottom:14px; }
+.sp .sp-ledger details { margin:8px 0; padding:8px 0; }
+.sp .sp-assumptions { display:block; margin-top:8px; line-height:1.6; }
+.sp-refit summary { cursor:pointer; font-weight:600; font-size:15px; color:var(--forest); }
+.sp-refit .sp-scroll { max-height:none; }
+.sp-refit .sp-scroll table { width:100%; }
+.sp-ledger input { padding:6px; max-width:130px; }
+.sp-scroll { max-height:330px; margin-top:10px; overflow:auto; }
+.sp-scroll table { border-collapse:separate; border-spacing:0; }
+.sp-scroll td,.sp-scroll th { text-align:right; padding:9px 12px; }
+.sp-scroll tr > :first-child { text-align:left; }
+@media(max-width:1040px) {
+  .sp-layout { grid-template-columns:minmax(0,1fr); gap:14px; }
+  .sp-picker { position:static; }
+  .sp label.sp-select { display:flex; gap:12px; }
+  .sp-select select { flex:1; color:var(--forest); font-weight:600; }
+  .sp-list { display:none; }
+}
+@media(max-width:600px) {
+  .sp .page-heading { gap:10px; margin-bottom:14px; }
+  .sp .page-heading h1 { margin:0 0 5px; font-size:25px; }
+  .sp .page-heading .sp-row { width:100%; }
+  .sp .sp-row { gap:6px 10px; }
+  .sp .sp-main .fl-detail { padding:14px; }
+  .sp .sp-main .fl-detail h2 { font-size:18px; }
+  .sp .sp-main h3 { font-size:15px; }
+  .sp-start { gap:4px; font-size:12px; }
+  .sp-next { font-size:12px; }
+  .sp .fl-stats { gap:10px 8px; }
+}

@@ -1,0 +1,5727 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610221830797096",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-22 15:41:27:342",
+      "eiTime": "2026-10-22 15:42:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-23 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于召开2026年第三季度业绩说明会的公告",
+      "title_ch": "上汽集团:上汽集团关于召开2026年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610071830185040",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-10-07 15:30:45:634",
+      "eiTime": "2026-10-07 15:31:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-08 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2026年9月份产销快报",
+      "title_ch": "上汽集团:上汽集团2026年9月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609111829265887",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-11 15:34:46:400",
+      "eiTime": "2026-09-11 15:33:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-11 12:00:00",
+      "source_type": "311",
+      "title": "上汽集团:2026年4-8月投资者关系活动记录表",
+      "title_ch": "上汽集团:2026年4-8月投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609011828883089",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-09-01 17:02:34:340",
+      "eiTime": "2026-09-01 17:03:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2026年8月份产销快报",
+      "title_ch": "上汽集团:上汽集团2026年8月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828628870",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-28 17:03:32:336",
+      "eiTime": "2026-08-28 17:04:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于上海汽车集团财务有限责任公司2026年半年度风险评估报告",
+      "title_ch": "上汽集团:上汽集团关于上海汽车集团财务有限责任公司2026年半年度风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828628877",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-28 17:03:25:358",
+      "eiTime": "2026-08-28 17:04:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团内幕信息知情人登记管理制度",
+      "title_ch": "上汽集团:上汽集团内幕信息知情人登记管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828628875",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-28 17:03:24:421",
+      "eiTime": "2026-08-28 17:04:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2026年半年度报告摘要",
+      "title_ch": "上汽集团:上汽集团2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828628874",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-28 17:03:24:588",
+      "eiTime": "2026-08-28 17:04:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团信息披露暂缓与豁免管理制度",
+      "title_ch": "上汽集团:上汽集团信息披露暂缓与豁免管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828628873",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-28 17:03:24:608",
+      "eiTime": "2026-08-28 17:03:49:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600104%26fn%3D%E4%B8%8A%E6%B1%BD%E9%9B%86%E5%9B%A2%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600104%26fn%3D%E4%B8%8A%E6%B1%BD%E9%9B%86%E5%9B%A2%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2026年半年度报告",
+      "title_ch": "上汽集团:上汽集团2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828628871",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-28 17:03:24:587",
+      "eiTime": "2026-08-28 17:04:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团董事会秘书工作制度",
+      "title_ch": "上汽集团:上汽集团董事会秘书工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828628872",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-28 17:03:24:587",
+      "eiTime": "2026-08-28 17:04:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团投资者关系管理制度",
+      "title_ch": "上汽集团:上汽集团投资者关系管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828628876",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-28 17:03:24:307",
+      "eiTime": "2026-08-28 17:03:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团重大信息内部报告制度",
+      "title_ch": "上汽集团:上汽集团重大信息内部报告制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828628865",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-28 17:03:22:406",
+      "eiTime": "2026-08-28 17:03:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团信息披露事务管理制度",
+      "title_ch": "上汽集团:上汽集团信息披露事务管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828628866",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-28 17:03:22:380",
+      "eiTime": "2026-08-28 17:04:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团九届十二次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团九届十二次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608281828628867",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-08-28 17:03:22:368",
+      "eiTime": "2026-08-28 17:04:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团董事会授权管理办法",
+      "title_ch": "上汽集团:上汽集团董事会授权管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608231828341119",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-23 15:30:55:496",
+      "eiTime": "2026-08-23 15:31:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-24 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "上汽集团:上汽集团关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608021827567869",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-08-02 15:30:44:513",
+      "eiTime": "2026-08-02 15:31:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-03 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2026年7月份产销快报",
+      "title_ch": "上汽集团:上汽集团2026年7月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607311827532529",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-07-31 18:14:05:404",
+      "eiTime": "2026-07-31 18:14:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-01 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年年度权益分派实施公告",
+      "title_ch": "上汽集团:上汽集团2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607311827532527",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-07-31 18:13:55:425",
+      "eiTime": "2026-07-31 18:14:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-01 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:国泰海通证券股份有限公司关于上海汽车集团股份有限公司差异化分红事项的专项核查意见",
+      "title_ch": "上汽集团:国泰海通证券股份有限公司关于上海汽车集团股份有限公司差异化分红事项的专项核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607201827135325",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-20 12:10:55:507",
+      "eiTime": "2026-07-20 12:12:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-20 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于收到控股股东承诺函的公告",
+      "title_ch": "上汽集团:上汽集团关于收到控股股东承诺函的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607081826815291",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-07-08 16:33:43:263",
+      "eiTime": "2026-07-08 16:34:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-09 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团九届十一次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团九届十一次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607011826630763",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-07-01 16:07:22:354",
+      "eiTime": "2026-07-01 16:08:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2026年6月份产销快报",
+      "title_ch": "上汽集团:上汽集团2026年6月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606291826540489",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-06-29 17:26:51:388",
+      "eiTime": "2026-06-29 17:27:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于子公司参与上海尚颀尚成二号私募投资基金合伙企业(有限合伙)扩募的公告",
+      "title_ch": "上汽集团:上汽集团关于子公司参与上海尚颀尚成二号私募投资基金合伙企业(有限合伙)扩募的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824695659",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-26 18:13:20:656",
+      "eiTime": "2026-06-26 18:14:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:中豪(上海)律师事务所关于上海汽车集团股份有限公司2025年年度股东会的法律意见书",
+      "title_ch": "上汽集团:中豪(上海)律师事务所关于上海汽车集团股份有限公司2025年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824695656",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-06-26 18:13:20:583",
+      "eiTime": "2026-06-26 18:14:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年年度股东会决议公告",
+      "title_ch": "上汽集团:上汽集团2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606171823630711",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-06-17 15:51:14:322",
+      "eiTime": "2026-06-17 15:51:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-18 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年年度股东会资料",
+      "title_ch": "上汽集团:上汽集团2025年年度股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823291628",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-06-05 17:24:52:752",
+      "eiTime": "2026-06-05 16:25:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于环球车享汽车租赁有限公司增资暨关联交易的公告",
+      "title_ch": "上汽集团:上汽集团关于环球车享汽车租赁有限公司增资暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823291629",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-05 17:25:14:808",
+      "eiTime": "2026-06-05 16:25:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团九届十次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团九届十次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606011823124908",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-06-01 15:59:26:346",
+      "eiTime": "2026-06-01 16:00:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2026年5月份产销快报",
+      "title_ch": "上汽集团:上汽集团2026年5月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605151822345006",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-15 15:52:54:278",
+      "eiTime": "2026-05-15 15:54:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-16 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团九届九次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团九届九次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605051821969536",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-05-05 15:30:51:486",
+      "eiTime": "2026-05-05 15:31:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-06 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2026年4月份产销快报",
+      "title_ch": "上汽集团:上汽集团2026年4月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821750451",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-29 17:25:08:369",
+      "eiTime": "2026-04-29 17:26:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团九届八次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团九届八次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821750424",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "2026-04-29 17:25:00:825",
+      "eiTime": "2026-04-29 17:26:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于参与设立的创业投资基金变更完成基金备案的公告",
+      "title_ch": "上汽集团:上汽集团关于参与设立的创业投资基金变更完成基金备案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821750423",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-29 17:25:00:778",
+      "eiTime": "2026-04-29 17:25:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于召开2025年年度股东会的通知",
+      "title_ch": "上汽集团:上汽集团关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821750415",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-29 17:25:00:824",
+      "eiTime": "2026-04-29 17:25:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2026年第一季度报告",
+      "title_ch": "上汽集团:上汽集团2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821750421",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 17:25:00:778",
+      "eiTime": "2026-04-29 17:26:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于公司会计政策变更的公告",
+      "title_ch": "上汽集团:上汽集团关于公司会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821114748",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-10 15:33:00:647",
+      "eiTime": "2026-04-10 15:32:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-10 12:00:00",
+      "source_type": "311",
+      "title": "上汽集团:2026年1-3月投资者关系活动记录表",
+      "title_ch": "上汽集团:2026年1-3月投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604021820979650",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-04-02 15:32:47:428",
+      "eiTime": "2026-04-02 15:33:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-03 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2026年3月份产销快报",
+      "title_ch": "上汽集团:上汽集团2026年3月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954361",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-01 17:56:01:906",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年度估值提升计划实施情况及2026年度估值提升计划",
+      "title_ch": "上汽集团:上汽集团2025年度估值提升计划实施情况及2026年度估值提升计划",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954374",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-01 17:56:01:895",
+      "eiTime": "2026-04-01 17:58:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:2025年度独立董事述职报告(陈乃蔚)",
+      "title_ch": "上汽集团:2025年度独立董事述职报告(陈乃蔚)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954369",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-01 17:56:01:906",
+      "eiTime": "2026-04-01 17:58:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:会计师事务所对公司控股股东及其他关联方资金占用情况的专项说明",
+      "title_ch": "上汽集团:会计师事务所对公司控股股东及其他关联方资金占用情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954376",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-01 17:56:01:906",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团董事、高级管理人员薪酬管理制度",
+      "title_ch": "上汽集团:上汽集团董事、高级管理人员薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954372",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-01 17:56:01:914",
+      "eiTime": "2026-04-01 17:58:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:2025年度独立董事述职报告(孙铮)",
+      "title_ch": "上汽集团:2025年度独立董事述职报告(孙铮)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954378",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-01 17:56:01:906",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于会计师事务所2025年度履职情况评估报告",
+      "title_ch": "上汽集团:上汽集团关于会计师事务所2025年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954363",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-01 17:56:01:895",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于续聘会计师事务所的公告",
+      "title_ch": "上汽集团:上汽集团关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954354",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:708",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团董事、高级管理人员离职管理制度",
+      "title_ch": "上汽集团:上汽集团董事、高级管理人员离职管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954366",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:627",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于2026年度开展衍生品交易业务的公告",
+      "title_ch": "上汽集团:上汽集团关于2026年度开展衍生品交易业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954380",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:708",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团董事会审计委员会2025年度对会计师事务所履行监督职责情况报告",
+      "title_ch": "上汽集团:上汽集团董事会审计委员会2025年度对会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954379",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:707",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于利润分配方案的公告",
+      "title_ch": "上汽集团:上汽集团关于利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954362",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:627",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团董事会关于2025年度独立董事独立性情况的专项意见",
+      "title_ch": "上汽集团:上汽集团董事会关于2025年度独立董事独立性情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954364",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011099",
+          "column_name": "其他担保公告"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:423",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于子公司2026年度担保事项的公告",
+      "title_ch": "上汽集团:上汽集团关于子公司2026年度担保事项的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954377",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:626",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_ch": "上汽集团:上汽集团关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954353",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:699",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于计提资产减值准备的公告",
+      "title_ch": "上汽集团:上汽集团关于计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954360",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:456",
+      "eiTime": "2026-04-01 17:55:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于上海汽车集团财务有限责任公司2025年年度风险评估报告",
+      "title_ch": "上汽集团:上汽集团关于上海汽车集团财务有限责任公司2025年年度风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954381",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:707",
+      "eiTime": "2026-04-01 17:55:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司2025年度内部控制评价报告",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954367",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:704",
+      "eiTime": "2026-04-01 17:55:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团董事会审计委员会2025年度履职情况报告",
+      "title_ch": "上汽集团:上汽集团董事会审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954355",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:455",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年年度报告摘要",
+      "title_ch": "上汽集团:上汽集团2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954375",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:703",
+      "eiTime": "2026-04-01 17:58:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年内部控制审计报告",
+      "title_ch": "上汽集团:上汽集团2025年内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954368",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:708",
+      "eiTime": "2026-04-01 17:58:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:2025年度独立董事述职报告(宋晓燕)",
+      "title_ch": "上汽集团:2025年度独立董事述职报告(宋晓燕)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954357",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:440",
+      "eiTime": "2026-04-01 17:58:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:会计师事务所涉及财务公司关联交易的存贷款等金融业务情况的专项说明",
+      "title_ch": "上汽集团:会计师事务所涉及财务公司关联交易的存贷款等金融业务情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954370",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:440",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年度环境、社会和公司治理报告摘要",
+      "title_ch": "上汽集团:上汽集团2025年度环境、社会和公司治理报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954371",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:423",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于上汽安吉物流股份有限公司为南京港江盛汽车码头有限公司提供委托贷款的公告",
+      "title_ch": "上汽集团:上汽集团关于上汽安吉物流股份有限公司为南京港江盛汽车码头有限公司提供委托贷款的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954382",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:709",
+      "eiTime": "2026-04-01 17:56:10:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600104%26fn%3D%E4%B8%8A%E6%B1%BD%E9%9B%86%E5%9B%A2%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600104%26fn%3D%E4%B8%8A%E6%B1%BD%E9%9B%86%E5%9B%A2%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年年度报告",
+      "title_ch": "上汽集团:上汽集团2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954383",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:622",
+      "eiTime": "2026-04-01 17:55:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于续签日常关联交易框架协议并预计2026年下半年和2027年上半年日常关联交易金额的公告",
+      "title_ch": "上汽集团:上汽集团关于续签日常关联交易框架协议并预计2026年下半年和2027年上半年日常关联交易金额的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954373",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:708",
+      "eiTime": "2026-04-01 17:56:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年财务报表及审计报告",
+      "title_ch": "上汽集团:上汽集团2025年财务报表及审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954358",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:708",
+      "eiTime": "2026-04-01 17:56:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团九届七次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团九届七次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820954359",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-01 17:55:54:626",
+      "eiTime": "2026-04-01 17:58:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司2025年度环境、社会和公司治理报告",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司2025年度环境、社会和公司治理报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603311820915981",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "2026-03-31 16:58:00:812",
+      "eiTime": "2026-03-31 16:58:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-01 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于参与设立的创业投资基金变更公告",
+      "title_ch": "上汽集团:上汽集团关于参与设立的创业投资基金变更公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603311820915982",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-31 16:58:00:824",
+      "eiTime": "2026-03-31 16:58:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-01 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于子公司参与设立股权投资基金的后续进展暨完成基金备案的公告",
+      "title_ch": "上汽集团:上汽集团关于子公司参与设立股权投资基金的后续进展暨完成基金备案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603251820742294",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-25 16:29:36:371",
+      "eiTime": "2026-03-25 16:30:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-26 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于召开2025年年度业绩说明会的公告",
+      "title_ch": "上汽集团:上汽集团关于召开2025年年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603011820159353",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-03-01 16:52:00:960",
+      "eiTime": "2026-03-01 16:53:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2026年2月份产销快报",
+      "title_ch": "上汽集团:上汽集团2026年2月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602131819920501",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "2026-02-13 16:15:51:280",
+      "eiTime": "2026-02-13 16:16:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-14 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于子公司投资设立上海尚颀尚成二号私募投资基金合伙企业(有限合伙)的公告",
+      "title_ch": "上汽集团:上汽集团关于子公司投资设立上海尚颀尚成二号私募投资基金合伙企业(有限合伙)的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602021819329942",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-02-02 15:32:28:468",
+      "eiTime": "2026-02-02 15:33:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-03 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2026年1月份产销快报",
+      "title_ch": "上汽集团:上汽集团2026年1月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601151817047289",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "2026-01-15 15:32:42:428",
+      "eiTime": "2026-01-15 15:33:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-16 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年度业绩预告",
+      "title_ch": "上汽集团:上汽集团2025年度业绩预告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601091816878876",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-01-09 15:57:24:609",
+      "eiTime": "2026-01-09 15:58:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-10 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团九届六次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团九届六次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601061816113649",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "2026-01-06 17:15:53:374",
+      "eiTime": "2026-01-06 17:17:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-07 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于子公司参与设立股权投资基金的后续进展暨完成基金备案的公告",
+      "title_ch": "上汽集团:上汽集团关于子公司参与设立股权投资基金的后续进展暨完成基金备案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601041814691532",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-01-04 15:31:26:559",
+      "eiTime": "2026-01-04 15:32:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-05 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年12月份产销快报",
+      "title_ch": "上汽集团:上汽集团2025年12月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811351935",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-30 17:23:43:309",
+      "eiTime": "2025-12-30 17:24:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:中豪(上海)律师事务所关于上海汽车集团股份有限公司2025年第二次临时股东会的法律意见书",
+      "title_ch": "上汽集团:中豪(上海)律师事务所关于上海汽车集团股份有限公司2025年第二次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811351938",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-30 17:23:43:293",
+      "eiTime": "2025-12-30 17:24:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年第二次临时股东会决议公告",
+      "title_ch": "上汽集团:上汽集团2025年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512231806568637",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "2025-12-23 17:52:55:499",
+      "eiTime": "2025-12-23 17:53:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-24 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于参与设立的上海元界智能科技股权投资基金合伙企业(有限合伙)的变更公告",
+      "title_ch": "上汽集团:上汽集团关于参与设立的上海元界智能科技股权投资基金合伙企业(有限合伙)的变更公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512221805847296",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-12-22 16:49:11:299",
+      "eiTime": "2025-12-22 16:49:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-23 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年第二次临时股东会资料",
+      "title_ch": "上汽集团:上汽集团2025年第二次临时股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512191803773270",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-12-19 15:33:03:681",
+      "eiTime": "2025-12-19 15:32:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-19 12:00:00",
+      "source_type": "311",
+      "title": "上汽集团:2025年9-12月投资者关系活动记录表",
+      "title_ch": "上汽集团:2025年9-12月投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121798968925",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-12 15:53:24:451",
+      "eiTime": "2025-12-12 15:53:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团九届五次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团九届五次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121798968926",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-12-12 15:53:24:407",
+      "eiTime": "2025-12-12 15:53:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于召开2025年第二次临时股东会的通知",
+      "title_ch": "上汽集团:上汽集团关于召开2025年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121798968924",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-12-12 15:53:24:407",
+      "eiTime": "2025-12-12 15:53:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于预计2026年上半年日常关联交易金额的公告",
+      "title_ch": "上汽集团:上汽集团关于预计2026年上半年日常关联交易金额的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512011791905746",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-12-01 17:12:02:404",
+      "eiTime": "2025-12-01 17:12:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年11月份产销快报",
+      "title_ch": "上汽集团:上汽集团2025年11月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512011791905748",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-01 17:12:02:377",
+      "eiTime": "2025-12-01 17:12:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于子公司投资设立宁波甬元隽昇股权投资合伙企业(有限合伙)的公告",
+      "title_ch": "上汽集团:上汽集团关于子公司投资设立宁波甬元隽昇股权投资合伙企业(有限合伙)的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511021773757313",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-11-02 15:31:25:557",
+      "eiTime": "2025-11-02 15:32:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-03 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年10月份产销快报",
+      "title_ch": "上汽集团:上汽集团2025年10月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771917742",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-30 16:26:22:415",
+      "eiTime": "2025-10-30 16:26:58:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600104%26fn%3D%E4%B8%8A%E6%B1%BD%E9%9B%86%E5%9B%A2%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600104%26fn%3D%E4%B8%8A%E6%B1%BD%E9%9B%86%E5%9B%A2%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年第三季度报告",
+      "title_ch": "上汽集团:上汽集团2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771917736",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-30 16:26:22:375",
+      "eiTime": "2025-10-30 16:27:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于计提资产减值准备的公告",
+      "title_ch": "上汽集团:上汽集团关于计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771917739",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 16:26:22:382",
+      "eiTime": "2025-10-30 16:27:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司内部审计制度",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司内部审计制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771917740",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-30 16:26:22:376",
+      "eiTime": "2025-10-30 16:27:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团九届四次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团九届四次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510231767533489",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-23 16:02:37:385",
+      "eiTime": "2025-10-23 16:03:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-24 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "上汽集团:上汽集团关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763266240",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-10-16 17:35:48:695",
+      "eiTime": "2025-10-16 17:36:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年第一次临时股东会决议公告",
+      "title_ch": "上汽集团:上汽集团2025年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763266239",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-10-16 17:35:48:477",
+      "eiTime": "2025-10-16 17:36:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-17 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:中豪(上海)律师事务所关于上海汽车集团股份有限公司2025年第一次临时股东会的法律意见书",
+      "title_ch": "上汽集团:中豪(上海)律师事务所关于上海汽车集团股份有限公司2025年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510091758914324",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-10-09 15:52:36:420",
+      "eiTime": "2025-10-09 15:53:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-10 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年第一次临时股东会资料",
+      "title_ch": "上汽集团:上汽集团2025年第一次临时股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510081758293536",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-10-08 15:32:24:312",
+      "eiTime": "2025-10-08 15:33:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-09 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年9月份产销快报",
+      "title_ch": "上汽集团:上汽集团2025年9月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509301753436849",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006006",
+          "column_name": "借贷"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-09-30 16:23:53:368",
+      "eiTime": "2025-09-30 16:24:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-01 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于在招商银行开展存贷款等业务暨关联交易的公告",
+      "title_ch": "上汽集团:上汽集团关于在招商银行开展存贷款等业务暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509301753436848",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-09-30 16:23:53:369",
+      "eiTime": "2025-09-30 16:24:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-01 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于召开2025年第一次临时股东会的通知",
+      "title_ch": "上汽集团:上汽集团关于召开2025年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509301753436846",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-30 16:23:53:345",
+      "eiTime": "2025-09-30 16:25:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-01 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团九届三次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团九届三次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509301753436847",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-09-30 16:23:53:182",
+      "eiTime": "2025-09-30 16:24:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-01 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于子公司动力新科与相关方联合出资参与上汽红岩重整暨关联交易的公告",
+      "title_ch": "上汽集团:上汽集团关于子公司动力新科与相关方联合出资参与上汽红岩重整暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509121742350123",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-12 15:33:33:408",
+      "eiTime": "2025-09-12 15:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-12 12:00:00",
+      "source_type": "311",
+      "title": "上汽集团:2025年6-8月投资者关系活动记录表",
+      "title_ch": "上汽集团:2025年6-8月投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509011737676725",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-09-01 16:27:12:270",
+      "eiTime": "2025-09-01 16:28:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年8月份产销快报",
+      "title_ch": "上汽集团:上汽集团2025年8月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736030871",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-28 17:22:32:284",
+      "eiTime": "2025-08-28 17:23:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于计提资产减值准备的公告",
+      "title_ch": "上汽集团:上汽集团关于计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736030875",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        }
+      ],
+      "display_time": "2025-08-28 17:22:32:263",
+      "eiTime": "2025-08-28 17:23:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于实施回购股份注销暨股份变动的公告",
+      "title_ch": "上汽集团:上汽集团关于实施回购股份注销暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736030874",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-28 17:22:32:250",
+      "eiTime": "2025-08-28 17:23:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年半年度报告摘要",
+      "title_ch": "上汽集团:上汽集团2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736030873",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-28 17:22:32:248",
+      "eiTime": "2025-08-28 17:23:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于上海汽车集团财务有限责任公司2025年半年度风险评估报告",
+      "title_ch": "上汽集团:上汽集团关于上海汽车集团财务有限责任公司2025年半年度风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736030870",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-28 17:22:32:244",
+      "eiTime": "2025-08-28 17:23:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团九届二次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团九届二次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736030869",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-28 17:22:32:232",
+      "eiTime": "2025-08-28 17:22:59:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600104%26fn%3D%E4%B8%8A%E6%B1%BD%E9%9B%86%E5%9B%A2%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600104%26fn%3D%E4%B8%8A%E6%B1%BD%E9%9B%86%E5%9B%A2%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年半年度报告",
+      "title_ch": "上汽集团:上汽集团2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736030872",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-08-28 17:22:32:239",
+      "eiTime": "2025-08-28 17:22:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司章程",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508211731679015",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-21 15:31:12:463",
+      "eiTime": "2025-08-21 15:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-22 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "上汽集团:上汽集团关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508031720736988",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-08-03 15:31:44:506",
+      "eiTime": "2025-08-03 15:32:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-04 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年7月份产销快报",
+      "title_ch": "上汽集团:上汽集团2025年7月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507231714244554",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-07-23 17:59:30:411",
+      "eiTime": "2025-07-23 17:59:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-24 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年年度权益分派实施公告",
+      "title_ch": "上汽集团:上汽集团2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507231714244555",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2025-07-23 17:59:30:405",
+      "eiTime": "2025-07-23 18:00:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-24 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:国泰海通证券股份有限公司关于上海汽车集团股份有限公司差异化分红事项的专项核查意见",
+      "title_ch": "上汽集团:国泰海通证券股份有限公司关于上海汽车集团股份有限公司差异化分红事项的专项核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507011701049155",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-07-01 18:03:17:229",
+      "eiTime": "2025-07-01 18:03:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年6月份产销快报",
+      "title_ch": "上汽集团:上汽集团2025年6月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698739394",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-06-27 21:46:46:337",
+      "eiTime": "2025-06-27 21:47:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年年度股东大会决议公告",
+      "title_ch": "上汽集团:上汽集团2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698739395",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-06-27 21:46:46:351",
+      "eiTime": "2025-06-27 21:47:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团九届一次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团九届一次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698739397",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "2025-06-27 21:46:46:309",
+      "eiTime": "2025-06-27 21:47:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于注销回购股份并减少注册资本通知债权人的公告",
+      "title_ch": "上汽集团:上汽集团关于注销回购股份并减少注册资本通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698739396",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-06-27 21:46:46:214",
+      "eiTime": "2025-06-27 21:47:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:中豪(上海)律师事务所关于上海汽车集团股份有限公司2024年年度股东会的法律意见书",
+      "title_ch": "上汽集团:中豪(上海)律师事务所关于上海汽车集团股份有限公司2024年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506181693235583",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-18 17:23:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-19 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年年度股东大会资料",
+      "title_ch": "上汽集团:上汽集团2024年年度股东大会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506061685871837",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-06 15:32:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-07 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于职工代表董事选举结果的公告",
+      "title_ch": "上汽集团:上汽集团关于职工代表董事选举结果的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528443",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年5月份产销快报",
+      "title_ch": "上汽集团:上汽集团2025年5月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506021683528441",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-02 15:32:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:《上海汽车集团股份有限公司章程》修订对照表",
+      "title_ch": "上汽集团:《上海汽车集团股份有限公司章程》修订对照表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681858062",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司董事会审计委员会工作细则",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司董事会审计委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681856553",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:30:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:独立董事提名人声明与承诺",
+      "title_ch": "上汽集团:独立董事提名人声明与承诺",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681856550",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司募集资金管理制度",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司募集资金管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681856548",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司独立董事工作制度",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司独立董事工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681856551",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于召开2024年年度股东大会的通知",
+      "title_ch": "上汽集团:上汽集团关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681858057",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司董事会议事规则",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司董事会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681856547",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司董事会战略与ESG可持续发展委员会工作细则",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司董事会战略与ESG可持续发展委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681856552",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司股东会议事规则",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司股东会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681856546",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:30:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:独立董事候选人声明与承诺(孙铮)",
+      "title_ch": "上汽集团:独立董事候选人声明与承诺(孙铮)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681856544",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于修订《公司章程》并相应修订《公司股东大会议事规则》《公司董事会议事规则》的公告",
+      "title_ch": "上汽集团:上汽集团关于修订《公司章程》并相应修订《公司股东大会议事规则》《公司董事会议事规则》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681856555",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:30:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:独立董事候选人声明与承诺(宋晓燕)",
+      "title_ch": "上汽集团:独立董事候选人声明与承诺(宋晓燕)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681856549",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:30:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:独立董事候选人声明与承诺(陈乃蔚)",
+      "title_ch": "上汽集团:独立董事候选人声明与承诺(陈乃蔚)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681856556",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司章程",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681858059",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司独立董事专门会议工作细则",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司独立董事专门会议工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681858061",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司关联交易管理制度",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司关联交易管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681858058",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团八届二十一次监事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团八届二十一次监事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681856554",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司董事会提名、薪酬与考核委员会工作细则",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司董事会提名、薪酬与考核委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681858060",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团八届二十九次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团八届二十九次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681856545",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        },
+        {
+          "column_code": "001002007003009001002",
+          "column_name": "回购方案修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 17:27:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于注销回购股份、减少注册资本并相应修订《公司章程》的公告",
+      "title_ch": "上汽集团:上汽集团关于注销回购股份、减少注册资本并相应修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505231677747102",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-23 15:32:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-23 12:00:00",
+      "source_type": "311",
+      "title": "上汽集团:2025年1-5月投资者关系活动记录表",
+      "title_ch": "上汽集团:2025年1-5月投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505051667810032",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-05 15:33:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-06 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年4月份产销快报",
+      "title_ch": "上汽集团:上汽集团2025年4月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548304",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于会计师事务所2024年度履职情况评估报告",
+      "title_ch": "上汽集团:上汽集团关于会计师事务所2024年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548276",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于2025年度开展衍生品交易业务的公告",
+      "title_ch": "上汽集团:上汽集团关于2025年度开展衍生品交易业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548274",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年度估值提升计划",
+      "title_ch": "上汽集团:上汽集团2025年度估值提升计划",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548282",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于公司会计政策变更的公告",
+      "title_ch": "上汽集团:上汽集团关于公司会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548284",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年度内部控制评价报告",
+      "title_ch": "上汽集团:上汽集团2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548287",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于预计2025年度日常关联交易金额的公告",
+      "title_ch": "上汽集团:上汽集团关于预计2025年度日常关联交易金额的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548277",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团董事会审计委员会2024年度履职情况报告",
+      "title_ch": "上汽集团:上汽集团董事会审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548286",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011099",
+          "column_name": "其他担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于子公司2025年度担保事项的公告",
+      "title_ch": "上汽集团:上汽集团关于子公司2025年度担保事项的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548280",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:10:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:会计师事务所涉及财务公司关联交易的存贷款等金融业务情况的专项说明",
+      "title_ch": "上汽集团:会计师事务所涉及财务公司关联交易的存贷款等金融业务情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548292",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年年度报告摘要",
+      "title_ch": "上汽集团:上汽集团2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548278",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:53:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600104%26fn%3D%E4%B8%8A%E6%B1%BD%E9%9B%86%E5%9B%A2%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600104%26fn%3D%E4%B8%8A%E6%B1%BD%E9%9B%86%E5%9B%A2%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年年度报告",
+      "title_ch": "上汽集团:上汽集团2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548299",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于利润分配方案的公告",
+      "title_ch": "上汽集团:上汽集团关于利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548293",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_ch": "上汽集团:上汽集团关于开展外汇衍生品交易业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548288",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年度独立董事述职报告(孙铮)",
+      "title_ch": "上汽集团:上汽集团2024年度独立董事述职报告(孙铮)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548275",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年度环境、社会和公司治理报告",
+      "title_ch": "上汽集团:上汽集团2024年度环境、社会和公司治理报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548285",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于计提资产减值准备的公告",
+      "title_ch": "上汽集团:上汽集团关于计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548273",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团八届二十次监事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团八届二十次监事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548290",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团董事会关于2024年度独立董事独立性情况的专项意见",
+      "title_ch": "上汽集团:上汽集团董事会关于2024年度独立董事独立性情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548296",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于续聘会计师事务所的公告",
+      "title_ch": "上汽集团:上汽集团关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548300",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于上海汽车集团财务有限责任公司2024年年度风险评估报告",
+      "title_ch": "上汽集团:上汽集团关于上海汽车集团财务有限责任公司2024年年度风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548294",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:10:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年度营业收入扣除情况专项报告",
+      "title_ch": "上汽集团:上汽集团2024年度营业收入扣除情况专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548291",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年度独立董事述职报告(陈乃蔚)",
+      "title_ch": "上汽集团:上汽集团2024年度独立董事述职报告(陈乃蔚)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548295",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团董事会审计委员会2024年度对会计师事务所履行监督职责情况报告",
+      "title_ch": "上汽集团:上汽集团董事会审计委员会2024年度对会计师事务所履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548279",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团八届二十八次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团八届二十八次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548283",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:10:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年度内部控制审计报告",
+      "title_ch": "上汽集团:上汽集团2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548301",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年财务报表及审计报告",
+      "title_ch": "上汽集团:上汽集团2024年财务报表及审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548289",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年第一季度报告",
+      "title_ch": "上汽集团:上汽集团2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548298",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年度独立董事述职报告(曾赛星)",
+      "title_ch": "上汽集团:上汽集团2024年度独立董事述职报告(曾赛星)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548297",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006002",
+          "column_name": "获得补贴（资助）"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:08:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于子公司2025年度提供财务资助事项的公告",
+      "title_ch": "上汽集团:上汽集团关于子公司2025年度提供财务资助事项的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664548281",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:10:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:会计师事务所对公司控股股东及其他关联方资金占用情况的专项说明",
+      "title_ch": "上汽集团:会计师事务所对公司控股股东及其他关联方资金占用情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504221660482245",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-22 15:32:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-23 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_ch": "上汽集团:上汽集团关于召开2024年度暨2025年第一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504081653106029",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-08 08:49:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上海汽车集团股份有限公司2025年第一季度主要经营情况的公告",
+      "title_ch": "上汽集团:上海汽车集团股份有限公司2025年第一季度主要经营情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504011649914824",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-01 16:47:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年3月份产销快报",
+      "title_ch": "上汽集团:上汽集团2025年3月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504011649914823",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-01 16:48:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于公司参与设立的创业投资基金拟变更基金管理人的公告",
+      "title_ch": "上汽集团:上汽集团关于公司参与设立的创业投资基金拟变更基金管理人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504011649914825",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-01 16:47:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于公司参与设立的创业投资基金拟变更普通合伙人与基金管理人的公告",
+      "title_ch": "上汽集团:上汽集团关于公司参与设立的创业投资基金拟变更普通合伙人与基金管理人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503021643655050",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-02 15:31:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-03 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年2月份产销快报",
+      "title_ch": "上汽集团:上汽集团2025年2月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502041642769634",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-04 15:32:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-05 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2025年1月份产销快报",
+      "title_ch": "上汽集团:上汽集团2025年1月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501241642523251",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-24 17:23:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-25 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于合营企业计提资产减值准备的公告",
+      "title_ch": "上汽集团:上汽集团关于合营企业计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501241642523252",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-24 17:23:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-25 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年度业绩预告",
+      "title_ch": "上汽集团:上汽集团2024年度业绩预告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501011641501405",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-01 15:32:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-02 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年12月份产销快报",
+      "title_ch": "上汽集团:上汽集团2024年12月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412191641360582",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-19 15:52:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-20 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团八届二十六次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团八届二十六次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412021641142890",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-02 18:09:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-03 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年11月份产销快报",
+      "title_ch": "上汽集团:上汽集团2024年11月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411131640858633",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-13 16:53:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-14 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团股票交易异常波动公告",
+      "title_ch": "上汽集团:上汽集团股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411131640858632",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-13 16:56:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-14 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:控股股东关于《上海汽车集团股份有限公司股票交易异常波动征询函》的回函",
+      "title_ch": "上汽集团:控股股东关于《上海汽车集团股份有限公司股票交易异常波动征询函》的回函",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411081640783752",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-08 15:33:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-09 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年10月份产销快报",
+      "title_ch": "上汽集团:上汽集团2024年10月份产销快报",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640593792",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 15:32:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团八届十八次监事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团八届十八次监事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640593780",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 15:32:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团八届二十五次董事会会议决议公告",
+      "title_ch": "上汽集团:上汽集团八届二十五次董事会会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640593806",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 15:32:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团2024年第三季度报告",
+      "title_ch": "上汽集团:上汽集团2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410251640501899",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-25 15:31:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-26 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于职工代表监事辞职的公告",
+      "title_ch": "上汽集团:上汽集团关于职工代表监事辞职的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410231640434704",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "37445741569883",
+          "market_code": "1",
+          "short_name": "上汽集团",
+          "stock_code": "600104"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-23 15:31:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-24 12:00:00",
+      "source_type": "31",
+      "title": "上汽集团:上汽集团关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "上汽集团:上汽集团关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 194,
+  "last_query_fetched": 194
+}

@@ -98,7 +98,6 @@ class TestCatalog:
             "hk_quality_book",
             "cn_quality_book",
             "theme_rotation",
-            "cn_etf_rotation",
             "closeloop",
         }
         ma = {p["name"]: p["value"] for p in by_id["ma_crossover"]["parameters"]}
@@ -118,8 +117,6 @@ class TestCatalog:
         assert by_id["hk_quality_book"]["book_id"] == "hk"
         assert by_id["theme_rotation"]["markets"] == ["hk"]
         assert by_id["theme_rotation"]["book_id"] == "hk_theme"
-        assert by_id["cn_etf_rotation"]["markets"] == ["cn"]
-        assert by_id["cn_etf_rotation"]["book_id"] == "cn_etf"
         assert by_id["cn_quality_book"]["markets"] == ["cn"]
         assert by_id["cn_quality_book"]["book_id"] == "cn"
         assert by_id["closeloop"]["book_id"] == "cl"
@@ -134,7 +131,6 @@ class TestCatalog:
             "hk_quality_book",
             "cn_quality_book",
             "theme_rotation",
-            "cn_etf_rotation",
             "closeloop",
         }
         hk = client.get("/api/v1/strategies", params={"market": "hk"}).json()
@@ -144,7 +140,9 @@ class TestCatalog:
         us_book = client.get("/api/v1/strategies", params={"market": "us_book"}).json()
         assert {r["id"] for r in us_book} >= {"ma_crossover", "rsi_mean_reversion"}
         cn = client.get("/api/v1/strategies", params={"market": "cn"}).json()
-        assert [r["id"] for r in cn] == ["cn_quality_book", "cn_etf_rotation"]
+        assert [r["id"] for r in cn] == ["cn_quality_book"]
+        assert client.get("/api/v1/strategies/cn_etf_rotation").status_code == 404
+        assert client.get("/api/v1/strategies", params={"market": "cn_etf"}).json() == []
         cl = client.get("/api/v1/strategies", params={"market": "cl"}).json()
         assert [r["id"] for r in cl] == ["closeloop"]
         one = client.get("/api/v1/strategies/ma_crossover").json()
@@ -272,15 +270,12 @@ class TestSignals:
         quality = next(s for s in hk["signals"] if s["strategy_id"] == "hk_quality_book")
         assert quality["action"] == "hold"
         cn = client.get("/api/v1/signals", params={"market": "cn", "symbol": "600519.SS"}).json()
-        assert {s["strategy_id"] for s in cn["signals"]} == {"cn_quality_book", "cn_etf_rotation"}
+        assert {s["strategy_id"] for s in cn["signals"]} == {"cn_quality_book"}
         quality = next(s for s in cn["signals"] if s["strategy_id"] == "cn_quality_book")
         assert quality["action"] == "watch"
-        etf_sig = next(s for s in cn["signals"] if s["strategy_id"] == "cn_etf_rotation")
-        assert etf_sig["action"] == "hold"
-        etf = client.get("/api/v1/signals", params={"market": "cn", "symbol": "512480.SS"}).json()
-        etf_member = next(s for s in etf["signals"] if s["strategy_id"] == "cn_etf_rotation")
-        assert etf_member["action"] == "watch"
-        assert etf_member["values"]["theme"] == "semis"
+        etf = client.get("/api/v1/signals", params={"market": "cn_etf", "symbol": "512480.SS"})
+        assert etf.status_code == 200
+        assert etf.json()["signals"] == []
 
     def test_signals_always_fetch_daily(self) -> None:
         from quantit.api.app import create_app
@@ -308,11 +303,9 @@ class TestSignals:
         hk = evaluate_signals("hk", "0700.HK", _ohlcv())
         assert {s["strategy_id"] for s in hk["signals"]} == {"hk_quality_book", "theme_rotation"}
         cn = evaluate_signals("cn", "600519.SS", _ohlcv())
-        assert [s["strategy_id"] for s in cn["signals"]] == ["cn_quality_book", "cn_etf_rotation"]
+        assert [s["strategy_id"] for s in cn["signals"]] == ["cn_quality_book"]
         assert cn["signals"][0]["action"] == "watch"
-        etf = evaluate_signals("cn", "512480.SS", _ohlcv())
-        etf_member = next(s for s in etf["signals"] if s["strategy_id"] == "cn_etf_rotation")
-        assert etf_member["action"] == "watch"
+        assert evaluate_signals("cn_etf", "512480.SS", _ohlcv())["signals"] == []
 
     def test_shared_cross_helper(self) -> None:
         assert ma_cross_side(10, 11, 12, 11) == "buy"

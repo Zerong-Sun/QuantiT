@@ -1,0 +1,954 @@
+{
+  "contract": {
+    "start": "2025-10-24",
+    "split": "2026-07-01",
+    "end": "2026-10-23",
+    "initial_cash": 1000000,
+    "experiments": {
+      "baseline": {
+        "harvest": false,
+        "params": {}
+      },
+      "direct20": {
+        "harvest": false,
+        "params": {
+          "entry_mode": "direct"
+        }
+      },
+      "entry15": {
+        "harvest": false,
+        "params": {
+          "entry_discount": 0.15,
+          "min_upside": 0.15
+        }
+      },
+      "harvest20": {
+        "harvest": true,
+        "params": {}
+      },
+      "harvest15": {
+        "harvest": true,
+        "params": {
+          "entry_discount": 0.15,
+          "min_upside": 0.15
+        }
+      },
+      "harvest25": {
+        "harvest": true,
+        "params": {
+          "entry_discount": 0.25
+        }
+      }
+    },
+    "objective": "train return - 0.5 * absolute drawdown; >=5 fills; drawdown<=12%; improvement>=0.2pp",
+    "selection_data": "announcement_approximate through day before split only",
+    "test_status": "chronologically withheld from parameter selection, previously observed historical market; not prospective/unseen data",
+    "active_parameters_modified": false,
+    "source_snapshot": "20261024T152126415988Z"
+  },
+  "coverage": {
+    "strict": {
+      "sessions": 242,
+      "mean": 0.5726584022038567,
+      "monthly": {
+        "2025-10-01": 0.006944444444444444,
+        "2025-11-01": 0.08333333333333333,
+        "2025-12-01": 0.08333333333333333,
+        "2026-01-01": 0.08333333333333333,
+        "2026-02-01": 0.08333333333333333,
+        "2026-03-01": 0.12878787878787878,
+        "2026-04-01": 0.6329365079365079,
+        "2026-05-01": 1.0,
+        "2026-06-01": 1.0,
+        "2026-07-01": 1.0,
+        "2026-08-01": 1.0,
+        "2026-09-01": 1.0,
+        "2026-10-01": 1.0
+      }
+    },
+    "announcement_approximate": {
+      "sessions": 242,
+      "mean": 1.0,
+      "monthly": {
+        "2025-10-01": 1.0,
+        "2025-11-01": 1.0,
+        "2025-12-01": 1.0,
+        "2026-01-01": 1.0,
+        "2026-02-01": 1.0,
+        "2026-03-01": 1.0,
+        "2026-04-01": 1.0,
+        "2026-05-01": 1.0,
+        "2026-06-01": 1.0,
+        "2026-07-01": 1.0,
+        "2026-08-01": 1.0,
+        "2026-09-01": 1.0,
+        "2026-10-01": 1.0
+      }
+    }
+  },
+  "baselines": {
+    "strict": {
+      "total_return": -0.004788752011627984,
+      "cagr": -0.004805157328307552,
+      "max_drawdown": -0.04217060124911565,
+      "sharpe": -0.08312189060136228,
+      "annual_volatility": 0.04556219197033708,
+      "fills": 18,
+      "completed_cycles": 0,
+      "average_exposure": 0.1911857318130735,
+      "costs": 428.26300452365865,
+      "turnover_annual": 0.5208236042176871,
+      "begin": "2025-10-24",
+      "end": "2026-10-23"
+    },
+    "announcement_approximate": {
+      "total_return": 0.011212638563017796,
+      "cagr": 0.0112513593131085,
+      "max_drawdown": -0.02958769694115926,
+      "sharpe": 0.36255058738140855,
+      "annual_volatility": 0.032316705396823096,
+      "fills": 19,
+      "completed_cycles": 3,
+      "average_exposure": 0.1776816871418567,
+      "costs": 508.309363367958,
+      "turnover_annual": 0.5498063280932617,
+      "begin": "2025-10-24",
+      "end": "2026-10-23"
+    }
+  },
+  "training": {
+    "baseline": {
+      "total_return": -0.0027018105307603513,
+      "cagr": -0.003960697211873976,
+      "max_drawdown": -0.027644484139997982,
+      "sharpe": -0.1878643361930831,
+      "annual_volatility": 0.02017394301696977,
+      "fills": 13,
+      "completed_cycles": 3,
+      "average_exposure": 0.11676984087645469,
+      "costs": 358.24315255619047,
+      "turnover_annual": 0.5377803518277904,
+      "begin": "2025-10-24",
+      "end": "2026-06-30"
+    },
+    "direct20": {
+      "total_return": -0.0061385755776628415,
+      "cagr": -0.00899155974661947,
+      "max_drawdown": -0.040314383092235784,
+      "sharpe": -0.23038344036395572,
+      "annual_volatility": 0.036556191129021455,
+      "fills": 29,
+      "completed_cycles": 4,
+      "average_exposure": 0.21219312043429442,
+      "costs": 699.2078218037796,
+      "turnover_annual": 1.076993959582035,
+      "begin": "2025-10-24",
+      "end": "2026-06-30"
+    },
+    "entry15": {
+      "total_return": -0.017027587307931302,
+      "cagr": -0.024877631753426388,
+      "max_drawdown": -0.04692783169041148,
+      "sharpe": -0.6708737809995698,
+      "annual_volatility": 0.03677116696965144,
+      "fills": 25,
+      "completed_cycles": 5,
+      "average_exposure": 0.2348992102017399,
+      "costs": 737.0154512725162,
+      "turnover_annual": 1.1238630029790084,
+      "begin": "2025-10-24",
+      "end": "2026-06-30"
+    },
+    "harvest20": {
+      "total_return": -0.004067413415210663,
+      "cagr": -0.005960687438800405,
+      "max_drawdown": -0.02496261376932618,
+      "sharpe": -0.31321836186421703,
+      "annual_volatility": 0.018649153504885035,
+      "fills": 15,
+      "completed_cycles": 3,
+      "average_exposure": 0.1084911708064002,
+      "costs": 357.84481248867024,
+      "turnover_annual": 0.5363753638345982,
+      "begin": "2025-10-24",
+      "end": "2026-06-30"
+    },
+    "harvest15": {
+      "total_return": -0.020382052785840377,
+      "cagr": -0.029755001524324753,
+      "max_drawdown": -0.04618938820318608,
+      "sharpe": -0.8468795095171358,
+      "annual_volatility": 0.035152926606060876,
+      "fills": 30,
+      "completed_cycles": 5,
+      "average_exposure": 0.22159544909080614,
+      "costs": 741.2794452642917,
+      "turnover_annual": 1.122644386061092,
+      "begin": "2025-10-24",
+      "end": "2026-06-30"
+    },
+    "harvest25": {
+      "total_return": -0.01353191702462242,
+      "cagr": -0.019786676510565093,
+      "max_drawdown": -0.016802254637026892,
+      "sharpe": -1.8356792433180706,
+      "annual_volatility": 0.010919158795007452,
+      "fills": 5,
+      "completed_cycles": 1,
+      "average_exposure": 0.05755832401221532,
+      "costs": 140.3492077279663,
+      "turnover_annual": 0.2308368436437646,
+      "begin": "2025-10-24",
+      "end": "2026-06-30"
+    }
+  },
+  "test": {
+    "strict": {
+      "baseline": {
+        "total_return": 0.008200406946651917,
+        "cagr": 0.026511879463851473,
+        "max_drawdown": -0.03501059780284976,
+        "sharpe": 0.48149763543044577,
+        "annual_volatility": 0.057386493166919246,
+        "fills": 19,
+        "completed_cycles": 3,
+        "average_exposure": 0.34043860720238067,
+        "costs": 714.2231012851335,
+        "turnover_annual": 2.315749398209866,
+        "begin": "2026-07-01",
+        "end": "2026-10-23"
+      }
+    },
+    "announcement_approximate": {
+      "baseline": {
+        "total_return": 0.003894874508831636,
+        "cagr": 0.012532617034309856,
+        "max_drawdown": -0.023708081870103093,
+        "sharpe": 0.3769276786470016,
+        "annual_volatility": 0.03438779374093858,
+        "fills": 13,
+        "completed_cycles": 3,
+        "average_exposure": 0.21148662527466183,
+        "costs": 453.5006715395165,
+        "turnover_annual": 1.5040950189855273,
+        "begin": "2026-07-01",
+        "end": "2026-10-23"
+      }
+    }
+  },
+  "continuous": {
+    "strict": {
+      "baseline": {
+        "full_year": {
+          "total_return": -0.004788752011627984,
+          "cagr": -0.004805157328307552,
+          "max_drawdown": -0.04217060124911565,
+          "sharpe": -0.08312189060136228,
+          "annual_volatility": 0.04556219197033708,
+          "fills": 18,
+          "completed_cycles": 0,
+          "average_exposure": 0.1911857318130735,
+          "costs": 428.26300452365865,
+          "turnover_annual": 0.5208236042176871,
+          "begin": "2025-10-24",
+          "end": "2026-10-23"
+        },
+        "test_with_carried_positions": {
+          "total_return": 0.029750563010038533,
+          "cagr": 0.09758473941028711,
+          "max_drawdown": -0.03876227617836747,
+          "sharpe": 1.32141580501526,
+          "annual_volatility": 0.07165584403720039,
+          "fills": 8,
+          "completed_cycles": 0,
+          "average_exposure": 0.4374660050783747,
+          "costs": 172.83031884807588,
+          "turnover_annual": 0.6304225318981725,
+          "begin": "2026-06-30",
+          "end": "2026-10-23"
+        }
+      }
+    },
+    "announcement_approximate": {
+      "baseline": {
+        "full_year": {
+          "total_return": 0.011212638563017796,
+          "cagr": 0.0112513593131085,
+          "max_drawdown": -0.02958769694115926,
+          "sharpe": 0.36255058738140855,
+          "annual_volatility": 0.032316705396823096,
+          "fills": 19,
+          "completed_cycles": 3,
+          "average_exposure": 0.1776816871418567,
+          "costs": 508.309363367958,
+          "turnover_annual": 0.5498063280932617,
+          "begin": "2025-10-24",
+          "end": "2026-10-23"
+        },
+        "test_with_carried_positions": {
+          "total_return": 0.013952145146461481,
+          "cagr": 0.04498960662009588,
+          "max_drawdown": -0.02958769694115926,
+          "sharpe": 0.9098300243879772,
+          "annual_volatility": 0.049177393602955984,
+          "fills": 6,
+          "completed_cycles": 0,
+          "average_exposure": 0.30601451533701,
+          "costs": 150.06621081176758,
+          "turnover_annual": 0.5759730077591432,
+          "begin": "2026-06-30",
+          "end": "2026-10-23"
+        }
+      }
+    }
+  },
+  "diagnostics": {
+    "strict": {
+      "attribution": [
+        {
+          "symbol": "600600.SS",
+          "name": "青岛啤酒",
+          "pnl_including_unrealized": -12363.044374313875,
+          "dividends_net_including_receivable": 1880.0,
+          "ending_value": 90882.00302124023,
+          "fills": 3,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600660.SS",
+          "name": "福耀玻璃",
+          "pnl_including_unrealized": -6717.445299513871,
+          "dividends_net_including_receivable": 2976.0,
+          "ending_value": 94787.9997253418,
+          "fills": 4,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600690.SS",
+          "name": "海尔智家",
+          "pnl_including_unrealized": -2236.6890284764654,
+          "dividends_net_including_receivable": 3066.7944,
+          "ending_value": 84494.99835968018,
+          "fills": 4,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "000333.SZ",
+          "name": "美的集团",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "000651.SZ",
+          "name": "格力电器",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "000338.SZ",
+          "name": "潍柴动力",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600741.SS",
+          "name": "华域汽车",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "002032.SZ",
+          "name": "苏泊尔",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "002372.SZ",
+          "name": "伟星新材",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600519.SS",
+          "name": "贵州茅台",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "000858.SZ",
+          "name": "五粮液",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "000895.SZ",
+          "name": "双汇发展",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "603288.SS",
+          "name": "海天味业",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600900.SS",
+          "name": "长江电力",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600025.SS",
+          "name": "华能水电",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "601398.SS",
+          "name": "工商银行",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600276.SS",
+          "name": "恒瑞医药",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600085.SS",
+          "name": "同仁堂",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "601006.SS",
+          "name": "大秦铁路",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600406.SS",
+          "name": "国电南瑞",
+          "pnl_including_unrealized": 870.4807609386262,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 32788.00010681152,
+          "fills": 1,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "000538.SZ",
+          "name": "云南白药",
+          "pnl_including_unrealized": 1421.8429249793246,
+          "dividends_net_including_receivable": 498.24000000000007,
+          "ending_value": 31440.000915527344,
+          "fills": 1,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600036.SS",
+          "name": "招商银行",
+          "pnl_including_unrealized": 2144.404694338993,
+          "dividends_net_including_receivable": 641.92,
+          "ending_value": 33416.00036621094,
+          "fills": 1,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600887.SS",
+          "name": "伊利股份",
+          "pnl_including_unrealized": 5257.226444798478,
+          "dividends_net_including_receivable": 792.0,
+          "ending_value": 70475.00133514404,
+          "fills": 2,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600886.SS",
+          "name": "国投电力",
+          "pnl_including_unrealized": 6834.471865620693,
+          "dividends_net_including_receivable": 975.5520000000001,
+          "ending_value": 31360.000610351562,
+          "fills": 2,
+          "closed_cycles": 0
+        }
+      ],
+      "reject_reasons": {
+        "目标仓位不足一手": 6
+      },
+      "lot_blocked_names": [
+        "600519.SS"
+      ],
+      "days_under_10pct_exposure": 116,
+      "most_common_gate_reasons": [
+        [
+          "等待周度评估",
+          4646
+        ],
+        [
+          "扣非TTM盈利无效",
+          447
+        ],
+        [
+          "模型折价未达20%；修复空间不足",
+          290
+        ],
+        [
+          "估值有吸引力，等待价格企稳",
+          145
+        ],
+        [
+          "财报未更新或缺失；保留原风险退出规则",
+          100
+        ],
+        [
+          "模型折价未达20%",
+          41
+        ],
+        [
+          "模型折价未达20%；历史估值波段空间不足；修复空间不足",
+          38
+        ],
+        [
+          "五年内多次扣非盈利大幅收缩",
+          27
+        ],
+        [
+          "波动超过风险上限；模型折价未达20%；修复空间不足",
+          17
+        ],
+        [
+          "组合风险上限收缩",
+          15
+        ],
+        [
+          "波动低于波段门槛",
+          5
+        ],
+        [
+          "波动低于波段门槛；模型折价未达20%；修复空间不足",
+          5
+        ]
+      ]
+    },
+    "announcement_approximate": {
+      "attribution": [
+        {
+          "symbol": "600600.SS",
+          "name": "青岛啤酒",
+          "pnl_including_unrealized": -13701.14958790032,
+          "dividends_net_including_receivable": 1880.0,
+          "ending_value": 95931.00318908691,
+          "fills": 3,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600690.SS",
+          "name": "海尔智家",
+          "pnl_including_unrealized": -2671.005042362288,
+          "dividends_net_including_receivable": 2540.6976000000004,
+          "ending_value": 62879.998779296875,
+          "fills": 4,
+          "closed_cycles": 1
+        },
+        {
+          "symbol": "600660.SS",
+          "name": "福耀玻璃",
+          "pnl_including_unrealized": -1422.620248255531,
+          "dividends_net_including_receivable": 960.0,
+          "ending_value": 31595.999908447266,
+          "fills": 2,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "000333.SZ",
+          "name": "美的集团",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "000651.SZ",
+          "name": "格力电器",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600741.SS",
+          "name": "华域汽车",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "002032.SZ",
+          "name": "苏泊尔",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600519.SS",
+          "name": "贵州茅台",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "000858.SZ",
+          "name": "五粮液",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "000895.SZ",
+          "name": "双汇发展",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "603288.SS",
+          "name": "海天味业",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600900.SS",
+          "name": "长江电力",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600025.SS",
+          "name": "华能水电",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600886.SS",
+          "name": "国投电力",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600036.SS",
+          "name": "招商银行",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "601398.SS",
+          "name": "工商银行",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600276.SS",
+          "name": "恒瑞医药",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600085.SS",
+          "name": "同仁堂",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "600406.SS",
+          "name": "国电南瑞",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "601006.SS",
+          "name": "大秦铁路",
+          "pnl_including_unrealized": 0.0,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 0,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "000538.SZ",
+          "name": "云南白药",
+          "pnl_including_unrealized": 1421.8429249793246,
+          "dividends_net_including_receivable": 498.24000000000007,
+          "ending_value": 31440.000915527344,
+          "fills": 1,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "002372.SZ",
+          "name": "伟星新材",
+          "pnl_including_unrealized": 2839.7325175226797,
+          "dividends_net_including_receivable": 256.0,
+          "ending_value": 0.0,
+          "fills": 3,
+          "closed_cycles": 1
+        },
+        {
+          "symbol": "600887.SS",
+          "name": "伊利股份",
+          "pnl_including_unrealized": 8020.0785672099155,
+          "dividends_net_including_receivable": 864.0,
+          "ending_value": 107122.00202941895,
+          "fills": 3,
+          "closed_cycles": 0
+        },
+        {
+          "symbol": "000338.SZ",
+          "name": "潍柴动力",
+          "pnl_including_unrealized": 16725.75943182382,
+          "dividends_net_including_receivable": 0.0,
+          "ending_value": 0.0,
+          "fills": 3,
+          "closed_cycles": 1
+        }
+      ],
+      "reject_reasons": {
+        "目标仓位不足一手": 17
+      },
+      "lot_blocked_names": [
+        "600519.SS"
+      ],
+      "days_under_10pct_exposure": 61,
+      "most_common_gate_reasons": [
+        [
+          "等待周度评估",
+          4637
+        ],
+        [
+          "模型折价未达20%；修复空间不足",
+          643
+        ],
+        [
+          "估值有吸引力，等待价格企稳",
+          148
+        ],
+        [
+          "波动低于波段门槛；模型折价未达20%；修复空间不足",
+          83
+        ],
+        [
+          "模型折价未达20%",
+          78
+        ],
+        [
+          "模型折价未达20%；历史估值波段空间不足；修复空间不足",
+          58
+        ],
+        [
+          "五年内多次扣非盈利大幅收缩",
+          27
+        ],
+        [
+          "最新扣非利润大幅恶化；最新收入大幅恶化",
+          26
+        ],
+        [
+          "波动超过风险上限；模型折价未达20%；修复空间不足",
+          17
+        ],
+        [
+          "组合风险上限收缩",
+          14
+        ],
+        [
+          "波动低于波段门槛",
+          11
+        ],
+        [
+          "模型折价未达20%；历史估值波段空间不足",
+          11
+        ]
+      ]
+    }
+  },
+  "comparators": {
+    "buy_hold": {
+      "total_return": -0.03444968821630834,
+      "cagr": -0.03456592216672816,
+      "max_drawdown": -0.10716632186210961,
+      "sharpe": -0.3092758744225319,
+      "annual_volatility": 0.0982742535717042,
+      "fills": 23,
+      "completed_cycles": 0,
+      "average_exposure": 0.8511667279952548,
+      "costs": 693.1363351074076,
+      "turnover_annual": 0.8795735944972888,
+      "begin": "2025-10-24",
+      "end": "2026-10-23"
+    },
+    "legacy": {
+      "total_return": -0.13484118433940873,
+      "cagr": -0.1352714052710533,
+      "max_drawdown": -0.18665129852595275,
+      "sharpe": -1.0488379505803083,
+      "annual_volatility": 0.13055439636630367,
+      "fills": 331,
+      "completed_cycles": 25,
+      "average_exposure": 0.7608596333739321,
+      "costs": 20191.893466607216,
+      "turnover_annual": 21.228702210730756,
+      "begin": "2025-10-24",
+      "end": "2026-10-23"
+    },
+    "market": {
+      "total_return": -0.10702593866703336,
+      "cagr": -0.10737299569294145,
+      "max_drawdown": -0.18091661129059133,
+      "sharpe": -0.6391043830943198,
+      "annual_volatility": 0.15825989871499743,
+      "fills": 1,
+      "completed_cycles": 0,
+      "average_exposure": 0.9277508695414377,
+      "costs": 760.1421089583707,
+      "turnover_annual": 0.9601996515722317,
+      "begin": "2025-10-24",
+      "end": "2026-10-23"
+    }
+  },
+  "selected": "baseline",
+  "stress": {
+    "baseline": {
+      "total_return": 0.0034414000901907826,
+      "cagr": 0.01106793702423392,
+      "max_drawdown": -0.023712801635854652,
+      "sharpe": 0.3353259404734202,
+      "annual_volatility": 0.03436072856300497,
+      "fills": 13,
+      "completed_cycles": 3,
+      "average_exposure": 0.2115382504711436,
+      "costs": 906.9750901802826,
+      "turnover_annual": 1.5047034210364618,
+      "begin": "2026-07-01",
+      "end": "2026-10-23"
+    }
+  },
+  "structural_retest": {
+    "total_return": 0.003894874508831636,
+    "cagr": 0.012532617034309856,
+    "max_drawdown": -0.023708081870103093,
+    "sharpe": 0.3769276786470016,
+    "annual_volatility": 0.03438779374093858,
+    "fills": 13,
+    "completed_cycles": 3,
+    "average_exposure": 0.21148662527466183,
+    "costs": 453.5006715395165,
+    "turnover_annual": 1.5040950189855273,
+    "begin": "2026-07-01",
+    "end": "2026-10-23"
+  },
+  "validation_status": "research_only_revision_and_selection_bias_no_automatic_promotion",
+  "limitations": [
+    "Current 24-name list selected after test dates; survivor/selection bias",
+    "Announcement approximation uses latest revised values at original notice dates: not archival PIT evidence",
+    "Strict full-year run often holds cash because prior annual reports/TTM are unavailable; measures data-gated behavior",
+    "Only one historical year; test excluded from selection but some historical outcomes were previously reviewed",
+    "Zero cash interest; costs and next-open/limit/volume proxies, not order-book execution",
+    "Flat 20% dividend tax and assumed 30-day payment delay; per-share earnings/share-count approximation",
+    "CSI300 ETF source lacks 2025-10-24; benchmark waits for first available signal and next open",
+    "Test starts with fresh 1 million cash; continuous carried-position results are separately reported"
+  ],
+  "structural_retest_identical_path": true,
+  "verification": {
+    "full_suite_passed": 544,
+    "skipped": 2,
+    "active_parameters_modified": false,
+    "attribution_reconciled_to_equity": true
+  }
+}

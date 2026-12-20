@@ -20,7 +20,6 @@ import pandas as pd
 from quantit.data.cache import DataCache
 from quantit.data.macro import DEFAULT_MACRO_SYMBOLS
 from quantit.data.provider import YahooFinanceProvider
-from quantit.features.cn_regime import compute_cn_etf_scores
 from quantit.features.regime import compute_theme_scores
 from quantit.markets.assets import multiplier
 from quantit.markets.cn import CNAdapter, CN_ETF_FALLBACK, all_cn_etf_symbols
@@ -28,7 +27,7 @@ from quantit.markets.hk import HKAdapter, all_hstech_symbols
 from quantit.markets.registry import MarketRegistry, default_registry
 from quantit.markets.types import Quote
 from quantit.markets.us import USAdapter
-from quantit.paper.books import DESK_BOOK_IDS, venue_of
+from quantit.paper.books import ACTIVE_DESK_BOOK_IDS, venue_of
 from quantit.paper.broker import PaperBroker
 from quantit.paper.capital import HK_ETF_WATCHLIST, HK_WARRANT_WATCHLIST
 from quantit.paper.db import create_session
@@ -150,11 +149,11 @@ class ReconstructionBroker(PaperBroker):
         )
 
 
-def replay(broker: PaperBroker, root: Path, start: str, end: str, books=DESK_BOOK_IDS) -> list[dict]:
+def replay(broker: PaperBroker, root: Path, start: str, end: str, books=ACTIVE_DESK_BOOK_IDS) -> list[dict]:
     if pd.Timestamp(start) > pd.Timestamp(end):
         raise ValueError("start must be on or before end")
-    if set(books) - set(DESK_BOOK_IDS):
-        raise ValueError("Only desk books can be recovered; Closeloop is separate")
+    if set(books) - set(ACTIVE_DESK_BOOK_IDS):
+        raise ValueError("Only active desk books can be recovered")
     manifest = json.loads((root / "manifest.json").read_text())
     frames = {symbol: pd.read_parquet(root / row["file"]) for symbol, row in manifest.items() if "file" in row}
     macro_parts = [
@@ -164,7 +163,6 @@ def replay(broker: PaperBroker, root: Path, start: str, end: str, books=DESK_BOO
     # US daily closes are not known at the same date's Asian close.
     macros = macros.shift(1).ffill()
     hk_scores = compute_theme_scores({s: frames[s] for s in all_hstech_symbols() if s in frames}, macros)
-    cn_scores = compute_cn_etf_scores({s: frames[s] for s in BOOK_SYMBOLS["cn_etf"] if s in frames}, macros)
     audit = {
         "replay_version": 2,
         "start": start, "end": end, "books": list(books),
@@ -225,7 +223,7 @@ def replay(broker: PaperBroker, root: Path, start: str, end: str, books=DESK_BOO
                 for symbol in sorted(required):
                     adapter.fetch_quote(symbol)
                 runner = PaperRunner(
-                    historical, hk_scores=hk_scores.loc[:day], cn_scores=cn_scores.loc[:day],
+                    historical, hk_scores=hk_scores.loc[:day],
                     recovery_mode=True,
                 )
                 actions = runner.tick(markets=(book,))

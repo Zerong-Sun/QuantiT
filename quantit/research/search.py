@@ -13,7 +13,7 @@ from quantit.markets.cn import CN_PROFILE
 from quantit.research.specs import get_spec
 from quantit.strategy.base import Context, Strategy
 
-CN_RESEARCH_STRATEGIES = frozenset({"cn_quality_book", "cn_etf_rotation"})
+CN_RESEARCH_STRATEGIES = frozenset({"cn_quality_book", "cn_legacy_momentum"})
 
 
 def research_cost_kwargs(strategy_id: str) -> dict[str, Any]:
@@ -150,7 +150,21 @@ def run_backtest(
     venue: str | None = None,
 ) -> dict[str, Any]:
     spec = get_spec(strategy_id)
-    if spec.kind == "multi":
+    if strategy_id == "cn_quality_book":
+        if params.get("strategy_mode")=="durable_range_v2":
+            raise ValueError("durable_range_v2 requires scripts/research_cn_durable.py and CNDurableSwingStrategy actual-fill replay")
+        from quantit.data.cn_quality import load_panels
+        panels = (extra or {}).get("panels")
+        if panels is None:
+            panels = load_panels()
+        if not panels:
+            raise ValueError("CN quality requires financial panels; run python -m quantit.research.cn_quality --refresh")
+        if fill_on not in {None, "next_open"}:
+            raise ValueError("CN quality research uses prior-session signals and next-open fills")
+        from quantit.research.cn_quality import backtest_result
+        return backtest_result(panels, data, dict(params), symbol, initial_cash, active_from, metric_start, metric_end,
+                               commission_rate=commission_rate, slippage_rate=slippage_rate, stamp_duty_rate=stamp_duty_rate)
+    elif spec.kind == "multi":
         if "scores" in spec.extra_keys:
             scores = (extra or {}).get("scores")
             if scores is None:

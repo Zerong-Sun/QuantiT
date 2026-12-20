@@ -1,0 +1,72 @@
+{
+  "start": "2025-10-24",
+  "end": "2026-10-23",
+  "initial_cash": 1000000,
+  "cases": {
+    "baseline": [
+      false,
+      {}
+    ],
+    "sizing_only": [
+      false,
+      {
+        "max_name_weight": 0.15,
+        "max_sector_weight": 0.35,
+        "max_gross": 0.9
+      }
+    ],
+    "range_direct": [
+      true,
+      {
+        "entry_mode": "direct"
+      }
+    ],
+    "range_bounce": [
+      true,
+      {}
+    ],
+    "range_hybrid": [
+      true,
+      {
+        "hybrid": true
+      }
+    ],
+    "range_confirm": [
+      true,
+      {
+        "add_mode": "confirm"
+      }
+    ],
+    "range_no_add": [
+      true,
+      {
+        "add_mode": "none"
+      }
+    ]
+  },
+  "user_risk": "10%-20% single-position loss from actual weighted buy cost; not portfolio drawdown",
+  "range_window": 252,
+  "first_fraction": 0.4,
+  "add_fractions": [
+    0.35,
+    0.25
+  ],
+  "add_dips": [
+    0.08,
+    0.16
+  ],
+  "stop_sensitivity": [
+    0.1,
+    0.15,
+    0.2
+  ],
+  "default_stop": 0.2,
+  "max_name": 0.15,
+  "max_sector": 0.35,
+  "max_gross": 0.9,
+  "selection": "No automatic winner/promotion; all cases disclosed. Annual repeats are descriptive stability checks.",
+  "historical_status": "All retrospective exploratory. Current universe selection bias. No untouched future holdout.",
+  "price_only_status": "Isolates K-line rules and sizing; explicitly removes financial quality gate.",
+  "execution": "next open; 100-share lots; previous-day 1% volume; directional limits; T+1; fees/slippage; no leverage",
+  "production_modified": false
+}

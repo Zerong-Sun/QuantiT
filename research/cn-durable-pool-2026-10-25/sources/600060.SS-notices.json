@@ -1,0 +1,6692 @@
+{
+  "list": [
+    {
+      "art_code": "AN202609291829998127",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-29 17:23:54:822",
+      "eiTime": "2026-09-29 17:23:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-29 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表",
+      "title_ch": "海信视像:投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609161829460816",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-16 15:34:54:716",
+      "eiTime": "2026-09-16 15:33:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-16 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:2026年半年度业绩说明会投资者关系活动记录表",
+      "title_ch": "海信视像:2026年半年度业绩说明会投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609141829373847",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-09-14 17:30:32:482",
+      "eiTime": "2026-09-14 17:31:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-15 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2026年第一次临时股东会决议公告",
+      "title_ch": "海信视像:2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609141829373846",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-09-14 17:30:32:483",
+      "eiTime": "2026-09-14 17:30:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-15 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:北京市君合(青岛)律师事务所关于公司2026年第一次临时股东会的法律意见书",
+      "title_ch": "海信视像:北京市君合(青岛)律师事务所关于公司2026年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609091829175127",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-09-09 17:29:17:280",
+      "eiTime": "2026-09-09 17:30:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-10 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于为子公司提供担保的进展公告",
+      "title_ch": "海信视像:关于为子公司提供担保的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609071829097666",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-07 16:03:57:332",
+      "eiTime": "2026-09-07 16:04:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-08 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "海信视像:关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609031828967983",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "2026-09-03 19:08:34:328",
+      "eiTime": "2026-09-03 19:09:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-04 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于2021年限制性股票激励计划第三个限售期及自愿锁定期届满、解锁条件成就暨上市的公告",
+      "title_ch": "海信视像:关于2021年限制性股票激励计划第三个限售期及自愿锁定期届满、解锁条件成就暨上市的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609031828967981",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-09-03 19:08:33:380",
+      "eiTime": "2026-09-03 19:09:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-04 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:第十届董事会第二十四次会议决议公告",
+      "title_ch": "海信视像:第十届董事会第二十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609031828967982",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-09-03 19:08:31:281",
+      "eiTime": "2026-09-03 19:09:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-04 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:北京市君合(青岛)律师事务所关于公司2021年限制性股票激励计划第三个限售期解锁条件成就的法律意见书",
+      "title_ch": "海信视像:北京市君合(青岛)律师事务所关于公司2021年限制性股票激励计划第三个限售期解锁条件成就的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609021828920931",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-09-02 16:03:02:331",
+      "eiTime": "2026-09-02 16:04:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-03 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2026年第一次临时股东会会议资料",
+      "title_ch": "海信视像:海信视像2026年第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609011828873281",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-01 15:33:51:876",
+      "eiTime": "2026-09-01 15:33:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-01 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表",
+      "title_ch": "海信视像:投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828412453",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-25 17:06:46:476",
+      "eiTime": "2026-08-25 17:07:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司2026年半年度报告摘要",
+      "title_ch": "海信视像:海信视像科技股份有限公司2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828412447",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-25 17:06:46:517",
+      "eiTime": "2026-08-25 17:07:04:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600060%26fn%3D%E6%B5%B7%E4%BF%A1%E8%A7%86%E5%83%8F%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600060%26fn%3D%E6%B5%B7%E4%BF%A1%E8%A7%86%E5%83%8F%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司2026年半年度报告",
+      "title_ch": "海信视像:海信视像科技股份有限公司2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828412451",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-08-25 17:06:46:518",
+      "eiTime": "2026-08-25 17:07:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于召开2026年第一次临时股东会的通知",
+      "title_ch": "海信视像:关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828412454",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        }
+      ],
+      "display_time": "2026-08-25 17:06:46:490",
+      "eiTime": "2026-08-25 17:07:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于与海信集团财务有限公司签署《金融服务协议之补充协议》暨关联交易的公告",
+      "title_ch": "海信视像:关于与海信集团财务有限公司签署《金融服务协议之补充协议》暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828412452",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-25 17:06:46:476",
+      "eiTime": "2026-08-25 17:07:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:第十届董事会第二十三次会议决议公告",
+      "title_ch": "海信视像:第十届董事会第二十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828412450",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-25 17:06:46:476",
+      "eiTime": "2026-08-25 17:07:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于对海信集团财务有限公司风险评估报告的公告",
+      "title_ch": "海信视像:关于对海信集团财务有限公司风险评估报告的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607311827528611",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-07-31 16:44:21:283",
+      "eiTime": "2026-07-31 16:45:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-01 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年年度权益分派实施公告",
+      "title_ch": "海信视像:2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607161827023025",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-07-16 15:33:17:344",
+      "eiTime": "2026-07-16 15:34:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-17 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于为子公司提供担保的进展公告",
+      "title_ch": "海信视像:关于为子公司提供担保的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607071826772084",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-07 16:30:34:211",
+      "eiTime": "2026-07-07 16:31:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-08 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于控股子公司与专业投资机构共同投资的进展公告",
+      "title_ch": "海信视像:关于控股子公司与专业投资机构共同投资的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606301826587691",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-06-30 16:31:55:436",
+      "eiTime": "2026-06-30 16:32:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-01 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:《海信视像科技股份有限公司章程(2026年修订)》(备案版)",
+      "title_ch": "海信视像:《海信视像科技股份有限公司章程(2026年修订)》(备案版)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606301826587692",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001004",
+          "column_name": "公司经营范围变更"
+        }
+      ],
+      "display_time": "2026-06-30 16:31:55:436",
+      "eiTime": "2026-06-30 16:32:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-01 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于完成公司变更登记并换发营业执照的公告",
+      "title_ch": "海信视像:关于完成公司变更登记并换发营业执照的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824747738",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-26 18:41:55:417",
+      "eiTime": "2026-06-26 18:42:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:第十届董事会第二十二次会议决议公告",
+      "title_ch": "海信视像:第十届董事会第二十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606261824747565",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-06-26 18:41:50:887",
+      "eiTime": "2026-06-26 18:42:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于2024年员工持股计划第二个锁定期届满暨解锁条件成就的公告",
+      "title_ch": "海信视像:关于2024年员工持股计划第二个锁定期届满暨解锁条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606241823815606",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-24 18:28:58:360",
+      "eiTime": "2026-06-24 18:30:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-25 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:北京市君合(青岛)律师事务所关于公司2025年年度股东会的法律意见书",
+      "title_ch": "海信视像:北京市君合(青岛)律师事务所关于公司2025年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606241823815607",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-06-24 18:28:58:343",
+      "eiTime": "2026-06-24 18:30:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-25 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年年度股东会决议公告",
+      "title_ch": "海信视像:2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606181823665211",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-06-18 15:36:03:322",
+      "eiTime": "2026-06-18 15:36:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-19 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于为子公司提供担保的进展公告",
+      "title_ch": "海信视像:关于为子公司提供担保的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823290147",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-06-05 17:25:07:123",
+      "eiTime": "2026-06-05 15:49:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2025年年度股东会会议资料",
+      "title_ch": "海信视像:海信视像2025年年度股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823293602",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-06-05 17:26:39:553",
+      "eiTime": "2026-06-05 17:02:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-05 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表",
+      "title_ch": "海信视像:投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606031823208143",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-06-03 17:29:14:357",
+      "eiTime": "2026-06-03 17:30:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-04 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于召开2025年年度股东会的通知",
+      "title_ch": "海信视像:关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605271822921269",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "2026-05-27 21:31:48:435",
+      "eiTime": "2026-05-27 21:32:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-28 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于控股子公司与专业投资机构共同投资的公告",
+      "title_ch": "海信视像:关于控股子公司与专业投资机构共同投资的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605151822343818",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-15 15:33:42:814",
+      "eiTime": "2026-05-15 15:33:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-15 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:2026年青岛辖区上市公司投资者网上集体接待日投资者关系活动记录表",
+      "title_ch": "海信视像:2026年青岛辖区上市公司投资者网上集体接待日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605071822033042",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-07 17:49:04:084",
+      "eiTime": "2026-05-07 17:48:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-07 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表",
+      "title_ch": "海信视像:投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683340",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-28 18:34:02:533",
+      "eiTime": "2026-04-28 18:35:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于参加2026年青岛辖区上市公司投资者网上集体接待日活动的公告",
+      "title_ch": "海信视像:关于参加2026年青岛辖区上市公司投资者网上集体接待日活动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683337",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-04-28 18:34:02:533",
+      "eiTime": "2026-04-28 18:34:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司章程(2026年修订)",
+      "title_ch": "海信视像:海信视像科技股份有限公司章程(2026年修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683349",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-28 18:34:02:533",
+      "eiTime": "2026-04-28 18:35:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于续聘会计师事务所的公告",
+      "title_ch": "海信视像:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683346",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-04-28 18:34:02:498",
+      "eiTime": "2026-04-28 18:35:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于为子公司提供担保的进展公告",
+      "title_ch": "海信视像:关于为子公司提供担保的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683344",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 18:34:02:507",
+      "eiTime": "2026-04-28 18:35:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于同一控制下企业合并追溯调整财务数据的公告",
+      "title_ch": "海信视像:关于同一控制下企业合并追溯调整财务数据的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683341",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 18:34:02:414",
+      "eiTime": "2026-04-28 18:35:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年度“提质增效重回报”行动回顾暨2026年度“提质增效重回报”行动方案",
+      "title_ch": "海信视像:2025年度“提质增效重回报”行动回顾暨2026年度“提质增效重回报”行动方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683350",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001004",
+          "column_name": "公司经营范围变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-04-28 18:34:02:400",
+      "eiTime": "2026-04-28 18:35:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于变更经营范围及修订《公司章程》的公告",
+      "title_ch": "海信视像:关于变更经营范围及修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683342",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-28 18:34:02:402",
+      "eiTime": "2026-04-28 18:35:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:第十届董事会第二十一次会议决议公告",
+      "title_ch": "海信视像:第十届董事会第二十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821683335",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-28 18:34:02:413",
+      "eiTime": "2026-04-28 18:34:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司2026年第一季度报告",
+      "title_ch": "海信视像:海信视像科技股份有限公司2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604071821041591",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-07 15:34:00:392",
+      "eiTime": "2026-04-07 15:33:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-07 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表(2026年3月)",
+      "title_ch": "海信视像:投资者关系活动记录表(2026年3月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858157",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-30 17:00:03:433",
+      "eiTime": "2026-03-30 17:00:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:信永中和会计师事务所(特殊普通合伙)关于公司非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_ch": "海信视像:信永中和会计师事务所(特殊普通合伙)关于公司非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858155",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 17:00:03:464",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年度独立董事述职报告(赵曙明)",
+      "title_ch": "海信视像:2025年度独立董事述职报告(赵曙明)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858150",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 17:00:03:426",
+      "eiTime": "2026-03-30 17:00:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年度董事会工作报告",
+      "title_ch": "海信视像:2025年度董事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858153",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-30 17:00:03:464",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司董事和高级管理人员薪酬管理制度(2026年修订)",
+      "title_ch": "海信视像:海信视像科技股份有限公司董事和高级管理人员薪酬管理制度(2026年修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858149",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-30 17:00:03:475",
+      "eiTime": "2026-03-30 17:01:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:第十届董事会第二十次会议决议公告",
+      "title_ch": "海信视像:第十届董事会第二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858151",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-30 17:00:03:464",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年度内部控制审计报告",
+      "title_ch": "海信视像:2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858152",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 17:00:03:464",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于董事、高级管理人员2026年度薪酬方案的公告",
+      "title_ch": "海信视像:关于董事、高级管理人员2026年度薪酬方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858160",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-30 17:00:03:452",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年可持续发展报告摘要",
+      "title_ch": "海信视像:2025年可持续发展报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858159",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-03-30 17:00:03:465",
+      "eiTime": "2026-03-30 17:00:29:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600060%26fn%3D%E6%B5%B7%E4%BF%A1%E8%A7%86%E5%83%8F%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600060%26fn%3D%E6%B5%B7%E4%BF%A1%E8%A7%86%E5%83%8F%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年年度报告",
+      "title_ch": "海信视像:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858156",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-03-30 17:00:03:426",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司总裁工作细则",
+      "title_ch": "海信视像:海信视像科技股份有限公司总裁工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858154",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 17:00:03:452",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年度独立董事述职报告(丁文华-已离任)",
+      "title_ch": "海信视像:2025年度独立董事述职报告(丁文华-已离任)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858161",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-30 17:00:03:433",
+      "eiTime": "2026-03-30 17:00:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年可持续发展报告",
+      "title_ch": "海信视像:2025年可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858158",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 17:00:03:307",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于对海信集团财务有限公司风险评估报告的公告",
+      "title_ch": "海信视像:关于对海信集团财务有限公司风险评估报告的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858143",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-30 16:59:55:766",
+      "eiTime": "2026-03-30 17:00:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:信永中和会计师事务所(特殊普通合伙)关于公司2025年度对以前报告期披露的财务报表数据由于同一控制下企业合并进行追溯调整的专项说明",
+      "title_ch": "海信视像:信永中和会计师事务所(特殊普通合伙)关于公司2025年度对以前报告期披露的财务报表数据由于同一控制下企业合并进行追溯调整的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858121",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 16:59:55:766",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:董事会审计委员会对会计师事务所履行监督职责情况的报告",
+      "title_ch": "海信视像:董事会审计委员会对会计师事务所履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858113",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 16:59:55:634",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:董事会审计委员会2025年度履职情况报告",
+      "title_ch": "海信视像:董事会审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858136",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-30 16:59:55:633",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:董事会关于公司独立董事独立性情况的专项意见",
+      "title_ch": "海信视像:董事会关于公司独立董事独立性情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858131",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 16:59:55:656",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于2025年度会计师事务所履职情况的评估报告",
+      "title_ch": "海信视像:关于2025年度会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858122",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-30 16:59:55:538",
+      "eiTime": "2026-03-30 17:00:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年度审计报告",
+      "title_ch": "海信视像:2025年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858141",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-03-30 16:59:55:604",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于公司2025年度利润分配预案的公告",
+      "title_ch": "海信视像:关于公司2025年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858146",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-30 16:59:55:538",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:信永中和会计师事务所(特殊普通合伙)关于公司2025年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_ch": "海信视像:信永中和会计师事务所(特殊普通合伙)关于公司2025年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858144",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 16:59:55:516",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年度独立董事述职报告(王爱国)",
+      "title_ch": "海信视像:2025年度独立董事述职报告(王爱国)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858114",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-30 16:59:55:439",
+      "eiTime": "2026-03-30 17:01:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年度独立董事述职报告(严群)",
+      "title_ch": "海信视像:2025年度独立董事述职报告(严群)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858145",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-30 16:59:55:439",
+      "eiTime": "2026-03-30 17:00:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年年度报告摘要",
+      "title_ch": "海信视像:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858123",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-30 16:59:55:481",
+      "eiTime": "2026-03-30 17:00:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于同一控制下企业合并追溯调整财务数据的公告",
+      "title_ch": "海信视像:关于同一控制下企业合并追溯调整财务数据的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603301820858118",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-30 16:59:55:439",
+      "eiTime": "2026-03-30 17:00:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年度内部控制评价报告",
+      "title_ch": "海信视像:2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602051819788442",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-02-05 16:03:32:259",
+      "eiTime": "2026-02-05 16:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-06 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于为子公司提供担保的进展公告",
+      "title_ch": "海信视像:关于为子公司提供担保的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602021819329544",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-02-02 15:33:06:459",
+      "eiTime": "2026-02-02 15:32:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-02 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表(2026年1月)",
+      "title_ch": "海信视像:投资者关系活动记录表(2026年1月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512311812063877",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-12-31 17:57:36:603",
+      "eiTime": "2025-12-31 17:57:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表(2025年12月)",
+      "title_ch": "海信视像:投资者关系活动记录表(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808654555",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-26 18:33:32:423",
+      "eiTime": "2025-12-26 18:34:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年第二次临时股东会决议公告",
+      "title_ch": "海信视像:2025年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512261808654549",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-26 18:33:32:393",
+      "eiTime": "2025-12-26 18:34:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:北京市君合(青岛)律师事务所关于公司2025年第二次临时股东会的法律意见书",
+      "title_ch": "海信视像:北京市君合(青岛)律师事务所关于公司2025年第二次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121798963599",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-12-12 15:42:25:486",
+      "eiTime": "2025-12-12 15:43:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2025年第二次临时股东会会议资料",
+      "title_ch": "海信视像:海信视像2025年第二次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797703848",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-12-10 18:09:11:346",
+      "eiTime": "2025-12-10 18:09:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于召开2025年第二次临时股东会的通知",
+      "title_ch": "海信视像:关于召开2025年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797703842",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-10 18:09:11:367",
+      "eiTime": "2025-12-10 18:10:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于公司2026年度开展外汇套期保值业务的公告",
+      "title_ch": "海信视像:关于公司2026年度开展外汇套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797703847",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-12-10 18:09:11:403",
+      "eiTime": "2025-12-10 18:09:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于公司2026年度日常关联交易额度预计的公告",
+      "title_ch": "海信视像:关于公司2026年度日常关联交易额度预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797703844",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        }
+      ],
+      "display_time": "2025-12-10 18:09:11:345",
+      "eiTime": "2025-12-10 18:09:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于与海信集团财务有限公司续签《金融服务协议》暨关联交易的公告",
+      "title_ch": "海信视像:关于与海信集团财务有限公司续签《金融服务协议》暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797703846",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        },
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2025-12-10 18:09:11:367",
+      "eiTime": "2025-12-10 18:09:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于公司2026年度以闲置自有资金进行委托理财的公告",
+      "title_ch": "海信视像:关于公司2026年度以闲置自有资金进行委托理财的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797703843",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011001",
+          "column_name": "担保年度额度预计"
+        }
+      ],
+      "display_time": "2025-12-10 18:09:11:366",
+      "eiTime": "2025-12-10 18:09:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于公司2026年度担保额度预计的公告",
+      "title_ch": "海信视像:关于公司2026年度担保额度预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797703841",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-10 18:09:11:367",
+      "eiTime": "2025-12-10 18:09:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:第十届董事会第十九次会议决议公告",
+      "title_ch": "海信视像:第十届董事会第十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797703845",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-10 18:09:11:367",
+      "eiTime": "2025-12-10 18:09:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于对海信集团财务有限公司风险评估报告的公告",
+      "title_ch": "海信视像:关于对海信集团财务有限公司风险评估报告的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797703849",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-10 18:09:11:266",
+      "eiTime": "2025-12-10 18:09:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于聘任证券事务代表的公告",
+      "title_ch": "海信视像:关于聘任证券事务代表的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512011791886187",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-12-01 16:31:06:449",
+      "eiTime": "2025-12-01 16:30:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-01 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表(2025年11月)",
+      "title_ch": "海信视像:投资者关系活动记录表(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511261788731844",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2025-11-26 16:57:36:396",
+      "eiTime": "2025-11-26 16:58:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于为子公司提供担保的进展公告",
+      "title_ch": "海信视像:关于为子公司提供担保的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510311772532923",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-31 15:33:25:400",
+      "eiTime": "2025-10-31 15:31:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表(2025年10月)",
+      "title_ch": "海信视像:投资者关系活动记录表(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771289132",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-29 16:27:16:509",
+      "eiTime": "2025-10-29 16:28:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:第十届董事会第十八次会议决议公告",
+      "title_ch": "海信视像:第十届董事会第十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771289129",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2025-10-29 16:27:16:506",
+      "eiTime": "2025-10-29 16:27:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于为子公司提供担保的进展公告",
+      "title_ch": "海信视像:关于为子公司提供担保的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771289131",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-29 16:27:16:508",
+      "eiTime": "2025-10-29 16:27:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于同一控制下企业合并追溯调整财务数据的公告",
+      "title_ch": "海信视像:关于同一控制下企业合并追溯调整财务数据的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771289130",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-29 16:27:16:473",
+      "eiTime": "2025-10-29 16:27:50:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600060%26fn%3D%E6%B5%B7%E4%BF%A1%E8%A7%86%E5%83%8F%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600060%26fn%3D%E6%B5%B7%E4%BF%A1%E8%A7%86%E5%83%8F%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司2025年第三季度报告",
+      "title_ch": "海信视像:海信视像科技股份有限公司2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762040671",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-10-14 18:08:39:247",
+      "eiTime": "2025-10-14 18:09:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:北京市君合(青岛)律师事务所关于公司2025年第一次临时股东会的法律意见书",
+      "title_ch": "海信视像:北京市君合(青岛)律师事务所关于公司2025年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510141762040670",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-10-14 18:08:39:248",
+      "eiTime": "2025-10-14 18:10:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-15 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2025年第一次临时股东会决议公告",
+      "title_ch": "海信视像:2025年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509301753414039",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-30 15:32:42:586",
+      "eiTime": "2025-09-30 15:32:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表(2025年9月)",
+      "title_ch": "海信视像:投资者关系活动记录表(2025年9月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752793216",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-09-29 15:55:00:745",
+      "eiTime": "2025-09-29 15:55:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2025年第一次临时股东会会议资料",
+      "title_ch": "海信视像:海信视像2025年第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751080835",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-26 20:23:08:503",
+      "eiTime": "2025-09-26 20:23:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:第十届董事会第十七次会议决议公告",
+      "title_ch": "海信视像:第十届董事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751080830",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-09-26 20:23:08:423",
+      "eiTime": "2025-09-26 20:23:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于控股子公司购买资产暨关联交易的公告",
+      "title_ch": "海信视像:关于控股子公司购买资产暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751080834",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-09-26 20:23:08:355",
+      "eiTime": "2025-09-26 20:23:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于出售资产暨关联交易的公告",
+      "title_ch": "海信视像:关于出售资产暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751080838",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-26 20:23:08:423",
+      "eiTime": "2025-09-26 20:23:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于变更董事的公告",
+      "title_ch": "海信视像:关于变更董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751080833",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-09-26 20:23:08:355",
+      "eiTime": "2025-09-26 20:23:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于补充预计公司2025年度日常关联交易额度的公告",
+      "title_ch": "海信视像:关于补充预计公司2025年度日常关联交易额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751080831",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-26 20:23:08:310",
+      "eiTime": "2025-09-26 20:24:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司董事会多元化政策",
+      "title_ch": "海信视像:海信视像科技股份有限公司董事会多元化政策",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751080837",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-09-26 20:23:08:298",
+      "eiTime": "2025-09-26 20:23:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于购买资产暨关联交易的公告",
+      "title_ch": "海信视像:关于购买资产暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751080836",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-09-26 20:23:08:300",
+      "eiTime": "2025-09-26 20:23:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于召开2025年第一次临时股东会的通知",
+      "title_ch": "海信视像:关于召开2025年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751080829",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-09-26 20:23:08:293",
+      "eiTime": "2025-09-26 20:24:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:独立董事候选人声明与承诺",
+      "title_ch": "海信视像:独立董事候选人声明与承诺",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261751080832",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-09-26 20:23:08:253",
+      "eiTime": "2025-09-26 20:24:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:独立董事提名人声明与承诺",
+      "title_ch": "海信视像:独立董事提名人声明与承诺",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509011737719263",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        }
+      ],
+      "display_time": "2025-09-01 18:53:54:391",
+      "eiTime": "2025-09-01 18:54:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-02 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于2021年限制性股票激励计划第二个限售期及自愿锁定期届满、解锁条件成就暨上市的公告",
+      "title_ch": "海信视像:关于2021年限制性股票激励计划第二个限售期及自愿锁定期届满、解锁条件成就暨上市的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509011737719265",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-01 18:53:54:341",
+      "eiTime": "2025-09-01 18:54:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-02 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:第十届董事会第十六次会议决议公告",
+      "title_ch": "海信视像:第十届董事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509011737719266",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-01 18:53:54:262",
+      "eiTime": "2025-09-01 18:54:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-02 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:北京市君合(青岛)律师事务所关于公司2021年限制性股票激励计划第二个限售期解锁条件成就等相关事项的法律意见书",
+      "title_ch": "海信视像:北京市君合(青岛)律师事务所关于公司2021年限制性股票激励计划第二个限售期解锁条件成就等相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509011737709878",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-01 18:20:01:696",
+      "eiTime": "2025-09-01 18:19:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-01 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表(2025年8月)",
+      "title_ch": "海信视像:投资者关系活动记录表(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734164607",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-25 16:20:09:281",
+      "eiTime": "2025-08-25 16:20:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于同一控制下企业合并追溯调整财务数据的公告",
+      "title_ch": "海信视像:关于同一控制下企业合并追溯调整财务数据的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734164605",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-25 16:19:59:247",
+      "eiTime": "2025-08-25 16:20:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于与海信集团财务有限公司开展关联金融业务的风险评估报告",
+      "title_ch": "海信视像:关于与海信集团财务有限公司开展关联金融业务的风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734164603",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-25 16:19:59:244",
+      "eiTime": "2025-08-25 16:21:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2025年半年度报告摘要",
+      "title_ch": "海信视像:海信视像2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734164602",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-25 16:19:59:243",
+      "eiTime": "2025-08-25 16:21:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于控股子公司开展黄金期货及衍生品套期保值业务的公告",
+      "title_ch": "海信视像:关于控股子公司开展黄金期货及衍生品套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734164606",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-25 16:19:59:242",
+      "eiTime": "2025-08-25 16:21:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:第十届董事会第十五次会议决议公告",
+      "title_ch": "海信视像:第十届董事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508251734164604",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-25 16:19:59:197",
+      "eiTime": "2025-08-25 16:20:37:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600060%26fn%3D%E6%B5%B7%E4%BF%A1%E8%A7%86%E5%83%8F%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600060%26fn%3D%E6%B5%B7%E4%BF%A1%E8%A7%86%E5%83%8F%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2025年半年度报告",
+      "title_ch": "海信视像:海信视像2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508081723736930",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2025-08-08 15:31:52:221",
+      "eiTime": "2025-08-08 15:33:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-09 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于为子公司提供担保的进展公告",
+      "title_ch": "海信视像:关于为子公司提供担保的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508011719565303",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-08-01 15:43:00:828",
+      "eiTime": "2025-08-01 15:42:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-01 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表",
+      "title_ch": "海信视像:投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507311719042021",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-07-31 18:46:04:340",
+      "eiTime": "2025-07-31 18:46:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-01 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:2024年年度权益分派实施公告",
+      "title_ch": "海信视像:2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507241714917164",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-07-24 20:49:26:284",
+      "eiTime": "2025-07-24 20:49:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-25 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:《海信视像科技股份有限公司章程(2025年修订)》(备案版)",
+      "title_ch": "海信视像:《海信视像科技股份有限公司章程(2025年修订)》(备案版)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507241714917165",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-07-24 20:49:26:218",
+      "eiTime": "2025-07-24 20:50:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-25 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于完成公司变更登记并换发营业执照的公告",
+      "title_ch": "海信视像:关于完成公司变更登记并换发营业执照的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507091705772293",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-07-09 15:53:50:506",
+      "eiTime": "2025-07-09 15:54:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-10 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于独立董事离任的公告",
+      "title_ch": "海信视像:海信视像关于独立董事离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507021701587377",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-07-02 15:35:05:304",
+      "eiTime": "2025-07-02 15:34:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-02 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表",
+      "title_ch": "海信视像:投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698676755",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-06-27 19:17:09:331",
+      "eiTime": "2025-06-27 19:18:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年年度股东大会法律意见书",
+      "title_ch": "海信视像:海信视像2024年年度股东大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698676754",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-06-27 19:17:09:213",
+      "eiTime": "2025-06-27 19:17:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年年度股东大会决议公告",
+      "title_ch": "海信视像:海信视像2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697453491",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:59:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届监事会第十一次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届监事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697453484",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:59:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届董事会第十四次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届董事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506251697453487",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-25 18:59:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于2024年员工持股计划第一个锁定期即将届满暨解锁条件成就的公告",
+      "title_ch": "海信视像:海信视像关于2024年员工持股计划第一个锁定期即将届满暨解锁条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506101688294081",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-10 17:20:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-11 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年年度股东大会会议资料",
+      "title_ch": "海信视像:海信视像2024年年度股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506061685938070",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-06 17:53:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-07 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于召开2024年年度股东大会的通知",
+      "title_ch": "海信视像:海信视像关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506061685938068",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-06 17:53:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-07 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于为子公司提供担保的进展公告",
+      "title_ch": "海信视像:海信视像关于为子公司提供担保的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800167",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于控股子公司与关联方共同投资暨关联交易的进展公告",
+      "title_ch": "海信视像:海信视像关于控股子公司与关联方共同投资暨关联交易的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800172",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司信息披露管理制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司信息披露管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800182",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司投资者关系管理制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司投资者关系管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800181",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届董事会第十三次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届董事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800179",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于修订《公司章程》及取消监事会等事项的公告",
+      "title_ch": "海信视像:海信视像关于修订《公司章程》及取消监事会等事项的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800170",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司对外投资管理制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司对外投资管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800166",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司独立董事工作制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司独立董事工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800169",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届监事会第十次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届监事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800175",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司对外担保管理制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司对外担保管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800162",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司董事会议事规则",
+      "title_ch": "海信视像:海信视像科技股份有限公司董事会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800164",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司内幕信息知情人登记管理制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司内幕信息知情人登记管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800161",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司股东会议事规则",
+      "title_ch": "海信视像:海信视像科技股份有限公司股东会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800178",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司独立董事专门会议制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司独立董事专门会议制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800183",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司章程(2025年修订)",
+      "title_ch": "海信视像:海信视像科技股份有限公司章程(2025年修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800168",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司董事和高级管理人员离职管理制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司董事和高级管理人员离职管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800177",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司重大信息内部报告制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司重大信息内部报告制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800176",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司董事和高级管理人员所持本公司股份及其变动管理制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司董事和高级管理人员所持本公司股份及其变动管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800173",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司董事和高级管理人员薪酬管理制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司董事和高级管理人员薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800184",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司内部审计制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司内部审计制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800180",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司关联交易管理制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司关联交易管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800163",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司年度报告信息披露重大差错责任追究制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司年度报告信息披露重大差错责任追究制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800165",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司关联方资金往来管理制度",
+      "title_ch": "海信视像:海信视像科技股份有限公司关联方资金往来管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800174",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限信息披露暂缓与豁免管理制度",
+      "title_ch": "海信视像:海信视像科技股份有限信息披露暂缓与豁免管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684800171",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 19:50:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司董事会秘书工作细则",
+      "title_ch": "海信视像:海信视像科技股份有限公司董事会秘书工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506031684158173",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-03 17:28:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-04 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于参加2024年度暨2025年第一季度沪市主板智能家居专题集体业绩说明会的公告",
+      "title_ch": "海信视像:海信视像关于参加2024年度暨2025年第一季度沪市主板智能家居专题集体业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506031684108599",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-03 15:33:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-03 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表",
+      "title_ch": "海信视像:投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505141672723498",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-14 15:33:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-14 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:2025年青岛辖区上市公司投资者网上集体接待日投资者关系活动记录表",
+      "title_ch": "海信视像:2025年青岛辖区上市公司投资者网上集体接待日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505061668369938",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-06 16:24:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-07 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于参加2025年青岛辖区上市公司投资者网上集体接待日活动的公告",
+      "title_ch": "海信视像:海信视像关于参加2025年青岛辖区上市公司投资者网上集体接待日活动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504301665124627",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-30 18:17:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表",
+      "title_ch": "海信视像:投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662255335",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 17:58:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于为子公司提供担保的进展公告",
+      "title_ch": "海信视像:海信视像关于为子公司提供担保的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661693876",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 18:41:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2025年第一季度报告",
+      "title_ch": "海信视像:海信视像2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661693879",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 18:41:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届董事会第十二次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届董事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661693867",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 18:42:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届监事会第九次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届监事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660016497",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 18:42:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届监事会第八次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届监事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660016496",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 18:43:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届董事会第十一次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届董事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660016498",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 18:41:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于控股子公司与关联方共同投资暨关联交易的公告",
+      "title_ch": "海信视像:海信视像关于控股子公司与关联方共同投资暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650382796",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:11:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-02 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表",
+      "title_ch": "海信视像:投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146870",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年度监事会工作报告",
+      "title_ch": "海信视像:海信视像2024年度监事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146865",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:40:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_ch": "海信视像:海信视像2024年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146876",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于与海信集团财务有限公司开展关联金融业务的风险评估报告",
+      "title_ch": "海信视像:海信视像关于与海信集团财务有限公司开展关联金融业务的风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146873",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届董事会第十次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届董事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146871",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年度独立董事述职报告(赵曙明)",
+      "title_ch": "海信视像:海信视像2024年度独立董事述职报告(赵曙明)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146872",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:37:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于续聘会计师事务所的公告",
+      "title_ch": "海信视像:海信视像关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146868",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年度董事会工作报告",
+      "title_ch": "海信视像:海信视像2024年度董事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146861",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:37:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像董事会审计委员会对会计师事务所履行监督职责情况的报告",
+      "title_ch": "海信视像:海信视像董事会审计委员会对会计师事务所履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146864",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届监事会第七次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届监事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146863",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:37:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像董事会关于公司独立董事独立性情况的专项意见",
+      "title_ch": "海信视像:海信视像董事会关于公司独立董事独立性情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146875",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像董事会审计委员会2024年度履职情况报告",
+      "title_ch": "海信视像:海信视像董事会审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146866",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:40:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年度内部控制审计报告",
+      "title_ch": "海信视像:海信视像2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146869",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年度独立董事述职报告(王爱国)",
+      "title_ch": "海信视像:海信视像2024年度独立董事述职报告(王爱国)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146874",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年度内部控制评价报告",
+      "title_ch": "海信视像:海信视像2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146867",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:06:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600060%26fn%3D%E6%B5%B7%E4%BF%A1%E8%A7%86%E5%83%8F%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600060%26fn%3D%E6%B5%B7%E4%BF%A1%E8%A7%86%E5%83%8F%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年年度报告",
+      "title_ch": "海信视像:海信视像2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146862",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于购买资产暨关联交易的公告",
+      "title_ch": "海信视像:海信视像关于购买资产暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146853",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:40:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_ch": "海信视像:海信视像2024年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146857",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年年度报告摘要",
+      "title_ch": "海信视像:海信视像2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146858",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:37:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于公司2024年度利润分配预案的公告",
+      "title_ch": "海信视像:海信视像关于公司2024年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146860",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年度独立董事述职报告(丁文华)",
+      "title_ch": "海信视像:海信视像2024年度独立董事述职报告(丁文华)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146854",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年可持续发展报告",
+      "title_ch": "海信视像:海信视像2024年可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146856",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年度独立董事述职报告(高素梅-已离任)",
+      "title_ch": "海信视像:海信视像2024年度独立董事述职报告(高素梅-已离任)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146855",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:36:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年度审计报告",
+      "title_ch": "海信视像:海信视像2024年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503301649146859",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-30 15:37:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于2024年度会计师事务所履职情况的评估报告",
+      "title_ch": "海信视像:海信视像关于2024年度会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503071644155959",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-07 18:34:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-08 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于为子公司提供担保的进展公告",
+      "title_ch": "海信视像:海信视像关于为子公司提供担保的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502281643604599",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-28 15:32:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-28 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:投资者关系活动记录表 ",
+      "title_ch": "海信视像:投资者关系活动记录表 ",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502241643443683",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-24 19:01:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-25 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:国浩律师(青岛)事务所关于海信视像科技股份有限公司控股股东一致行动人增持公司股份之法律意见书",
+      "title_ch": "海信视像:国浩律师(青岛)事务所关于海信视像科技股份有限公司控股股东一致行动人增持公司股份之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502241643443681",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-24 19:01:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-25 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于控股股东一致行动人增持计划实施完毕暨增持结果的公告",
+      "title_ch": "海信视像:海信视像关于控股股东一致行动人增持计划实施完毕暨增持结果的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502241643443682",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-24 19:01:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-25 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于控股股东一致行动人增持进展暨增持达到1%的提示性公告",
+      "title_ch": "海信视像:海信视像关于控股股东一致行动人增持进展暨增持达到1%的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501271642594055",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-27 15:32:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-27 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:2025年1月2日-1月26日投资者关系活动记录表",
+      "title_ch": "海信视像:2025年1月2日-1月26日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501201642372169",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-20 19:10:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-21 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于2024年年度业绩预告的自愿性披露公告",
+      "title_ch": "海信视像:海信视像关于2024年年度业绩预告的自愿性披露公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412231641401344",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-23 18:48:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-24 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年第三次临时股东大会决议公告",
+      "title_ch": "海信视像:海信视像2024年第三次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412231641401349",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-23 18:48:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-24 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年第三次临时股东大会法律意见书",
+      "title_ch": "海信视像:海信视像2024年第三次临时股东大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412111641264187",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-11 18:48:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-12 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于变更公司财务负责人的公告",
+      "title_ch": "海信视像:海信视像关于变更公司财务负责人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412111641264177",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-11 18:48:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-12 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届董事会第九次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届董事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412111641263245",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-11 18:08:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-12 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年第三次临时股东大会会议资料",
+      "title_ch": "海信视像:海信视像2024年第三次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641213380",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 19:33:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-07 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像科技股份有限公司关于与海信集团财务有限公司开展关联金融业务的风险评估报告",
+      "title_ch": "海信视像:海信视像科技股份有限公司关于与海信集团财务有限公司开展关联金融业务的风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641213385",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 19:33:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-07 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像独立董事关于第十届董事会第八次会议相关事项的独立意见",
+      "title_ch": "海信视像:海信视像独立董事关于第十届董事会第八次会议相关事项的独立意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641213381",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 19:34:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-07 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于2025年度以闲置自有资金进行委托理财的公告",
+      "title_ch": "海信视像:海信视像关于2025年度以闲置自有资金进行委托理财的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641213377",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011001",
+          "column_name": "担保年度额度预计"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 19:33:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-07 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于公司及子公司2025年度担保额度预计的公告",
+      "title_ch": "海信视像:海信视像关于公司及子公司2025年度担保额度预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641213384",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 19:34:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-07 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届监事会第六次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届监事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641213383",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 19:33:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-07 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于公司与海信集团财务有限公司签订金融服务协议及开展2025年度关联交易的公告",
+      "title_ch": "海信视像:海信视像关于公司与海信集团财务有限公司签订金融服务协议及开展2025年度关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641213379",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 19:34:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-07 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届董事会第八次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届董事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641213378",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 19:33:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-07 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于召开2024年第三次临时股东大会的通知",
+      "title_ch": "海信视像:海信视像关于召开2024年第三次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641213376",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 19:33:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-07 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于公司2025年度日常关联交易额度预计的公告",
+      "title_ch": "海信视像:海信视像关于公司2025年度日常关联交易额度预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641213382",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 19:33:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-07 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于2025年度开展外汇套期保值业务的公告",
+      "title_ch": "海信视像:海信视像关于2025年度开展外汇套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412021641135941",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-02 15:34:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-02 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:2024年青岛辖区上市公司投资者网上集体接待日投资者关系活动记录表",
+      "title_ch": "海信视像:2024年青岛辖区上市公司投资者网上集体接待日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411251641055933",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-25 18:26:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于聘任公司董事会秘书的公告",
+      "title_ch": "海信视像:海信视像关于聘任公司董事会秘书的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411251641055932",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-25 18:26:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-26 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届董事会第七次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届董事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411221641031348",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-22 18:51:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-23 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于参加2024年青岛辖区上市公司投资者网上集体接待日活动的公告.doc",
+      "title_ch": "海信视像:海信视像关于参加2024年青岛辖区上市公司投资者网上集体接待日活动的公告.doc",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411111640812476",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-11 15:34:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-11 12:00:00",
+      "source_type": "311",
+      "title": "海信视像:2024年第三季度业绩说明会投资者关系记录表",
+      "title_ch": "海信视像:2024年第三季度业绩说明会投资者关系记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411071640768797",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-07 18:33:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-08 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:《海信视像科技股份有限公司章程》(2024年第二次修订)",
+      "title_ch": "海信视像:《海信视像科技股份有限公司章程》(2024年第二次修订)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411071640768796",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-07 18:33:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-08 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于变更注册资本及修订《公司章程》的公告",
+      "title_ch": "海信视像:海信视像关于变更注册资本及修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411041640702976",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-04 17:38:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于股权激励限制性股票回购注销实施的公告",
+      "title_ch": "海信视像:海信视像关于股权激励限制性股票回购注销实施的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411041640702978",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-04 17:38:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-05 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:关于海信视像科技股份有限公司回购注销部分限制性股票等相关事项的法律意见书",
+      "title_ch": "海信视像:关于海信视像科技股份有限公司回购注销部分限制性股票等相关事项的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640576802",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 19:33:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届董事会第六次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届董事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640576798",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 19:33:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像2024年第三季度报告",
+      "title_ch": "海信视像:海信视像2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640576800",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 19:33:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像第十届监事会第五次会议决议公告",
+      "title_ch": "海信视像:海信视像第十届监事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640576799",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 19:33:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于聘任公司副总裁及公司副总裁辞任的公告",
+      "title_ch": "海信视像:海信视像关于聘任公司副总裁及公司副总裁辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410241640462377",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "22581498946613",
+          "market_code": "1",
+          "short_name": "海信视像",
+          "stock_code": "600060"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-24 16:40:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-25 12:00:00",
+      "source_type": "31",
+      "title": "海信视像:海信视像关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "海信视像:海信视像关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 227,
+  "last_query_fetched": 227
+}

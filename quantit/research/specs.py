@@ -7,9 +7,9 @@ from typing import Any, Callable
 
 import pandas as pd
 
-from quantit.markets.cn import CN_ETF_THEMES
 from quantit.strategy.base import Strategy
 from quantit.strategy.cn_book import CNQualityBookStrategy
+from quantit.strategy.cn_legacy import CNLegacyMomentumStrategy
 from quantit.strategy.regime import ThemeRotationStrategy
 from quantit.strategy.technical import MACrossoverStrategy, RSIMeanReversionStrategy
 from quantit.strategy.hk_book import HKQualityBookStrategy
@@ -74,12 +74,8 @@ def _hk_quality_grid() -> list[dict[str, Any]]:
 
 
 def _cn_quality_grid() -> list[dict[str, Any]]:
-    rows: list[dict[str, Any]] = []
-    lookback = 252
-    for skip in (0, 21):
-        for risk_off_scale in (0.0, 0.3, 0.5):
-            rows.append({"lookback": lookback, "skip": skip, "risk_off_scale": risk_off_scale})
-    return rows
+    return [{"entry_discount": d, "entry_mode": mode}
+            for d in (.15, .20, .25) for mode in ("direct", "stabilized")]
 
 
 def _theme_grid() -> list[dict[str, Any]]:
@@ -111,10 +107,6 @@ def _make_theme(scores: pd.DataFrame, **params: Any) -> ThemeRotationStrategy:
     return ThemeRotationStrategy(scores=scores, **params)
 
 
-def _make_cn_etf(scores: pd.DataFrame, **params: Any) -> ThemeRotationStrategy:
-    return ThemeRotationStrategy(scores=scores, themes=CN_ETF_THEMES, **params)
-
-
 SPECS: dict[str, StrategySpec] = {
     "tsmom": StrategySpec("tsmom", TSMOMStrategy, _tsmom_grid(), promote=True),
     "us_book": StrategySpec("us_book", USBookStrategy, _us_book_grid(), promote=False),
@@ -129,24 +121,17 @@ SPECS: dict[str, StrategySpec] = {
         promote=True,
         kind="multi",
     ),
+    "cn_legacy_momentum": StrategySpec("cn_legacy_momentum", CNLegacyMomentumStrategy, _hk_quality_grid(), promote=False, kind="multi"),
     "cn_quality_book": StrategySpec(
         "cn_quality_book",
         CNQualityBookStrategy,
         _cn_quality_grid(),
-        promote=True,
+        promote=False,
         kind="multi",
     ),
     "theme_rotation": StrategySpec(
         "theme_rotation",
         _make_theme,
-        _theme_grid(),
-        promote=False,
-        kind="multi",
-        extra_keys=("scores",),
-    ),
-    "cn_etf_rotation": StrategySpec(
-        "cn_etf_rotation",
-        _make_cn_etf,
         _theme_grid(),
         promote=False,
         kind="multi",

@@ -1,0 +1,210 @@
+"""Audit the local workbench data without starting a worker, fetching prices or trading."""
+from __future__ import annotations
+
+import argparse
+from contextlib import closing
+from datetime import datetime, timezone
+import hashlib
+import json
+from pathlib import Path
+import sqlite3
+
+from quantit.paper.books import ACTIVE_DESK_BOOK_IDS, ARCHIVED_HISTORIES, PAPER_BOOKS
+
+HISTORY = "history/2026-07-01"
+LAB = "strategy-lab"
+FACTORS = "research/factor_lab"
+# One representative table per independent store. Archives, backups, reproduction
+# directories and pinned model copies are deliberately outside the active inventory.
+STORES = {
+    "paper.db": ("accounts", None),
+    "market/daily.sqlite3": ("daily", "day"),
+    "market/hourly.sqlite3": ("hourly", "datetime(t,'unixepoch')"),
+    "cache/watchlist_signals/signals.sqlite3": ("signals", "day"),
+    f"{FACTORS}/shadow_decisions.sqlite3": ("decisions", "month"),
+    f"{FACTORS}/validation/focus.sqlite3": ("cohort", "month"),
+    **{f"{HISTORY}/books/{name}.db": ("recovery_days", "day")
+       for name in sorted(set(ACTIVE_DESK_BOOK_IDS) | ARCHIVED_HISTORIES)},
+    **{f"{LAB}/{name}.sqlite3": columns for name, columns in {
+        "equity": ("panel", "date"),
+        "futures": ("curve", "date"),
+        "macro": ("sources", "through"),
+        "vx-early": ("curve", "date"),
+        "equity-study": ("equity_ledger", "date"),
+        "futures-study": ("futures_ledger", "date"),
+        "equity-v2": ("equity_ledger", "date"),
+        "strategy-paper": ("events", "session"),
+        "round3/equity/equity-v3": ("equity_ledger", "date"),
+        "round3/futures/study": ("ledger", "date"),
+    }.items()},
+}
+PUBLICATIONS = {
+    "round3": {"report", "equity", "futures"},
+    **{folder: {"report", "ledger", "signals"}
+       for folder in ("round4", "round4/proxy", "round4/recovery")},
+    "round5": {"report", "ledger", "weights", "macroScores", "cases", "politics"},
+}
+for folder in PUBLICATIONS:
+    STORES[f"{LAB}/{folder}/review.sqlite3"] = ("artifacts", None)
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def read(path):
+    return json.loads(path.read_bytes())
+
+
+def publication(db, expected):
+    artifacts = {}
+    for name, body, checksum in db.execute("SELECT name,content,sha256 FROM artifacts"):
+        require(hashlib.sha256(body).hexdigest() == checksum, f"checksum mismatch: {name}")
+        artifacts[name] = body
+    require(artifacts.keys() == expected, "incomplete or unknown publication")
+    return json.loads(artifacts["report"])["version"]
+
+
+def check_forward(db, doc):
+    from quantit.research.strategy_lab.paper import WATCH, last
+    require(not doc["warnings"], "forward publisher reported warnings")
+    books = {b["id"]: b for b in doc["books"]}
+    models = {m["id"]: m for row, in db.execute("SELECT body FROM studies") for m in json.loads(row)}
+    require(books.keys() == models.keys() and len(books) == len(doc["books"]), "study IDs differ")
+    logged = {row[0] for row in db.execute("SELECT DISTINCT book FROM events")}
+    require(logged == WATCH == {k for k, v in books.items() if v["created"]}, "paper book IDs differ")
+    for key, model in models.items():
+        require(books[key]["version"] == model["version"], f"{key}: model version differs")
+        if key in logged:
+            state = last(db, key)
+            # Display-only next date and reason text may be enriched by forward.refresh.
+            for field in ("version", "created", "cursor", "capital", "cash", "equity", "positions", "pending"):
+                require(state[field] == books[key][field], f"{key}: {field} differs")
+    return len(logged)
+
+
+def inspect(root, relative, table, date_expr):
+    path = root / relative
+    require(path.is_file(), "missing file")
+    with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True, timeout=8)) as db:
+        db.execute("BEGIN")
+        require(db.execute("PRAGMA quick_check").fetchall() == [("ok",)], "SQLite quick_check failed")
+        require(db.execute("PRAGMA foreign_key_check").fetchone() is None, "invalid foreign key")
+        # Table and expression come exclusively from STORES.
+        n, latest = db.execute(f'SELECT count(*), max({date_expr or "NULL"}) FROM "{table}"').fetchone()
+        require(n > 0, f"empty table: {table}")
+        info = dict(table=table, rows=n, latest=latest)
+        if table == "artifacts":
+            folder = path.parent.relative_to(root / LAB).as_posix()
+            info["version"] = publication(db, PUBLICATIONS[folder])
+        elif table == "accounts":
+            ids = {row[0] for row in db.execute("SELECT market_id FROM accounts")}
+            require(ids == {book.book_id for book in PAPER_BOOKS}, "desk accounts differ from books.py")
+            info["runner_marks"] = dict(db.execute("SELECT market_id,max(day) FROM runner_marks GROUP BY market_id"))
+        elif table == "events":
+            info["forward"] = check_forward(db, read(root / LAB / "strategy-paper.json"))
+        elif table == "cohort":
+            items = read(root / FACTORS / "results/focus.json")["items"]
+            month, stamp, _, books = db.execute("SELECT * FROM cohort ORDER BY month DESC LIMIT 1").fetchone()
+            targets = json.loads(books)
+            require({i["id"] for i in items} == targets.keys(), "focus models differ")
+            for item in items:
+                name = item["id"]
+                weights = {h["symbol"]: h["weight"] for h in item["holdings"]}
+                require(item["recordedAt"] == stamp and weights == targets[name]["holdings"],
+                        f"{name}: stale {month} target")
+                count = db.execute("SELECT count(*) FROM settlements WHERE model=?", (name,)).fetchone()[0]
+                require(item["forwardMonths"] == count, f"{name}: settlement count differs")
+        elif table == "daily":
+            require(db.execute("SELECT sum(n) FROM coverage").fetchone()[0] == n, "coverage count differs")
+    return info
+
+
+def history(root):
+    from scripts.check_history_ledger import check
+    if not __debug__:
+        raise ValueError("ledger reconciliation requires Python without -O")
+    folder = root / HISTORY
+    data = read(folder / "report.json")
+    entries = data["strategies"]
+    active = {e["id"] for e in entries if not e.get("archived") and e["status"] == "ready"}
+    retired = {e["id"] for e in entries if e.get("archived")}
+    require(active == set(ACTIVE_DESK_BOOK_IDS) and retired == ARCHIVED_HISTORIES, "history roster or state differs")
+    require(len(entries) == len(active | retired), "duplicate or blocked histories")
+    summary = check(folder)
+    return dict(book_days=summary["book_days"], active=len(active), archived=len(retired),
+                service=read(folder / "service.json")["state"])
+
+
+def factors(root):
+    from quantit.api.factor_lab import FILES, RETIRED_CANDIDATES
+    path = root / FACTORS / "results"
+    for name in FILES:
+        require(isinstance(read(path / f"{name}.json"), dict), f"{name}: invalid document")
+    data = read(path / "catalog.json")
+    ids = {s["id"] for s in data["strategies"]}
+    require(not ids & RETIRED_CANDIDATES, "rebuild the factor catalog to drop retired candidates")
+    return dict(factors=len(data["factors"]), strategies=len(ids))
+
+
+def auto(root, key):
+    data = read(root / key / "report.json")
+    require(not read(root / key / "status.json").get("error"), "scheduler reported an error")
+    if key == "hk-auto":
+        wheel = data["wheel"]
+        archive = root / "hk-wheel" / (wheel["day"] + "_" + wheel["slot"].replace(":", "") + ".json")
+        require(read(archive) == wheel, "warrant export differs")
+    return dict(day=data["day"], slot=data["slot"], final=data["final"])
+
+
+def observatory(root):
+    from quantit.observatory.catalog import SERIES, NEWS_SOURCES
+    directory = root / "observatory"
+    news = read(directory / "news.json")
+    require(news["sources"].keys() == NEWS_SOURCES.keys(), "news source list differs")
+    failures = [key for key, data in news["sources"].items() if data.get("error")]
+    for key in SERIES:
+        data = read(directory / "series" / f"{key}.json")
+        require(data["id"] == key and data["observations"], f"{key}: invalid series")
+        if data.get("error"):
+            failures.append(key)
+    return dict(series=len(SERIES), news_sources=len(NEWS_SOURCES), last_news=news["updated_at"],
+                source_errors=failures)
+
+
+def audit(root):
+    result = {"checked": datetime.now(timezone.utc).isoformat(), "stores": {}, "snapshots": {}, "errors": {}}
+
+    def run(group, name, fn, *args):
+        try:
+            result[group][name] = fn(root, *args)
+        except (AssertionError, OSError, sqlite3.Error, KeyError, ValueError, TypeError, ImportError, IndexError) as exc:
+            result["errors"][name] = f"{type(exc).__name__}: {exc}"
+
+    for name, spec in STORES.items():
+        run("stores", name, inspect, name, *spec)
+    run("snapshots", "history", history)
+    run("snapshots", "factors", factors)
+    run("snapshots", "observatory", observatory)
+    for name in ("us-auto", "hk-auto"):
+        run("snapshots", name, auto, name)
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=Path.home() / ".quantit")
+    parser.add_argument("--save", action="store_true", help="Publish a separate local status JSON")
+    args = parser.parse_args()
+    root = args.root.expanduser().resolve()
+    result = audit(root)
+    if args.save:
+        from quantit.paper.history_data import atomic_json
+        atomic_json(root / "audit" / "project-status.json", result)
+    print(json.dumps(result, indent=2, ensure_ascii=False))
+    return int(bool(result["errors"]))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

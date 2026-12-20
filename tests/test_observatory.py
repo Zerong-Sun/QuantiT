@@ -12,9 +12,9 @@ import pandas as pd
 import pytest
 
 from quantit.api.observatory import attach_observatory_routes
-from quantit.observatory.catalog import SERIES
+from quantit.observatory.catalog import NEWS_SOURCES, SERIES
 from quantit.observatory.service import ObservatoryWorker
-from quantit.observatory.sources import french_frame, normalize, parse_news, parse_series
+from quantit.observatory.sources import download_dataset, french_frame, normalize, parse_news, parse_series
 from quantit.observatory.store import atomic, failed_series, read, save_series, series_view, summary
 
 NOW = datetime(2026, 10, 20, 12, tzinfo=timezone.utc)
@@ -69,6 +69,21 @@ def test_world_bank_annual_series_remains_annual_and_filters_uncompleted_year():
     result = parse_series(SERIES["cn_gdp_annual"], payload, NOW)
     assert result.index[-1] == pd.Timestamp("2025-12-31")
     assert result.iloc[-1] == 5
+
+
+def test_new_regions_have_country_specific_annual_series():
+    assert {SERIES[f"{prefix}_gdp_annual"]["country"] for prefix in ("jp", "eu", "hk")} == {"JPN", "EUU", "HKG"}
+    for prefix in ("jp", "eu", "hk"):
+        assert SERIES[f"{prefix}_cpi_annual"]["frequency"] == "Y"
+        assert SERIES[f"{prefix}_gdp_annual"]["region"] == prefix.upper()
+
+
+def test_world_bank_download_uses_selected_country(monkeypatch):
+    from quantit.observatory import sources
+    calls = []
+    monkeypatch.setattr(sources, "get_bytes", lambda url, params: calls.append((url, params)) or b"[]")
+    download_dataset("World Bank WDI", "NY.GDP.MKTP.KD.ZG", "EUU")
+    assert calls[0][0] == "https://api.worldbank.org/v2/country/EUU/indicator/NY.GDP.MKTP.KD.ZG"
 
 
 def test_french_monthly_parser_excludes_annual_table_and_missing_sentinels():
@@ -166,6 +181,19 @@ def test_news_rejects_xml_entity_declarations():
                    "fed", {"name": "Fed", "region": "US"}, NOW)
 
 
+def test_hkma_date_only_news_keeps_date_precision_and_safe_links():
+    payload = json.dumps({"header": {"success": True}, "result": {"records": [
+        {"title": "HKMA interest rate", "link": "https://www.hkma.gov.hk/item", "date": "2026-10-20"},
+        {"title": "Unsafe", "link": "javascript:alert(1)", "date": "2026-10-20"},
+        {"title": "Future", "link": "https://www.hkma.gov.hk/future", "date": "2026-10-21"},
+    ]}}).encode()
+    rows = parse_news(payload, "hkma", NEWS_SOURCES["hkma"], NOW)
+    assert len(rows) == 1
+    assert rows[0]["published_at"] == "2026-10-20"
+    assert rows[0]["region"] == "HK"
+    assert "政策与利率" in rows[0]["tags"]
+
+
 def test_cached_api_validates_ranges_and_exports_nulls(tmp_path):
     save_series(tmp_path, "cn_cpi", pd.Series([1, np.nan, 0], index=pd.date_range("2026-06-30", periods=3, freq=pd.offsets.MonthEnd())), {})
     worker = ObservatoryWorker(tmp_path)
@@ -181,6 +209,8 @@ def test_cached_api_validates_ranges_and_exports_nulls(tmp_path):
     csv = client.get("/api/v1/observatory/series/cn_cpi?years=0&output=csv")
     assert csv.status_code == 200 and "2026-07-31,,%" in csv.text and "2026-08-31,0.0,%" in csv.text
     assert client.get("/api/v1/observatory/news?days=7").status_code == 200
+    for region in ("JP", "EU", "HK"):
+        assert client.get(f"/api/v1/observatory/news?region={region}&days=0").status_code == 200
     assert client.get("/api/v1/observatory/news?days=9").status_code == 422
 
 
@@ -203,7 +233,7 @@ def test_one_failed_news_source_retains_prior_articles(tmp_path, monkeypatch):
     ObservatoryWorker(tmp_path).refresh()
     result = read(tmp_path / "news.json")
     assert result["articles"][0]["id"] == "old"
-    assert len(result["sources"]) == 3 and all(s["error"] for s in result["sources"].values())
+    assert len(result["sources"]) == len(NEWS_SOURCES) and all(s["error"] for s in result["sources"].values())
 
 
 def test_local_ic_uses_mature_labels_and_isolates_missing_prediction(tmp_path, monkeypatch):

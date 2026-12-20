@@ -1,0 +1,51 @@
+{
+  "data": {
+    "art_code": "AN202604241821559678",
+    "attach_list": [
+      {
+        "attach_size": 184,
+        "attach_type": "0",
+        "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821559678_1.pdf?1779463645000.pdf",
+        "seq": 1
+      }
+    ],
+    "attach_list_ch": [
+      {
+        "attach_size": 184,
+        "attach_type": "0",
+        "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821559678_1.pdf?1779463645000.pdf",
+        "seq": 1
+      }
+    ],
+    "attach_list_en": [],
+    "attach_size": "184",
+    "attach_type": "0",
+    "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821559678_1.pdf?1779463645000.pdf",
+    "attach_url_web": "https://pdf.dfcfw.com/pdf/H2_AN202604241821559678_1.pdf?1779463645000.pdf",
+    "eitime": "2026-04-24 19:18:19",
+    "extend": {},
+    "is_ai_summary": 0,
+    "is_rich": 0,
+    "is_rich2": 0,
+    "language": "0",
+    "notice_content": "\n  证券代码：002223                          证券简称：鱼跃医疗                    公告编号：2026-009\n\n  江苏鱼跃医疗设备股份有限公司 2025 年年度报告摘要\n一、重要提示\n本年度报告摘要来自年度报告全文，为全面了解本公司的经营成果、财务状况及未来发展规划，投资者应当到证监会指\n定媒体仔细阅读年度报告全文。\n所有董事均已出席了审议本报告的董事会会议。\n非标准审计意见提示\n□适用 不适用\n董事会审议的报告期利润分配预案或公积金转增股本预案\n适用 □不适用\n是否以公积金转增股本\n□是 否\n公司经本次董事会审议通过的利润分配预案为：以未来实施分配方案时股权登记日的总股本为基数，向全体股东每 10 股派发现金红利 6.00 元（含税），送红股 0 股（含税），不以公积金转增股本。\n董事会决议通过的本报告期优先股利润分配预案\n□适用 不适用\n二、公司基本情况\n1、公司简介\n\n 股票简称                      鱼跃医疗                            股票代码    002223\n\n 股票上市交易所                深圳证券交易所\n……\n",
+    "notice_date": "2026-04-25 00:00:00",
+    "notice_title": "鱼跃医疗:2025年年度报告摘要",
+    "page_size": 1,
+    "page_size_ch": 0,
+    "page_size_cht": 0,
+    "page_size_en": 0,
+    "security": [
+      {
+        "market_uni": "0",
+        "short_name": "鱼跃医疗",
+        "short_name_ch": "鱼跃医疗",
+        "short_name_cht": "魚躍醫療",
+        "short_name_en": "YUYUE MEDICAL",
+        "stock": "002223"
+      }
+    ],
+    "short_name": "鱼跃医疗"
+  },
+  "success": 1
+}

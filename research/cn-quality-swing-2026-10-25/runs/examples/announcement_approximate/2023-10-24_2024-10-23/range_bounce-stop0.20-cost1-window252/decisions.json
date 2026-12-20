@@ -1,0 +1,123 @@
+[
+  {
+    "date": "2023-10-25",
+    "symbol": "000756.SZ",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.07866047257494946,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2023-11-08",
+    "symbol": "000756.SZ",
+    "action": "reduce",
+    "reason": "本轮持股分批兑现第1档",
+    "target": 0.04541345983824785,
+    "range_position": 0.1936306026428065,
+    "floating_return": 0.17546973169201308,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2023-12-06",
+    "symbol": "000756.SZ",
+    "action": "exit",
+    "reason": "盈利后回撤退出",
+    "target": 0.0,
+    "range_position": 0.07842554457230774,
+    "floating_return": 0.06940077226609165,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2023-12-28",
+    "symbol": "000756.SZ",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.05426602400234401,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2024-01-22",
+    "symbol": "000756.SZ",
+    "action": "add",
+    "reason": "实际成交后第2笔加仓",
+    "target": 0.10340754091418054,
+    "range_position": -0.0947314265298426,
+    "floating_return": -0.13514576373022757,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2024-01-30",
+    "symbol": "000756.SZ",
+    "action": "add",
+    "reason": "实际成交后第3笔加仓",
+    "target": 0.13633807845145582,
+    "range_position": -0.041449141076103306,
+    "floating_return": -0.10347157166176602,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2024-02-05",
+    "symbol": "000756.SZ",
+    "action": "exit",
+    "reason": "平均成本止损",
+    "target": 0.0,
+    "range_position": -0.05615974807816084,
+    "floating_return": -0.2390158763115291,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2024-02-27",
+    "symbol": "000756.SZ",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.20344648869926832,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2024-04-08",
+    "symbol": "000756.SZ",
+    "action": "add",
+    "reason": "实际成交后第2笔加仓",
+    "target": 0.1075730534866449,
+    "range_position": 0.15317077119192407,
+    "floating_return": -0.08662391156515625,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2024-06-24",
+    "symbol": "000756.SZ",
+    "action": "add",
+    "reason": "实际成交后第3笔加仓",
+    "target": 0.13350032887559973,
+    "range_position": 0.029467730263778493,
+    "floating_return": -0.15396538478481792,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2024-09-30",
+    "symbol": "000756.SZ",
+    "action": "reduce",
+    "reason": "仓位上限收缩",
+    "target": 0.15,
+    "range_position": 0.30570756729796295,
+    "floating_return": 0.0452219266138183,
+    "quality_ok": true,
+    "financial_fresh": true
+  }
+]

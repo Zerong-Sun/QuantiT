@@ -20,6 +20,7 @@ from closeloop.loop.feedback import default_trace_path
 from closeloop.loop.worker import LoopWorker, dump_exists, parquet_exists
 from closeloop.model.dataset import build_dataset
 from closeloop.model.train import train_predict_ic
+from quantit.paper.books import ARCHIVED_MODELS
 from quantit.paper.broker import PaperBroker
 from quantit.paper.models import RunnerMark
 
@@ -235,6 +236,9 @@ def attach_closeloop_routes(app: FastAPI, broker: PaperBroker, worker: LoopWorke
                  "automatic_trading": False, "promotion_eligible": False, "mode": "shadow"}
                 for row in report["strategies"] if isinstance(row, dict)
             ]
+            for row in public["strategies"]:
+                if row["id"] in ARCHIVED_MODELS:
+                    row.update(mode="archived", latest_ranking=[], latest_signal_date=None)
             return public
         except (OSError, ValueError, TypeError) as exc:
             raise HTTPException(status_code=503, detail="策略实验报告不可读，请检查训练输出。") from exc

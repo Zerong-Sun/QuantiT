@@ -25,7 +25,7 @@ Promote universe (must match the paper book):
 - `hk_quality_book` → `HK_QUALITY`
 - `cn_quality_book` → `CN_QUALITY`
 
-`theme_rotation`, `cn_etf_rotation`, and `us_book` cannot promote (`spec.promote=False`).
+The industry ETF path was [retired](RETIREMENT_20261220.md). This dated table predates the CN rule change. See [current strategy status](../docs/STRATEGIES.md) before using any historical command.
 
 ## Two gates
 

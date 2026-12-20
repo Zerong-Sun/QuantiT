@@ -1,0 +1,3803 @@
+{
+  "us": {
+    "day": "2026-10-23",
+    "signal_through": "2026-10-22",
+    "cash": 10942.55564267731,
+    "receivable": 380.44800000000004,
+    "equity": 98030.28364145661,
+    "daily_pnl": -747.7546097793529,
+    "total_return": -0.01969716358543383,
+    "drawdown": -0.022866559286173316,
+    "fees": 0.0,
+    "fills": 6,
+    "rejected": 0,
+    "positions": [
+      {
+        "symbol": "CAT",
+        "quantity": 24,
+        "avg_cost": 844.2663290028776,
+        "close": 687.0,
+        "value": 16488.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "CVX",
+        "quantity": 71,
+        "avg_cost": 200.35012217945857,
+        "close": 233.2100067138672,
+        "value": 16557.91047668457,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "HON",
+        "quantity": 42,
+        "avg_cost": 211.3300305831065,
+        "close": 221.14999389648438,
+        "value": 9288.299743652344,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "JNJ",
+        "quantity": 55,
+        "avg_cost": 259.7648432888583,
+        "close": 263.80999755859375,
+        "value": 14509.549865722656,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "KO",
+        "quantity": 142,
+        "avg_cost": 88.34848195215545,
+        "close": 92.70999908447266,
+        "value": 13164.819869995117,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "UNH",
+        "quantity": 13,
+        "avg_cost": 400.81949220816415,
+        "close": 418.0899963378906,
+        "value": 5435.169952392578,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "WMT",
+        "quantity": 55,
+        "avg_cost": 120.1065710422169,
+        "close": 119.88999938964844,
+        "value": 6593.949966430664,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "PG",
+        "quantity": 29,
+        "avg_cost": 162.22106938934326,
+        "close": 161.02000427246094,
+        "value": 4669.580123901367,
+        "price_date": "2026-10-23"
+      }
+    ],
+    "orders": [
+      {
+        "symbol": "WMT",
+        "side": "buy",
+        "quantity": 4,
+        "price": 121.62077755737305,
+        "fee": 0.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] US quality basket TSMOM rebalance 2026-10-22 (mom=19.67% invested=90%)"
+      },
+      {
+        "symbol": "CVX",
+        "side": "buy",
+        "quantity": 2,
+        "price": 228.30409744262695,
+        "fee": 0.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] US quality basket TSMOM rebalance 2026-10-22 (mom=19.67% invested=90%)"
+      },
+      {
+        "symbol": "PG",
+        "side": "sell",
+        "quantity": 10,
+        "price": 163.918,
+        "fee": 0.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] US quality basket TSMOM rebalance 2026-10-22 (mom=19.67% invested=90%)"
+      },
+      {
+        "symbol": "KO",
+        "side": "sell",
+        "quantity": 30,
+        "price": 94.96249713516235,
+        "fee": 0.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] US quality basket TSMOM rebalance 2026-10-22 (mom=19.67% invested=90%)"
+      },
+      {
+        "symbol": "JNJ",
+        "side": "sell",
+        "quantity": 3,
+        "price": 265.68709732055663,
+        "fee": 0.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] US quality basket TSMOM rebalance 2026-10-22 (mom=19.67% invested=90%)"
+      },
+      {
+        "symbol": "HON",
+        "side": "sell",
+        "quantity": 4,
+        "price": 215.7620601196289,
+        "fee": 0.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] US quality basket TSMOM rebalance 2026-10-22 (mom=19.67% invested=90%)"
+      }
+    ],
+    "corporate_actions": [],
+    "stale_symbols": [],
+    "status": "complete",
+    "feed": "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T220755Z"
+  },
+  "us_book": {
+    "day": "2026-10-23",
+    "signal_through": "2026-10-22",
+    "cash": 944.7095898475818,
+    "receivable": 330.03799999999995,
+    "equity": 100667.20804669573,
+    "daily_pnl": -543.6270751953125,
+    "total_return": 0.006672080466957331,
+    "drawdown": -0.018844445378305652,
+    "fees": 0,
+    "fills": 0,
+    "rejected": 0,
+    "positions": [
+      {
+        "symbol": "JNJ",
+        "quantity": 77,
+        "avg_cost": 259.5096948852539,
+        "close": 263.80999755859375,
+        "value": 20313.36981201172,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "PG",
+        "quantity": 136,
+        "avg_cost": 144.85238877868653,
+        "close": 161.02000427246094,
+        "value": 21898.720581054688,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "KO",
+        "quantity": 1,
+        "avg_cost": 93.19657652664185,
+        "close": 92.70999908447266,
+        "value": 92.70999908447266,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "UNH",
+        "quantity": 2,
+        "avg_cost": 410.5551811065674,
+        "close": 418.0899963378906,
+        "value": 836.1799926757812,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "HON",
+        "quantity": 82,
+        "avg_cost": 219.48969488525387,
+        "close": 221.14999389648438,
+        "value": 18134.29949951172,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "WMT",
+        "quantity": 33,
+        "avg_cost": 114.26710408401489,
+        "close": 119.88999938964844,
+        "value": 3956.3699798583984,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "CAT",
+        "quantity": 17,
+        "avg_cost": 739.86975,
+        "close": 687.0,
+        "value": 11679.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "AXP",
+        "quantity": 7,
+        "avg_cost": 316.24804133605954,
+        "close": 313.2200012207031,
+        "value": 2192.540008544922,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "CVX",
+        "quantity": 87,
+        "avg_cost": 222.93141732788087,
+        "close": 233.2100067138672,
+        "value": 20289.270584106445,
+        "price_date": "2026-10-23"
+      }
+    ],
+    "orders": [],
+    "corporate_actions": [],
+    "stale_symbols": [],
+    "status": "complete",
+    "feed": "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T220755Z"
+  },
+  "hk": {
+    "day": "2026-10-23",
+    "signal_through": "2026-10-22",
+    "cash": 200082.4207637991,
+    "receivable": 6640.0408,
+    "equity": 981812.476975176,
+    "daily_pnl": 2476.919516281574,
+    "total_return": -0.01818752302482396,
+    "drawdown": -0.08583649885433298,
+    "fees": 191.97696427871705,
+    "fills": 3,
+    "rejected": 0,
+    "positions": [
+      {
+        "symbol": "0001.HK",
+        "quantity": 2500,
+        "avg_cost": 69.29018335453668,
+        "close": 64.3499984741211,
+        "value": 160874.99618530273,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "0002.HK",
+        "quantity": 2500,
+        "avg_cost": 77.1081786620411,
+        "close": 76.05000305175781,
+        "value": 190125.00762939453,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "0005.HK",
+        "quantity": 1200,
+        "avg_cost": 150.71106814979555,
+        "close": 142.5,
+        "value": 171000.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "0669.HK",
+        "quantity": 1300,
+        "avg_cost": 130.10034190945726,
+        "close": 129.10000610351562,
+        "value": 167830.0079345703,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "1299.HK",
+        "quantity": 1200,
+        "avg_cost": 72.69704491547175,
+        "close": 71.05000305175781,
+        "value": 85260.00366210938,
+        "price_date": "2026-10-23"
+      }
+    ],
+    "orders": [
+      {
+        "symbol": "0669.HK",
+        "side": "sell",
+        "quantity": 100,
+        "price": 124.53769847488404,
+        "fee": 30.453769847488402,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] HK quality basket TSMOM rebalance 2026-10-22 (mom=24.31% invested=89%)"
+      },
+      {
+        "symbol": "0005.HK",
+        "side": "sell",
+        "quantity": 400,
+        "price": 143.62814694976808,
+        "fee": 103.41226580383302,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] HK quality basket TSMOM rebalance 2026-10-22 (mom=24.31% invested=89%)"
+      },
+      {
+        "symbol": "0001.HK",
+        "side": "sell",
+        "quantity": 500,
+        "price": 64.56769847488404,
+        "fee": 58.11092862739564,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] HK quality basket TSMOM rebalance 2026-10-22 (mom=24.31% invested=89%)"
+      }
+    ],
+    "corporate_actions": [],
+    "stale_symbols": [],
+    "status": "complete",
+    "feed": "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T130306Z"
+  },
+  "hk_theme": {
+    "day": "2026-10-23",
+    "signal_through": "2026-10-22",
+    "cash": 89750.31561136855,
+    "receivable": 4764.54998,
+    "equity": 911049.4635747288,
+    "daily_pnl": 18063.310679483577,
+    "total_return": -0.08895053642527118,
+    "drawdown": -0.16046110050974616,
+    "fees": 245.68347716069457,
+    "fills": 10,
+    "rejected": 0,
+    "positions": [
+      {
+        "symbol": "0020.HK",
+        "quantity": 17000,
+        "avg_cost": 1.2820599060817413,
+        "close": 1.159999966621399,
+        "value": 19719.99943256378,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "0100.HK",
+        "quantity": 100,
+        "avg_cost": 248.09461522351782,
+        "close": 187.60000610351562,
+        "value": 18760.000610351562,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "0241.HK",
+        "quantity": 6000,
+        "avg_cost": 3.09686017525848,
+        "close": 2.865000009536743,
+        "value": 17190.00005722046,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "0285.HK",
+        "quantity": 2000,
+        "avg_cost": 22.9817001525448,
+        "close": 22.459999084472656,
+        "value": 44919.99816894531,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "0300.HK",
+        "quantity": 500,
+        "avg_cost": 95.04667133468541,
+        "close": 94.5999984741211,
+        "value": 47299.99923706055,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "0780.HK",
+        "quantity": 1600,
+        "avg_cost": 10.8126200028767,
+        "close": 10.010000228881836,
+        "value": 16016.000366210938,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "0981.HK",
+        "quantity": 500,
+        "avg_cost": 65.9829719467163,
+        "close": 47.060001373291016,
+        "value": 23530.000686645508,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "0992.HK",
+        "quantity": 2000,
+        "avg_cost": 28.114050381660462,
+        "close": 22.639999389648438,
+        "value": 45279.998779296875,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "1024.HK",
+        "quantity": 600,
+        "avg_cost": 33.726513893995474,
+        "close": 27.899999618530273,
+        "value": 16739.999771118164,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "1211.HK",
+        "quantity": 400,
+        "avg_cost": 80.41868871758366,
+        "close": 71.5999984741211,
+        "value": 28639.999389648438,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "1698.HK",
+        "quantity": 500,
+        "avg_cost": 32.95319062115647,
+        "close": 33.70000076293945,
+        "value": 16850.000381469727,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "1810.HK",
+        "quantity": 1800,
+        "avg_cost": 25.888941004250665,
+        "close": 26.799999237060547,
+        "value": 48239.998626708984,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "2015.HK",
+        "quantity": 700,
+        "avg_cost": 46.21433871134283,
+        "close": 45.08000183105469,
+        "value": 31556.00128173828,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "2382.HK",
+        "quantity": 800,
+        "avg_cost": 63.04840269620666,
+        "close": 63.150001525878906,
+        "value": 50520.001220703125,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "3033.HK",
+        "quantity": 21200,
+        "avg_cost": 4.296860354756133,
+        "close": 3.7980000972747803,
+        "value": 80517.60206222534,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "3690.HK",
+        "quantity": 200,
+        "avg_cost": 75.49411045097177,
+        "close": 71.6500015258789,
+        "value": 14330.000305175781,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "6618.HK",
+        "quantity": 450,
+        "avg_cost": 35.81472536902832,
+        "close": 37.599998474121094,
+        "value": 16919.999313354492,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "6690.HK",
+        "quantity": 2600,
+        "avg_cost": 20.48044959513799,
+        "close": 19.40999984741211,
+        "value": 50465.999603271484,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "9618.HK",
+        "quantity": 150,
+        "avg_cost": 108.36206598408829,
+        "close": 100.0,
+        "value": 15000.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "9626.HK",
+        "quantity": 180,
+        "avg_cost": 118.93579896868137,
+        "close": 106.19999694824219,
+        "value": 19115.999450683594,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "9660.HK",
+        "quantity": 11400,
+        "avg_cost": 4.049013936911241,
+        "close": 3.7850000858306885,
+        "value": 43149.00097846985,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "9863.HK",
+        "quantity": 900,
+        "avg_cost": 36.528446169148374,
+        "close": 33.52000045776367,
+        "value": 30168.000411987305,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "9866.HK",
+        "quantity": 1250,
+        "avg_cost": 29.48547838426531,
+        "close": 26.31999969482422,
+        "value": 32899.99961853027,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "9868.HK",
+        "quantity": 800,
+        "avg_cost": 41.149505538085485,
+        "close": 37.119998931884766,
+        "value": 29695.999145507812,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "9888.HK",
+        "quantity": 200,
+        "avg_cost": 89.35466229186024,
+        "close": 75.94999694824219,
+        "value": 15189.999389648438,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "9961.HK",
+        "quantity": 50,
+        "avg_cost": 320.7603061065674,
+        "close": 314.79998779296875,
+        "value": 15739.999389648438,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "9988.HK",
+        "quantity": 100,
+        "avg_cost": 111.26732484344022,
+        "close": 97.80000305175781,
+        "value": 9780.000305175781,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "9999.HK",
+        "quantity": 100,
+        "avg_cost": 186.29309694671628,
+        "close": 183.0,
+        "value": 18300.0,
+        "price_date": "2026-10-23"
+      }
+    ],
+    "orders": [
+      {
+        "symbol": "9999.HK",
+        "side": "buy",
+        "quantity": 100,
+        "price": 186.2930969467163,
+        "fee": 36.629309694671626,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] HK tech theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "9660.HK",
+        "side": "buy",
+        "quantity": 2400,
+        "price": 3.5517749522924422,
+        "fee": 26.52425988550186,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] HK tech theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "9626.HK",
+        "side": "buy",
+        "quantity": 20,
+        "price": 104.052,
+        "fee": 20.081039999999998,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] HK tech theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "0020.HK",
+        "side": "buy",
+        "quantity": 1000,
+        "price": 1.1005500238537789,
+        "fee": 19.10055002385378,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] HK tech theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "6690.HK",
+        "side": "sell",
+        "quantity": 200,
+        "price": 19.120434161186218,
+        "fee": 21.824086832237242,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] HK tech theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "3033.HK",
+        "side": "sell",
+        "quantity": 3400,
+        "price": 3.740129102945328,
+        "fee": 18.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] HK tech theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "2382.HK",
+        "side": "sell",
+        "quantity": 100,
+        "price": 59.920025762557984,
+        "fee": 23.9920025762558,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] HK tech theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "1810.HK",
+        "side": "sell",
+        "quantity": 200,
+        "price": 25.987,
+        "fee": 23.1974,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] HK tech theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "0300.HK",
+        "side": "sell",
+        "quantity": 100,
+        "price": 94.50272805023194,
+        "fee": 27.450272805023193,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] HK tech theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "0285.HK",
+        "side": "sell",
+        "quantity": 500,
+        "price": 21.769110686302184,
+        "fee": 28.884555343151092,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] HK tech theme rotation rebalance 2026-10-22"
+      }
+    ],
+    "corporate_actions": [],
+    "stale_symbols": [],
+    "status": "complete",
+    "feed": "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T130306Z"
+  },
+  "cn": {
+    "day": "2026-10-23",
+    "signal_through": "2026-10-22",
+    "cash": 107917.46761137834,
+    "receivable": 0.0,
+    "equity": 1017731.4676113783,
+    "daily_pnl": -3470.231455139932,
+    "total_return": 0.017731467611378227,
+    "drawdown": -0.05692343699694413,
+    "fees": 18.4224693,
+    "fills": 2,
+    "rejected": 0,
+    "positions": [
+      {
+        "symbol": "000333.SZ",
+        "quantity": 3900,
+        "avg_cost": 84.67617904109113,
+        "close": 85.59,
+        "value": 333801.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600900.SS",
+        "quantity": 11900,
+        "avg_cost": 28.986161015498098,
+        "close": 29.45,
+        "value": 350455.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600036.SS",
+        "quantity": 5400,
+        "avg_cost": 41.77351772147148,
+        "close": 41.77,
+        "value": 225558.00000000003,
+        "price_date": "2026-10-23"
+      }
+    ],
+    "orders": [
+      {
+        "symbol": "000333.SZ",
+        "side": "buy",
+        "quantity": 200,
+        "price": 84.752355,
+        "fee": 5.085141299999999,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN quality basket TSMOM rebalance 2026-10-22 (mom=0.36% invested=90%)"
+      },
+      {
+        "symbol": "600036.SS",
+        "side": "sell",
+        "quantity": 400,
+        "price": 41.67915,
+        "fee": 13.337328,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN quality basket TSMOM rebalance 2026-10-22 (mom=0.36% invested=90%)"
+      }
+    ],
+    "corporate_actions": [],
+    "stale_symbols": [],
+    "status": "complete",
+    "feed": "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T130306Z"
+  },
+  "cn_etf": {
+    "day": "2026-10-23",
+    "signal_through": "2026-10-22",
+    "cash": 750.9258711734866,
+    "receivable": 0.0,
+    "equity": 787923.3258711734,
+    "daily_pnl": 18626.53671711823,
+    "total_return": -0.21207667412882658,
+    "drawdown": -0.2152343820985616,
+    "fees": 60.0,
+    "fills": 12,
+    "rejected": 0,
+    "positions": [
+      {
+        "symbol": "159813.SZ",
+        "quantity": 105800,
+        "avg_cost": 0.6797162471303348,
+        "close": 0.582,
+        "value": 61575.6,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "159929.SZ",
+        "quantity": 49100,
+        "avg_cost": 1.3131439015747566,
+        "close": 1.292,
+        "value": 63437.200000000004,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "159995.SZ",
+        "quantity": 67600,
+        "avg_cost": 1.0731025336687752,
+        "close": 0.909,
+        "value": 61448.4,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "512010.SS",
+        "quantity": 169400,
+        "avg_cost": 0.3779681324323013,
+        "close": 0.376,
+        "value": 63694.4,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "512480.SS",
+        "quantity": 74000,
+        "avg_cost": 0.9636469788720139,
+        "close": 0.836,
+        "value": 61864.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "512660.SS",
+        "quantity": 89600,
+        "avg_cost": 1.122509443859148,
+        "close": 1.061,
+        "value": 95065.59999999999,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "512710.SS",
+        "quantity": 152600,
+        "avg_cost": 0.6278494411388706,
+        "close": 0.623,
+        "value": 95069.8,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "515030.SS",
+        "quantity": 32900,
+        "avg_cost": 1.49074742804445,
+        "close": 1.327,
+        "value": 43658.299999999996,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "515790.SS",
+        "quantity": 58800,
+        "avg_cost": 0.7957239555471193,
+        "close": 0.717,
+        "value": 42159.6,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "516160.SS",
+        "quantity": 21400,
+        "avg_cost": 2.2965581553505365,
+        "close": 2.002,
+        "value": 42842.799999999996,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "158009.SZ",
+        "quantity": 93900,
+        "avg_cost": 1.0130881219861576,
+        "close": 0.993,
+        "value": 93242.7,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "158003.SZ",
+        "quantity": 67000,
+        "avg_cost": 1.0209594352284004,
+        "close": 0.942,
+        "value": 63114.0,
+        "price_date": "2026-10-23"
+      }
+    ],
+    "orders": [
+      {
+        "symbol": "512480.SS",
+        "side": "buy",
+        "quantity": 15500,
+        "price": 0.7913955,
+        "fee": 5.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN ETF theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "159995.SZ",
+        "side": "buy",
+        "quantity": 14100,
+        "price": 0.866433,
+        "fee": 5.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN ETF theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "159813.SZ",
+        "side": "buy",
+        "quantity": 22500,
+        "price": 0.5532765000000001,
+        "fee": 5.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN ETF theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "516160.SS",
+        "side": "sell",
+        "quantity": 700,
+        "price": 1.9280355,
+        "fee": 5.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN ETF theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "515790.SS",
+        "side": "sell",
+        "quantity": 2200,
+        "price": 0.701649,
+        "fee": 5.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN ETF theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "515030.SS",
+        "side": "sell",
+        "quantity": 1100,
+        "price": 1.2543725,
+        "fee": 5.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN ETF theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "512710.SS",
+        "side": "sell",
+        "quantity": 13500,
+        "price": 0.6046975,
+        "fee": 5.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN ETF theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "512660.SS",
+        "side": "sell",
+        "quantity": 7700,
+        "price": 1.029485,
+        "fee": 5.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN ETF theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "512010.SS",
+        "side": "sell",
+        "quantity": 8700,
+        "price": 0.365817,
+        "fee": 5.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN ETF theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "159929.SZ",
+        "side": "sell",
+        "quantity": 3000,
+        "price": 1.2603695,
+        "fee": 5.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN ETF theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "158009.SZ",
+        "side": "sell",
+        "quantity": 7500,
+        "price": 0.9825085,
+        "fee": 5.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN ETF theme rotation rebalance 2026-10-22"
+      },
+      {
+        "symbol": "158003.SZ",
+        "side": "sell",
+        "quantity": 1400,
+        "price": 0.9245375,
+        "fee": 5.0,
+        "status": "filled",
+        "reason": "[July history: prior close -> next open] CN ETF theme rotation rebalance 2026-10-22"
+      }
+    ],
+    "corporate_actions": [],
+    "stale_symbols": [],
+    "status": "complete",
+    "feed": "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T130306Z"
+  },
+  "alpha158_lgbm_h1": {
+    "day": "2026-10-23",
+    "signal_through": "2026-10-22",
+    "cash": 381.43852863279074,
+    "receivable": 9144.317000000001,
+    "equity": 1005718.0555705945,
+    "daily_pnl": 6896.403684616089,
+    "total_return": 0.00571805557059446,
+    "drawdown": -0.09123280193907513,
+    "fees": 0,
+    "fills": 0,
+    "rejected": 0,
+    "positions": [
+      {
+        "symbol": "000807.SZ",
+        "quantity": 100,
+        "avg_cost": 21.885936736679074,
+        "close": 25.16,
+        "value": 2516.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "001979.SZ",
+        "quantity": 100,
+        "avg_cost": 6.453224809169769,
+        "close": 7.55,
+        "value": 755.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601225.SS",
+        "quantity": 100,
+        "avg_cost": 20.36017538166046,
+        "close": 26.29,
+        "value": 2629.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601127.SS",
+        "quantity": 100,
+        "avg_cost": 60.638875474384854,
+        "close": 42.53,
+        "value": 4253.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600219.SS",
+        "quantity": 100,
+        "avg_cost": 3.9719850286245344,
+        "close": 4.28,
+        "value": 428.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600104.SS",
+        "quantity": 100,
+        "avg_cost": 9.754875,
+        "close": 10.67,
+        "value": 1067.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600188.SS",
+        "quantity": 100,
+        "avg_cost": 17.95897576332092,
+        "close": 18.3,
+        "value": 1830.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000975.SZ",
+        "quantity": 100,
+        "avg_cost": 16.748369771003723,
+        "close": 23.45,
+        "value": 2345.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002625.SZ",
+        "quantity": 100,
+        "avg_cost": 29.091810530922626,
+        "close": 23.9,
+        "value": 2390.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601600.SS",
+        "quantity": 100,
+        "avg_cost": 8.164782219761296,
+        "close": 8.63,
+        "value": 863.0000000000001,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600426.SS",
+        "quantity": 110,
+        "avg_cost": 18.270668320655822,
+        "close": 19.13,
+        "value": 2104.2999999999997,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600930.SS",
+        "quantity": 100,
+        "avg_cost": 4.756663023437771,
+        "close": 3.93,
+        "value": 393.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002920.SZ",
+        "quantity": 100,
+        "avg_cost": 81.05050713729858,
+        "close": 77.29,
+        "value": 7729.000000000001,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600547.SS",
+        "quantity": 800,
+        "avg_cost": 26.163434289286684,
+        "close": 26.0,
+        "value": 20800.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600938.SS",
+        "quantity": 100,
+        "avg_cost": 27.348667776703834,
+        "close": 33.72,
+        "value": 3372.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601689.SS",
+        "quantity": 100,
+        "avg_cost": 56.44820816802978,
+        "close": 44.77,
+        "value": 4477.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601088.SS",
+        "quantity": 100,
+        "avg_cost": 38.98948622131348,
+        "close": 50.2,
+        "value": 5020.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "001391.SZ",
+        "quantity": 100,
+        "avg_cost": 4.112055133581162,
+        "close": 3.83,
+        "value": 383.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "301165.SZ",
+        "quantity": 300,
+        "avg_cost": 83.00481225204467,
+        "close": 77.0,
+        "value": 23100.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600588.SS",
+        "quantity": 100,
+        "avg_cost": 11.216021843194962,
+        "close": 10.02,
+        "value": 1002.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600176.SS",
+        "quantity": 100,
+        "avg_cost": 45.00999330472946,
+        "close": 32.9,
+        "value": 3290.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002938.SZ",
+        "quantity": 100,
+        "avg_cost": 93.48672244262696,
+        "close": 70.67,
+        "value": 7067.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000657.SZ",
+        "quantity": 600,
+        "avg_cost": 47.18958320736885,
+        "close": 42.28,
+        "value": 25368.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600183.SS",
+        "quantity": 100,
+        "avg_cost": 127.55930407969157,
+        "close": 110.81,
+        "value": 11081.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300476.SZ",
+        "quantity": 100,
+        "avg_cost": 239.6697780532837,
+        "close": 183.48,
+        "value": 18348.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300394.SZ",
+        "quantity": 100,
+        "avg_cost": 222.11599975204467,
+        "close": 200.81,
+        "value": 20081.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600926.SS",
+        "quantity": 500,
+        "avg_cost": 17.08985318749845,
+        "close": 16.52,
+        "value": 8260.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300661.SZ",
+        "quantity": 100,
+        "avg_cost": 107.387,
+        "close": 88.08,
+        "value": 8808.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601077.SS",
+        "quantity": 100,
+        "avg_cost": 6.657229237579718,
+        "close": 7.11,
+        "value": 711.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600160.SS",
+        "quantity": 100,
+        "avg_cost": 40.480229084014894,
+        "close": 29.26,
+        "value": 2926.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601238.SS",
+        "quantity": 100,
+        "avg_cost": 5.142569866418839,
+        "close": 4.85,
+        "value": 484.99999999999994,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601006.SS",
+        "quantity": 2400,
+        "avg_cost": 4.78364061582547,
+        "close": 4.83,
+        "value": 11592.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600025.SS",
+        "quantity": 900,
+        "avg_cost": 9.856816192594465,
+        "close": 10.15,
+        "value": 9135.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300274.SZ",
+        "quantity": 100,
+        "avg_cost": 96.26477296447753,
+        "close": 72.2,
+        "value": 7220.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002466.SZ",
+        "quantity": 100,
+        "avg_cost": 46.0467617032528,
+        "close": 35.99,
+        "value": 3599.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002709.SZ",
+        "quantity": 100,
+        "avg_cost": 37.38468412971496,
+        "close": 27.29,
+        "value": 2729.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600111.SS",
+        "quantity": 100,
+        "avg_cost": 40.42020152664185,
+        "close": 36.53,
+        "value": 3653.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300408.SZ",
+        "quantity": 100,
+        "avg_cost": 112.59738112386066,
+        "close": 93.99,
+        "value": 9399.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300433.SZ",
+        "quantity": 600,
+        "avg_cost": 25.92159023770419,
+        "close": 27.81,
+        "value": 16686.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300450.SZ",
+        "quantity": 100,
+        "avg_cost": 33.9169487509294,
+        "close": 30.4,
+        "value": 3040.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300442.SZ",
+        "quantity": 100,
+        "avg_cost": 70.26111245040894,
+        "close": 57.56,
+        "value": 5756.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600489.SS",
+        "quantity": 100,
+        "avg_cost": 20.400194389343262,
+        "close": 20.86,
+        "value": 2086.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600460.SS",
+        "quantity": 100,
+        "avg_cost": 35.66649071502685,
+        "close": 26.28,
+        "value": 2628.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600346.SS",
+        "quantity": 100,
+        "avg_cost": 15.467730038166046,
+        "close": 15.46,
+        "value": 1546.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300316.SZ",
+        "quantity": 100,
+        "avg_cost": 40.96491666666667,
+        "close": 32.97,
+        "value": 3297.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002202.SZ",
+        "quantity": 100,
+        "avg_cost": 18.408723633221218,
+        "close": 14.9,
+        "value": 1490.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002460.SZ",
+        "quantity": 700,
+        "avg_cost": 38.75508290617807,
+        "close": 36.69,
+        "value": 25683.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601169.SS",
+        "quantity": 4500,
+        "avg_cost": 5.592084779911286,
+        "close": 5.41,
+        "value": 24345.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600549.SS",
+        "quantity": 700,
+        "avg_cost": 38.694337350061964,
+        "close": 36.3,
+        "value": 25409.999999999996,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600522.SS",
+        "quantity": 100,
+        "avg_cost": 31.954636122131348,
+        "close": 27.93,
+        "value": 2793.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600118.SS",
+        "quantity": 100,
+        "avg_cost": 59.94995816802979,
+        "close": 51.44,
+        "value": 5144.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000988.SZ",
+        "quantity": 100,
+        "avg_cost": 105.07751402664184,
+        "close": 74.58,
+        "value": 7458.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002837.SZ",
+        "quantity": 300,
+        "avg_cost": 47.80305669527054,
+        "close": 44.38,
+        "value": 13314.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002600.SZ",
+        "quantity": 100,
+        "avg_cost": 12.106050381660461,
+        "close": 11.55,
+        "value": 1155.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002049.SZ",
+        "quantity": 100,
+        "avg_cost": 64.90243316802979,
+        "close": 56.29,
+        "value": 5629.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600584.SS",
+        "quantity": 400,
+        "avg_cost": 60.87417092084885,
+        "close": 59.78,
+        "value": 23912.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000725.SZ",
+        "quantity": 100,
+        "avg_cost": 5.672835076332093,
+        "close": 4.93,
+        "value": 493.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002916.SZ",
+        "quantity": 100,
+        "avg_cost": 330.94538877868655,
+        "close": 282.98,
+        "value": 28298.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002463.SZ",
+        "quantity": 100,
+        "avg_cost": 109.70482652664185,
+        "close": 107.06,
+        "value": 10706.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601788.SS",
+        "quantity": 100,
+        "avg_cost": 14.780159522235392,
+        "close": 13.45,
+        "value": 1345.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601985.SS",
+        "quantity": 1300,
+        "avg_cost": 8.94797084209533,
+        "close": 9.34,
+        "value": 12142.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300832.SZ",
+        "quantity": 100,
+        "avg_cost": 46.92345152664184,
+        "close": 56.66,
+        "value": 5666.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002736.SZ",
+        "quantity": 200,
+        "avg_cost": 10.257713687805902,
+        "close": 9.61,
+        "value": 1922.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600919.SS",
+        "quantity": 200,
+        "avg_cost": 11.835914970211865,
+        "close": 12.0,
+        "value": 2400.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601456.SS",
+        "quantity": 100,
+        "avg_cost": 8.947658781486385,
+        "close": 8.29,
+        "value": 828.9999999999999,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601059.SS",
+        "quantity": 100,
+        "avg_cost": 16.718354084014894,
+        "close": 15.5600004196167,
+        "value": 1556.00004196167,
+        "price_date": "2026-10-20"
+      },
+      {
+        "symbol": "000166.SZ",
+        "quantity": 900,
+        "avg_cost": 4.4937590291495875,
+        "close": 4.36,
+        "value": 3924.0000000000005,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601117.SS",
+        "quantity": 100,
+        "avg_cost": 7.522092482507229,
+        "close": 6.89,
+        "value": 689.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600372.SS",
+        "quantity": 100,
+        "avg_cost": 11.315655419826507,
+        "close": 11.27,
+        "value": 1127.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600958.SS",
+        "quantity": 200,
+        "avg_cost": 9.151427019438891,
+        "close": 8.4,
+        "value": 1680.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601021.SS",
+        "quantity": 100,
+        "avg_cost": 44.922451526641844,
+        "close": 37.65,
+        "value": 3765.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600018.SS",
+        "quantity": 4600,
+        "avg_cost": 5.4864405232845845,
+        "close": 5.35,
+        "value": 24610.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601377.SS",
+        "quantity": 700,
+        "avg_cost": 5.93590031764724,
+        "close": 5.51,
+        "value": 3857.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601688.SS",
+        "quantity": 100,
+        "avg_cost": 19.20960076332092,
+        "close": 17.25,
+        "value": 1725.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601229.SS",
+        "quantity": 2200,
+        "avg_cost": 9.6744645782612,
+        "close": 9.32,
+        "value": 20504.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600023.SS",
+        "quantity": 800,
+        "avg_cost": 5.022139469888476,
+        "close": 5.2,
+        "value": 4160.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002142.SZ",
+        "quantity": 100,
+        "avg_cost": 32.496239542007444,
+        "close": 33.64,
+        "value": 3364.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601009.SS",
+        "quantity": 100,
+        "avg_cost": 11.938380031585693,
+        "close": 11.41,
+        "value": 1141.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601018.SS",
+        "quantity": 2600,
+        "avg_cost": 3.4472392104911123,
+        "close": 3.5,
+        "value": 9100.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601607.SS",
+        "quantity": 700,
+        "avg_cost": 16.28840401251354,
+        "close": 16.17,
+        "value": 11319.000000000002,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000333.SZ",
+        "quantity": 100,
+        "avg_cost": 86.16706407623292,
+        "close": 85.59,
+        "value": 8559.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600036.SS",
+        "quantity": 200,
+        "avg_cost": 41.18718918422291,
+        "close": 41.77,
+        "value": 8354.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000001.SZ",
+        "quantity": 100,
+        "avg_cost": 11.085539923667907,
+        "close": 11.2,
+        "value": 1120.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600029.SS",
+        "quantity": 200,
+        "avg_cost": 5.045811243465073,
+        "close": 4.69,
+        "value": 938.0000000000001,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600061.SS",
+        "quantity": 200,
+        "avg_cost": 6.379108984031175,
+        "close": 6.07,
+        "value": 1214.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600941.SS",
+        "quantity": 200,
+        "avg_cost": 99.79820841598512,
+        "close": 99.14,
+        "value": 19828.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600918.SS",
+        "quantity": 100,
+        "avg_cost": 5.652825095415116,
+        "close": 5.36,
+        "value": 536.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601211.SS",
+        "quantity": 200,
+        "avg_cost": 17.638288774590745,
+        "close": 16.06,
+        "value": 3211.9999999999995,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000538.SZ",
+        "quantity": 200,
+        "avg_cost": 50.84040660309792,
+        "close": 52.4,
+        "value": 10480.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600019.SS",
+        "quantity": 8100,
+        "avg_cost": 5.7867191772637545,
+        "close": 5.88,
+        "value": 47628.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600886.SS",
+        "quantity": 300,
+        "avg_cost": 14.452408042112985,
+        "close": 15.68,
+        "value": 4704.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600900.SS",
+        "quantity": 1600,
+        "avg_cost": 28.40231864744425,
+        "close": 29.45,
+        "value": 47120.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600674.SS",
+        "quantity": 300,
+        "avg_cost": 15.994243525743483,
+        "close": 17.22,
+        "value": 5166.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600905.SS",
+        "quantity": 200,
+        "avg_cost": 3.681840066790581,
+        "close": 3.34,
+        "value": 668.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601111.SS",
+        "quantity": 500,
+        "avg_cost": 5.932964828252793,
+        "close": 5.62,
+        "value": 2810.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601186.SS",
+        "quantity": 7600,
+        "avg_cost": 6.055394762447007,
+        "close": 6.01,
+        "value": 45676.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601669.SS",
+        "quantity": 2900,
+        "avg_cost": 4.563142446041108,
+        "close": 4.46,
+        "value": 12934.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601398.SS",
+        "quantity": 2400,
+        "avg_cost": 8.31665648853779,
+        "close": 8.32,
+        "value": 19968.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601800.SS",
+        "quantity": 4200,
+        "avg_cost": 6.076846346787044,
+        "close": 6.05,
+        "value": 25410.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002384.SZ",
+        "quantity": 100,
+        "avg_cost": 127.03348622131348,
+        "close": 114.22,
+        "value": 11422.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002353.SZ",
+        "quantity": 300,
+        "avg_cost": 91.47905101776124,
+        "close": 91.73,
+        "value": 27519.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600050.SS",
+        "quantity": 3000,
+        "avg_cost": 4.392194866418839,
+        "close": 4.35,
+        "value": 13049.999999999998,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000651.SZ",
+        "quantity": 300,
+        "avg_cost": 39.69984030532837,
+        "close": 37.23,
+        "value": 11168.999999999998,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601166.SS",
+        "quantity": 2000,
+        "avg_cost": 18.353171671772003,
+        "close": 18.37,
+        "value": 36740.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300750.SZ",
+        "quantity": 100,
+        "avg_cost": 222.22105561065672,
+        "close": 237.6,
+        "value": 23760.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "301308.SZ",
+        "quantity": 100,
+        "avg_cost": 247.13349950408934,
+        "close": 244.68,
+        "value": 24468.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "001965.SZ",
+        "quantity": 1200,
+        "avg_cost": 10.285139732837678,
+        "close": 10.18,
+        "value": 12216.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600015.SS",
+        "quantity": 100,
+        "avg_cost": 6.283140209913253,
+        "close": 6.21,
+        "value": 621.0,
+        "price_date": "2026-10-23"
+      }
+    ],
+    "orders": [],
+    "corporate_actions": [
+      {
+        "symbol": "601600.SS",
+        "type": "dividend_receivable",
+        "amount": 27.6
+      },
+      {
+        "symbol": "600426.SS",
+        "type": "dividend_receivable",
+        "amount": 28.6
+      },
+      {
+        "symbol": "601985.SS",
+        "type": "dividend_receivable",
+        "amount": 26.0
+      },
+      {
+        "symbol": "601688.SS",
+        "type": "dividend_receivable",
+        "amount": 18.0
+      },
+      {
+        "symbol": "600023.SS",
+        "type": "dividend_receivable",
+        "amount": 16.0
+      }
+    ],
+    "stale_symbols": [
+      "601059.SS"
+    ],
+    "status": "estimated",
+    "feed": "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T130306Z"
+  },
+  "alpha158_lgbm_h5": {
+    "day": "2026-10-23",
+    "signal_through": "2026-10-22",
+    "cash": 206.46170286593406,
+    "receivable": 4296.85,
+    "equity": 972313.861702866,
+    "daily_pnl": 20192.403969192645,
+    "total_return": -0.027686138297133955,
+    "drawdown": -0.19086887731985525,
+    "fees": 0,
+    "fills": 0,
+    "rejected": 0,
+    "positions": [
+      {
+        "symbol": "600930.SS",
+        "quantity": 100,
+        "avg_cost": 4.757196234318876,
+        "close": 3.93,
+        "value": 393.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600547.SS",
+        "quantity": 500,
+        "avg_cost": 26.413200360457104,
+        "close": 26.0,
+        "value": 13000.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000975.SZ",
+        "quantity": 100,
+        "avg_cost": 16.91925515115738,
+        "close": 23.45,
+        "value": 2345.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601600.SS",
+        "quantity": 100,
+        "avg_cost": 8.134065114498139,
+        "close": 8.63,
+        "value": 863.0000000000001,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600219.SS",
+        "quantity": 100,
+        "avg_cost": 3.9719850286245344,
+        "close": 4.28,
+        "value": 428.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000807.SZ",
+        "quantity": 100,
+        "avg_cost": 21.810899236679077,
+        "close": 25.16,
+        "value": 2516.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600489.SS",
+        "quantity": 100,
+        "avg_cost": 17.80889923667908,
+        "close": 20.86,
+        "value": 2086.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600426.SS",
+        "quantity": 50,
+        "avg_cost": 18.270668320655822,
+        "close": 19.13,
+        "value": 956.5,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601127.SS",
+        "quantity": 100,
+        "avg_cost": 57.17472586617103,
+        "close": 42.53,
+        "value": 4253.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002625.SZ",
+        "quantity": 500,
+        "avg_cost": 24.112765040874482,
+        "close": 23.9,
+        "value": 11950.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300450.SZ",
+        "quantity": 100,
+        "avg_cost": 35.910254022304834,
+        "close": 30.4,
+        "value": 3040.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300476.SZ",
+        "quantity": 100,
+        "avg_cost": 234.4046460399628,
+        "close": 183.48,
+        "value": 18348.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300394.SZ",
+        "quantity": 100,
+        "avg_cost": 240.0282869911194,
+        "close": 200.81,
+        "value": 20081.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600026.SS",
+        "quantity": 100,
+        "avg_cost": 16.350962176456008,
+        "close": 18.39,
+        "value": 1839.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600346.SS",
+        "quantity": 100,
+        "avg_cost": 16.40309990492989,
+        "close": 15.46,
+        "value": 1546.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002938.SZ",
+        "quantity": 100,
+        "avg_cost": 97.67166865866525,
+        "close": 70.67,
+        "value": 7067.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600875.SS",
+        "quantity": 100,
+        "avg_cost": 28.29414068698883,
+        "close": 22.39,
+        "value": 2239.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601360.SS",
+        "quantity": 100,
+        "avg_cost": 8.334164923667908,
+        "close": 8.57,
+        "value": 857.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002460.SZ",
+        "quantity": 100,
+        "avg_cost": 51.152231628417965,
+        "close": 36.69,
+        "value": 3669.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300316.SZ",
+        "quantity": 100,
+        "avg_cost": 40.59584167098999,
+        "close": 32.97,
+        "value": 3297.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600893.SS",
+        "quantity": 100,
+        "avg_cost": 33.416701526641845,
+        "close": 40.3,
+        "value": 4029.9999999999995,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300803.SZ",
+        "quantity": 145,
+        "avg_cost": 53.93039792060852,
+        "close": 53.29,
+        "value": 7727.05,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000792.SZ",
+        "quantity": 100,
+        "avg_cost": 25.572779465675353,
+        "close": 22.25,
+        "value": 2225.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300014.SZ",
+        "quantity": 100,
+        "avg_cost": 52.37617347335816,
+        "close": 44.33,
+        "value": 4433.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002466.SZ",
+        "quantity": 100,
+        "avg_cost": 42.85141683197021,
+        "close": 35.99,
+        "value": 3599.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002837.SZ",
+        "quantity": 1600,
+        "avg_cost": 45.923333134094875,
+        "close": 44.38,
+        "value": 71008.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002202.SZ",
+        "quantity": 100,
+        "avg_cost": 17.448720534324647,
+        "close": 14.9,
+        "value": 1490.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600118.SS",
+        "quantity": 200,
+        "avg_cost": 57.97030316543578,
+        "close": 51.44,
+        "value": 10288.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600549.SS",
+        "quantity": 2000,
+        "avg_cost": 38.19554278868762,
+        "close": 36.3,
+        "value": 72600.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601698.SS",
+        "quantity": 100,
+        "avg_cost": 24.91244961833954,
+        "close": 22.45,
+        "value": 2245.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "301269.SZ",
+        "quantity": 200,
+        "avg_cost": 85.5476115061442,
+        "close": 108.2,
+        "value": 21640.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002463.SZ",
+        "quantity": 100,
+        "avg_cost": 107.89677987997874,
+        "close": 107.06,
+        "value": 10706.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300418.SZ",
+        "quantity": 100,
+        "avg_cost": 37.87893061065674,
+        "close": 40.37,
+        "value": 4036.9999999999995,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601689.SS",
+        "quantity": 100,
+        "avg_cost": 45.57277423667908,
+        "close": 44.77,
+        "value": 4477.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002049.SZ",
+        "quantity": 100,
+        "avg_cost": 63.65180893135071,
+        "close": 56.29,
+        "value": 5629.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002050.SZ",
+        "quantity": 100,
+        "avg_cost": 35.59779183197021,
+        "close": 35.08,
+        "value": 3508.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000725.SZ",
+        "quantity": 100,
+        "avg_cost": 5.672835076332093,
+        "close": 4.93,
+        "value": 493.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300442.SZ",
+        "quantity": 100,
+        "avg_cost": 67.94395866394044,
+        "close": 57.56,
+        "value": 5756.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600584.SS",
+        "quantity": 200,
+        "avg_cost": 71.64780602035522,
+        "close": 59.78,
+        "value": 11956.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002600.SZ",
+        "quantity": 200,
+        "avg_cost": 12.446675057237798,
+        "close": 11.55,
+        "value": 2310.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002916.SZ",
+        "quantity": 100,
+        "avg_cost": 330.94538877868655,
+        "close": 282.98,
+        "value": 28298.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300502.SZ",
+        "quantity": 200,
+        "avg_cost": 349.62223352050785,
+        "close": 261.0,
+        "value": 52200.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "301308.SZ",
+        "quantity": 300,
+        "avg_cost": 333.5183400573731,
+        "close": 244.68,
+        "value": 73404.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002384.SZ",
+        "quantity": 100,
+        "avg_cost": 191.5757387786865,
+        "close": 114.22,
+        "value": 11422.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601138.SS",
+        "quantity": 100,
+        "avg_cost": 66.4932290840149,
+        "close": 48.85,
+        "value": 4885.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300408.SZ",
+        "quantity": 100,
+        "avg_cost": 127.31397885377068,
+        "close": 93.99,
+        "value": 9399.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600176.SS",
+        "quantity": 100,
+        "avg_cost": 41.8467459192276,
+        "close": 32.9,
+        "value": 3290.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000988.SZ",
+        "quantity": 300,
+        "avg_cost": 82.55458776092529,
+        "close": 74.58,
+        "value": 22374.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600183.SS",
+        "quantity": 100,
+        "avg_cost": 131.63244898223877,
+        "close": 110.81,
+        "value": 11081.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600522.SS",
+        "quantity": 800,
+        "avg_cost": 27.290604202881838,
+        "close": 27.93,
+        "value": 22344.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000657.SZ",
+        "quantity": 1700,
+        "avg_cost": 47.70934445666937,
+        "close": 42.28,
+        "value": 71876.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300433.SZ",
+        "quantity": 200,
+        "avg_cost": 37.343144863128664,
+        "close": 27.81,
+        "value": 5562.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600460.SS",
+        "quantity": 200,
+        "avg_cost": 31.490380006824218,
+        "close": 26.28,
+        "value": 5256.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300413.SZ",
+        "quantity": 300,
+        "avg_cost": 16.628310839653015,
+        "close": 23.23,
+        "value": 6969.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600886.SS",
+        "quantity": 700,
+        "avg_cost": 14.467587606310845,
+        "close": 15.68,
+        "value": 10976.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000333.SZ",
+        "quantity": 100,
+        "avg_cost": 87.0435,
+        "close": 85.59,
+        "value": 8559.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "301165.SZ",
+        "quantity": 900,
+        "avg_cost": 89.76152466074625,
+        "close": 77.0,
+        "value": 69300.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601985.SS",
+        "quantity": 100,
+        "avg_cost": 9.024510457992553,
+        "close": 9.34,
+        "value": 934.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601111.SS",
+        "quantity": 1100,
+        "avg_cost": 5.932964828252793,
+        "close": 5.62,
+        "value": 6182.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300750.SZ",
+        "quantity": 200,
+        "avg_cost": 263.4366528053283,
+        "close": 237.6,
+        "value": 47520.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000538.SZ",
+        "quantity": 400,
+        "avg_cost": 51.03264631952558,
+        "close": 52.4,
+        "value": 20960.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600019.SS",
+        "quantity": 2600,
+        "avg_cost": 5.817428938436509,
+        "close": 5.88,
+        "value": 15288.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601398.SS",
+        "quantity": 1400,
+        "avg_cost": 8.264130228996278,
+        "close": 8.32,
+        "value": 11648.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000977.SZ",
+        "quantity": 200,
+        "avg_cost": 66.033,
+        "close": 58.5,
+        "value": 11700.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601288.SS",
+        "quantity": 300,
+        "avg_cost": 6.963480038166045,
+        "close": 7.19,
+        "value": 2157.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000938.SZ",
+        "quantity": 2500,
+        "avg_cost": 25.96737676643372,
+        "close": 25.98,
+        "value": 64950.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002353.SZ",
+        "quantity": 200,
+        "avg_cost": 95.0475,
+        "close": 91.73,
+        "value": 18346.0,
+        "price_date": "2026-10-23"
+      }
+    ],
+    "orders": [],
+    "corporate_actions": [
+      {
+        "symbol": "601600.SS",
+        "type": "dividend_receivable",
+        "amount": 27.6
+      },
+      {
+        "symbol": "600426.SS",
+        "type": "dividend_receivable",
+        "amount": 13.0
+      },
+      {
+        "symbol": "601985.SS",
+        "type": "dividend_receivable",
+        "amount": 2.0
+      }
+    ],
+    "stale_symbols": [],
+    "status": "complete",
+    "feed": "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T130306Z"
+  },
+  "alpha158_lgbm_h10": {
+    "day": "2026-10-23",
+    "signal_through": "2026-10-22",
+    "cash": 79004.70035644397,
+    "receivable": 5010.58,
+    "equity": 967058.280356444,
+    "daily_pnl": 20456.999843597412,
+    "total_return": -0.03294171964355608,
+    "drawdown": -0.18829515842227362,
+    "fees": 0,
+    "fills": 0,
+    "rejected": 0,
+    "positions": [
+      {
+        "symbol": "600547.SS",
+        "quantity": 500,
+        "avg_cost": 26.613300381660462,
+        "close": 26.0,
+        "value": 13000.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300274.SZ",
+        "quantity": 300,
+        "avg_cost": 89.20457857513428,
+        "close": 72.2,
+        "value": 21660.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000988.SZ",
+        "quantity": 800,
+        "avg_cost": 84.70233175563811,
+        "close": 74.58,
+        "value": 59664.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600522.SS",
+        "quantity": 200,
+        "avg_cost": 32.69479165029218,
+        "close": 27.93,
+        "value": 5586.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "301308.SZ",
+        "quantity": 300,
+        "avg_cost": 330.7586245040893,
+        "close": 244.68,
+        "value": 73404.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000657.SZ",
+        "quantity": 2000,
+        "avg_cost": 53.31449698798235,
+        "close": 42.28,
+        "value": 84560.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002625.SZ",
+        "quantity": 500,
+        "avg_cost": 23.781885457992555,
+        "close": 23.9,
+        "value": 11950.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "301269.SZ",
+        "quantity": 100,
+        "avg_cost": 83.60177755737304,
+        "close": 108.2,
+        "value": 10820.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300502.SZ",
+        "quantity": 200,
+        "avg_cost": 304.5872303237915,
+        "close": 261.0,
+        "value": 52200.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300408.SZ",
+        "quantity": 100,
+        "avg_cost": 131.6858051147461,
+        "close": 93.99,
+        "value": 9399.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600549.SS",
+        "quantity": 2100,
+        "avg_cost": 37.30435714285714,
+        "close": 36.3,
+        "value": 76230.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600176.SS",
+        "quantity": 100,
+        "avg_cost": 42.16722586617103,
+        "close": 32.9,
+        "value": 3290.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600460.SS",
+        "quantity": 200,
+        "avg_cost": 33.52440094521466,
+        "close": 26.28,
+        "value": 5256.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300433.SZ",
+        "quantity": 800,
+        "avg_cost": 26.887136266822818,
+        "close": 27.81,
+        "value": 22248.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002384.SZ",
+        "quantity": 200,
+        "avg_cost": 161.13452480163573,
+        "close": 114.22,
+        "value": 22844.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600584.SS",
+        "quantity": 200,
+        "avg_cost": 71.60911989822388,
+        "close": 59.78,
+        "value": 11956.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002049.SZ",
+        "quantity": 100,
+        "avg_cost": 59.21959362602234,
+        "close": 56.29,
+        "value": 5629.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300413.SZ",
+        "quantity": 200,
+        "avg_cost": 16.628310839653015,
+        "close": 23.23,
+        "value": 4646.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000725.SZ",
+        "quantity": 500,
+        "avg_cost": 5.282640209913254,
+        "close": 4.93,
+        "value": 2465.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600160.SS",
+        "quantity": 200,
+        "avg_cost": 35.667826526641846,
+        "close": 29.26,
+        "value": 5852.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000977.SZ",
+        "quantity": 100,
+        "avg_cost": 68.79438213729858,
+        "close": 58.5,
+        "value": 5850.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600886.SS",
+        "quantity": 500,
+        "avg_cost": 14.47477792619404,
+        "close": 15.68,
+        "value": 7840.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300750.SZ",
+        "quantity": 300,
+        "avg_cost": 273.00643520355226,
+        "close": 237.6,
+        "value": 71280.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601111.SS",
+        "quantity": 700,
+        "avg_cost": 5.932964828252793,
+        "close": 5.62,
+        "value": 3934.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600019.SS",
+        "quantity": 2600,
+        "avg_cost": 5.796276930439641,
+        "close": 5.88,
+        "value": 15288.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000538.SZ",
+        "quantity": 400,
+        "avg_cost": 51.020497385501855,
+        "close": 52.4,
+        "value": 20960.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002028.SZ",
+        "quantity": 100,
+        "avg_cost": 129.74483267211914,
+        "close": 109.42,
+        "value": 10942.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600674.SS",
+        "quantity": 300,
+        "avg_cost": 15.937965305328369,
+        "close": 17.22,
+        "value": 5166.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601229.SS",
+        "quantity": 300,
+        "avg_cost": 9.524760457992553,
+        "close": 9.32,
+        "value": 2796.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600926.SS",
+        "quantity": 700,
+        "avg_cost": 17.098545152664183,
+        "close": 16.52,
+        "value": 11564.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601138.SS",
+        "quantity": 400,
+        "avg_cost": 46.73335408401489,
+        "close": 48.85,
+        "value": 19540.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002353.SZ",
+        "quantity": 800,
+        "avg_cost": 91.70207907915115,
+        "close": 91.73,
+        "value": 73384.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000938.SZ",
+        "quantity": 3000,
+        "avg_cost": 25.944965587806703,
+        "close": 25.98,
+        "value": 77940.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "301165.SZ",
+        "quantity": 700,
+        "avg_cost": 81.85090255737305,
+        "close": 77.0,
+        "value": 53900.0,
+        "price_date": "2026-10-23"
+      }
+    ],
+    "orders": [],
+    "corporate_actions": [],
+    "stale_symbols": [],
+    "status": "complete",
+    "feed": "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T130306Z"
+  },
+  "momentum_20": {
+    "day": "2026-10-23",
+    "signal_through": "2026-10-22",
+    "cash": 190.98915383792766,
+    "receivable": 4067.9412,
+    "equity": 646604.9303538379,
+    "daily_pnl": 16500.004514694214,
+    "total_return": -0.3533950696461621,
+    "drawdown": -0.3533950696461621,
+    "fees": 0,
+    "fills": 0,
+    "rejected": 0,
+    "positions": [
+      {
+        "symbol": "600176.SS",
+        "quantity": 200,
+        "avg_cost": 45.10147348800659,
+        "close": 32.9,
+        "value": 6580.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600460.SS",
+        "quantity": 100,
+        "avg_cost": 52.57827680912018,
+        "close": 26.28,
+        "value": 2628.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000725.SZ",
+        "quantity": 100,
+        "avg_cost": 7.112887788337469,
+        "close": 4.93,
+        "value": 493.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000657.SZ",
+        "quantity": 100,
+        "avg_cost": 66.50924050369264,
+        "close": 42.28,
+        "value": 4228.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600584.SS",
+        "quantity": 100,
+        "avg_cost": 104.97746269083024,
+        "close": 59.78,
+        "value": 5978.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "301165.SZ",
+        "quantity": 100,
+        "avg_cost": 99.82113253355027,
+        "close": 77.0,
+        "value": 7700.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002422.SZ",
+        "quantity": 100,
+        "avg_cost": 43.90194106864929,
+        "close": 42.75,
+        "value": 4275.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "301269.SZ",
+        "quantity": 400,
+        "avg_cost": 103.8150959909984,
+        "close": 108.2,
+        "value": 43280.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300661.SZ",
+        "quantity": 100,
+        "avg_cost": 115.41768061065673,
+        "close": 88.08,
+        "value": 8808.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000938.SZ",
+        "quantity": 100,
+        "avg_cost": 36.968475763320924,
+        "close": 25.98,
+        "value": 2598.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000977.SZ",
+        "quantity": 100,
+        "avg_cost": 85.10252755737305,
+        "close": 58.5,
+        "value": 5850.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300418.SZ",
+        "quantity": 100,
+        "avg_cost": 46.20309030532837,
+        "close": 40.37,
+        "value": 4036.9999999999995,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600436.SS",
+        "quantity": 100,
+        "avg_cost": 140.85789222335816,
+        "close": 123.15,
+        "value": 12315.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000596.SZ",
+        "quantity": 100,
+        "avg_cost": 92.05767499351504,
+        "close": 86.42,
+        "value": 8642.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002714.SZ",
+        "quantity": 100,
+        "avg_cost": 39.0195,
+        "close": 41.61,
+        "value": 4161.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600066.SS",
+        "quantity": 100,
+        "avg_cost": 31.460223173618317,
+        "close": 28.03,
+        "value": 2803.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300628.SZ",
+        "quantity": 100,
+        "avg_cost": 38.42920675563813,
+        "close": 38.5,
+        "value": 3850.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300498.SZ",
+        "quantity": 100,
+        "avg_cost": 13.95697480916977,
+        "close": 15.84,
+        "value": 1584.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000975.SZ",
+        "quantity": 100,
+        "avg_cost": 24.152870570983886,
+        "close": 23.45,
+        "value": 2345.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601728.SS",
+        "quantity": 100,
+        "avg_cost": 6.383190114498138,
+        "close": 6.84,
+        "value": 684.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300896.SZ",
+        "quantity": 400,
+        "avg_cost": 97.5491672821045,
+        "close": 98.73,
+        "value": 39492.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601058.SS",
+        "quantity": 100,
+        "avg_cost": 13.846920152664183,
+        "close": 12.18,
+        "value": 1218.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601225.SS",
+        "quantity": 600,
+        "avg_cost": 27.70301097011566,
+        "close": 26.29,
+        "value": 15774.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601088.SS",
+        "quantity": 400,
+        "avg_cost": 49.9235202999115,
+        "close": 50.2,
+        "value": 20080.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600588.SS",
+        "quantity": 100,
+        "avg_cost": 11.49624496884346,
+        "close": 10.02,
+        "value": 1002.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600415.SS",
+        "quantity": 100,
+        "avg_cost": 12.24231797481537,
+        "close": 11.3,
+        "value": 1130.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300832.SZ",
+        "quantity": 400,
+        "avg_cost": 51.63580561065673,
+        "close": 56.66,
+        "value": 22664.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600809.SS",
+        "quantity": 100,
+        "avg_cost": 121.66079847335816,
+        "close": 112.6,
+        "value": 11260.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000568.SZ",
+        "quantity": 100,
+        "avg_cost": 88.81438164138794,
+        "close": 69.99,
+        "value": 6998.999999999999,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601360.SS",
+        "quantity": 100,
+        "avg_cost": 9.664829847335815,
+        "close": 8.57,
+        "value": 857.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600489.SS",
+        "quantity": 100,
+        "avg_cost": 24.981330670870268,
+        "close": 20.86,
+        "value": 2086.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600438.SS",
+        "quantity": 100,
+        "avg_cost": 12.746369771003723,
+        "close": 11.45,
+        "value": 1145.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600547.SS",
+        "quantity": 100,
+        "avg_cost": 33.489894762942654,
+        "close": 26.0,
+        "value": 2600.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002920.SZ",
+        "quantity": 100,
+        "avg_cost": 94.2571040840149,
+        "close": 77.29,
+        "value": 7729.000000000001,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002353.SZ",
+        "quantity": 100,
+        "avg_cost": 157.0785,
+        "close": 91.73,
+        "value": 9173.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300394.SZ",
+        "quantity": 100,
+        "avg_cost": 264.6172431106568,
+        "close": 200.81,
+        "value": 20081.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600026.SS",
+        "quantity": 1400,
+        "avg_cost": 19.45599839562335,
+        "close": 18.39,
+        "value": 25746.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300316.SZ",
+        "quantity": 100,
+        "avg_cost": 45.692833168029786,
+        "close": 32.97,
+        "value": 3297.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300476.SZ",
+        "quantity": 100,
+        "avg_cost": 247.05345767211915,
+        "close": 183.48,
+        "value": 18348.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600482.SS",
+        "quantity": 100,
+        "avg_cost": 31.825904465675354,
+        "close": 31.85,
+        "value": 3185.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "001280.SZ",
+        "quantity": 100,
+        "avg_cost": 70.04500713729858,
+        "close": 57.4,
+        "value": 5740.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002837.SZ",
+        "quantity": 100,
+        "avg_cost": 63.994482299566265,
+        "close": 44.38,
+        "value": 4438.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600183.SS",
+        "quantity": 100,
+        "avg_cost": 139.0695,
+        "close": 110.81,
+        "value": 11081.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300413.SZ",
+        "quantity": 2500,
+        "avg_cost": 21.208665757503507,
+        "close": 23.23,
+        "value": 58075.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002493.SZ",
+        "quantity": 100,
+        "avg_cost": 14.887440114498139,
+        "close": 11.65,
+        "value": 1165.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600188.SS",
+        "quantity": 100,
+        "avg_cost": 23.241614542007447,
+        "close": 18.3,
+        "value": 1830.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000301.SZ",
+        "quantity": 100,
+        "avg_cost": 14.57728469467163,
+        "close": 11.89,
+        "value": 1189.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600150.SS",
+        "quantity": 400,
+        "avg_cost": 38.86192145991325,
+        "close": 35.1,
+        "value": 14040.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600893.SS",
+        "quantity": 100,
+        "avg_cost": 40.90044106864929,
+        "close": 40.3,
+        "value": 4029.9999999999995,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002602.SZ",
+        "quantity": 100,
+        "avg_cost": 16.108050381660462,
+        "close": 11.48,
+        "value": 1148.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601169.SS",
+        "quantity": 300,
+        "avg_cost": 5.642819866418838,
+        "close": 5.41,
+        "value": 1623.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600104.SS",
+        "quantity": 200,
+        "avg_cost": 11.305650190830232,
+        "close": 10.67,
+        "value": 2134.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601319.SS",
+        "quantity": 700,
+        "avg_cost": 7.884374917030334,
+        "close": 7.29,
+        "value": 5103.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "003816.SZ",
+        "quantity": 100,
+        "avg_cost": 4.302150190830231,
+        "close": 4.56,
+        "value": 455.99999999999994,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000002.SZ",
+        "quantity": 17200,
+        "avg_cost": 3.824294913068067,
+        "close": 3.37,
+        "value": 57964.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300408.SZ",
+        "quantity": 100,
+        "avg_cost": 124.60893979644776,
+        "close": 93.99,
+        "value": 9399.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000768.SZ",
+        "quantity": 100,
+        "avg_cost": 22.91144961833954,
+        "close": 23.0,
+        "value": 2300.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600048.SS",
+        "quantity": 1400,
+        "avg_cost": 5.70284980916977,
+        "close": 5.34,
+        "value": 7476.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "001979.SZ",
+        "quantity": 5700,
+        "avg_cost": 7.541839412739402,
+        "close": 7.55,
+        "value": 43035.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601238.SS",
+        "quantity": 1100,
+        "avg_cost": 5.682839828252792,
+        "close": 4.85,
+        "value": 5335.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600886.SS",
+        "quantity": 3100,
+        "avg_cost": 16.145488256577522,
+        "close": 15.68,
+        "value": 48608.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600674.SS",
+        "quantity": 400,
+        "avg_cost": 17.418704847335814,
+        "close": 17.22,
+        "value": 6888.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600023.SS",
+        "quantity": 100,
+        "avg_cost": 5.472734790086746,
+        "close": 5.2,
+        "value": 520.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002027.SZ",
+        "quantity": 400,
+        "avg_cost": 5.112555133581162,
+        "close": 5.16,
+        "value": 2064.0,
+        "price_date": "2026-10-23"
+      }
+    ],
+    "orders": [],
+    "corporate_actions": [
+      {
+        "symbol": "600150.SS",
+        "type": "dividend_receivable",
+        "amount": 186.0
+      },
+      {
+        "symbol": "600023.SS",
+        "type": "dividend_receivable",
+        "amount": 2.0
+      }
+    ],
+    "stale_symbols": [],
+    "status": "complete",
+    "feed": "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T130306Z"
+  },
+  "momentum_60": {
+    "day": "2026-10-23",
+    "signal_through": "2026-10-22",
+    "cash": 470.622656280269,
+    "receivable": 5817.432000000002,
+    "equity": 654881.0546562803,
+    "daily_pnl": 5828.005664825439,
+    "total_return": -0.3451189453437197,
+    "drawdown": -0.3451189453437197,
+    "fees": 0,
+    "fills": 0,
+    "rejected": 0,
+    "positions": [
+      {
+        "symbol": "600183.SS",
+        "quantity": 100,
+        "avg_cost": 152.96977501297,
+        "close": 110.81,
+        "value": 11081.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300408.SZ",
+        "quantity": 100,
+        "avg_cost": 164.10867552185059,
+        "close": 93.99,
+        "value": 9399.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600176.SS",
+        "quantity": 100,
+        "avg_cost": 42.14856428432465,
+        "close": 32.9,
+        "value": 3290.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600584.SS",
+        "quantity": 100,
+        "avg_cost": 96.67031112213134,
+        "close": 59.78,
+        "value": 5978.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000725.SZ",
+        "quantity": 100,
+        "avg_cost": 8.143766648747706,
+        "close": 4.93,
+        "value": 493.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002463.SZ",
+        "quantity": 100,
+        "avg_cost": 121.0605,
+        "close": 107.06,
+        "value": 10706.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000657.SZ",
+        "quantity": 100,
+        "avg_cost": 68.034,
+        "close": 42.28,
+        "value": 4228.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002353.SZ",
+        "quantity": 100,
+        "avg_cost": 157.0785,
+        "close": 91.73,
+        "value": 9173.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002916.SZ",
+        "quantity": 100,
+        "avg_cost": 380.8903622131348,
+        "close": 282.98,
+        "value": 28298.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "301165.SZ",
+        "quantity": 100,
+        "avg_cost": 100.07000664138793,
+        "close": 77.0,
+        "value": 7700.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002422.SZ",
+        "quantity": 100,
+        "avg_cost": 47.063520915985116,
+        "close": 42.75,
+        "value": 4275.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000938.SZ",
+        "quantity": 100,
+        "avg_cost": 37.54876377868652,
+        "close": 25.98,
+        "value": 2598.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000100.SZ",
+        "quantity": 100,
+        "avg_cost": 5.2426197710037235,
+        "close": 4.47,
+        "value": 447.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600999.SS",
+        "quantity": 100,
+        "avg_cost": 18.769380228996276,
+        "close": 16.15,
+        "value": 1614.9999999999998,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601066.SS",
+        "quantity": 100,
+        "avg_cost": 26.313149236679077,
+        "close": 22.93,
+        "value": 2293.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600160.SS",
+        "quantity": 100,
+        "avg_cost": 41.20392474555969,
+        "close": 29.26,
+        "value": 2926.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000977.SZ",
+        "quantity": 100,
+        "avg_cost": 78.53925,
+        "close": 58.5,
+        "value": 5850.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601211.SS",
+        "quantity": 100,
+        "avg_cost": 18.794631430353437,
+        "close": 16.06,
+        "value": 1605.9999999999998,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601628.SS",
+        "quantity": 100,
+        "avg_cost": 37.79333180236816,
+        "close": 34.5,
+        "value": 3450.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600886.SS",
+        "quantity": 600,
+        "avg_cost": 15.519037612224237,
+        "close": 15.68,
+        "value": 9408.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000333.SZ",
+        "quantity": 100,
+        "avg_cost": 86.72000459289549,
+        "close": 85.59,
+        "value": 8559.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600039.SS",
+        "quantity": 100,
+        "avg_cost": 9.165590777109069,
+        "close": 8.32,
+        "value": 832.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002415.SZ",
+        "quantity": 100,
+        "avg_cost": 35.29723864585876,
+        "close": 33.78,
+        "value": 3378.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300832.SZ",
+        "quantity": 500,
+        "avg_cost": 51.120746879425056,
+        "close": 56.66,
+        "value": 28330.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002648.SZ",
+        "quantity": 100,
+        "avg_cost": 26.793390686988833,
+        "close": 24.9,
+        "value": 2490.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000776.SZ",
+        "quantity": 100,
+        "avg_cost": 20.93516740911147,
+        "close": 18.84,
+        "value": 1884.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002493.SZ",
+        "quantity": 100,
+        "avg_cost": 13.042708627768924,
+        "close": 11.65,
+        "value": 1165.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600549.SS",
+        "quantity": 100,
+        "avg_cost": 56.22810076332092,
+        "close": 36.3,
+        "value": 3629.9999999999995,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601225.SS",
+        "quantity": 800,
+        "avg_cost": 27.09583262962103,
+        "close": 26.29,
+        "value": 21032.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000975.SZ",
+        "quantity": 1200,
+        "avg_cost": 25.343141408579694,
+        "close": 23.45,
+        "value": 28140.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600547.SS",
+        "quantity": 100,
+        "avg_cost": 35.44671459159851,
+        "close": 26.0,
+        "value": 2600.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600489.SS",
+        "quantity": 100,
+        "avg_cost": 25.808611554009573,
+        "close": 20.86,
+        "value": 2086.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600028.SS",
+        "quantity": 100,
+        "avg_cost": 5.5600334560730875,
+        "close": 5.37,
+        "value": 537.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601058.SS",
+        "quantity": 100,
+        "avg_cost": 13.855733612599579,
+        "close": 12.18,
+        "value": 1218.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002142.SZ",
+        "quantity": 100,
+        "avg_cost": 35.26143246814183,
+        "close": 33.64,
+        "value": 3364.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300413.SZ",
+        "quantity": 1400,
+        "avg_cost": 19.905163820659414,
+        "close": 23.23,
+        "value": 32522.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000301.SZ",
+        "quantity": 100,
+        "avg_cost": 14.015951745685777,
+        "close": 11.89,
+        "value": 1189.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002714.SZ",
+        "quantity": 100,
+        "avg_cost": 42.32114923667908,
+        "close": 41.61,
+        "value": 4161.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601319.SS",
+        "quantity": 200,
+        "avg_cost": 8.126319300043967,
+        "close": 7.29,
+        "value": 1458.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000596.SZ",
+        "quantity": 100,
+        "avg_cost": 97.59210662841797,
+        "close": 86.42,
+        "value": 8642.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300498.SZ",
+        "quantity": 1400,
+        "avg_cost": 15.658604832074857,
+        "close": 15.84,
+        "value": 22176.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300418.SZ",
+        "quantity": 100,
+        "avg_cost": 46.00298954200745,
+        "close": 40.37,
+        "value": 4036.9999999999995,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600415.SS",
+        "quantity": 100,
+        "avg_cost": 12.706349809169769,
+        "close": 11.3,
+        "value": 1130.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "002602.SZ",
+        "quantity": 100,
+        "avg_cost": 16.108050381660462,
+        "close": 11.48,
+        "value": 1148.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300628.SZ",
+        "quantity": 100,
+        "avg_cost": 41.01335477093288,
+        "close": 38.5,
+        "value": 3850.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601088.SS",
+        "quantity": 200,
+        "avg_cost": 47.050179974555974,
+        "close": 50.2,
+        "value": 10040.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601169.SS",
+        "quantity": 3900,
+        "avg_cost": 5.604852210319959,
+        "close": 5.41,
+        "value": 21099.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000002.SZ",
+        "quantity": 2800,
+        "avg_cost": 3.826029685676799,
+        "close": 3.37,
+        "value": 9436.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600026.SS",
+        "quantity": 1500,
+        "avg_cost": 21.498076455497742,
+        "close": 18.39,
+        "value": 27585.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600938.SS",
+        "quantity": 800,
+        "avg_cost": 32.88768482351303,
+        "close": 33.72,
+        "value": 26976.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600048.SS",
+        "quantity": 1900,
+        "avg_cost": 5.6279909944193705,
+        "close": 5.34,
+        "value": 10146.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300122.SZ",
+        "quantity": 200,
+        "avg_cost": 14.18709030532837,
+        "close": 12.87,
+        "value": 2574.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600674.SS",
+        "quantity": 600,
+        "avg_cost": 16.930336414575578,
+        "close": 17.22,
+        "value": 10332.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601328.SS",
+        "quantity": 3800,
+        "avg_cost": 7.851292163014412,
+        "close": 8.05,
+        "value": 30590.000000000004,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "001979.SZ",
+        "quantity": 1300,
+        "avg_cost": 7.509542450779363,
+        "close": 7.55,
+        "value": 9815.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600795.SS",
+        "quantity": 400,
+        "avg_cost": 5.3226601717472075,
+        "close": 4.98,
+        "value": 1992.0000000000002,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600893.SS",
+        "quantity": 700,
+        "avg_cost": 39.2281755834307,
+        "close": 40.3,
+        "value": 28209.999999999996,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "000768.SZ",
+        "quantity": 1200,
+        "avg_cost": 23.334161001920698,
+        "close": 23.0,
+        "value": 27600.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601728.SS",
+        "quantity": 4300,
+        "avg_cost": 6.668681403786637,
+        "close": 6.84,
+        "value": 29412.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "300760.SZ",
+        "quantity": 100,
+        "avg_cost": 164.58225,
+        "close": 177.3,
+        "value": 17730.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600219.SS",
+        "quantity": 800,
+        "avg_cost": 4.562279942750931,
+        "close": 4.28,
+        "value": 3424.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601288.SS",
+        "quantity": 2900,
+        "avg_cost": 7.303650190830231,
+        "close": 7.19,
+        "value": 20851.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "601398.SS",
+        "quantity": 2500,
+        "avg_cost": 8.464230038166047,
+        "close": 8.32,
+        "value": 20800.0,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "003816.SZ",
+        "quantity": 4700,
+        "avg_cost": 4.532265209913254,
+        "close": 4.56,
+        "value": 21431.999999999996,
+        "price_date": "2026-10-23"
+      },
+      {
+        "symbol": "600036.SS",
+        "quantity": 100,
+        "avg_cost": 41.89093393135071,
+        "close": 41.77,
+        "value": 4177.0,
+        "price_date": "2026-10-23"
+      }
+    ],
+    "orders": [],
+    "corporate_actions": [],
+    "stale_symbols": [],
+    "status": "complete",
+    "feed": "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T130306Z"
+  }
+}

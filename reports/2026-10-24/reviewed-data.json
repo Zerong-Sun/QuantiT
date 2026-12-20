@@ -1,0 +1,2692 @@
+{
+  "as_of": "2026-10-24",
+  "cutoff": "2026-10-23",
+  "week_base": "2026-10-16",
+  "month_base": "2026-09-23",
+  "created_at": "2026-10-24T14:48:19.471365+00:00",
+  "strategies": [
+    {
+      "id": "us",
+      "name": "美股质量",
+      "currency": "USD",
+      "date": "2026-10-23",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "week_return": 0.49261275225569445,
+      "month_return": 1.5520979577597904,
+      "invested": 88.44948395325375,
+      "week_invested_change": -5.51403643232932,
+      "month_invested_change": -4.681042062267224,
+      "month_drawdown": -1.660624567189306,
+      "status": "ready",
+      "estimated_days": 0,
+      "last_estimated": false,
+      "signal_through": "2026-10-22",
+      "top_positions": "CVX 16.9%、CAT 16.8%、JNJ 14.8%",
+      "holdings": 8,
+      "error": null
+    },
+    {
+      "id": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "currency": "USD",
+      "date": "2026-10-23",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "week_return": 1.5562060501853159,
+      "month_return": 2.9496717097156733,
+      "invested": 98.73370125725918,
+      "week_invested_change": 12.708567129431344,
+      "month_invested_change": 20.36251808948498,
+      "month_drawdown": -2.0595375181169717,
+      "status": "ready",
+      "estimated_days": 0,
+      "last_estimated": false,
+      "signal_through": "2026-10-22",
+      "top_positions": "PG 21.8%、JNJ 20.2%、CVX 20.2%",
+      "holdings": 9,
+      "error": null
+    },
+    {
+      "id": "hk",
+      "name": "港股质量",
+      "currency": "HKD",
+      "date": "2026-10-23",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "week_return": -2.912383304275845,
+      "month_return": -5.358841887285026,
+      "invested": 78.94481212943215,
+      "week_invested_change": -7.541968911819325,
+      "month_invested_change": -8.9995928966746,
+      "month_drawdown": -5.597602890093922,
+      "status": "ready",
+      "estimated_days": 0,
+      "last_estimated": false,
+      "signal_through": "2026-10-22",
+      "top_positions": "0002.HK 19.4%、0005.HK 17.4%、0669.HK 17.1%",
+      "holdings": 5,
+      "error": null
+    },
+    {
+      "id": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "currency": "HKD",
+      "date": "2026-10-23",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "week_return": -2.7981058311674856,
+      "month_return": -6.9269265383558825,
+      "invested": 89.62571524706068,
+      "week_invested_change": -0.8850119228600164,
+      "month_invested_change": -3.079483794825478,
+      "month_drawdown": -8.772279517584291,
+      "status": "blocked",
+      "estimated_days": 1,
+      "last_estimated": false,
+      "signal_through": "2026-10-22",
+      "top_positions": "3033.HK 8.8%、2382.HK 5.5%、6690.HK 5.5%",
+      "holdings": 28,
+      "error": {
+        "strategy": "hk_theme",
+        "day": "2026-07-01",
+        "error": "Data quality gate: {'2800.HK': [{'day': '2026-10-23', 'reason': 'Invalid OHLC'}], '2828.HK': [{'day': '2026-10-23', 'reason': 'Invalid OHLC'}], '3033.HK': [{'day': '2026-10-23', 'reason': 'Invalid OHLC'}], '3067.HK': [{'day': '2026-10-23', 'reason': 'Invalid OHLC'}]}"
+      }
+    },
+    {
+      "id": "cn",
+      "name": "A 股质量",
+      "currency": "CNY",
+      "date": "2026-10-23",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "week_return": -0.17046091278863917,
+      "month_return": 1.1898498515662714,
+      "invested": 89.39627288280069,
+      "week_invested_change": 0.7021824032310917,
+      "month_invested_change": 40.169832996528335,
+      "month_drawdown": -1.4499749891140112,
+      "status": "ready",
+      "estimated_days": 0,
+      "last_estimated": false,
+      "signal_through": "2026-10-22",
+      "top_positions": "600900.SS 34.4%、000333.SZ 32.8%、600036.SS 22.2%",
+      "holdings": 3,
+      "error": null
+    },
+    {
+      "id": "cn_etf",
+      "name": "行业 ETF",
+      "currency": "CNY",
+      "date": "2026-10-23",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "week_return": 0.1301875316776835,
+      "month_return": -9.54474693778381,
+      "invested": 99.90469556535298,
+      "week_invested_change": 0.05993561356028465,
+      "month_invested_change": 0.07361605091206513,
+      "month_drawdown": -11.683112483132662,
+      "status": "ready",
+      "estimated_days": 0,
+      "last_estimated": false,
+      "signal_through": "2026-10-22",
+      "top_positions": "512710.SS 12.1%、512660.SS 12.1%、158009.SZ 11.8%",
+      "holdings": 12,
+      "error": null
+    },
+    {
+      "id": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "currency": "CNY",
+      "date": "2026-10-23",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "week_return": -1.5637440836777095,
+      "month_return": -5.2454937707795635,
+      "invested": 99.05284035860046,
+      "week_invested_change": -0.1786966201215563,
+      "month_invested_change": -0.4049871328255108,
+      "month_drawdown": -5.895243789956095,
+      "status": "blocked",
+      "estimated_days": 16,
+      "last_estimated": true,
+      "signal_through": "2026-10-22",
+      "top_positions": "600019.SS 4.7%、600900.SS 4.7%、601186.SS 4.5%",
+      "holdings": 108,
+      "error": {
+        "strategy": "alpha158_lgbm_h1",
+        "day": "2026-07-01",
+        "error": "Data quality gate: {'000063.SZ': 'missing feed', '002920.SZ': 'missing feed'}"
+      }
+    },
+    {
+      "id": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "currency": "CNY",
+      "date": "2026-10-23",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "week_return": -1.9000853588269306,
+      "month_return": -14.776161604155568,
+      "invested": 99.53684588071397,
+      "week_invested_change": 0.13249908494677243,
+      "month_invested_change": -0.21685710300141636,
+      "month_drawdown": -16.546036785900085,
+      "status": "blocked",
+      "estimated_days": 0,
+      "last_estimated": false,
+      "signal_through": "2026-10-22",
+      "top_positions": "301308.SZ 7.5%、600549.SS 7.5%、000657.SZ 7.4%",
+      "holdings": 67,
+      "error": {
+        "strategy": "alpha158_lgbm_h5",
+        "day": "2026-07-01",
+        "error": "Data quality gate: {'000063.SZ': 'missing feed', '002920.SZ': 'missing feed'}"
+      }
+    },
+    {
+      "id": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "currency": "CNY",
+      "date": "2026-10-23",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "week_return": -2.130390322254472,
+      "month_return": -12.954484832083391,
+      "invested": 91.31228364794342,
+      "week_invested_change": -5.588375927234011,
+      "month_invested_change": -8.346483622826057,
+      "month_drawdown": -14.795832066626058,
+      "status": "blocked",
+      "estimated_days": 0,
+      "last_estimated": false,
+      "signal_through": "2026-10-22",
+      "top_positions": "000657.SZ 8.7%、000938.SZ 8.1%、600549.SS 7.9%",
+      "holdings": 34,
+      "error": {
+        "strategy": "alpha158_lgbm_h10",
+        "day": "2026-07-01",
+        "error": "Data quality gate: {'000063.SZ': 'missing feed', '002920.SZ': 'missing feed'}"
+      }
+    },
+    {
+      "id": "momentum_20",
+      "name": "20 日动量对照",
+      "currency": "CNY",
+      "date": "2026-10-23",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "week_return": -1.1569879274495043,
+      "month_return": -10.662119906952173,
+      "invested": 99.34133964126947,
+      "week_invested_change": -0.12873399750600356,
+      "month_invested_change": -0.1389328937719938,
+      "month_drawdown": -12.941835627743004,
+      "status": "blocked",
+      "estimated_days": 0,
+      "last_estimated": false,
+      "signal_through": "2026-10-22",
+      "top_positions": "300413.SZ 9.0%、000002.SZ 9.0%、600886.SS 7.5%",
+      "holdings": 64,
+      "error": {
+        "strategy": "momentum_20",
+        "day": "2026-07-01",
+        "error": "Data quality gate: {'000063.SZ': 'missing feed', '002920.SZ': 'missing feed'}"
+      }
+    },
+    {
+      "id": "momentum_60",
+      "name": "60 日动量对照",
+      "currency": "CNY",
+      "date": "2026-10-23",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "week_return": -1.6977827028411108,
+      "month_return": -8.385072043308849,
+      "invested": 99.03981729024355,
+      "week_invested_change": -0.1498242185939347,
+      "month_invested_change": -0.26627920555412743,
+      "month_drawdown": -9.200383946619917,
+      "status": "blocked",
+      "estimated_days": 0,
+      "last_estimated": false,
+      "signal_through": "2026-10-22",
+      "top_positions": "300413.SZ 5.0%、601328.SS 4.7%、601728.SS 4.5%",
+      "holdings": 65,
+      "error": {
+        "strategy": "momentum_60",
+        "day": "2026-07-01",
+        "error": "Data quality gate: {'000063.SZ': 'missing feed', '002920.SZ': 'missing feed'}"
+      }
+    }
+  ],
+  "daily": [
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-09-23",
+      "nav": 100.0,
+      "invested": 93.13052601552097,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-09-24",
+      "nav": 99.81320291141024,
+      "invested": 93.4258813726522,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-09-25",
+      "nav": 100.19880545943177,
+      "invested": 93.1210057480787,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-09-28",
+      "nav": 100.23850087009718,
+      "invested": 93.76786766922552,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-09-29",
+      "nav": 99.66211243600927,
+      "invested": 93.28053099868613,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-09-30",
+      "nav": 98.57391569886609,
+      "invested": 92.93931164193128,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-01",
+      "nav": 98.79745383293351,
+      "invested": 93.4911567969899,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-02",
+      "nav": 99.13947056309479,
+      "invested": 92.93121004742221,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-05",
+      "nav": 99.36460036656297,
+      "invested": 92.77187637942667,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-06",
+      "nav": 99.88180297308452,
+      "invested": 93.42333323794627,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-07",
+      "nav": 98.66802357736526,
+      "invested": 93.28832498842003,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-08",
+      "nav": 98.93107203980095,
+      "invested": 93.62804791328904,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-09",
+      "nav": 99.75432868792662,
+      "invested": 93.07821675072034,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-12",
+      "nav": 100.60287910334974,
+      "invested": 93.16944620720845,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-13",
+      "nav": 99.07375829209577,
+      "invested": 93.36089285191467,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-14",
+      "nav": 100.02488463926562,
+      "invested": 92.9226956089462,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-15",
+      "nav": 100.15425319231102,
+      "invested": 93.37423022204158,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-16",
+      "nav": 101.05429163048636,
+      "invested": 93.96352038558307,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-19",
+      "nav": 100.62475167615148,
+      "invested": 93.55427712265941,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-20",
+      "nav": 101.41417229208068,
+      "invested": 94.12920398862033,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-21",
+      "nav": 101.56873870782374,
+      "invested": 93.7190756375026,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-22",
+      "nav": 102.32671623447939,
+      "invested": 93.80638590357867,
+      "estimated": false
+    },
+    {
+      "strategy": "us",
+      "name": "美股质量",
+      "date": "2026-10-23",
+      "nav": 101.55209795775978,
+      "invested": 88.44948395325375,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-09-23",
+      "nav": 100.0,
+      "invested": 78.3711831677742,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-09-24",
+      "nav": 99.75498555866112,
+      "invested": 78.3180592818522,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-09-25",
+      "nav": 100.29426273469748,
+      "invested": 78.43464198003106,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-09-28",
+      "nav": 100.7643892629175,
+      "invested": 98.28750850642966,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-09-29",
+      "nav": 100.14631806641778,
+      "invested": 98.27693955405216,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-09-30",
+      "nav": 98.83994532687508,
+      "invested": 96.13320946864275,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-01",
+      "nav": 98.98555227483905,
+      "invested": 76.53431468977314,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-02",
+      "nav": 99.5664243282819,
+      "invested": 97.1955133668806,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-05",
+      "nav": 99.91214175203528,
+      "invested": 99.4916089616379,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-06",
+      "nav": 100.48170022441194,
+      "invested": 99.49449066469957,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-07",
+      "nav": 99.35982002901741,
+      "invested": 99.48878291571516,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-08",
+      "nav": 98.96061179423224,
+      "invested": 98.02847551042771,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-09",
+      "nav": 100.06418575888057,
+      "invested": 98.04342236981441,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-12",
+      "nav": 100.68806914220376,
+      "invested": 98.05554571553009,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-13",
+      "nav": 98.68910886114631,
+      "invested": 99.48498495562627,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-14",
+      "nav": 100.22235212743918,
+      "invested": 99.4928638701804,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-15",
+      "nav": 100.31338983357776,
+      "invested": 98.50975376714885,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-16",
+      "nav": 101.37211275777844,
+      "invested": 86.02513412782784,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-19",
+      "nav": 100.60911820210585,
+      "invested": 98.70424229750516,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-20",
+      "nav": 101.67471544065086,
+      "invested": 98.71782242727113,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-21",
+      "nav": 101.70965865035804,
+      "invested": 98.71826293017321,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-22",
+      "nav": 103.50562463629242,
+      "invested": 98.74050284407558,
+      "estimated": false
+    },
+    {
+      "strategy": "us_book",
+      "name": "美股 MA/RSI（股票）",
+      "date": "2026-10-23",
+      "nav": 102.94967170971567,
+      "invested": 98.73370125725918,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-09-23",
+      "nav": 100.0,
+      "invested": 87.94440502610675,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-09-24",
+      "nav": 99.60589035057082,
+      "invested": 83.9326259801932,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-09-25",
+      "nav": 99.04512152072212,
+      "invested": 91.53387145849483,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-09-28",
+      "nav": 99.41048292598107,
+      "invested": 89.08747894804745,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-09-29",
+      "nav": 99.44416043530907,
+      "invested": 91.5979261434265,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-09-30",
+      "nav": 99.6160350827405,
+      "invested": 90.3928779669924,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-02",
+      "nav": 96.98339700247745,
+      "invested": 90.28377590814752,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-05",
+      "nav": 97.23202560829269,
+      "invested": 88.86027956312155,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-06",
+      "nav": 97.62618377862941,
+      "invested": 85.59910503059704,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-07",
+      "nav": 97.64497954085536,
+      "invested": 85.60187707068512,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-08",
+      "nav": 95.63254777708751,
+      "invested": 92.52117787105016,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-09",
+      "nav": 96.58213989402054,
+      "invested": 84.17998997576896,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-12",
+      "nav": 96.92343015404919,
+      "invested": 82.81742498138158,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-13",
+      "nav": 97.45900883298256,
+      "invested": 86.74094536152303,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-14",
+      "nav": 97.34079998867566,
+      "invested": 84.10519545494999,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-15",
+      "nav": 96.7434548919605,
+      "invested": 85.08882396344913,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-16",
+      "nav": 97.48015383807754,
+      "invested": 86.48678104125148,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-20",
+      "nav": 96.3441790588664,
+      "invested": 87.77416580788555,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-21",
+      "nav": 96.39983089083391,
+      "invested": 86.47306580453251,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-22",
+      "nav": 94.40239710990608,
+      "invested": 89.30646805728426,
+      "estimated": false
+    },
+    {
+      "strategy": "hk",
+      "name": "港股质量",
+      "date": "2026-10-23",
+      "nav": 94.64115811271498,
+      "invested": 78.94481212943215,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-09-23",
+      "nav": 100.0,
+      "invested": 92.70519904188616,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-09-24",
+      "nav": 99.9914048943006,
+      "invested": 90.25155598696094,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-09-25",
+      "nav": 98.78785024532574,
+      "invested": 89.74670789404878,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-09-28",
+      "nav": 98.70872683061323,
+      "invested": 89.64914099130758,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-09-29",
+      "nav": 97.65001047113297,
+      "invested": 90.42378008269306,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-09-30",
+      "nav": 97.73132651210413,
+      "invested": 90.76113189770297,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-02",
+      "nav": 95.76670513768319,
+      "invested": 92.23868939150627,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-05",
+      "nav": 95.6401423134582,
+      "invested": 90.45107012252977,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-06",
+      "nav": 96.88700961952149,
+      "invested": 92.25036870940514,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-07",
+      "nav": 96.67526142741382,
+      "invested": 91.49402929286114,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-08",
+      "nav": 94.60868175348095,
+      "invested": 90.59114255605432,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-09",
+      "nav": 97.18901475741156,
+      "invested": 92.70893404225265,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-12",
+      "nav": 96.49403322829345,
+      "invested": 91.99191043803667,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-13",
+      "nav": 96.36158271277677,
+      "invested": 92.52253601656037,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-14",
+      "nav": 96.83889852752341,
+      "invested": 92.22372516187447,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-15",
+      "nav": 94.6487687934243,
+      "invested": 90.84382363042936,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-16",
+      "nav": 95.75232484665686,
+      "invested": 90.5107271699207,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-20",
+      "nav": 94.98812551386028,
+      "invested": 91.67409721623137,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-21",
+      "nav": 94.34570396597559,
+      "invested": 91.54296703040296,
+      "estimated": false
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-22",
+      "nav": 91.2277204824157,
+      "invested": 91.3737797707025,
+      "estimated": true
+    },
+    {
+      "strategy": "hk_theme",
+      "name": "港股科技主题（股票/ETF）",
+      "date": "2026-10-23",
+      "nav": 93.07307346164411,
+      "invested": 89.62571524706068,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-09-23",
+      "nav": 100.0,
+      "invested": 49.22643988627235,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-09-24",
+      "nav": 100.25471548389567,
+      "invested": 49.80709619319924,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-09-28",
+      "nav": 100.18600485382892,
+      "invested": 49.521892206530595,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-09-29",
+      "nav": 99.93341808674128,
+      "invested": 49.43474407640402,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-09-30",
+      "nav": 99.70733659553407,
+      "invested": 49.006558239256464,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-10-08",
+      "nav": 100.48313185308291,
+      "invested": 49.91858638035275,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-10-09",
+      "nav": 100.61496056852674,
+      "invested": 49.433891948783085,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-10-12",
+      "nav": 101.4903931936429,
+      "invested": 49.62604878587855,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-10-13",
+      "nav": 101.02844700984177,
+      "invested": 48.89312254326515,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-10-14",
+      "nav": 101.28189727065767,
+      "invested": 49.35163363555772,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-10-15",
+      "nav": 101.5385388169544,
+      "invested": 49.49842973924378,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-10-16",
+      "nav": 101.3626335218943,
+      "invested": 88.6940904795696,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-10-19",
+      "nav": 102.45789837064108,
+      "invested": 89.6368178299961,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-10-20",
+      "nav": 101.7943168566422,
+      "invested": 88.96847333211967,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-10-21",
+      "nav": 100.97228446989494,
+      "invested": 89.34321407793475,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-10-22",
+      "nav": 101.53488408807263,
+      "invested": 89.40320005542513,
+      "estimated": false
+    },
+    {
+      "strategy": "cn",
+      "name": "A 股质量",
+      "date": "2026-10-23",
+      "nav": 101.18984985156627,
+      "invested": 89.39627288280069,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-09-23",
+      "nav": 100.0,
+      "invested": 99.83107951444092,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-09-24",
+      "nav": 97.91116359356718,
+      "invested": 99.88409858696767,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-09-28",
+      "nav": 96.02434712612535,
+      "invested": 99.45406164379865,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-09-29",
+      "nav": 96.2990573274086,
+      "invested": 99.74792084050203,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-09-30",
+      "nav": 96.72337247153875,
+      "invested": 99.82445903331963,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-10-08",
+      "nav": 94.69654420281853,
+      "invested": 99.84219353099098,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-10-09",
+      "nav": 94.44408772719093,
+      "invested": 99.80300277896133,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-10-12",
+      "nav": 92.86770555773893,
+      "invested": 99.89086432369471,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-10-13",
+      "nav": 93.00848430801013,
+      "invested": 99.54786690583902,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-10-14",
+      "nav": 91.73867084949032,
+      "invested": 99.87926204792184,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-10-15",
+      "nav": 89.74803366859132,
+      "invested": 99.9508552738381,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-10-16",
+      "nav": 90.33764471238938,
+      "invested": 99.8447599517927,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-10-19",
+      "nav": 90.85307142069885,
+      "invested": 99.8353548282814,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-10-20",
+      "nav": 91.01188735134097,
+      "invested": 99.88307257033703,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-10-21",
+      "nav": 90.44656736647852,
+      "invested": 99.88234173649013,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-10-22",
+      "nav": 88.31688751686734,
+      "invested": 99.77218325932431,
+      "estimated": false
+    },
+    {
+      "strategy": "cn_etf",
+      "name": "行业 ETF",
+      "date": "2026-10-23",
+      "nav": 90.45525306221619,
+      "invested": 99.90469556535298,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-09-23",
+      "nav": 100.0,
+      "invested": 99.45782749142597,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-09-24",
+      "nav": 98.9516421302612,
+      "invested": 99.374817237164,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-09-28",
+      "nav": 97.36032920075196,
+      "invested": 99.32937454333704,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-09-29",
+      "nav": 97.69163844202285,
+      "invested": 99.32914139539689,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-09-30",
+      "nav": 98.07950549609151,
+      "invested": 99.28357195720162,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-10-08",
+      "nav": 97.95518389570948,
+      "invested": 99.25962170248476,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-10-09",
+      "nav": 97.65501262697437,
+      "invested": 99.25734593304978,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-10-12",
+      "nav": 97.65410803150199,
+      "invested": 99.25733905365146,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-10-13",
+      "nav": 97.77371558239292,
+      "invested": 99.25824755811409,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-10-14",
+      "nav": 97.78311802880198,
+      "invested": 99.25831888215984,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-10-15",
+      "nav": 96.4724046662028,
+      "invested": 99.25611508813496,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-10-16",
+      "nav": 96.2597625713928,
+      "invested": 99.23153697872202,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-10-19",
+      "nav": 96.57642100451532,
+      "invested": 99.19577657971651,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-10-20",
+      "nav": 96.41436044880054,
+      "invested": 99.18367561865551,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-10-21",
+      "nav": 95.92171369758854,
+      "invested": 99.10824492607769,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-10-22",
+      "nav": 94.1047562100439,
+      "invested": 99.05793436587346,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h1",
+      "name": "Alpha158 · LightGBM 1 日",
+      "date": "2026-10-23",
+      "nav": 94.75450622922044,
+      "invested": 99.05284035860046,
+      "estimated": true
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-09-23",
+      "nav": 100.0,
+      "invested": 99.75370298371539,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-09-24",
+      "nav": 97.56173222312108,
+      "invested": 99.65957510093712,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-09-28",
+      "nav": 93.94094643309049,
+      "invested": 99.6425352692085,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-09-29",
+      "nav": 94.43825273149892,
+      "invested": 99.64163328123384,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-09-30",
+      "nav": 93.81527213351954,
+      "invested": 99.63813239958162,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-10-08",
+      "nav": 92.34438946372285,
+      "invested": 99.65573374560573,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-10-09",
+      "nav": 92.3829392920261,
+      "invested": 99.65587740205463,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-10-12",
+      "nav": 90.99646933672744,
+      "invested": 99.65063416958122,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-10-13",
+      "nav": 91.41997956642872,
+      "invested": 99.6522526342078,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-10-14",
+      "nav": 89.87111119851296,
+      "invested": 99.64625944142628,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-10-15",
+      "nav": 87.24003123457126,
+      "invested": 99.41347341338161,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-10-16",
+      "nav": 86.87452859421299,
+      "invested": 99.4043467957672,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-10-19",
+      "nav": 86.8748008554369,
+      "invested": 99.40434866251415,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-10-20",
+      "nav": 87.26570900513276,
+      "invested": 99.40400366253037,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-10-21",
+      "nav": 87.11927299517832,
+      "invested": 99.34783046446186,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-10-22",
+      "nav": 83.45396321409991,
+      "invested": 99.53149761864587,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h5",
+      "name": "Alpha158 · LightGBM 5 日",
+      "date": "2026-10-23",
+      "nav": 85.22383839584442,
+      "invested": 99.53684588071397,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-09-23",
+      "nav": 100.0,
+      "invested": 99.65876727076947,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-09-24",
+      "nav": 97.91355438364391,
+      "invested": 99.53419495091647,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-09-28",
+      "nav": 95.0505872343187,
+      "invested": 99.52016468984898,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-09-29",
+      "nav": 95.5110803147011,
+      "invested": 99.52247814750562,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-09-30",
+      "nav": 95.33636994774868,
+      "invested": 99.52160305630882,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-10-08",
+      "nav": 93.7526398334545,
+      "invested": 96.27955999362091,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-10-09",
+      "nav": 94.04130505145079,
+      "invested": 96.29098009912558,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-10-12",
+      "nav": 93.09754360101911,
+      "invested": 96.25338050341196,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-10-13",
+      "nav": 92.79114804826146,
+      "invested": 96.24100919886648,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-10-14",
+      "nav": 91.26159730908424,
+      "invested": 96.17800825073535,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-10-15",
+      "nav": 89.15676594739591,
+      "invested": 96.91484807957904,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-10-16",
+      "nav": 88.94029050951636,
+      "invested": 96.90065957517743,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-10-19",
+      "nav": 89.25181771640396,
+      "invested": 96.91147760544777,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-10-20",
+      "nav": 89.19331048907564,
+      "invested": 96.88926839192749,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-10-21",
+      "nav": 88.59861032425988,
+      "invested": 96.86838823824057,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-10-22",
+      "nav": 85.20416793337394,
+      "invested": 91.12453341380159,
+      "estimated": false
+    },
+    {
+      "strategy": "alpha158_lgbm_h10",
+      "name": "Alpha158 · LightGBM 10 日",
+      "date": "2026-10-23",
+      "nav": 87.0455151679166,
+      "invested": 91.31228364794342,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-09-23",
+      "nav": 100.0,
+      "invested": 99.48027253504146,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-09-24",
+      "nav": 97.76366883641748,
+      "invested": 99.46202420998681,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-09-28",
+      "nav": 95.02441924884481,
+      "invested": 99.4465160914151,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-09-29",
+      "nav": 96.26237309331356,
+      "invested": 99.44703166769638,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-09-30",
+      "nav": 97.33632613792416,
+      "invested": 99.45313280226364,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-10-08",
+      "nav": 96.25207479407636,
+      "invested": 99.5650439610396,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-10-09",
+      "nav": 96.7210045046889,
+      "invested": 99.56715274610158,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-10-12",
+      "nav": 94.31652638668193,
+      "invested": 99.55611786398377,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-10-13",
+      "nav": 94.74041617650528,
+      "invested": 99.5581038918369,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-10-14",
+      "nav": 93.98313599472681,
+      "invested": 99.55454326192627,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-10-15",
+      "nav": 90.77052754062326,
+      "invested": 99.50544934421981,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-10-16",
+      "nav": 90.3836075204528,
+      "invested": 99.47007363877547,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-10-19",
+      "nav": 89.83550844778556,
+      "invested": 99.46684048350994,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-10-20",
+      "nav": 89.49064977245426,
+      "invested": 99.46478591484758,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-10-21",
+      "nav": 89.05358003076253,
+      "invested": 99.46020425494702,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-10-22",
+      "nav": 87.058164372257,
+      "invested": 99.35392818133957,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_20",
+      "name": "20 日动量对照",
+      "date": "2026-10-23",
+      "nav": 89.33788009304783,
+      "invested": 99.34133964126947,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-09-23",
+      "nav": 100.0,
+      "invested": 99.30609649579768,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-09-24",
+      "nav": 97.6240140882486,
+      "invested": 99.2841926711881,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-09-28",
+      "nav": 95.37645276255208,
+      "invested": 99.2611641143077,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-09-29",
+      "nav": 95.95799859613535,
+      "invested": 99.26564177054597,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-09-30",
+      "nav": 96.71462376753921,
+      "invested": 99.26379285080603,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-10-08",
+      "nav": 96.1083713773783,
+      "invested": 99.25079425530188,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-10-09",
+      "nav": 96.8414246888699,
+      "invested": 99.25646546216302,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-10-12",
+      "nav": 95.31698222522496,
+      "invested": 99.24457381813272,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-10-13",
+      "nav": 95.14267297612174,
+      "invested": 99.24318981486273,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-10-14",
+      "nav": 95.31782181102896,
+      "invested": 99.24091128622669,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-10-15",
+      "nav": 93.1453418801742,
+      "invested": 99.29744638762892,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-10-16",
+      "nav": 93.19721413785342,
+      "invested": 99.18964150883748,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-10-19",
+      "nav": 93.39961519321686,
+      "invested": 99.18603540661192,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-10-20",
+      "nav": 92.92732773972175,
+      "invested": 99.18189856899485,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-10-21",
+      "nav": 92.5351446292047,
+      "invested": 99.17652640552653,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-10-22",
+      "nav": 90.79961605338008,
+      "invested": 99.03119557545395,
+      "estimated": false
+    },
+    {
+      "strategy": "momentum_60",
+      "name": "60 日动量对照",
+      "date": "2026-10-23",
+      "nav": 91.61492795669115,
+      "invested": 99.03981729024355,
+      "estimated": false
+    }
+  ],
+  "markets": [
+    {
+      "symbol": "SPY",
+      "name": "标普500 ETF",
+      "date": "2026-10-23",
+      "close": 759.969970703125,
+      "week": -0.4297450765640365,
+      "month": -1.0210894466596843,
+      "unit": "%",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "source": "Yahoo / verified local feed",
+      "warning": "ETF 为指数代理，价格收益不含现金分红"
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "纳斯达克综合",
+      "date": "2026-10-23",
+      "close": 25955.341796875,
+      "week": -0.7065313428018194,
+      "month": -3.6408369595450796,
+      "unit": "%",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "source": "Yahoo / verified local feed",
+      "warning": ""
+    },
+    {
+      "symbol": "2800.HK",
+      "name": "恒生指数 ETF",
+      "date": "2026-10-23",
+      "close": 23.760000228881836,
+      "week": -4.270747296437028,
+      "month": -6.603774645864069,
+      "unit": "%",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "source": "Yahoo / verified local feed",
+      "warning": "ETF 为指数代理，价格收益不含现金分红"
+    },
+    {
+      "symbol": "3033.HK",
+      "name": "恒生科技 ETF",
+      "date": "2026-10-23",
+      "close": 3.7980000972747803,
+      "week": -5.7100245189958265,
+      "month": -11.261684320224653,
+      "unit": "%",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "source": "Yahoo / verified local feed",
+      "warning": "ETF 为指数代理，价格收益不含现金分红"
+    },
+    {
+      "symbol": "510300.SS",
+      "name": "沪深300 ETF",
+      "date": "2026-10-23",
+      "close": 4.178,
+      "week": -1.3692176628765873,
+      "month": -8.976037884347365,
+      "unit": "%",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "source": "Yahoo / verified local feed",
+      "warning": "ETF 为指数代理，价格收益不含现金分红"
+    },
+    {
+      "symbol": "DX-Y.NYB",
+      "name": "美元指数",
+      "date": "2026-10-23",
+      "close": 101.75199890136719,
+      "week": -0.08640754093457437,
+      "month": 0.6449064659610038,
+      "unit": "%",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "source": "Yahoo / verified local feed",
+      "warning": ""
+    },
+    {
+      "symbol": "^TNX",
+      "name": "美国10年国债收益率",
+      "date": "2026-10-23",
+      "close": 4.98799991607666,
+      "week": -11.00001335144043,
+      "month": -12.599992752075195,
+      "unit": "bp",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "source": "Yahoo / verified local feed",
+      "warning": ""
+    },
+    {
+      "symbol": "CNY=X",
+      "name": "美元兑人民币",
+      "date": "2026-10-23",
+      "close": 6.660600185394287,
+      "week": -0.4528488578185885,
+      "month": -0.5821247992893963,
+      "unit": "%",
+      "week_base": "2026-10-16",
+      "month_base": "2026-09-23",
+      "source": "Yahoo / verified local feed",
+      "warning": ""
+    }
+  ],
+  "themes": [
+    {
+      "market": "HK",
+      "theme": "平台互联网",
+      "id": "platforms",
+      "signal_date": "2026-10-22",
+      "score": 0.07096854931608625,
+      "week_change": 0.10257807960569186,
+      "month_change": -0.12807117491370001,
+      "demand": -0.45877359877742224,
+      "policy": 1.0,
+      "policy_week_change": 0.0,
+      "policy_month_change": 0.0,
+      "international": -0.3948689703727199
+    },
+    {
+      "market": "HK",
+      "theme": "硬件",
+      "id": "hardware",
+      "signal_date": "2026-10-22",
+      "score": 0.07517724008821157,
+      "week_change": -0.027858863509383505,
+      "month_change": -0.0021589732678630874,
+      "demand": -0.4467487679999213,
+      "policy": 1.0,
+      "policy_week_change": 0.0,
+      "policy_month_change": 0.0,
+      "international": -0.3948689703727199
+    },
+    {
+      "market": "HK",
+      "theme": "半导体",
+      "id": "semis",
+      "signal_date": "2026-10-22",
+      "score": -0.7993755713465036,
+      "week_change": 0.1438808626619632,
+      "month_change": 0.1365147709072727,
+      "demand": 0.05452891361517811,
+      "policy": -2.0,
+      "policy_week_change": 0.0,
+      "policy_month_change": 0.0,
+      "international": -0.3948689703727199
+    },
+    {
+      "market": "HK",
+      "theme": "新能源车",
+      "id": "ev",
+      "signal_date": "2026-10-22",
+      "score": -0.5597937397734933,
+      "week_change": 0.23681248875495597,
+      "month_change": 0.0005077103114021764,
+      "demand": -0.2609515676047925,
+      "policy": -1.0,
+      "policy_week_change": 0.0,
+      "policy_month_change": 0.0,
+      "international": -0.3948689703727199
+    },
+    {
+      "market": "CN",
+      "theme": "半导体",
+      "id": "semis",
+      "signal_date": "2026-10-22",
+      "score": 0.23624785076969057,
+      "week_change": 0.2389974840927333,
+      "month_change": 0.29188669808723133,
+      "demand": 0.01345297680430442,
+      "policy": 1.0,
+      "policy_week_change": 0.0,
+      "policy_month_change": 0.0,
+      "international": -0.3948689703727199
+    },
+    {
+      "market": "CN",
+      "theme": "新能源车",
+      "id": "ev",
+      "signal_date": "2026-10-22",
+      "score": -0.11413037016185214,
+      "week_change": -0.10514669542132425,
+      "month_change": 0.09289172806364067,
+      "demand": 0.01237234557132521,
+      "policy": 0.0,
+      "policy_week_change": 0.0,
+      "policy_month_change": 0.0,
+      "international": -0.3948689703727199
+    },
+    {
+      "market": "CN",
+      "theme": "医药",
+      "id": "healthcare",
+      "signal_date": "2026-10-22",
+      "score": 0.2918203132298537,
+      "week_change": 0.20227417812467574,
+      "month_change": -0.022031223374846975,
+      "demand": 0.172231440976199,
+      "policy": 1.0,
+      "policy_week_change": 0.0,
+      "policy_month_change": 0.0,
+      "international": -0.3948689703727199
+    },
+    {
+      "market": "CN",
+      "theme": "军工",
+      "id": "defense",
+      "signal_date": "2026-10-22",
+      "score": 0.6896479766951347,
+      "week_change": 0.15140668846548855,
+      "month_change": 0.1986818344448451,
+      "demand": 0.3088819080198594,
+      "policy": 2.0,
+      "policy_week_change": 0.0,
+      "policy_month_change": 0.0,
+      "international": -0.3948689703727199
+    }
+  ],
+  "ic": [
+    {
+      "id": "local_alpha158_lgbm_h1",
+      "name": "LightGBM 1 日 · 样本外 Rank IC",
+      "latest_date": "2026-10-19",
+      "latest": -0.015919572247937178,
+      "week": {
+        "mean": -0.015919572247937178,
+        "n": 1,
+        "first": "2026-10-19",
+        "last": "2026-10-19"
+      },
+      "month": {
+        "mean": 0.1324055201649845,
+        "n": 12,
+        "first": "2026-09-24",
+        "last": "2026-10-19"
+      },
+      "previous_month": {
+        "mean": 0.05260312758764357,
+        "n": 23,
+        "first": "2026-08-24",
+        "last": "2026-09-23"
+      },
+      "previous_week": {
+        "mean": 0.07892594049387121,
+        "n": 5,
+        "first": "2026-10-12",
+        "last": "2026-10-16"
+      },
+      "horizon": 1
+    },
+    {
+      "id": "local_momentum_20",
+      "name": "20 日动量 · 样本外 Rank IC",
+      "latest_date": "2026-10-19",
+      "latest": -0.11338019866554253,
+      "week": {
+        "mean": -0.11338019866554253,
+        "n": 1,
+        "first": "2026-10-19",
+        "last": "2026-10-19"
+      },
+      "month": {
+        "mean": 0.09538983421119884,
+        "n": 12,
+        "first": "2026-09-24",
+        "last": "2026-10-19"
+      },
+      "previous_month": {
+        "mean": -0.05593877297640639,
+        "n": 23,
+        "first": "2026-08-24",
+        "last": "2026-09-23"
+      },
+      "previous_week": {
+        "mean": 0.15070762162835105,
+        "n": 5,
+        "first": "2026-10-12",
+        "last": "2026-10-16"
+      },
+      "horizon": 1
+    },
+    {
+      "id": "local_momentum_60",
+      "name": "60 日动量 · 样本外 Rank IC",
+      "latest_date": "2026-10-19",
+      "latest": -0.28755926553579364,
+      "week": {
+        "mean": -0.28755926553579364,
+        "n": 1,
+        "first": "2026-10-19",
+        "last": "2026-10-19"
+      },
+      "month": {
+        "mean": 0.18533767098604328,
+        "n": 12,
+        "first": "2026-09-24",
+        "last": "2026-10-19"
+      },
+      "previous_month": {
+        "mean": 0.0007412063985728936,
+        "n": 23,
+        "first": "2026-08-24",
+        "last": "2026-09-23"
+      },
+      "previous_week": {
+        "mean": 0.19494582371019475,
+        "n": 5,
+        "first": "2026-10-12",
+        "last": "2026-10-16"
+      },
+      "horizon": 1
+    },
+    {
+      "id": "local_alpha158_lgbm_h5",
+      "name": "LightGBM 5 日 · 样本外 Rank IC",
+      "latest_date": "2026-10-13",
+      "latest": 0.06782898920658847,
+      "week": {
+        "mean": null,
+        "n": 0,
+        "first": null,
+        "last": null
+      },
+      "month": {
+        "mean": 0.11359799480852636,
+        "n": 8,
+        "first": "2026-09-24",
+        "last": "2026-10-13"
+      },
+      "previous_month": {
+        "mean": 0.06141819244541168,
+        "n": 23,
+        "first": "2026-08-24",
+        "last": "2026-09-23"
+      },
+      "previous_week": {
+        "mean": 0.06334032974004372,
+        "n": 2,
+        "first": "2026-10-12",
+        "last": "2026-10-13"
+      },
+      "horizon": 5
+    },
+    {
+      "id": "local_alpha158_lgbm_h10",
+      "name": "LightGBM 10 日 · 样本外 Rank IC",
+      "latest_date": "2026-09-29",
+      "latest": 0.004031550581974313,
+      "week": {
+        "mean": null,
+        "n": 0,
+        "first": null,
+        "last": null
+      },
+      "month": {
+        "mean": 0.12338568869739885,
+        "n": 3,
+        "first": "2026-09-24",
+        "last": "2026-09-29"
+      },
+      "previous_month": {
+        "mean": 0.12477620219395293,
+        "n": 23,
+        "first": "2026-08-24",
+        "last": "2026-09-23"
+      },
+      "previous_week": {
+        "mean": null,
+        "n": 0,
+        "first": null,
+        "last": null
+      },
+      "horizon": 10
+    }
+  ],
+  "ff": [
+    {
+      "id": "ff_market",
+      "name": "市场超额收益 · Mkt−RF",
+      "date": "2026-08-31",
+      "previous_date": "2026-07-31",
+      "value": 2.56,
+      "previous": -0.61,
+      "change": 3.17,
+      "source": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_5_factors_2x3.html"
+    },
+    {
+      "id": "ff_profitability",
+      "name": "盈利因子 · RMW",
+      "date": "2026-08-31",
+      "previous_date": "2026-07-31",
+      "value": -4.08,
+      "previous": 11.07,
+      "change": -15.15,
+      "source": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_5_factors_2x3.html"
+    },
+    {
+      "id": "ff_size",
+      "name": "规模因子 · SMB",
+      "date": "2026-08-31",
+      "previous_date": "2026-07-31",
+      "value": -0.53,
+      "previous": -0.09,
+      "change": -0.44000000000000006,
+      "source": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_5_factors_2x3.html"
+    },
+    {
+      "id": "ff_value",
+      "name": "价值因子 · HML",
+      "date": "2026-08-31",
+      "previous_date": "2026-07-31",
+      "value": -3.54,
+      "previous": 2.11,
+      "change": -5.65,
+      "source": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_5_factors_2x3.html"
+    },
+    {
+      "id": "ff_investment",
+      "name": "投资因子 · CMA",
+      "date": "2026-08-31",
+      "previous_date": "2026-07-31",
+      "value": -2.01,
+      "previous": 2.26,
+      "change": -4.27,
+      "source": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_5_factors_2x3.html"
+    }
+  ],
+  "macro": [
+    {
+      "id": "us_cpi",
+      "name": "美国 CPI 同比",
+      "date": "2026-09-30",
+      "previous_date": "2026-08-31",
+      "value": 3.737684729064039,
+      "previous": 3.3965478924364856,
+      "change": 0.34113683662755356,
+      "unit": "%",
+      "source": "https://fred.stlouisfed.org/series/CPIAUCNS",
+      "note": "未季调 CPI 指数相对上年同月的变化率。"
+    },
+    {
+      "id": "cn_gdp_ytd",
+      "name": "中国 GDP 累计同比",
+      "date": "2026-09-30",
+      "previous_date": "2026-06-30",
+      "value": 4.6,
+      "previous": 4.7,
+      "change": -0.10000000000000053,
+      "unit": "%",
+      "source": "https://data.eastmoney.com/cjsj/gdp.html",
+      "note": "当年年初至本季度累计同比；不是单季度同比或环比折年率。 经东方财富转载统计部门/央行数据，采用当前修订值。"
+    },
+    {
+      "id": "cn_nonmanufacturing",
+      "name": "中国非制造业商务活动指数",
+      "date": "2026-09-30",
+      "previous_date": "2026-08-31",
+      "value": 50.2,
+      "previous": 49.0,
+      "change": 1.2000000000000028,
+      "unit": "指数",
+      "source": "https://data.eastmoney.com/cjsj/pmi.html",
+      "note": "官方非制造业商务活动指数，50 为荣枯分界。 经东方财富转载统计部门/央行数据，采用当前修订值。"
+    },
+    {
+      "id": "cn_cpi_annual",
+      "name": "中国消费价格通胀（年度）",
+      "date": "2025-12-31",
+      "previous_date": "2024-12-31",
+      "value": 0.0595646916565402,
+      "previous": 0.218128938439177,
+      "change": -0.1585642467826368,
+      "unit": "%",
+      "source": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CN",
+      "note": "世界银行年度通胀率；不是某个月 CPI 同比。"
+    },
+    {
+      "id": "us_pce",
+      "name": "美国 PCE 价格同比",
+      "date": "2026-08-31",
+      "previous_date": "2026-07-31",
+      "value": 3.419031824505425,
+      "previous": 3.3615431894473025,
+      "change": 0.05748863505812274,
+      "unit": "%",
+      "source": "https://fred.stlouisfed.org/series/PCEPI",
+      "note": "由季调 PCE 价格指数计算同比。"
+    },
+    {
+      "id": "cn_gdp_annual",
+      "name": "中国实际 GDP 增长（年度长历史）",
+      "date": "2025-12-31",
+      "previous_date": "2024-12-31",
+      "value": 4.95994886240992,
+      "previous": 4.95830378788091,
+      "change": 0.0016450745290104152,
+      "unit": "%",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CN",
+      "note": "世界银行年度实际 GDP 增长率；与季度累计数据独立显示，不拼接。"
+    },
+    {
+      "id": "us_unemployment",
+      "name": "美国失业率",
+      "date": "2026-09-30",
+      "previous_date": "2026-08-31",
+      "value": 4.2,
+      "previous": 4.1,
+      "change": 0.10000000000000053,
+      "unit": "%",
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "note": "季调失业率。"
+    },
+    {
+      "id": "cn_m2",
+      "name": "中国 M2 同比",
+      "date": "2026-09-30",
+      "previous_date": "2026-08-31",
+      "value": 7.2,
+      "previous": 7.5,
+      "change": -0.2999999999999998,
+      "unit": "%",
+      "source": "https://data.eastmoney.com/cjsj/hbgyl.html",
+      "note": "广义货币余额同比变化。 经东方财富转载统计部门/央行数据，采用当前修订值。"
+    },
+    {
+      "id": "cn_cpi",
+      "name": "中国 CPI 同比",
+      "date": "2026-09-30",
+      "previous_date": "2026-08-31",
+      "value": 0.9,
+      "previous": 0.8,
+      "change": 0.09999999999999998,
+      "unit": "%",
+      "source": "https://data.eastmoney.com/cjsj/cpi.html",
+      "note": "全国居民消费价格同比变化。 经东方财富转载统计部门/央行数据，采用当前修订值。"
+    },
+    {
+      "id": "us_fed_rate",
+      "name": "美国联邦基金有效利率",
+      "date": "2026-09-30",
+      "previous_date": "2026-08-31",
+      "value": 3.75,
+      "previous": 3.63,
+      "change": 0.1200000000000001,
+      "unit": "%",
+      "source": "https://fred.stlouisfed.org/series/FEDFUNDS",
+      "note": "月均有效利率，不是联储目标区间上限。"
+    },
+    {
+      "id": "us_core_cpi",
+      "name": "美国核心 CPI 同比",
+      "date": "2026-09-30",
+      "previous_date": "2026-08-31",
+      "value": 2.565840844021827,
+      "previous": 2.4461631786472537,
+      "change": 0.11967766537457347,
+      "unit": "%",
+      "source": "https://fred.stlouisfed.org/series/CPILFESL",
+      "note": "剔除食品和能源；由季调指数计算同比。"
+    },
+    {
+      "id": "cn_ppi",
+      "name": "中国 PPI 同比",
+      "date": "2026-09-30",
+      "previous_date": "2026-08-31",
+      "value": 5.0,
+      "previous": 3.8,
+      "change": 1.2000000000000002,
+      "unit": "%",
+      "source": "https://data.eastmoney.com/cjsj/ppi.html",
+      "note": "工业生产者出厂价格同比变化。 经东方财富转载统计部门/央行数据，采用当前修订值。"
+    },
+    {
+      "id": "cn_pmi",
+      "name": "中国制造业 PMI",
+      "date": "2026-09-30",
+      "previous_date": "2026-08-31",
+      "value": 50.1,
+      "previous": 49.8,
+      "change": 0.30000000000000426,
+      "unit": "指数",
+      "source": "https://data.eastmoney.com/cjsj/pmi.html",
+      "note": "官方制造业采购经理指数，50 为荣枯分界。 经东方财富转载统计部门/央行数据，采用当前修订值。"
+    },
+    {
+      "id": "us_treasury10",
+      "name": "美国 10 年期国债收益率",
+      "date": "2026-09-30",
+      "previous_date": "2026-08-31",
+      "value": 4.99,
+      "previous": 4.68,
+      "change": 0.3100000000000005,
+      "unit": "%",
+      "source": "https://fred.stlouisfed.org/series/GS10",
+      "note": "月均收益率，不是债券价格或当日盘中报价。"
+    },
+    {
+      "id": "us_payroll",
+      "name": "美国新增非农就业",
+      "date": "2026-09-30",
+      "previous_date": "2026-08-31",
+      "value": 29.0,
+      "previous": 133.0,
+      "change": -104.0,
+      "unit": "千人",
+      "source": "https://fred.stlouisfed.org/series/PAYEMS",
+      "note": "季调就业人数的逐月差值；不是就业总人数，也不是市场预期差。"
+    },
+    {
+      "id": "us_gdp",
+      "name": "美国实际 GDP 环比折年率",
+      "date": "2026-06-30",
+      "previous_date": "2026-03-31",
+      "value": 2.2,
+      "previous": 2.5,
+      "change": -0.2999999999999998,
+      "unit": "%",
+      "source": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA",
+      "note": "季度实际 GDP 季调环比折年率，不能与中国累计同比直接比较。"
+    }
+  ],
+  "live": [
+    {
+      "id": "us",
+      "state": "evaluated",
+      "auto": true,
+      "cash": 11994.791294504343,
+      "last_action": "2026-10-23T20:15:19.659170",
+      "rationale": "US quality basket TSMOM rebalance 2026-10-23 (mom=19.76% invested=90%)",
+      "recovery": {
+        "day": "2026-10-19",
+        "status": "complete",
+        "detail": "{\"orders\": 6, \"reconstruction\": true}",
+        "equity": 109316.04841527384
+      },
+      "recent_rejected": 0,
+      "valuation_complete": false,
+      "unpriced_symbols": [
+        "CVX",
+        "HON",
+        "JNJ",
+        "KO",
+        "UNH",
+        "WMT"
+      ],
+      "invested_pct": null
+    },
+    {
+      "id": "us_book",
+      "state": "未自动运行",
+      "auto": false,
+      "cash": 17523.789122656814,
+      "last_action": null,
+      "rationale": null,
+      "recovery": {
+        "day": "2026-09-14",
+        "status": "blocked",
+        "detail": "No historical data: CVX261002C00210000",
+        "equity": null
+      },
+      "recent_rejected": 0,
+      "valuation_complete": false,
+      "unpriced_symbols": [
+        "CVX",
+        "CVX261002C00210000",
+        "HON",
+        "HON261002C00200000",
+        "JNJ",
+        "JNJ261002C00275000",
+        "UNH",
+        "UNH261002C00380000"
+      ],
+      "invested_pct": null
+    },
+    {
+      "id": "hk",
+      "state": "blocked",
+      "auto": true,
+      "cash": 37084.65667926544,
+      "last_action": null,
+      "rationale": null,
+      "recovery": {
+        "day": "2026-09-18",
+        "status": "blocked",
+        "detail": "No exact-session quote: 14567.HK on 2026-09-18",
+        "equity": null
+      },
+      "recent_rejected": 0,
+      "valuation_complete": true,
+      "unpriced_symbols": [],
+      "invested_pct": 96.00386115635831
+    },
+    {
+      "id": "hk_theme",
+      "state": "evaluated",
+      "auto": true,
+      "cash": 9610.081423298641,
+      "last_action": "2026-10-23T04:42:07.399007",
+      "rationale": "HK tech theme rotation rebalance 2026-10-22",
+      "recovery": {
+        "day": "2026-10-20",
+        "status": "complete",
+        "detail": "{\"orders\": 27, \"reconstruction\": true}",
+        "equity": 877138.148757782
+      },
+      "recent_rejected": 0,
+      "valuation_complete": true,
+      "unpriced_symbols": [],
+      "invested_pct": 98.90829920868723
+    },
+    {
+      "id": "cn",
+      "state": "evaluated",
+      "auto": true,
+      "cash": 103661.94677277202,
+      "last_action": "2026-10-23T07:10:54.264761",
+      "rationale": "CN quality basket TSMOM rebalance 2026-10-23 (mom=0.75% invested=90%)",
+      "recovery": {
+        "day": "2026-10-20",
+        "status": "complete",
+        "detail": "{\"orders\": 4, \"reconstruction\": true}",
+        "equity": 982043.7767918148
+      },
+      "recent_rejected": 0,
+      "valuation_complete": true,
+      "unpriced_symbols": [],
+      "invested_pct": 89.43820026195323
+    },
+    {
+      "id": "cn_etf",
+      "state": "evaluated",
+      "auto": true,
+      "cash": 1137.9383645556154,
+      "last_action": "2026-10-23T09:11:31.776645",
+      "rationale": "CN ETF theme rotation rebalance 2026-10-23",
+      "recovery": {
+        "day": "2026-10-20",
+        "status": "complete",
+        "detail": "{\"orders\": 11, \"reconstruction\": true}",
+        "equity": 920837.2661250387
+      },
+      "recent_rejected": 4,
+      "valuation_complete": false,
+      "unpriced_symbols": [
+        "158003.SZ",
+        "158009.SZ"
+      ],
+      "invested_pct": null
+    },
+    {
+      "id": "cl",
+      "state": "未自动运行",
+      "auto": false,
+      "cash": 1000000.0,
+      "last_action": null,
+      "rationale": null,
+      "recovery": {},
+      "recent_rejected": 0,
+      "valuation_complete": true,
+      "unpriced_symbols": [],
+      "invested_pct": 0.0
+    }
+  ],
+  "feeds": [
+    "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T220755Z",
+    "/Users/kongde/.quantit/history/2026-07-01/feeds/20261023T130306Z"
+  ],
+  "history_updated_at": "2026-10-24T05:36:09.694190+00:00"
+}

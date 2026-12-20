@@ -13,7 +13,7 @@ import pandas as pd
 
 from quantit.data.macro import DEFAULT_MACRO_SYMBOLS
 from quantit.markets.assets import asset_class
-from quantit.paper.books import venue_of
+from quantit.paper.books import ACTIVE_DESK_BOOK_IDS, venue_of
 from quantit.paper.recovery import BOOK_SYMBOLS, REFERENCES
 
 
@@ -37,14 +37,19 @@ def cn_symbol(instrument: str) -> str:
     return instrument[2:] + (".SS" if instrument.startswith("SH") else ".SZ")
 
 
-def request_symbols(panel: pd.DataFrame) -> dict[str, str]:
+def request_symbols(panel: pd.DataFrame | None) -> dict[str, str]:
     symbols = {}
-    for book, names in BOOK_SYMBOLS.items():
-        for symbol in names:
+    from quantit.research.params import strategy_params
+    if strategy_params("cn_quality_book").get("strategy_mode")=="durable_range_v2":
+        from quantit.data.cn_durable_pool import DURABLE_CANDIDATES
+        symbols.update({s:"cn" for s in DURABLE_CANDIDATES})
+    for book in ACTIVE_DESK_BOOK_IDS:
+        for symbol in BOOK_SYMBOLS[book]:
             if asset_class(venue_of(book), symbol) in {"equity", "etf"}:
                 symbols[symbol] = venue_of(book)
     symbols.update({s: venue for venue, s in REFERENCES.items()})
-    symbols.update({cn_symbol(s): "cn" for s in panel["close"].columns})
+    if panel is not None:
+        symbols.update({cn_symbol(s): "cn" for s in panel["close"].columns})
     symbols.update({s: "macro" for s in DEFAULT_MACRO_SYMBOLS.values()})
     return symbols
 

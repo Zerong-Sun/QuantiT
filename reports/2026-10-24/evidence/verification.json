@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "checks": [
+    "22 strategy period returns independently recalculated from frozen daily equities",
+    "8 theme score weighted decompositions reconciled",
+    "10 IC window sample counts and means reconciled; missing windows remain null",
+    "Incomplete live valuations do not display invested percentage",
+    "8 market series use matching endpoint and baseline dates"
+  ],
+  "files": [
+    {
+      "file": "evidence/README.md",
+      "sha256": "37c3f1b8c7ad1eaa6cc6fe334405fec61528e354452e3f74345a76bb9964386b"
+    },
+    {
+      "file": "evidence/build_snapshot.py",
+      "sha256": "fd63273d5092fcf85d79a95e90e5a5b5bbfe3c7dce72bc5dccda4b12bc18ec85"
+    },
+    {
+      "file": "evidence/history-report.json",
+      "sha256": "7d1c0bac7750a5d65995d238d848ca43edb9396379234bbb32d22ec8b860bfc0"
+    },
+    {
+      "file": "evidence/ledger-details.json",
+      "sha256": "93abf4c16d17236e0671142137b6775f0cb277be68427db9757ae58c98ca6fbc"
+    },
+    {
+      "file": "evidence/live-portfolio.json",
+      "sha256": "8d7fafdf19cf2fc5e7ffed509afb960a73a8421625473d9c04dff0eb2c756724"
+    },
+    {
+      "file": "evidence/manifest.json",
+      "sha256": "7189d4ca82cd0cf5b670f1c97cd81d3e383b7f6486d7d10b83648437da8cd7ba"
+    },
+    {
+      "file": "evidence/observatory-series.json",
+      "sha256": "baa28ba1347439a8d77e02357f1c83763a229dde6a2c7aee6317573458be336b"
+    },
+    {
+      "file": "evidence/prices.json",
+      "sha256": "d8d1759260681b50bc36aa97bec43c3cbeb269e396f9b4ca085e64525489899a"
+    },
+    {
+      "file": "evidence/runner-summary.json",
+      "sha256": "6493412ff57ce86e44beda28103ac74ce280f331c3b4dbe88a2ecd2e3abaea65"
+    }
+  ],
+  "html": {
+    "file": "market-review.html",
+    "bytes": 2962216,
+    "sha256": "245c877ebed638a4666fc5b59628e10ab0bf2e3a0c2752586561252f49a6f540"
+  },
+  "browser_checks": [
+    "Desktop chart and all sections rendered",
+    "390px viewport without document horizontal overflow; tables internally scroll",
+    "All 3 disclosures opened",
+    "Monthly legend toggled off and restored",
+    "No browser console errors observed"
+  ]
+}

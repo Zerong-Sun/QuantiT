@@ -1,0 +1,134 @@
+{
+  "attribution": [
+    {
+      "symbol": "000756.SZ",
+      "name": "新华制药",
+      "pnl": 17651.032028916787,
+      "closed_cycles": 1,
+      "ending_value": 0.0
+    },
+    {
+      "symbol": "002241.SZ",
+      "name": "歌尔股份",
+      "pnl": 17346.099545224402,
+      "closed_cycles": 1,
+      "ending_value": 120172.00317382812
+    },
+    {
+      "symbol": "603000.SS",
+      "name": "人民网",
+      "pnl": -10612.481871488075,
+      "closed_cycles": 2,
+      "ending_value": 63877.997970581055
+    },
+    {
+      "symbol": "603888.SS",
+      "name": "新华网",
+      "pnl": 8488.277510938264,
+      "closed_cycles": 0,
+      "ending_value": 77879.5979309082
+    }
+  ],
+  "cycles": [
+    {
+      "symbol": "000756.SZ",
+      "name": "新华制药",
+      "entry": "2026-03-27",
+      "exit": "2026-09-24",
+      "buy_cost": 146541.16572199302,
+      "sell_cash": 163364.1977509098,
+      "dividends": 828.0,
+      "buys": 3,
+      "sells": 6,
+      "ending_value": 0.0,
+      "pnl": 17651.032028916787,
+      "pnl_over_total_buy_cost": 0.12045101417033224
+    },
+    {
+      "symbol": "002241.SZ",
+      "name": "歌尔股份",
+      "entry": "2026-04-02",
+      "exit": "2026-06-05",
+      "buy_cost": 59067.226838229784,
+      "sell_cash": 67872.67794535584,
+      "dividends": 128.0,
+      "buys": 1,
+      "sells": 3,
+      "ending_value": 0.0,
+      "pnl": 8933.451107126057,
+      "pnl_over_total_buy_cost": 0.1512420945644278
+    },
+    {
+      "symbol": "002241.SZ",
+      "name": "歌尔股份",
+      "entry": "2026-07-13",
+      "exit": null,
+      "buy_cost": 111759.35473572978,
+      "sell_cash": 0.0,
+      "dividends": 0.0,
+      "buys": 2,
+      "sells": 0,
+      "ending_value": 120172.00317382812,
+      "pnl": 8412.648438098346,
+      "pnl_over_total_buy_cost": 0.07527466902427273
+    },
+    {
+      "symbol": "603000.SS",
+      "name": "人民网",
+      "entry": "2025-10-27",
+      "exit": "2026-01-14",
+      "buy_cost": 58696.926506850235,
+      "sell_cash": 77059.72080674057,
+      "dividends": 0.0,
+      "buys": 1,
+      "sells": 2,
+      "ending_value": 0.0,
+      "pnl": 18362.794299890338,
+      "pnl_over_total_buy_cost": 0.3128408145483956
+    },
+    {
+      "symbol": "603000.SS",
+      "name": "人民网",
+      "entry": "2026-03-11",
+      "exit": "2026-06-25",
+      "buy_cost": 149880.83323410878,
+      "sell_cash": 117115.60082352173,
+      "dividends": 0.0,
+      "buys": 3,
+      "sells": 1,
+      "ending_value": 0.0,
+      "pnl": -32765.23241058705,
+      "pnl_over_total_buy_cost": -0.21860855523406963
+    },
+    {
+      "symbol": "603000.SS",
+      "name": "人民网",
+      "entry": "2026-07-17",
+      "exit": null,
+      "buy_cost": 60088.04173137242,
+      "sell_cash": 0.0,
+      "dividends": 0.0,
+      "buys": 1,
+      "sells": 0,
+      "ending_value": 63877.997970581055,
+      "pnl": 3789.9562392086373,
+      "pnl_over_total_buy_cost": 0.06307338581862741
+    },
+    {
+      "symbol": "603888.SS",
+      "name": "新华网",
+      "entry": "2026-06-02",
+      "exit": null,
+      "buy_cost": 111967.51518451617,
+      "sell_cash": 41774.16276454624,
+      "dividends": 802.032,
+      "buys": 2,
+      "sells": 2,
+      "ending_value": 77879.5979309082,
+      "pnl": 8488.277510938264,
+      "pnl_over_total_buy_cost": 0.07581018027371653
+    }
+  ],
+  "pnl_reconciled": 32872.92721359138,
+  "worst_sell_fill_vs_average_cost": -0.21860855523406963
+}

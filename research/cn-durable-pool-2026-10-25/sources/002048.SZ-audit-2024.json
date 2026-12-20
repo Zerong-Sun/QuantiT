@@ -1,0 +1,51 @@
+{
+  "data": {
+    "art_code": "AN202504251662390714",
+    "attach_list": [
+      {
+        "attach_size": 404,
+        "attach_type": "0",
+        "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202504251662390714_1.pdf?1745635386000.pdf",
+        "seq": 1
+      }
+    ],
+    "attach_list_ch": [
+      {
+        "attach_size": 404,
+        "attach_type": "0",
+        "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202504251662390714_1.pdf?1745635386000.pdf",
+        "seq": 1
+      }
+    ],
+    "attach_list_en": [],
+    "attach_size": "404",
+    "attach_type": "0",
+    "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202504251662390714_1.pdf?1745635386000.pdf",
+    "attach_url_web": "https://pdf.dfcfw.com/pdf/H2_AN202504251662390714_1.pdf?1745635386000.pdf",
+    "eitime": "2025-04-25 23:09:00",
+    "extend": {},
+    "is_ai_summary": 0,
+    "is_rich": 0,
+    "is_rich2": 0,
+    "language": "0",
+    "notice_content": "\n          证券代码：002048                证券简称：宁波华翔                公告编号：2025-031\n\n    宁波华翔电子股份有限公司 2024 年年度报告摘要\n\n一、重要提示\n本年度报告摘要来自年度报告全文，为全面了解本公司的经营成果、财务状况及未来发展规划，投资者应当到证监会指\n定媒体仔细阅读年度报告全文。\n所有董事均已出席了审议本报告的董事会会议。\n非标准审计意见提示\n□适用 不适用\n董事会审议的报告期利润分配预案或公积金转增股本预案\n适用 □不适用\n是否以公积金转增股本\n□是 否\n\n公司经本次董事会审议通过的利润分配预案为：以 813833122 股为基数，向全体股东每 10 股派发现金红利 4.69 元（含\n\n税），送红股 0 股（含税），不以公积金转增股本。\n董事会决议通过的本报告期优先股利润分配预案\n□适用 □不适用\n二、公司基本情况\n1、公司简介\n\n 股票简称                                                宁波华翔        股票代码        002048\n\n 股票上市交易所                                          深圳证券交易所\n\n                    联系人和联系方式                            董事会秘书            证券事务代表\n\n 姓名                                                    张远达                  陈梦梦\n\n                                                          上海市浦东新区世纪大道  上海市浦东新区世纪大道\n 办公地址                                                1168 号东方金融广场 A    1168 号东方金融广场 A\n\n                                                          座 6 层                  座 6 层\n\n 传真                                                    021-68942260            021-68942260\n\n 电话                                                    021-68949998              021-68948127\n\n 电子信箱                                                Stock-dp@nbhx.com      Stock-dp@nbhx.com\n……\n",
+    "notice_date": "2025-04-26 00:00:00",
+    "notice_title": "宁波华翔:2024年年度报告摘要",
+    "page_size": 1,
+    "page_size_ch": 0,
+    "page_size_cht": 0,
+    "page_size_en": 0,
+    "security": [
+      {
+        "market_uni": "0",
+        "short_name": "宁波华翔",
+        "short_name_ch": "宁波华翔",
+        "short_name_cht": "寧波華翔",
+        "short_name_en": "NBHX",
+        "stock": "002048"
+      }
+    ],
+    "short_name": "宁波华翔"
+  },
+  "success": 1
+}

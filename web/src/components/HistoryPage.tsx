@@ -7,7 +7,7 @@ type Day = { day: string; signal_through: string; equity: number; cash: number; 
 type Detail = Day & { positions: { symbol: string; quantity: number; close: number; value: number; price_date: string }[];
   orders: { symbol: string; side: string; quantity: number; price: number; fee: number; status: string; reason: string }[];
   corporate_actions: { symbol: string; type: string; amount?: number; ratio?: number }[] };
-type Strategy = { id: string; name: string; currency: string; initial_cash: number; equity: number | null;
+type Strategy = { archived?: boolean; id: string; name: string; currency: string; initial_cash: number; equity: number | null;
   total_return: number | null; max_drawdown: number; fees: number; fills: number; sessions: number;
   last_day: string | null; status: string; error: { day: string; error: string } | string | null;
   model: { train_end?: string } | null; days: Day[] };
@@ -44,7 +44,7 @@ function EquityChart({ strategy }: { strategy: Strategy }) {
 
 export function HistoryPage() {
   const [report, setReport] = useState<Report | null>(null);
-  const [selected, setSelected] = useState("alpha158_lgbm_h10");
+  const [selected, setSelected] = useState("us");
   const [day, setDay] = useState("");
   const [detail, setDetail] = useState<Detail | null>(null);
   const [error, setError] = useState("");
@@ -74,10 +74,16 @@ export function HistoryPage() {
   const dates = strategy?.days.slice().reverse() ?? [];
   const service = report?.service;
   const running = service?.fresh && ["waiting", "running"].includes(service.state);
+  const active = report?.strategies.filter(s => !s.archived) ?? [];
+  const archive = report?.strategies.filter(s => s.archived) ?? [];
+  const strategyButton = (s: Strategy) => <button key={s.id} aria-pressed={selected === s.id} onClick={() => setSelected(s.id)}>
+            <span><strong>{s.name}</strong><small>{s.currency} · {s.last_day ?? "等待行情"}{s.status === "blocked" ? " · 待恢复" : ""}</small></span>
+            <span><b className={(s.total_return ?? 0) >= 0 ? "up" : "down"}>{pct(s.total_return)}</b><small>{pct(s.max_drawdown)}</small></span>
+          </button>;
   return <main className="overview-page history-page">
     <div className="page-heading"><div><p className="eyebrow">DAILY PAPER HISTORY</p>
       <h1>从 7 月 1 日开始，逐日检验策略</h1>
-      <p>11 个独立模拟账户 · 前日信号、次日开盘成交 · 保留原账户记录</p></div>
+      <p>前日信号、次日开盘成交 · 独立模拟账户 · 原账户记录完整保留</p></div>
       <span className={`status-pill ${running ? "success" : "warning"}`}>{running ? "历史续跑服务在线" : service?.fresh ? "历史续跑待恢复" : "历史续跑状态待确认"}</span>
     </div>
     {error ? <p role="alert" className="history-notice">{error}</p> : null}
@@ -86,12 +92,15 @@ export function HistoryPage() {
       <div className="history-notice">起点 {report.start}，已请求至 {report.requested_end}。仅结算已收盘的交易日，各市场最新日期可能不同。收益已经扣除模拟手续费和滑点，不能视为实盘成交结果。</div>
       <div className="history-layout">
         <section className="history-panel history-picker"><div className="section-heading"><h2>选择策略</h2><span>累计收益 / 最大回撤</span></div>
-          {report.strategies.map(s => <button key={s.id} aria-pressed={selected === s.id} onClick={() => setSelected(s.id)}>
-            <span><strong>{s.name}</strong><small>{s.currency} · {s.last_day ?? "等待行情"}{s.status === "blocked" ? " · 待恢复" : ""}</small></span>
-            <span><b className={(s.total_return ?? 0) >= 0 ? "up" : "down"}>{pct(s.total_return)}</b><small>{pct(s.max_drawdown)}</small></span>
-          </button>)}
+          {active.map(strategyButton)}
+          {archive.length > 0 && <details style={{ gridColumn: "1 / -1" }}>
+            <summary>已归档 · {archive.length} 项</summary>
+            <p className="hint">停止续跑，保留各自最后一次结算记录。</p>
+            {archive.map(strategyButton)}
+          </details>}
         </section>
         {strategy ? <section className="history-panel history-result"><div className="section-heading"><h2>{strategy.name}</h2><span>{strategy.sessions} 个交易日 · 截至 {strategy.last_day ?? "—"}</span></div>
+          {strategy.archived && <p className="history-notice">已归档。该策略的历史收益和持仓仅截至最后结算日。</p>}
           {strategy.error ? <p role="alert" className="history-notice">未跳过异常日：{typeof strategy.error === "string" ? strategy.error : `${strategy.error.day} · ${strategy.error.error}`}</p> : null}
           <div className="history-metrics"><div><span>期末权益 · {strategy.currency}</span><strong>{number(strategy.equity)}</strong><small>初始 {number(strategy.initial_cash, 0)}</small></div>
             <div><span>累计扣费收益</span><strong className={(strategy.total_return ?? 0) >= 0 ? "up" : "down"}>{pct(strategy.total_return)}</strong><small>最大回撤 {pct(strategy.max_drawdown)}</small></div>
@@ -116,7 +125,7 @@ export function HistoryPage() {
           {detail.corporate_actions.length ? <details><summary>当日公司行动（{detail.corporate_actions.length}）</summary>{detail.corporate_actions.map((a,i) => <p key={i}>{a.symbol} · {a.type === "split" ? `股份调整 ×${a.ratio}` : `股息应收 ${number(a.amount)}`}</p>)}</details> : null}
         </>}
       </section>
-      <details className="history-panel history-method"><summary>模拟口径与适用边界</summary><ul>{report.limitations.map(x => <li key={x}>{x}</li>)}</ul><p>本页覆盖六个交易台策略及五个冻结研究策略。动态筛选 Alpha101 因子的 CL 研究账户保留在因子研究页，未将当前入选因子倒填为 7 月的历史决策。</p><p>每个账户独立起步，币种之间不直接相加。美股各 10 万美元，港股各 100 万港币，A 股各 100 万人民币。刷新时间：{new Date(report.updated_at).toLocaleString("zh-CN")}</p></details>
+      <details className="history-panel history-method"><summary>模拟口径与适用边界</summary><ul>{report.limitations.map(x => <li key={x}>{x}</li>)}</ul><p>本页含 {active.length} 个保留策略和 {archive.length} 条历史归档。动态筛选 Alpha101 因子的 CL 研究账户保留在因子研究页，未将当前入选因子倒填为 7 月的历史决策。</p><p>每个账户独立起步，币种之间不直接相加。美股各 10 万美元，港股各 100 万港币，A 股各 100 万人民币。刷新时间：{new Date(report.updated_at).toLocaleString("zh-CN")}</p></details>
     </>}
   </main>;
 }

@@ -1,0 +1,22 @@
+{
+  "total_return": -0.08132198745449437,
+  "cagr": -0.08158953738816166,
+  "max_drawdown": -0.14555384174516695,
+  "sharpe": -0.6121420525311786,
+  "annual_volatility": 0.12616792700387536,
+  "fills": 265,
+  "completed_cycles": 55,
+  "average_exposure": 0.8356144512963082,
+  "costs": 5808.65941479543,
+  "turnover_annual": 5.648293488441663,
+  "begin": "2025-10-24",
+  "end": "2026-10-23",
+  "mode": "announcement_approximate",
+  "case": "healthcare_vintage_sensitivity",
+  "stop": 0.15,
+  "window": 252,
+  "cost": 1,
+  "traded_names": 52,
+  "worst_position_float": -0.17634579277349238,
+  "path": "research/cn-durable-pool-2026-10-25/runs/announcement_approximate-healthcare_vintage_sensitivity"
+}

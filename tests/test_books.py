@@ -69,7 +69,7 @@ def test_catalog_has_seven_books_and_desk_skips_cl() -> None:
     ids = [book.book_id for book in PAPER_BOOKS]
     assert ids == ["us", "us_book", "hk", "hk_theme", "cn", "cn_etf", "cl"]
     assert DESK_BOOK_IDS == ("us", "us_book", "hk", "hk_theme", "cn", "cn_etf")
-    assert AUTO_DESK_BOOK_IDS == ("us", "hk", "hk_theme", "cn", "cn_etf")
+    assert AUTO_DESK_BOOK_IDS == ("us", "hk", "hk_theme", "cn")
     assert "us_book" not in AUTO_DESK_BOOK_IDS
     assert get_book("hk_theme") is not None
     assert get_book("hk_theme").strategy_id == "theme_rotation"

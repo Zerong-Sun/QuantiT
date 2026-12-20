@@ -1,0 +1,368 @@
+{
+  "us": [
+    {
+      "symbol": "BABA",
+      "excess": 0.4658385,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "ORCL",
+      "excess": 0.42726588,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "QCOM",
+      "excess": 0.37514124,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "COIN",
+      "excess": 0.36627071,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "LCID",
+      "excess": 0.35943662,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "BIDU",
+      "excess": 0.32283105,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "MSTR",
+      "excess": 0.27961789,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "CRM",
+      "excess": 0.16215757,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "VZ",
+      "excess": 0.15668545,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "CL",
+      "excess": 0.14643229,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "HOOD",
+      "excess": 0.11993979,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "NOW",
+      "excess": 0.11404821,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "ASML",
+      "excess": 0.11237067,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "CMCSA",
+      "excess": 0.09658256,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "MDLZ",
+      "excess": 0.09077956,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "SMCI",
+      "excess": 0.08662255,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "ADBE",
+      "excess": 0.08261262,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "IBM",
+      "excess": 0.08086588,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "MSFT",
+      "excess": 0.08013002,
+      "lot": 1,
+      "source": "新浪"
+    },
+    {
+      "symbol": "PLTR",
+      "excess": 0.06865526,
+      "lot": 1,
+      "source": "新浪"
+    }
+  ],
+  "hk": [
+    {
+      "symbol": "0020.HK",
+      "excess": 0.61065857,
+      "lot": 1000,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "9988.HK",
+      "excess": 0.40545537,
+      "lot": 100,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "9888.HK",
+      "excess": 0.36650742,
+      "lot": 50,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "0241.HK",
+      "excess": 0.33880993,
+      "lot": 2000,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "9660.HK",
+      "excess": 0.33497105,
+      "lot": 600,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "1698.HK",
+      "excess": 0.27815837,
+      "lot": 100,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "6618.HK",
+      "excess": 0.13730325,
+      "lot": 50,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "0285.HK",
+      "excess": 0.10863884,
+      "lot": 500,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "9618.HK",
+      "excess": 0.10479871,
+      "lot": 50,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "9863.HK",
+      "excess": 0.10279981,
+      "lot": 100,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "1024.HK",
+      "excess": 0.09990615,
+      "lot": 100,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "9961.HK",
+      "excess": 0.09005416,
+      "lot": 50,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "0992.HK",
+      "excess": 0.07612197,
+      "lot": 2000,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "0001.HK",
+      "excess": 0.05889855,
+      "lot": 500,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "1810.HK",
+      "excess": 0.05843597,
+      "lot": 200,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "2015.HK",
+      "excess": 0.05520639,
+      "lot": 100,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "1211.HK",
+      "excess": 0.04029277,
+      "lot": 100,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "0005.HK",
+      "excess": 0.03492282,
+      "lot": 400,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "9999.HK",
+      "excess": 0.03152529,
+      "lot": 100,
+      "source": "腾讯"
+    },
+    {
+      "symbol": "9626.HK",
+      "excess": 0.0072808,
+      "lot": 20,
+      "source": "腾讯"
+    }
+  ],
+  "cn": [
+    {
+      "symbol": "000338.SZ",
+      "excess": 0.43852558,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "001979.SZ",
+      "excess": 0.39989919,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "601360.SS",
+      "excess": 0.32867178,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "600346.SS",
+      "excess": 0.31977154,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "600115.SS",
+      "excess": 0.27966482,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "300413.SZ",
+      "excess": 0.27898573,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "600029.SS",
+      "excess": 0.25066214,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "002625.SZ",
+      "excess": 0.24903776,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "600372.SS",
+      "excess": 0.24876127,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "300251.SZ",
+      "excess": 0.22328531,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "600893.SS",
+      "excess": 0.19276678,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "601006.SS",
+      "excess": 0.18290617,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "001965.SZ",
+      "excess": 0.1730127,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "600010.SS",
+      "excess": 0.14941463,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "600309.SS",
+      "excess": 0.14915408,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "601111.SS",
+      "excess": 0.1071094,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "300015.SZ",
+      "excess": 0.06723975,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "600028.SS",
+      "excess": 0.0586887,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "600900.SS",
+      "excess": 0.05571598,
+      "lot": 100,
+      "source": "新浪"
+    },
+    {
+      "symbol": "600919.SS",
+      "excess": 0.0549158,
+      "lot": 100,
+      "source": "新浪"
+    }
+  ]
+}

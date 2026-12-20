@@ -1,0 +1,106 @@
+{
+  "start": "2025-10-24",
+  "end": "2026-10-23",
+  "cases": [
+    [
+      "strict",
+      "base",
+      {},
+      252,
+      1
+    ],
+    [
+      "announcement_approximate",
+      "base",
+      {},
+      252,
+      1
+    ],
+    [
+      "strict",
+      "stop10",
+      {
+        "stop_loss": 0.1
+      },
+      252,
+      1
+    ],
+    [
+      "strict",
+      "stop20",
+      {
+        "stop_loss": 0.2
+      },
+      252,
+      1
+    ],
+    [
+      "strict",
+      "double_cost",
+      {},
+      252,
+      2
+    ],
+    [
+      "strict",
+      "short_channel",
+      {},
+      126,
+      1
+    ],
+    [
+      "strict",
+      "long_channel",
+      {},
+      504,
+      1
+    ],
+    [
+      "strict",
+      "no_add",
+      {
+        "add_mode": "none"
+      },
+      252,
+      1
+    ],
+    [
+      "strict",
+      "valuation_check",
+      {
+        "hybrid": true
+      },
+      252,
+      1
+    ],
+    [
+      "strict",
+      "price_only_control",
+      {},
+      252,
+      1
+    ]
+  ],
+  "default_parameters": {
+    "strategy_mode": "durable_range_v2",
+    "stop_loss": 0.15,
+    "max_name_weight": 0.12,
+    "max_sector_weight": 0.25,
+    "max_gross": 0.9,
+    "entry_position": 0.25,
+    "minimum_amplitude": 0.25,
+    "minimum_drop": 0.15,
+    "add_gap": 0.08,
+    "entry_mode": "stabilized",
+    "add_mode": "dip",
+    "hybrid": false,
+    "cooldown_days": 20,
+    "max_hold_days": 365,
+    "turnover_band": 0.02
+  },
+  "candidate_count": 172,
+  "selected_before_performance": true,
+  "status": "Retrospective exploratory, current selection and financial vintage bias; no untouched OOS test",
+  "execution": "next-session open, 100-share lots, T+1, directional price-limit proxy, 1% previous volume, fees/slippage, dividends",
+  "risk": "15% actual weighted-cost loss trigger per name, not guaranteed maximum loss or portfolio drawdown"
+}

@@ -1,0 +1,6207 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610231830843513",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2026-10-23 16:47:09:422",
+      "eiTime": "2026-10-23 16:48:04:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002223%26fn%3D%E9%B1%BC%E8%B7%83%E5%8C%BB%E7%96%97%26reportDate%3D2026-09-30%26reportType%3D2026%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002223%26fn%3D%E9%B1%BC%E8%B7%83%E5%8C%BB%E7%96%97%26reportDate%3D2026-09-30%26reportType%3D2026%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-24 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2026年三季度报告",
+      "title_ch": "鱼跃医疗:2026年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610161830618182",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "2026-10-16 17:53:07:207",
+      "eiTime": "2026-10-16 17:54:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-17 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于参与认购基金份额的进展公告",
+      "title_ch": "鱼跃医疗:关于参与认购基金份额的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830271869",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-10-09 19:43:09:336",
+      "eiTime": "2026-10-09 19:43:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于召开2026年第三次临时股东会的公告",
+      "title_ch": "鱼跃医疗:关于召开2026年第三次临时股东会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830271879",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-10-09 19:43:09:330",
+      "eiTime": "2026-10-09 19:44:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届董事会第二十次临时会议决议公告",
+      "title_ch": "鱼跃医疗:第六届董事会第二十次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830271887",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-10-09 19:43:09:504",
+      "eiTime": "2026-10-09 19:44:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:提名委员会关于提名董事候选人事项的审查意见",
+      "title_ch": "鱼跃医疗:提名委员会关于提名董事候选人事项的审查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830271880",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-10-09 19:43:09:289",
+      "eiTime": "2026-10-09 19:44:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:上市公司独立董事提名人声明与承诺-胡晓英",
+      "title_ch": "鱼跃医疗:上市公司独立董事提名人声明与承诺-胡晓英",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830271875",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-10-09 19:43:09:504",
+      "eiTime": "2026-10-09 19:43:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:上市公司独立董事候选人声明与承诺-陈平",
+      "title_ch": "鱼跃医疗:上市公司独立董事候选人声明与承诺-陈平",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830271891",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-10-09 19:43:09:269",
+      "eiTime": "2026-10-09 19:44:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:上市公司独立董事候选人声明与承诺-胡晓英",
+      "title_ch": "鱼跃医疗:上市公司独立董事候选人声明与承诺-胡晓英",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830271885",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-10-09 19:43:09:284",
+      "eiTime": "2026-10-09 19:44:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:上市公司独立董事候选人声明与承诺-钟明霞",
+      "title_ch": "鱼跃医疗:上市公司独立董事候选人声明与承诺-钟明霞",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830271888",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2026-10-09 19:43:09:270",
+      "eiTime": "2026-10-09 19:43:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司章程(2026年10月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司章程(2026年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830271886",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-10-09 19:43:09:500",
+      "eiTime": "2026-10-09 19:44:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:上市公司独立董事提名人声明与承诺-钟明霞",
+      "title_ch": "鱼跃医疗:上市公司独立董事提名人声明与承诺-钟明霞",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830271870",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001004",
+          "column_name": "公司经营范围变更"
+        },
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-10-09 19:43:09:251",
+      "eiTime": "2026-10-09 19:44:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于变更注册资本、增加经营范围并修订《公司章程》的公告",
+      "title_ch": "鱼跃医疗:关于变更注册资本、增加经营范围并修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610091830271890",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-10-09 19:43:09:229",
+      "eiTime": "2026-10-09 19:44:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:上市公司独立董事提名人声明与承诺-陈平",
+      "title_ch": "鱼跃医疗:上市公司独立董事提名人声明与承诺-陈平",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610081830215505",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-10-08 18:43:08:332",
+      "eiTime": "2026-10-08 18:44:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-09 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购公司股份进展的公告",
+      "title_ch": "鱼跃医疗:关于回购公司股份进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609291830001041",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-29 18:31:08:332",
+      "eiTime": "2026-09-29 18:32:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-30 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于全资子公司参与认购基金份额的进展公告",
+      "title_ch": "鱼跃医疗:关于全资子公司参与认购基金份额的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609291830001045",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "2026-09-29 18:31:08:275",
+      "eiTime": "2026-09-29 18:31:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-30 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于参与认购基金份额的公告",
+      "title_ch": "鱼跃医疗:关于参与认购基金份额的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609171829523895",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        },
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        },
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-09-17 18:24:06:361",
+      "eiTime": "2026-09-17 18:25:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-18 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购股份注销完成暨股份变动的公告",
+      "title_ch": "鱼跃医疗:关于回购股份注销完成暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609151829421792",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-09-15 18:46:08:293",
+      "eiTime": "2026-09-15 18:47:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-16 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购公司股份比例达到1%的进展公告",
+      "title_ch": "鱼跃医疗:关于回购公司股份比例达到1%的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609101829231431",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-09-10 17:50:07:216",
+      "eiTime": "2026-09-10 17:51:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-11 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于首次回购公司股份的公告",
+      "title_ch": "鱼跃医疗:关于首次回购公司股份的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609101829231385",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-09-10 17:48:06:244",
+      "eiTime": "2026-09-10 17:49:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-11 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购股份事项前十大股东及前十大无限售条件股东持股情况的公告",
+      "title_ch": "鱼跃医疗:关于回购股份事项前十大股东及前十大无限售条件股东持股情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609081829137095",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-09-08 18:51:10:602",
+      "eiTime": "2026-09-08 18:52:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-09 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届董事会第十九次临时会议决议公告",
+      "title_ch": "鱼跃医疗:第六届董事会第十九次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609081829137097",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        },
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-09-08 18:51:10:562",
+      "eiTime": "2026-09-08 18:52:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-09 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购公司股份实施完成暨股份变动的公告",
+      "title_ch": "鱼跃医疗:关于回购公司股份实施完成暨股份变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609081829137096",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001001",
+          "column_name": "回购预案"
+        },
+        {
+          "column_code": "001002007003009002001",
+          "column_name": "回购报告书"
+        }
+      ],
+      "display_time": "2026-09-08 18:51:10:562",
+      "eiTime": "2026-09-08 18:52:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-09 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购公司股份方案的公告暨回购报告书",
+      "title_ch": "鱼跃医疗:关于回购公司股份方案的公告暨回购报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609011828885612",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-09-01 17:50:05:599",
+      "eiTime": "2026-09-01 17:51:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-02 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购公司股份进展的公告",
+      "title_ch": "鱼跃医疗:关于回购公司股份进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608311828828497",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-31 19:48:04:456",
+      "eiTime": "2026-08-31 19:48:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-01 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于全资子公司参与认购基金份额的公告",
+      "title_ch": "鱼跃医疗:关于全资子公司参与认购基金份额的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828422850",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-08-25 18:34:14:405",
+      "eiTime": "2026-08-25 18:35:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2026年半年度权益分派实施公告",
+      "title_ch": "鱼跃医疗:2026年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828422847",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001002",
+          "column_name": "回购方案修订"
+        }
+      ],
+      "display_time": "2026-08-25 18:34:14:409",
+      "eiTime": "2026-08-25 18:35:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于2026年半年度权益分派实施后调整回购股份价格上限的公告",
+      "title_ch": "鱼跃医疗:关于2026年半年度权益分派实施后调整回购股份价格上限的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608231828343397",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-08-23 18:44:45:157",
+      "eiTime": "2026-08-23 18:44:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-23 12:00:00",
+      "source_type": "324",
+      "title": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20260822",
+      "title_ch": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20260822",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608211828278201",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-08-21 18:57:11:252",
+      "eiTime": "2026-08-21 18:58:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于2026年半年度利润分配方案的公告",
+      "title_ch": "鱼跃医疗:关于2026年半年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608211828273342",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-21 18:03:10:330",
+      "eiTime": "2026-08-21 18:03:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届董事会第七次会议决议公告",
+      "title_ch": "鱼跃医疗:第六届董事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608211828273346",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-21 18:03:10:330",
+      "eiTime": "2026-08-21 18:04:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "鱼跃医疗:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608211828273330",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-08-21 18:03:10:331",
+      "eiTime": "2026-08-21 18:04:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于孙公司租赁办公场地暨关联交易的公告",
+      "title_ch": "鱼跃医疗:关于孙公司租赁办公场地暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608211828273344",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-21 18:03:10:330",
+      "eiTime": "2026-08-21 18:04:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:独立董事专门会议2026年第二次会议决议",
+      "title_ch": "鱼跃医疗:独立董事专门会议2026年第二次会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608211828273324",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-08-21 18:03:09:235",
+      "eiTime": "2026-08-21 18:03:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "鱼跃医疗:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608210006743811",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-21 18:03:06:330",
+      "eiTime": "2026-08-21 18:04:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2026年半年度报告摘要",
+      "title_ch": "鱼跃医疗:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608210006743818",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-21 18:03:06:300",
+      "eiTime": "2026-08-21 18:03:31:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002223%26fn%3D%E9%B1%BC%E8%B7%83%E5%8C%BB%E7%96%97%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002223%26fn%3D%E9%B1%BC%E8%B7%83%E5%8C%BB%E7%96%97%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2026年半年度报告",
+      "title_ch": "鱼跃医疗:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608031827594574",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-08-03 19:54:12:312",
+      "eiTime": "2026-08-03 19:55:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-04 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购公司股份进展的公告",
+      "title_ch": "鱼跃医疗:关于回购公司股份进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607241827319536",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006003",
+          "column_name": "获得认证"
+        }
+      ],
+      "display_time": "2026-07-24 17:13:05:321",
+      "eiTime": "2026-07-24 17:14:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于腕部动态血压记录仪取得医疗器械注册证的公告",
+      "title_ch": "鱼跃医疗:关于腕部动态血压记录仪取得医疗器械注册证的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607211827214756",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006003",
+          "column_name": "获得认证"
+        }
+      ],
+      "display_time": "2026-07-21 18:10:07:261",
+      "eiTime": "2026-07-21 18:10:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-22 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于半自动体外除颤器取得医疗器械注册证的公告",
+      "title_ch": "鱼跃医疗:关于半自动体外除颤器取得医疗器械注册证的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607021826663350",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-07-02 17:36:13:262",
+      "eiTime": "2026-07-02 17:37:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-03 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:上海市通力律师事务所关于江苏鱼跃医疗设备股份有限公司2026年第二次临时股东会的法律意见书",
+      "title_ch": "鱼跃医疗:上海市通力律师事务所关于江苏鱼跃医疗设备股份有限公司2026年第二次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607021826663281",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-07-02 17:34:14:467",
+      "eiTime": "2026-07-02 17:35:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-03 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购公司股份进展的公告",
+      "title_ch": "鱼跃医疗:关于回购公司股份进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607021826663286",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-07-02 17:34:14:283",
+      "eiTime": "2026-07-02 17:35:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-03 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2026年第二次临时股东会决议公告",
+      "title_ch": "鱼跃医疗:2026年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606161823607489",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-06-16 18:16:09:351",
+      "eiTime": "2026-06-16 18:16:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-17 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于召开2026年第二次临时股东会的通知",
+      "title_ch": "鱼跃医疗:关于召开2026年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606161823607490",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001004",
+          "column_name": "公司经营范围变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-06-16 18:16:09:223",
+      "eiTime": "2026-06-16 18:17:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-17 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于增加经营范围并修订《公司章程》的公告",
+      "title_ch": "鱼跃医疗:关于增加经营范围并修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606161823607493",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2026-06-16 18:16:09:235",
+      "eiTime": "2026-06-16 18:16:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-17 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司章程(2026年6月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司章程(2026年6月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606161823607494",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-06-16 18:16:08:584",
+      "eiTime": "2026-06-16 18:16:36:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2026-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-17 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:鱼跃医疗2025年度可持续发展报告(英文版)",
+      "title_ch": "",
+      "title_en": "鱼跃医疗:鱼跃医疗2025年度可持续发展报告(英文版)"
+    },
+    {
+      "art_code": "AN202606161823607442",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-16 18:15:16:236",
+      "eiTime": "2026-06-16 18:16:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-17 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届董事会第十八次临时会议决议公告",
+      "title_ch": "鱼跃医疗:第六届董事会第十八次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606111823457880",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2026-06-11 17:43:17:225",
+      "eiTime": "2026-06-11 17:44:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-12 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于首次回购公司股份的公告",
+      "title_ch": "鱼跃医疗:关于首次回购公司股份的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606091823395507",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002007001007003",
+          "column_name": "通知债权人公告"
+        }
+      ],
+      "display_time": "2026-06-09 18:02:08:297",
+      "eiTime": "2026-06-09 18:03:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购股份用于注销并减少注册资本暨通知债权人的公告",
+      "title_ch": "鱼跃医疗:关于回购股份用于注销并减少注册资本暨通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606091823395502",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009002001",
+          "column_name": "回购报告书"
+        }
+      ],
+      "display_time": "2026-06-09 18:02:08:263",
+      "eiTime": "2026-06-09 18:02:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购公司股份并用于注销的报告书",
+      "title_ch": "鱼跃医疗:关于回购公司股份并用于注销的报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606091823394675",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-09 17:42:13:257",
+      "eiTime": "2026-06-09 17:43:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:上海市通力律师事务所关于江苏鱼跃医疗设备股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_ch": "鱼跃医疗:上海市通力律师事务所关于江苏鱼跃医疗设备股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606091823394679",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-06-09 17:42:13:230",
+      "eiTime": "2026-06-09 17:42:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-10 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2026年第一次临时股东会决议公告",
+      "title_ch": "鱼跃医疗:2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823296881",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-06-05 17:54:12:297",
+      "eiTime": "2026-06-05 17:55:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购股份事项前十大股东及前十大无限售条件股东持股情况的公告",
+      "title_ch": "鱼跃医疗:关于回购股份事项前十大股东及前十大无限售条件股东持股情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605261822886989",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-05-26 19:46:10:527",
+      "eiTime": "2026-05-26 19:47:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-27 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购股份事项前十大股东及前十大无限售条件股东持股情况的公告",
+      "title_ch": "鱼跃医疗:关于回购股份事项前十大股东及前十大无限售条件股东持股情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822690219",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009004",
+          "column_name": "回购进展情况"
+        }
+      ],
+      "display_time": "2026-05-22 18:30:08:696",
+      "eiTime": "2026-05-22 18:30:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-23 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于回购公司股份并用于注销的公告",
+      "title_ch": "鱼跃医疗:关于回购公司股份并用于注销的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822690213",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-22 18:30:08:649",
+      "eiTime": "2026-05-22 18:31:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-23 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届董事会第十七次临时会议决议的公告",
+      "title_ch": "鱼跃医疗:第六届董事会第十七次临时会议决议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822690180",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-05-22 18:29:10:698",
+      "eiTime": "2026-05-22 18:29:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-23 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于召开2026年第一次临时股东会的通知",
+      "title_ch": "鱼跃医疗:关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605191822455400",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-05-19 21:37:10:575",
+      "eiTime": "2026-05-19 21:38:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-20 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年年度权益分派实施公告",
+      "title_ch": "鱼跃医疗:2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605151822353089",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-15 19:03:11:341",
+      "eiTime": "2026-05-15 19:03:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-16 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年度股东会决议公告",
+      "title_ch": "鱼跃医疗:2025年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605151822353074",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-15 19:03:11:253",
+      "eiTime": "2026-05-15 19:04:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-16 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:上海市通力律师事务所关于江苏鱼跃医疗设备股份有限公司2025年度股东会的法律意见书",
+      "title_ch": "鱼跃医疗:上海市通力律师事务所关于江苏鱼跃医疗设备股份有限公司2025年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605101822127785",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-10 21:43:06:417",
+      "eiTime": "2026-05-10 21:42:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-10 12:00:00",
+      "source_type": "324",
+      "title": "鱼跃医疗:002223鱼跃医疗2025年度网上业绩说明会互动记录表20260508",
+      "title_ch": "鱼跃医疗:002223鱼跃医疗2025年度网上业绩说明会互动记录表20260508",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821742393",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 21:30:27:533",
+      "eiTime": "2026-04-29 16:25:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于举行2025年度网上业绩说明会的公告",
+      "title_ch": "鱼跃医疗:关于举行2025年度网上业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604271821597609",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-27 09:40:45:479",
+      "eiTime": "2026-04-27 09:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-26 12:00:00",
+      "source_type": "324",
+      "title": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20260425",
+      "title_ch": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20260425",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821561932",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006007",
+          "column_name": "委托（受托）事项"
+        },
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-04-24 19:44:33:374",
+      "eiTime": "2026-04-24 19:45:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于使用自有闲置资金进行现金管理和委托理财的公告",
+      "title_ch": "鱼跃医疗:关于使用自有闲置资金进行现金管理和委托理财的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559657",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:536",
+      "eiTime": "2026-04-24 19:17:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:独立董事2025年度述职报告钟明霞",
+      "title_ch": "鱼跃医疗:独立董事2025年度述职报告钟明霞",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559694",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:536",
+      "eiTime": "2026-04-24 19:17:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:独立董事2025年度述职报告万遂人",
+      "title_ch": "鱼跃医疗:独立董事2025年度述职报告万遂人",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559631",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:503",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:内部控制审计报告",
+      "title_ch": "鱼跃医疗:内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559682",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:488",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年度内部控制评价报告",
+      "title_ch": "鱼跃医疗:2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559667",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:487",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届董事会第六次会议决议的公告",
+      "title_ch": "鱼跃医疗:第六届董事会第六次会议决议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559664",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:490",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于召开2025年度股东会的通知",
+      "title_ch": "鱼跃医疗:关于召开2025年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559634",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:462",
+      "eiTime": "2026-04-24 19:17:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:独立董事2025年度述职报告于春",
+      "title_ch": "鱼跃医疗:独立董事2025年度述职报告于春",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559630",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:458",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:非经营性资金占用及其他关联资金往来汇总表",
+      "title_ch": "鱼跃医疗:非经营性资金占用及其他关联资金往来汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559626",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:455",
+      "eiTime": "2026-04-24 19:17:50:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002223%26fn%3D%E9%B1%BC%E8%B7%83%E5%8C%BB%E7%96%97%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002223%26fn%3D%E9%B1%BC%E8%B7%83%E5%8C%BB%E7%96%97%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年年度报告",
+      "title_ch": "鱼跃医疗:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559688",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        },
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:410",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:董事会对独立董事独立性自查情况的专项意见",
+      "title_ch": "鱼跃医疗:董事会对独立董事独立性自查情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559666",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:395",
+      "eiTime": "2026-04-24 19:17:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司章程(2026年4月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司章程(2026年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559643",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:390",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "鱼跃医疗:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559654",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:386",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年度会计师事务所履职情况评估报告暨审计委员会履行监督职责情况报告",
+      "title_ch": "鱼跃医疗:2025年度会计师事务所履职情况评估报告暨审计委员会履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559638",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:385",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于2026年度日常关联交易预计的公告",
+      "title_ch": "鱼跃医疗:关于2026年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559678",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:384",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年年度报告摘要",
+      "title_ch": "鱼跃医疗:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559655",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:385",
+      "eiTime": "2026-04-24 19:17:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_ch": "鱼跃医疗:2025年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559675",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001004",
+          "column_name": "公司经营范围变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:371",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于增加经营范围并修订《公司章程》的公告",
+      "title_ch": "鱼跃医疗:关于增加经营范围并修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559669",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:371",
+      "eiTime": "2026-04-24 19:17:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年年度审计报告",
+      "title_ch": "鱼跃医疗:2025年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559651",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:370",
+      "eiTime": "2026-04-24 19:17:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年度可持续发展报告",
+      "title_ch": "鱼跃医疗:2025年度可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559679",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:349",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于提请股东会授权董事会制定2026年度中期分红方案的公告",
+      "title_ch": "鱼跃医疗:关于提请股东会授权董事会制定2026年度中期分红方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559652",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:336",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于会计政策变更的公告",
+      "title_ch": "鱼跃医疗:关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559649",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:337",
+      "eiTime": "2026-04-24 19:17:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2026年一季度报告",
+      "title_ch": "鱼跃医疗:2026年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559692",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:325",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于高级管理人员退休离任的公告",
+      "title_ch": "鱼跃医疗:关于高级管理人员退休离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559646",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:307",
+      "eiTime": "2026-04-24 19:17:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事和高级管理人员薪酬管理制度(2026年4月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事和高级管理人员薪酬管理制度(2026年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559663",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:309",
+      "eiTime": "2026-04-24 19:17:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于拟续聘会计师事务所的公告",
+      "title_ch": "鱼跃医疗:关于拟续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559670",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:290",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于公司董事、高级管理人员2026年度薪酬方案的公告",
+      "title_ch": "鱼跃医疗:关于公司董事、高级管理人员2026年度薪酬方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559684",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:265",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于公司2025年度利润分配方案的公告",
+      "title_ch": "鱼跃医疗:关于公司2025年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604241821559648",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-24 19:17:16:268",
+      "eiTime": "2026-04-24 19:18:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:独立董事专门会议2026年第一次会议决议",
+      "title_ch": "鱼跃医疗:独立董事专门会议2026年第一次会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601301818588318",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006003",
+          "column_name": "获得认证"
+        }
+      ],
+      "display_time": "2026-01-30 18:20:14:773",
+      "eiTime": "2026-01-30 18:21:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-31 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于半自动体外除颤器取得医疗器械注册证的公告",
+      "title_ch": "鱼跃医疗:关于半自动体外除颤器取得医疗器械注册证的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601281818507693",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006003",
+          "column_name": "获得认证"
+        }
+      ],
+      "display_time": "2026-01-28 17:31:06:280",
+      "eiTime": "2026-01-28 17:32:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-29 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于持续葡萄糖监测系统获得欧盟MDR认证的公告",
+      "title_ch": "鱼跃医疗:关于持续葡萄糖监测系统获得欧盟MDR认证的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512241807243326",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-24 17:13:07:220",
+      "eiTime": "2025-12-24 17:13:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于开展外汇套期保值业务的公告",
+      "title_ch": "鱼跃医疗:关于开展外汇套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512241807242390",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-24 17:11:06:399",
+      "eiTime": "2025-12-24 17:12:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届董事会第十五次临时会议决议公告",
+      "title_ch": "鱼跃医疗:第六届董事会第十五次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512241807242388",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-24 17:11:06:389",
+      "eiTime": "2025-12-24 17:11:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于开展外汇套期保值业务的可行性分析报告",
+      "title_ch": "鱼跃医疗:关于开展外汇套期保值业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787557638",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-11-24 20:04:10:616",
+      "eiTime": "2025-11-24 20:05:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年前三季度权益分派实施公告",
+      "title_ch": "鱼跃医疗:2025年前三季度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201785036452",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-11-20 19:43:11:466",
+      "eiTime": "2025-11-20 19:43:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年第二次临时股东大会决议公告",
+      "title_ch": "鱼跃医疗:2025年第二次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201785036444",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-11-20 19:43:11:402",
+      "eiTime": "2025-11-20 19:44:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于董事辞职暨选举职工代表董事、补选战略委员会委员的公告",
+      "title_ch": "鱼跃医疗:关于董事辞职暨选举职工代表董事、补选战略委员会委员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201785036440",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-11-20 19:43:11:340",
+      "eiTime": "2025-11-20 19:44:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:上海市通力律师事务所关于江苏鱼跃医疗设备股份有限公司2025年第二次临时股东大会的法律意见书",
+      "title_ch": "鱼跃医疗:上海市通力律师事务所关于江苏鱼跃医疗设备股份有限公司2025年第二次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201785036393",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-11-20 19:41:04:186",
+      "eiTime": "2025-11-20 19:42:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届董事会第十四次临时会议决议公告",
+      "title_ch": "鱼跃医疗:第六届董事会第十四次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511171783115302",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2025-11-17 18:09:08:424",
+      "eiTime": "2025-11-17 18:09:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-18 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于2023年度员工持股计划首次受让部分第二个锁定期和预留受让部分第一个锁定期届满的公告",
+      "title_ch": "鱼跃医疗:关于2023年度员工持股计划首次受让部分第二个锁定期和预留受让部分第一个锁定期届满的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080093",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:470",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司内幕信息知情人登记管理制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司内幕信息知情人登记管理制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080077",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:442",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事和高级管理人员离职管理制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事和高级管理人员离职管理制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080079",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:423",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司对外投资管理制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司对外投资管理制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080104",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:424",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事会战略委员会工作细则(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事会战略委员会工作细则(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080068",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:440",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事会秘书工作制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事会秘书工作制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080070",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:413",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司股东会议事规则(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司股东会议事规则(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080075",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:401",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事和高级管理人员持有及买卖本公司股份的专项管理制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事和高级管理人员持有及买卖本公司股份的专项管理制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080066",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:386",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司会计师事务所选聘制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司会计师事务所选聘制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080085",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:385",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事会提名委员会工作细则(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事会提名委员会工作细则(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080076",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:376",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司年报信息披露重大差错责任追究制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司年报信息披露重大差错责任追究制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080065",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:392",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司环境、社会和公司治理(ESG)管理制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司环境、社会和公司治理(ESG)管理制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080090",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:369",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司关联交易决策制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司关联交易决策制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080083",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:368",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事会薪酬与考核委员会工作细则(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事会薪酬与考核委员会工作细则(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080103",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:355",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司独立董事年报工作制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司独立董事年报工作制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080102",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:356",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司信息披露事务管理制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司信息披露事务管理制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080074",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:349",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司互动易平台信息发布及回复内部审核制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司互动易平台信息发布及回复内部审核制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080100",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:340",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事会议事规则(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事会议事规则(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080099",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:344",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司独立董事制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司独立董事制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080060",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:336",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于召开2025年第二次临时股东大会的通知",
+      "title_ch": "鱼跃医疗:关于召开2025年第二次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080092",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:330",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司重大信息内部报告制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司重大信息内部报告制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080073",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:324",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司章程(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司章程(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080088",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001004",
+          "column_name": "公司经营范围变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:307",
+      "eiTime": "2025-11-04 18:39:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于增加经营范围并修订《公司章程》的公告",
+      "title_ch": "鱼跃医疗:关于增加经营范围并修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080061",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:313",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司对外提供财务资助管理制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司对外提供财务资助管理制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080084",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:306",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司独立董事专门会议制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司独立董事专门会议制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080067",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:305",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司防范控股股东及其关联方资金占用管理办法(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司防范控股股东及其关联方资金占用管理办法(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080082",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:286",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司投资者关系管理制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司投资者关系管理制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080097",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:305",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事和高级管理人员薪酬管理制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事和高级管理人员薪酬管理制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080071",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:266",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届董事会第十三次临时会议决议公告",
+      "title_ch": "鱼跃医疗:第六届董事会第十三次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080062",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:261",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司对外担保管理制度(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司对外担保管理制度(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080098",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:248",
+      "eiTime": "2025-11-04 18:40:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司总经理工作细则(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司总经理工作细则(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511041775080094",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-11-04 18:39:11:226",
+      "eiTime": "2025-11-04 18:39:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事会审计委员会工作细则(2025年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司董事会审计委员会工作细则(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771359667",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006003",
+          "column_name": "获得认证"
+        }
+      ],
+      "display_time": "2025-10-29 18:55:11:003",
+      "eiTime": "2025-10-29 18:56:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于除颤监护仪取得医疗器械注册证的公告",
+      "title_ch": "鱼跃医疗:关于除颤监护仪取得医疗器械注册证的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510261769417104",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-26 17:27:42:235",
+      "eiTime": "2025-10-26 17:27:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-26 12:00:00",
+      "source_type": "324",
+      "title": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20251025",
+      "title_ch": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20251025",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768213649",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-24 18:11:04:558",
+      "eiTime": "2025-10-24 18:12:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届监事会第五次临时会议决议公告",
+      "title_ch": "鱼跃医疗:第六届监事会第五次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768213620",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-10-24 18:11:04:512",
+      "eiTime": "2025-10-24 18:13:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于公司2025年前三季度利润分配方案的公告",
+      "title_ch": "鱼跃医疗:关于公司2025年前三季度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768214561",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-24 18:11:04:488",
+      "eiTime": "2025-10-24 18:13:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届董事会第十二次临时会议决议公告",
+      "title_ch": "鱼跃医疗:第六届董事会第十二次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768213589",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-24 18:09:06:341",
+      "eiTime": "2025-10-24 18:09:55:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002223%26fn%3D%E9%B1%BC%E8%B7%83%E5%8C%BB%E7%96%97%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002223%26fn%3D%E9%B1%BC%E8%B7%83%E5%8C%BB%E7%96%97%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年三季度报告",
+      "title_ch": "鱼跃医疗:2025年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768213575",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-10-24 18:09:06:325",
+      "eiTime": "2025-10-24 18:10:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于择期召开股东大会的公告",
+      "title_ch": "鱼跃医疗:关于择期召开股东大会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509261750978396",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-09-26 16:29:04:382",
+      "eiTime": "2025-09-26 16:30:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-27 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年半年度权益分派实施公告",
+      "title_ch": "鱼跃医疗:2025年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509151744263714",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-09-15 19:15:05:379",
+      "eiTime": "2025-09-15 19:16:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-16 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年第一次临时股东大会决议公告",
+      "title_ch": "鱼跃医疗:2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509151744263708",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-15 19:15:05:380",
+      "eiTime": "2025-09-15 19:16:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-16 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:上海市通力律师事务所关于江苏鱼跃医疗设备股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_ch": "鱼跃医疗:上海市通力律师事务所关于江苏鱼跃医疗设备股份有限公司2025年第一次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508241733703941",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-08-24 22:17:06:205",
+      "eiTime": "2025-08-24 22:16:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-24 12:00:00",
+      "source_type": "324",
+      "title": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20250824",
+      "title_ch": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20250824",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732354358",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-22 17:08:13:636",
+      "eiTime": "2025-08-22 17:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:半年报董事会决议公告",
+      "title_ch": "鱼跃医疗:半年报董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732353152",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-22 17:08:13:605",
+      "eiTime": "2025-08-22 17:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:半年报监事会决议公告",
+      "title_ch": "鱼跃医疗:半年报监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732353142",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2025-08-22 17:08:13:528",
+      "eiTime": "2025-08-22 17:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "鱼跃医疗:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732353148",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-08-22 17:08:13:589",
+      "eiTime": "2025-08-22 17:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于公司2025年半年度利润分配方案的公告",
+      "title_ch": "鱼跃医疗:关于公司2025年半年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732354357",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-22 17:08:13:496",
+      "eiTime": "2025-08-22 17:08:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于召开2025年第一次临时股东大会的通知",
+      "title_ch": "鱼跃医疗:关于召开2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732354359",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-22 17:08:13:496",
+      "eiTime": "2025-08-22 17:08:45:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002223%26fn%3D%E9%B1%BC%E8%B7%83%E5%8C%BB%E7%96%97%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002223%26fn%3D%E9%B1%BC%E8%B7%83%E5%8C%BB%E7%96%97%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年半年度报告",
+      "title_ch": "鱼跃医疗:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732353153",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2025-08-22 17:08:13:590",
+      "eiTime": "2025-08-22 17:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于2021年度第一期员工持股计划存续期展期的公告",
+      "title_ch": "鱼跃医疗:关于2021年度第一期员工持股计划存续期展期的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732353154",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-22 17:08:13:598",
+      "eiTime": "2025-08-22 17:09:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年半年度报告摘要",
+      "title_ch": "鱼跃医疗:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732353137",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002005",
+          "column_name": "半年度财务报告"
+        }
+      ],
+      "display_time": "2025-08-22 17:08:13:459",
+      "eiTime": "2025-08-22 17:08:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年半年度财务报告",
+      "title_ch": "鱼跃医疗:2025年半年度财务报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690215289",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 15:59:53:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2024年社会责任报告(英文版)",
+      "title_ch": "",
+      "title_en": "鱼跃医疗:2024年社会责任报告(英文版)"
+    },
+    {
+      "art_code": "AN202505201676054786",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-20 17:58:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-21 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2024年年度权益分派实施公告",
+      "title_ch": "鱼跃医疗:2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505181675038030",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-18 21:53:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-18 12:00:00",
+      "source_type": "324",
+      "title": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20250516",
+      "title_ch": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20250516",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673929601",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 20:05:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2024年度股东大会决议公告",
+      "title_ch": "鱼跃医疗:2024年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673929635",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 20:05:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-17 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:上海市通力律师事务所关于江苏鱼跃医疗设备股份有限公司2024年度股东大会的法律意见书",
+      "title_ch": "鱼跃医疗:上海市通力律师事务所关于江苏鱼跃医疗设备股份有限公司2024年度股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505151673353545",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006003",
+          "column_name": "获得认证"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-15 18:53:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-16 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于自动体外除颤器(AED)产品获得欧盟MDR认证的公告",
+      "title_ch": "鱼跃医疗:关于自动体外除颤器(AED)产品获得欧盟MDR认证的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505111671170734",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-11 19:26:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-11 12:00:00",
+      "source_type": "324",
+      "title": "鱼跃医疗:002223鱼跃医疗2024年度网上业绩说明会互动记录表20250509",
+      "title_ch": "鱼跃医疗:002223鱼跃医疗2024年度网上业绩说明会互动记录表20250509",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505051667809072",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-05 15:32:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-06 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于举行2024年度网上业绩说明会的公告",
+      "title_ch": "鱼跃医疗:关于举行2024年度网上业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663708560",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 09:23:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-27 12:00:00",
+      "source_type": "324",
+      "title": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20250427",
+      "title_ch": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20250427",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401865",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:内部控制审计报告",
+      "title_ch": "鱼跃医疗:内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401867",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于公司会计政策变更的公告",
+      "title_ch": "鱼跃医疗:关于公司会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401883",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于公司2024年度利润分配方案的公告",
+      "title_ch": "鱼跃医疗:关于公司2024年度利润分配方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401869",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于2025年度日常关联交易预计的公告",
+      "title_ch": "鱼跃医疗:关于2025年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401906",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2024年度会计师事务所履职情况评估报告暨审计委员会履行监督职责情况报告",
+      "title_ch": "鱼跃医疗:2024年度会计师事务所履职情况评估报告暨审计委员会履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401870",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:董事会对独立董事独立性评估的专项意见",
+      "title_ch": "鱼跃医疗:董事会对独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401892",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于子公司租赁办公场地暨关联交易的公告",
+      "title_ch": "鱼跃医疗:关于子公司租赁办公场地暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401880",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:内部控制自我评价报告",
+      "title_ch": "鱼跃医疗:内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401912",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:年度关联方资金占用专项审计报告",
+      "title_ch": "鱼跃医疗:年度关联方资金占用专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401910",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:独立董事专门会议2025年第一次会议决议",
+      "title_ch": "鱼跃医疗:独立董事专门会议2025年第一次会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401905",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2024年度监事会工作报告",
+      "title_ch": "鱼跃医疗:2024年度监事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401909",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:董事会决议公告",
+      "title_ch": "鱼跃医疗:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401888",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2024年年度报告摘要",
+      "title_ch": "鱼跃医疗:2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401897",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:独立董事年度述职报告",
+      "title_ch": "鱼跃医疗:独立董事年度述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401857",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:年度股东大会通知",
+      "title_ch": "鱼跃医疗:年度股东大会通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401893",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:36:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2024年社会责任报告",
+      "title_ch": "鱼跃医疗:2024年社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401868",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2024年年度审计报告",
+      "title_ch": "鱼跃医疗:2024年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401862",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于拟续聘会计师事务所的公告",
+      "title_ch": "鱼跃医疗:关于拟续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401884",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:36:08:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002223%26fn%3D%E9%B1%BC%E8%B7%83%E5%8C%BB%E7%96%97%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002223%26fn%3D%E9%B1%BC%E8%B7%83%E5%8C%BB%E7%96%97%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2024年年度报告",
+      "title_ch": "鱼跃医疗:2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401902",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025年一季度报告",
+      "title_ch": "鱼跃医疗:2025年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401891",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于“质量回报双提升”行动方案的进展公告",
+      "title_ch": "鱼跃医疗:关于“质量回报双提升”行动方案的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662401873",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 23:35:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:监事会决议公告",
+      "title_ch": "鱼跃医疗:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504021650382656",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-02 18:13:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-03 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于持续葡萄糖监测系统取得医疗器械注册证的公告",
+      "title_ch": "鱼跃医疗:关于持续葡萄糖监测系统取得医疗器械注册证的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503181644491934",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-18 18:17:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-19 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于与专业投资机构共同投资的进展公告",
+      "title_ch": "鱼跃医疗:关于与专业投资机构共同投资的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503031644007805",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006003",
+          "column_name": "获得认证"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-03 18:45:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-04 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于公司自动体外除颤器(AED)产品获得欧盟MDR认证的公告",
+      "title_ch": "鱼跃医疗:关于公司自动体外除颤器(AED)产品获得欧盟MDR认证的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502251643487472",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-25 19:03:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于2021年度第一期员工持股计划存续期即将届满的提示性公告",
+      "title_ch": "鱼跃医疗:关于2021年度第一期员工持股计划存续期即将届满的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502241643440927",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-24 17:54:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-25 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于认购Inogen发行的股票并签署战略合作协议的进展公告",
+      "title_ch": "鱼跃医疗:关于认购Inogen发行的股票并签署战略合作协议的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502141643090375",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-14 17:33:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-15 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于聘任高级管理人员的公告",
+      "title_ch": "鱼跃医疗:关于聘任高级管理人员的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502141643090376",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-14 17:33:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-15 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届董事会第十次临时会议决议公告",
+      "title_ch": "鱼跃医疗:第六届董事会第十次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502051642785116",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-05 07:13:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-05 12:00:00",
+      "source_type": "324",
+      "title": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20250204",
+      "title_ch": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20250204",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502041642769910",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-04 15:31:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-05 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于持续葡萄糖监测系统取得医疗器械注册证的公告",
+      "title_ch": "鱼跃医疗:关于持续葡萄糖监测系统取得医疗器械注册证的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501261642570677",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-26 16:35:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-27 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2025-002关于认购Inogen发行的股票并签署战略合作协议的公告",
+      "title_ch": "鱼跃医疗:2025-002关于认购Inogen发行的股票并签署战略合作协议的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501101641887585",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001003",
+          "column_name": "投资设立公司"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-10 18:17:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-11 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于与专业投资机构共同投资的进展公告",
+      "title_ch": "鱼跃医疗:关于与专业投资机构共同投资的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412251641428466",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-25 19:17:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司市值管理制度",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司市值管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412251641428467",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-25 19:17:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于开展外汇套期保值业务的可行性分析报告",
+      "title_ch": "鱼跃医疗:关于开展外汇套期保值业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412251641428465",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-25 19:17:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于开展外汇套期保值业务的公告",
+      "title_ch": "鱼跃医疗:关于开展外汇套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412251641428464",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-25 19:18:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届董事会第九次临时会议决议公告",
+      "title_ch": "鱼跃医疗:第六届董事会第九次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411191640964255",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-19 17:58:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-20 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于2023年度员工持股计划预留部分非交易过户完成的公告",
+      "title_ch": "鱼跃医疗:关于2023年度员工持股计划预留部分非交易过户完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411151640921762",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-15 20:28:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-16 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司舆情管理制度(2024年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司舆情管理制度(2024年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411151640921755",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-15 20:28:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-16 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司投资者关系管理制度(2024年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司投资者关系管理制度(2024年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411151640921758",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-15 20:28:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-16 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司环境、社会和公司治理(ESG)管理制度(2024年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司环境、社会和公司治理(ESG)管理制度(2024年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411151640921761",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-15 20:28:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-16 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司对外投资管理制度(2024年11月)",
+      "title_ch": "鱼跃医疗:江苏鱼跃医疗设备股份有限公司对外投资管理制度(2024年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411151640921760",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-15 20:28:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-16 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:关于2023年度员工持股计划首次受让部分第一个锁定期届满的公告",
+      "title_ch": "鱼跃医疗:关于2023年度员工持股计划首次受让部分第一个锁定期届满的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411151640921757",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-15 20:29:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-16 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:第六届董事会第八次临时会议决议公告",
+      "title_ch": "鱼跃医疗:第六届董事会第八次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410281640529825",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-28 08:11:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-28 12:00:00",
+      "source_type": "324",
+      "title": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20241026",
+      "title_ch": "鱼跃医疗:002223鱼跃医疗投资者关系管理信息20241026",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410251640511950",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "34305223611718",
+          "market_code": "0",
+          "short_name": "鱼跃医疗",
+          "stock_code": "002223"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-25 19:13:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-26 12:00:00",
+      "source_type": "331",
+      "title": "鱼跃医疗:2024年三季度报告",
+      "title_ch": "鱼跃医疗:2024年三季度报告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 209,
+  "last_query_fetched": 209
+}

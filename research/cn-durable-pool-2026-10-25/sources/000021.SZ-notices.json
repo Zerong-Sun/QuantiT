@@ -1,0 +1,6323 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610161830608804",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-10-16 15:54:03:781",
+      "eiTime": "2026-10-16 15:53:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-16 12:00:00",
+      "source_type": "324",
+      "title": "深科技:2026年10月15日投资者关系活动记录表",
+      "title_ch": "深科技:2026年10月15日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610131830405531",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-10-13 16:08:04:336",
+      "eiTime": "2026-10-13 16:08:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-14 12:00:00",
+      "source_type": "331",
+      "title": "深科技:国浩律师(深圳)事务所关于深圳长城开发科技股份有限公司2022年股票期权激励计划预留授予部分第二个行权期行权条件成就及注销部分股票期权等事项之法律意见书",
+      "title_ch": "深科技:国浩律师(深圳)事务所关于深圳长城开发科技股份有限公司2022年股票期权激励计划预留授予部分第二个行权期行权条件成就及注销部分股票期权等事项之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610131830405533",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2026-10-13 16:08:04:315",
+      "eiTime": "2026-10-13 16:08:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-14 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于公司2022年股票期权激励计划预留授予股票期权第二个行权期行权条件成就的公告",
+      "title_ch": "深科技:关于公司2022年股票期权激励计划预留授予股票期权第二个行权期行权条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610131830405532",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-10-13 16:08:04:316",
+      "eiTime": "2026-10-13 16:09:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-14 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第二十五次会议决议公告",
+      "title_ch": "深科技:第十届董事会第二十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610131830405530",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-10-13 16:08:04:336",
+      "eiTime": "2026-10-13 16:09:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-14 12:00:00",
+      "source_type": "331",
+      "title": "深科技:董事会薪酬与考核委员会关于2022年股票期权激励计划预留授予部分第二个行权期行权条件成就相关事项的核查意见",
+      "title_ch": "深科技:董事会薪酬与考核委员会关于2022年股票期权激励计划预留授予部分第二个行权期行权条件成就相关事项的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609091829179477",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-09-09 18:44:07:411",
+      "eiTime": "2026-09-09 18:45:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-10 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于公司董事长退休离任暨选举董事长的公告",
+      "title_ch": "深科技:关于公司董事长退休离任暨选举董事长的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609091829179468",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-09 18:44:07:388",
+      "eiTime": "2026-09-09 18:45:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-10 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于子公司拟扩大高端存储芯片封测产能的公告",
+      "title_ch": "深科技:关于子公司拟扩大高端存储芯片封测产能的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609091829179470",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-09-09 18:44:07:388",
+      "eiTime": "2026-09-09 18:45:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-10 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第二十四次会议决议公告",
+      "title_ch": "深科技:第十届董事会第二十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828424506",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006006",
+          "column_name": "借贷"
+        }
+      ],
+      "display_time": "2026-08-25 18:59:08:450",
+      "eiTime": "2026-08-25 19:00:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于向银行申请综合授信额度的公告",
+      "title_ch": "深科技:关于向银行申请综合授信额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828424508",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002005",
+          "column_name": "半年度财务报告"
+        }
+      ],
+      "display_time": "2026-08-25 18:59:08:342",
+      "eiTime": "2026-08-25 18:59:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2026年半年度财务报告",
+      "title_ch": "深科技:2026年半年度财务报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828424505",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-25 18:59:08:374",
+      "eiTime": "2026-08-25 19:00:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "深科技:半年报董事会决议公告",
+      "title_ch": "深科技:半年报董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828424502",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-08-25 18:59:08:341",
+      "eiTime": "2026-08-25 19:00:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "深科技:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828424424",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-08-25 18:58:09:038",
+      "eiTime": "2026-08-25 18:58:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "深科技:中国电子财务有限责任公司专项审计报告(2026年6月30日)",
+      "title_ch": "深科技:中国电子财务有限责任公司专项审计报告(2026年6月30日)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828424423",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-25 18:58:09:086",
+      "eiTime": "2026-08-25 18:59:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2026年第四次独立董事专门会议决议",
+      "title_ch": "深科技:2026年第四次独立董事专门会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828424435",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-08-25 18:58:08:975",
+      "eiTime": "2026-08-25 18:59:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于公司提供担保的公告",
+      "title_ch": "深科技:关于公司提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828424433",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-25 18:58:08:347",
+      "eiTime": "2026-08-25 18:59:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "深科技:公司未来三年股东回报规划(2027-2029年)",
+      "title_ch": "深科技:公司未来三年股东回报规划(2027-2029年)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608250006749211",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-25 18:57:42:330",
+      "eiTime": "2026-08-25 18:58:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2026年半年度报告摘要",
+      "title_ch": "深科技:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608250006749212",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-25 18:57:42:359",
+      "eiTime": "2026-08-25 18:58:15:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000021%26fn%3D%E6%B7%B1%E7%A7%91%E6%8A%80%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000021%26fn%3D%E6%B7%B1%E7%A7%91%E6%8A%80%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2026年半年度报告",
+      "title_ch": "深科技:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606301826599105",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "2026-06-30 18:41:18:376",
+      "eiTime": "2026-06-30 18:42:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-01 12:00:00",
+      "source_type": "331",
+      "title": "深科技:股票交易异常波动公告",
+      "title_ch": "深科技:股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606301826592119",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2026-06-30 17:20:10:664",
+      "eiTime": "2026-06-30 17:20:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-01 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于公司2022年股票期权激励计划首次授予股票期权第二个行权期自主行权的提示性公告",
+      "title_ch": "深科技:关于公司2022年股票期权激励计划首次授予股票期权第二个行权期自主行权的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606211823708405",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2026-06-21 15:31:08:648",
+      "eiTime": "2026-06-21 15:32:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-22 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于2022年股票期权激励计划部分股票期权注销完成的公告",
+      "title_ch": "深科技:关于2022年股票期权激励计划部分股票期权注销完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606151823571803",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001006",
+          "column_name": "股权激励行权价（数量）调整"
+        },
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2026-06-15 17:13:13:480",
+      "eiTime": "2026-06-15 17:14:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-16 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于调整2022年股票期权激励计划首次授予及预留授予的行权价格的公告",
+      "title_ch": "深科技:关于调整2022年股票期权激励计划首次授予及预留授予的行权价格的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606151823571801",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-15 17:13:13:366",
+      "eiTime": "2026-06-15 17:14:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-16 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第二十二次会议决议公告",
+      "title_ch": "深科技:第十届董事会第二十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606151823571805",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2026-06-15 17:13:13:358",
+      "eiTime": "2026-06-15 17:13:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-16 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于公司2022年股票期权激励计划首次授予股票期权第二个行权期行权条件成就的公告",
+      "title_ch": "深科技:关于公司2022年股票期权激励计划首次授予股票期权第二个行权期行权条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606151823571809",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-06-15 17:13:13:358",
+      "eiTime": "2026-06-15 17:14:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-16 12:00:00",
+      "source_type": "331",
+      "title": "深科技:董事会薪酬与考核委员会关于2022年股票期权激励计划首次授予部分第二个行权期行权条件成就相关事项的核查意见",
+      "title_ch": "深科技:董事会薪酬与考核委员会关于2022年股票期权激励计划首次授予部分第二个行权期行权条件成就相关事项的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606151823571804",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2026-06-15 17:13:13:374",
+      "eiTime": "2026-06-15 17:14:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-16 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于注销2022年股票期权激励计划部分股票期权的公告",
+      "title_ch": "深科技:关于注销2022年股票期权激励计划部分股票期权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606151823571807",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-15 17:13:13:342",
+      "eiTime": "2026-06-15 17:13:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-16 12:00:00",
+      "source_type": "331",
+      "title": "深科技:国浩律师(深圳)事务所关于深圳长城开发科技股份有限公司2022年股票期权激励计划首次授予部分第二个行权期行权条件成就、注销部分股票期权及调整行权价格等事项之法律意见书",
+      "title_ch": "深科技:国浩律师(深圳)事务所关于深圳长城开发科技股份有限公司2022年股票期权激励计划首次授予部分第二个行权期行权条件成就、注销部分股票期权及调整行权价格等事项之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606041823249823",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-06-04 17:05:09:336",
+      "eiTime": "2026-06-04 17:06:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-05 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年年度权益分派实施公告",
+      "title_ch": "深科技:2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605281822952377",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-28 19:01:10:991",
+      "eiTime": "2026-05-28 19:02:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第三十四次(2025年度)股东会决议公告",
+      "title_ch": "深科技:第三十四次(2025年度)股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605281822952379",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-28 19:01:10:883",
+      "eiTime": "2026-05-28 19:01:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于深圳长城开发科技股份有限公司第三十四次(2025年度)股东会之法律意见书",
+      "title_ch": "深科技:关于深圳长城开发科技股份有限公司第三十四次(2025年度)股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605281822952388",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-05-28 19:01:10:899",
+      "eiTime": "2026-05-28 19:02:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:薪酬管理制度(2026年5月)",
+      "title_ch": "深科技:薪酬管理制度(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605261822885326",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-26 18:31:09:583",
+      "eiTime": "2026-05-26 18:32:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-27 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于子公司拟扩大高端存储芯片封测产能的公告",
+      "title_ch": "深科技:关于子公司拟扩大高端存储芯片封测产能的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605261822885327",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-26 18:31:09:311",
+      "eiTime": "2026-05-26 18:32:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-27 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第二十一次会议决议公告",
+      "title_ch": "深科技:第十届董事会第二十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822686312",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-22 17:06:03:699",
+      "eiTime": "2026-05-22 17:05:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "324",
+      "title": "深科技:000021深科技投资者关系管理信息20260522",
+      "title_ch": "深科技:000021深科技投资者关系管理信息20260522",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605151822344733",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-15 15:42:06:325",
+      "eiTime": "2026-05-15 15:43:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-16 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于召开2025年度网上业绩说明会的公告",
+      "title_ch": "深科技:关于召开2025年度网上业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605051821969749",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-05 15:32:29:432",
+      "eiTime": "2026-05-05 15:33:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-06 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2026年第三次独立董事专门会议决议",
+      "title_ch": "深科技:2026年第三次独立董事专门会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605051821969735",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-05-05 15:32:29:477",
+      "eiTime": "2026-05-05 15:33:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-06 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于全资子公司因公开招标形成关联交易的公告",
+      "title_ch": "深科技:关于全资子公司因公开招标形成关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605051821969583",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-05 15:31:15:615",
+      "eiTime": "2026-05-05 15:32:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-06 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第二十次会议决议公告",
+      "title_ch": "深科技:第十届董事会第二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679371",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:466",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年度独立董事述职报告(周俊祥)",
+      "title_ch": "深科技:2025年度独立董事述职报告(周俊祥)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679360",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:466",
+      "eiTime": "2026-04-28 18:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2026年一季度报告",
+      "title_ch": "深科技:2026年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679366",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:466",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:控股股东及其他关联方占用资金情况审核报告",
+      "title_ch": "深科技:控股股东及其他关联方占用资金情况审核报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679382",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:467",
+      "eiTime": "2026-04-28 18:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年度独立董事述职报告(游海龙)",
+      "title_ch": "深科技:2025年度独立董事述职报告(游海龙)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679363",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:375",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年度独立董事述职报告(白俊江)",
+      "title_ch": "深科技:2025年度独立董事述职报告(白俊江)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679356",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:467",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于开展金融衍生品交易业务的可行性分析报告",
+      "title_ch": "深科技:关于开展金融衍生品交易业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679367",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:371",
+      "eiTime": "2026-04-28 18:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年年度报告摘要",
+      "title_ch": "深科技:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679388",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:366",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:中国电子财务有限责任公司风险评估专项审计报告(2025年度)",
+      "title_ch": "深科技:中国电子财务有限责任公司风险评估专项审计报告(2025年度)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679368",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:467",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于签订《全面金融合作协议》暨关联交易的公告",
+      "title_ch": "深科技:关于签订《全面金融合作协议》暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679378",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:362",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第十九次会议决议公告",
+      "title_ch": "深科技:第十届董事会第十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679384",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:371",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于召开第三十四次(2025年度)股东会的通知",
+      "title_ch": "深科技:关于召开第三十四次(2025年度)股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679376",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006006",
+          "column_name": "借贷"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:362",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于向银行申请综合授信额度的公告",
+      "title_ch": "深科技:关于向银行申请综合授信额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679379",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:366",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:中国电子财务有限责任公司风险评估专项审计报告(2026年3月31日)",
+      "title_ch": "深科技:中国电子财务有限责任公司风险评估专项审计报告(2026年3月31日)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679383",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:375",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:薪酬管理制度(2026年4月)",
+      "title_ch": "深科技:薪酬管理制度(2026年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679372",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:375",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "深科技:2025年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679358",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:365",
+      "eiTime": "2026-04-28 18:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年环境、社会及治理(ESG)报告",
+      "title_ch": "深科技:2025年环境、社会及治理(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679380",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:375",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于独立董事独立性自查情况的专项报告",
+      "title_ch": "深科技:关于独立董事独立性自查情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679375",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:370",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年度内部控制评价报告",
+      "title_ch": "深科技:2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679364",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:362",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_ch": "深科技:涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679370",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:362",
+      "eiTime": "2026-04-28 18:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于公司提供担保的公告",
+      "title_ch": "深科技:关于公司提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679361",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:272",
+      "eiTime": "2026-04-28 18:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于2025年会计师事务所履职情况评估报告暨审计委员会履行监督职责情况报告",
+      "title_ch": "深科技:关于2025年会计师事务所履职情况评估报告暨审计委员会履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679359",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:365",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于董事、高级管理人员薪酬方案的公告",
+      "title_ch": "深科技:关于董事、高级管理人员薪酬方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679373",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:261",
+      "eiTime": "2026-04-28 18:06:14:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000021%26fn%3D%E6%B7%B1%E7%A7%91%E6%8A%80%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000021%26fn%3D%E6%B7%B1%E7%A7%91%E6%8A%80%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年年度报告",
+      "title_ch": "深科技:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679377",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:261",
+      "eiTime": "2026-04-28 18:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年年度审计报告",
+      "title_ch": "深科技:2025年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679369",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:252",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于2025年度利润分配预案的公告",
+      "title_ch": "深科技:关于2025年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679385",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:251",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2026年第二次独立董事专门会议决议",
+      "title_ch": "深科技:2026年第二次独立董事专门会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679389",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:262",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:内部控制审计报告",
+      "title_ch": "深科技:内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821679365",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-28 18:05:43:262",
+      "eiTime": "2026-04-28 18:06:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于开展金融衍生品交易业务的公告",
+      "title_ch": "深科技:关于开展金融衍生品交易业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820601495",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-03-17 18:00:07:278",
+      "eiTime": "2026-03-17 18:01:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2026年度(第一次)临时股东会决议公告",
+      "title_ch": "深科技:2026年度(第一次)临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603171820601500",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-03-17 18:00:07:279",
+      "eiTime": "2026-03-17 18:01:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-18 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2026年度(第一次)临时股东会之法律意见书",
+      "title_ch": "深科技:2026年度(第一次)临时股东会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602271820099201",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-02-27 16:03:06:549",
+      "eiTime": "2026-02-27 16:03:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于2026年度日常关联交易预计的公告",
+      "title_ch": "深科技:关于2026年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602271820099210",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-02-27 16:03:06:548",
+      "eiTime": "2026-02-27 16:04:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2026年第一次独立董事专门会议决议",
+      "title_ch": "深科技:2026年第一次独立董事专门会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602271820099213",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-02-27 16:03:06:547",
+      "eiTime": "2026-02-27 16:04:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于召开2026年度(第一次)临时股东会的通知",
+      "title_ch": "深科技:关于召开2026年度(第一次)临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602271820099211",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-02-27 16:03:06:534",
+      "eiTime": "2026-02-27 16:04:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第十八次会议决议公告",
+      "title_ch": "深科技:第十届董事会第十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602261820068552",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-02-26 18:59:02:345",
+      "eiTime": "2026-02-26 19:00:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-27 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于控股子公司开发科技披露2025年度业绩快报的公告",
+      "title_ch": "深科技:关于控股子公司开发科技披露2025年度业绩快报的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602091819834539",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-02-09 16:43:08:369",
+      "eiTime": "2026-02-09 16:44:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-10 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第十七次会议决议公告",
+      "title_ch": "深科技:第十届董事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601221818280842",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-01-22 18:27:57:760",
+      "eiTime": "2026-01-22 18:27:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-22 12:00:00",
+      "source_type": "324",
+      "title": "深科技:2026年1月22日投资者关系活动记录表",
+      "title_ch": "深科技:2026年1月22日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341677",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:580",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:非公开信息知情人保密制度(2025年12月)",
+      "title_ch": "深科技:非公开信息知情人保密制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341700",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:544",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第十六次会议决议公告",
+      "title_ch": "深科技:第十届董事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341688",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:470",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:内部审计制度(2025年12月)",
+      "title_ch": "深科技:内部审计制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341681",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:460",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:年报信息披露重大差错责任追究制度(2025年12月)",
+      "title_ch": "深科技:年报信息披露重大差错责任追究制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341690",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:436",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:董事会薪酬与考核委员会工作条例(2025年12月)",
+      "title_ch": "深科技:董事会薪酬与考核委员会工作条例(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341680",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:436",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:外部信息使用人管理制度(2025年12月)",
+      "title_ch": "深科技:外部信息使用人管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341701",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:470",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:内幕信息知情人登记管理制度(2025年12月)",
+      "title_ch": "深科技:内幕信息知情人登记管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341684",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:460",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:外汇衍生品交易业务管理制度(2025年12月)",
+      "title_ch": "深科技:外汇衍生品交易业务管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341695",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:413",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:接待与推广制度(2025年12月)",
+      "title_ch": "深科技:接待与推广制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341682",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:413",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:董事会战略与可持续发展委员会工作条例(2025年12月)",
+      "title_ch": "深科技:董事会战略与可持续发展委员会工作条例(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341687",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:435",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:董事会秘书工作细则(2025年12月)",
+      "title_ch": "深科技:董事会秘书工作细则(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341696",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:435",
+      "eiTime": "2025-12-30 17:05:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:信息披露管理制度(2025年12月)",
+      "title_ch": "深科技:信息披露管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341691",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:435",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:投资者关系管理制度(2025年12月)",
+      "title_ch": "深科技:投资者关系管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341683",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:343",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:董事和高级管理人员持股所持本公司股份及其变动管理制度(2025年12月)",
+      "title_ch": "深科技:董事和高级管理人员持股所持本公司股份及其变动管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341693",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:411",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:董事会提名委员会工作条例(2025年12月)",
+      "title_ch": "深科技:董事会提名委员会工作条例(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341689",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:413",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:信息披露暂缓与豁免业务管理制度(2025年12月)",
+      "title_ch": "深科技:信息披露暂缓与豁免业务管理制度(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811341699",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-30 17:05:07:342",
+      "eiTime": "2025-12-30 17:06:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "331",
+      "title": "深科技:独立董事专门会议规则(2025年12月)",
+      "title_ch": "深科技:独立董事专门会议规则(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512291810655972",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2025-12-29 17:20:06:390",
+      "eiTime": "2025-12-29 17:21:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于高管减持计划完成暨减持结果的公告",
+      "title_ch": "深科技:关于高管减持计划完成暨减持结果的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799074363",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-12 19:19:22:390",
+      "eiTime": "2025-12-12 19:20:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年度(第二次)临时股东大会之法律意见书",
+      "title_ch": "深科技:2025年度(第二次)临时股东大会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799074355",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-12 19:19:22:392",
+      "eiTime": "2025-12-12 19:19:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "331",
+      "title": "深科技:股东会议事规则(2025年12月)",
+      "title_ch": "深科技:股东会议事规则(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799074367",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-12 19:19:22:393",
+      "eiTime": "2025-12-12 19:20:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年度(第二次)临时股东大会决议公告",
+      "title_ch": "深科技:2025年度(第二次)临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799074385",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-12 19:19:22:334",
+      "eiTime": "2025-12-12 19:19:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "331",
+      "title": "深科技:董事会议事规则(2025年12月)",
+      "title_ch": "深科技:董事会议事规则(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512121799073353",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-12-12 19:17:20:703",
+      "eiTime": "2025-12-12 19:17:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-13 12:00:00",
+      "source_type": "331",
+      "title": "深科技:公司章程(2025年12月)",
+      "title_ch": "深科技:公司章程(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512041793906797",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "2025-12-04 19:09:11:275",
+      "eiTime": "2025-12-04 19:10:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-05 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于公司高管减持股份预披露公告",
+      "title_ch": "深科技:关于公司高管减持股份预披露公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511271789393882",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-27 18:05:06:590",
+      "eiTime": "2025-11-27 18:04:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-27 12:00:00",
+      "source_type": "324",
+      "title": "深科技:2025年11月26日投资者关系活动记录表",
+      "title_ch": "深科技:2025年11月26日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787527949",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-11-24 18:57:07:268",
+      "eiTime": "2025-11-24 18:57:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:股东会议事规则(2025年11月)",
+      "title_ch": "深科技:股东会议事规则(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787527946",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-11-24 18:57:07:245",
+      "eiTime": "2025-11-24 18:58:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第十五次会议决议公告",
+      "title_ch": "深科技:第十届董事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787527950",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-11-24 18:57:07:247",
+      "eiTime": "2025-11-24 18:57:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于召开2025年度(第二次)临时股东大会的通知",
+      "title_ch": "深科技:关于召开2025年度(第二次)临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787527947",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2025-11-24 18:57:07:240",
+      "eiTime": "2025-11-24 18:58:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于续聘会计师事务所的公告",
+      "title_ch": "深科技:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787527951",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-11-24 18:57:07:233",
+      "eiTime": "2025-11-24 18:57:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于变更注册资本并修订《公司章程》的公告",
+      "title_ch": "深科技:关于变更注册资本并修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787527953",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-11-24 18:57:07:248",
+      "eiTime": "2025-11-24 18:57:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:董事会审计委员会工作条例(2025年11月)",
+      "title_ch": "深科技:董事会审计委员会工作条例(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787527948",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-11-24 18:57:07:234",
+      "eiTime": "2025-11-24 18:57:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:董事会议事规则(2025年11月)",
+      "title_ch": "深科技:董事会议事规则(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511241787527952",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-11-24 18:57:07:222",
+      "eiTime": "2025-11-24 18:57:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:深科技公司章程(2025年11月)",
+      "title_ch": "深科技:深科技公司章程(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201784992948",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-20 18:00:24:516",
+      "eiTime": "2025-11-20 17:59:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-20 12:00:00",
+      "source_type": "324",
+      "title": "深科技:2025年11月20日投资者关系活动记录表",
+      "title_ch": "深科技:2025年11月20日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511191784355067",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-19 17:23:03:503",
+      "eiTime": "2025-11-19 17:22:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-19 12:00:00",
+      "source_type": "324",
+      "title": "深科技:2025年11月19日投资者关系活动记录表",
+      "title_ch": "深科技:2025年11月19日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511141781197097",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-14 16:17:06:312",
+      "eiTime": "2025-11-14 16:18:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-15 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于参加2025年度深圳辖区上市公司投资者网上集体接待日活动的公告",
+      "title_ch": "深科技:关于参加2025年度深圳辖区上市公司投资者网上集体接待日活动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511071776893757",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-11-07 16:50:06:336",
+      "eiTime": "2025-11-07 16:51:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-08 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于2022年股票期权激励计划部分股票期权注销完成的公告",
+      "title_ch": "深科技:关于2022年股票期权激励计划部分股票期权注销完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771272290",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-29 15:53:10:682",
+      "eiTime": "2025-10-29 16:04:16:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000021%26fn%3D%E6%B7%B1%E7%A7%91%E6%8A%80%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000021%26fn%3D%E6%B7%B1%E7%A7%91%E6%8A%80%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年三季度报告",
+      "title_ch": "深科技:2025年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771272306",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-29 15:53:10:675",
+      "eiTime": "2025-10-29 16:04:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届监事会第十二次会议决议公告",
+      "title_ch": "深科技:第十届监事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771272291",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-29 15:53:10:675",
+      "eiTime": "2025-10-29 16:04:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第十四次会议决议公告",
+      "title_ch": "深科技:第十届董事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771272293",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2025-10-29 15:53:10:584",
+      "eiTime": "2025-10-29 16:04:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:中国电子财务有限责任公司专项审计报告(2025年9月30日)",
+      "title_ch": "深科技:中国电子财务有限责任公司专项审计报告(2025年9月30日)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510211766307369",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-10-21 16:31:09:390",
+      "eiTime": "2025-10-21 16:31:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-22 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于公司2022年股票期权激励计划预留授予股票期权第一个行权期自主行权的提示性公告",
+      "title_ch": "深科技:关于公司2022年股票期权激励计划预留授予股票期权第一个行权期自主行权的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510161763265387",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-10-16 17:32:45:646",
+      "eiTime": "2025-10-16 17:32:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-16 12:00:00",
+      "source_type": "324",
+      "title": "深科技:2025年10月15日投资者关系活动记录表",
+      "title_ch": "深科技:2025年10月15日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510091758941757",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "2025-10-09 16:48:07:412",
+      "eiTime": "2025-10-09 16:49:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-10 12:00:00",
+      "source_type": "331",
+      "title": "深科技:股票交易异常波动公告",
+      "title_ch": "深科技:股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509301753405982",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-30 15:14:27:363",
+      "eiTime": "2025-09-30 15:13:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "324",
+      "title": "深科技:2025年9月29日、9月30日投资者关系活动记录表",
+      "title_ch": "深科技:2025年9月29日、9月30日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748575615",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2025-09-22 19:22:10:539",
+      "eiTime": "2025-09-22 19:22:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "331",
+      "title": "深科技:荣正关于深圳长城开发科技股份有限公司2022年股票期权激励计划预留授予部分第一个行权期行权条件成就相关事项之独立财务顾问报告",
+      "title_ch": "深科技:荣正关于深圳长城开发科技股份有限公司2022年股票期权激励计划预留授予部分第一个行权期行权条件成就相关事项之独立财务顾问报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748575612",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-22 19:22:10:536",
+      "eiTime": "2025-09-22 19:24:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届监事会第十一次会议决议公告",
+      "title_ch": "深科技:第十届监事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748575613",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-22 19:22:10:499",
+      "eiTime": "2025-09-22 19:22:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "331",
+      "title": "深科技:国浩律师(深圳)事务所关于深圳长城开发科技股份有限公司2022年股票期权激励计划预留授予部分第一个行权期行权条件成就及注销部分股票期权等事项之法律意见书",
+      "title_ch": "深科技:国浩律师(深圳)事务所关于深圳长城开发科技股份有限公司2022年股票期权激励计划预留授予部分第一个行权期行权条件成就及注销部分股票期权等事项之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748575614",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-09-22 19:22:10:495",
+      "eiTime": "2025-09-22 19:22:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于公司2022年股票期权激励计划预留授予股票期权第一个行权期行权条件成就的公告",
+      "title_ch": "深科技:关于公司2022年股票期权激励计划预留授予股票期权第一个行权期行权条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748575617",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-09-22 19:22:10:492",
+      "eiTime": "2025-09-22 19:22:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于注销2022年股票期权激励计划预留授予部分股票期权的公告",
+      "title_ch": "深科技:关于注销2022年股票期权激励计划预留授予部分股票期权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509221748575616",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-22 19:22:10:472",
+      "eiTime": "2025-09-22 19:24:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-23 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第十三次会议决议公告",
+      "title_ch": "深科技:第十届董事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744866317",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-09-16 18:35:12:391",
+      "eiTime": "2025-09-16 18:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年度(第一次)临时股东大会决议公告",
+      "title_ch": "深科技:2025年度(第一次)临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509161744866329",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-16 18:35:12:332",
+      "eiTime": "2025-09-16 18:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-17 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年度(第一次)临时股东大会之法律意见书",
+      "title_ch": "深科技:2025年度(第一次)临时股东大会之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509121742376800",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-12 16:32:05:324",
+      "eiTime": "2025-09-12 16:32:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-13 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第十二次会议决议公告",
+      "title_ch": "深科技:第十届董事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735410566",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-27 16:40:21:283",
+      "eiTime": "2025-08-27 16:41:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:半年报监事会决议公告",
+      "title_ch": "深科技:半年报监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735410047",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-27 16:40:04:416",
+      "eiTime": "2025-08-27 16:41:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:半年报董事会决议公告",
+      "title_ch": "深科技:半年报董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735410048",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-27 16:40:04:553",
+      "eiTime": "2025-08-27 16:41:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年半年度报告摘要",
+      "title_ch": "深科技:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735410559",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2025-08-27 16:40:04:572",
+      "eiTime": "2025-08-27 16:41:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "深科技:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735410049",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-27 16:40:04:439",
+      "eiTime": "2025-08-27 16:40:40:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000021%26fn%3D%E6%B7%B1%E7%A7%91%E6%8A%80%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000021%26fn%3D%E6%B7%B1%E7%A7%91%E6%8A%80%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年半年度报告",
+      "title_ch": "深科技:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735410044",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-27 16:40:04:553",
+      "eiTime": "2025-08-27 16:41:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于开展金融衍生品交易业务的可行性分析报告",
+      "title_ch": "深科技:关于开展金融衍生品交易业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735410045",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-27 16:40:04:433",
+      "eiTime": "2025-08-27 16:41:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年第四次独立董事专门会议决议",
+      "title_ch": "深科技:2025年第四次独立董事专门会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735410052",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2025-08-27 16:40:04:550",
+      "eiTime": "2025-08-27 16:41:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:中国电子财务有限责任公司专项审计报告(2025年6月30日)",
+      "title_ch": "深科技:中国电子财务有限责任公司专项审计报告(2025年6月30日)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735410560",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-27 16:40:04:278",
+      "eiTime": "2025-08-27 16:41:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于召开2025年度(第一次)临时股东大会的通知",
+      "title_ch": "深科技:关于召开2025年度(第一次)临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735409972",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002005",
+          "column_name": "半年度财务报告"
+        }
+      ],
+      "display_time": "2025-08-27 16:39:11:244",
+      "eiTime": "2025-08-27 16:39:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年半年度财务报告",
+      "title_ch": "深科技:2025年半年度财务报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735409971",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-27 16:39:11:213",
+      "eiTime": "2025-08-27 16:40:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于开展金融衍生品交易业务的公告",
+      "title_ch": "深科技:关于开展金融衍生品交易业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710598115",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-07-17 16:09:51:375",
+      "eiTime": "2025-07-17 16:09:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-17 12:00:00",
+      "source_type": "324",
+      "title": "深科技:2025年7月16日投资者关系活动记录表",
+      "title_ch": "深科技:2025年7月16日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698579281",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "2025-06-27 15:41:30:612",
+      "eiTime": "2025-06-27 15:42:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于2022年股票期权激励计划部分股票期权注销完成的公告",
+      "title_ch": "深科技:关于2022年股票期权激励计划部分股票期权注销完成的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506231696202842",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-23 17:29:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-24 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于公司2022年股票期权激励计划首次授予股票期权第一个行权期自主行权的提示性公告",
+      "title_ch": "深科技:关于公司2022年股票期权激励计划首次授予股票期权第一个行权期自主行权的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690318789",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 19:57:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于公司2022年股票期权激励计划首次授予股票期权第一个行权期行权条件成就的公告",
+      "title_ch": "深科技:关于公司2022年股票期权激励计划首次授予股票期权第一个行权期行权条件成就的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690318786",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 19:57:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于注销2022年股票期权激励计划部分股票期权的公告",
+      "title_ch": "深科技:关于注销2022年股票期权激励计划部分股票期权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690318802",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 19:57:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "331",
+      "title": "深科技:国浩律师(深圳)事务所关于深圳长城开发科技股份有限公司2022年股票期权激励计划首次授予部分第一个行权期行权条件成就、注销部分股票期权及调整行权价格等事项之法律意见书",
+      "title_ch": "深科技:国浩律师(深圳)事务所关于深圳长城开发科技股份有限公司2022年股票期权激励计划首次授予部分第一个行权期行权条件成就、注销部分股票期权及调整行权价格等事项之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690318806",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 19:57:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届监事会第九次会议决议公告",
+      "title_ch": "深科技:第十届监事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690318822",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 19:57:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第十次会议决议公告",
+      "title_ch": "深科技:第十届董事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690318821",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001006",
+          "column_name": "股权激励行权价（数量）调整"
+        },
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 19:58:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于调整2022年股票期权激励计划首次授予及预留授予的行权价格的公告",
+      "title_ch": "深科技:关于调整2022年股票期权激励计划首次授予及预留授予的行权价格的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690318795",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 19:57:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "331",
+      "title": "深科技:上海荣正企业咨询服务(集团)股份有限公司关于深圳长城开发科技股份有限公司2022年股票期权激励计划首次授予部分第一个行权期行权条件成就相关事项之独立财务顾问报告",
+      "title_ch": "深科技:上海荣正企业咨询服务(集团)股份有限公司关于深圳长城开发科技股份有限公司2022年股票期权激励计划首次授予部分第一个行权期行权条件成就相关事项之独立财务顾问报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506041684772517",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-04 18:44:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-05 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年年度权益分派实施公告",
+      "title_ch": "深科技:2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505211676664024",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-21 18:53:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-22 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第三十三次(2024年度)股东大会决议公告",
+      "title_ch": "深科技:第三十三次(2024年度)股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505211676664041",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-21 18:53:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-22 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第三十三次(2024年度)股东大会法律意见书",
+      "title_ch": "深科技:第三十三次(2024年度)股东大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505161673891281",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-16 18:24:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-16 12:00:00",
+      "source_type": "324",
+      "title": "深科技:000021深科技业绩说明会、路演活动信息20250516",
+      "title_ch": "深科技:000021深科技业绩说明会、路演活动信息20250516",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505091670011329",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-09 15:55:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-10 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于高管离任的公告",
+      "title_ch": "深科技:关于高管离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505081669470063",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-08 16:14:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-09 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于召开2024年度网上业绩说明会的公告",
+      "title_ch": "深科技:关于召开2024年度网上业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664472530",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 16:26:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年第三次独立董事专门会议决议",
+      "title_ch": "深科技:2025年第三次独立董事专门会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664472528",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 16:26:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:监事会决议公告",
+      "title_ch": "深科技:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664472526",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 16:26:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年一季度报告",
+      "title_ch": "深科技:2025年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664472524",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 16:26:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:中国电子财务有限责任公司风险评估专项审计报告(2025年3月31日)",
+      "title_ch": "深科技:中国电子财务有限责任公司风险评估专项审计报告(2025年3月31日)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664471439",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 16:25:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:董事会决议公告",
+      "title_ch": "深科技:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662094713",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 11:57:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于召开第三十三次(2024年度)股东大会的通知",
+      "title_ch": "深科技:关于召开第三十三次(2024年度)股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743649",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:38:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年环境、社会及治理(ESG)报告",
+      "title_ch": "深科技:2024年环境、社会及治理(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743647",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:独立董事年度述职报告",
+      "title_ch": "深科技:独立董事年度述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743644",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年度独立董事述职报告(游海龙)",
+      "title_ch": "深科技:2024年度独立董事述职报告(游海龙)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743642",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年度独立董事述职报告(周俊祥)",
+      "title_ch": "深科技:2024年度独立董事述职报告(周俊祥)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743645",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年度独立董事述职报告(白俊江)",
+      "title_ch": "深科技:2024年度独立董事述职报告(白俊江)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743651",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:会计师事务所关于控股股东及其关联方占用资金审核报告",
+      "title_ch": "深科技:会计师事务所关于控股股东及其关联方占用资金审核报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743637",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:内部控制审计报告",
+      "title_ch": "深科技:内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743648",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年年度审计报告",
+      "title_ch": "深科技:2024年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743639",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:中国电子财务有限责任公司风险评估专项审计报告(2024年度)",
+      "title_ch": "深科技:中国电子财务有限责任公司风险评估专项审计报告(2024年度)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743640",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:内部控制自我评价报告",
+      "title_ch": "深科技:内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743654",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:36:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:董事会对独立董事独立性评估的专项意见",
+      "title_ch": "深科技:董事会对独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743646",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年度监事会工作报告",
+      "title_ch": "深科技:2024年度监事会工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743638",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年第二次独立董事专门会议决议",
+      "title_ch": "深科技:2025年第二次独立董事专门会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661744260",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "深科技:2024年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743641",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于2024年会计师事务所履职情况评估报告暨审计委员会履行监督职责情况报告",
+      "title_ch": "深科技:关于2024年会计师事务所履职情况评估报告暨审计委员会履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743653",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_ch": "深科技:2024年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661744259",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:51:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000021%26fn%3D%E6%B7%B1%E7%A7%91%E6%8A%80%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D000021%26fn%3D%E6%B7%B1%E7%A7%91%E6%8A%80%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年年度报告",
+      "title_ch": "深科技:2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743652",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于计提资产减值准备的公告",
+      "title_ch": "深科技:关于计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743650",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于为子公司提供担保的公告",
+      "title_ch": "深科技:关于为子公司提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743655",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:监事会决议公告",
+      "title_ch": "深科技:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661744258",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006006",
+          "column_name": "借贷"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于公司及控股子公司向银行申请综合授信额度的公告",
+      "title_ch": "深科技:关于公司及控股子公司向银行申请综合授信额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743656",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:董事会决议公告",
+      "title_ch": "深科技:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661744261",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于2024年度利润分配预案的公告",
+      "title_ch": "深科技:关于2024年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661743643",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 20:35:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年年度报告摘要",
+      "title_ch": "深科技:2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654783850",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 16:19:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2025年第一次独立董事专门会议决议",
+      "title_ch": "深科技:2025年第一次独立董事专门会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654783849",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 16:19:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于2025年度日常关联交易预计的公告",
+      "title_ch": "深科技:关于2025年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654783851",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 16:19:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第七次会议决议公告",
+      "title_ch": "深科技:第十届董事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503251647381590",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-25 19:45:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-26 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于控股子公司在北京证券交易所上市的提示性公告",
+      "title_ch": "深科技:关于控股子公司在北京证券交易所上市的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503101644235029",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-10 17:35:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-10 12:00:00",
+      "source_type": "324",
+      "title": "深科技:2025年3月10日投资者关系活动记录表",
+      "title_ch": "深科技:2025年3月10日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502281643615357",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-28 19:56:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-01 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于控股子公司在北京证券交易所上市进展暨获得中国证监会同意批复的公告",
+      "title_ch": "深科技:关于控股子公司在北京证券交易所上市进展暨获得中国证监会同意批复的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502281643608418",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-28 17:01:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-01 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于控股子公司在北京证券交易所上市进展暨2024年财务数据披露的公告",
+      "title_ch": "深科技:关于控股子公司在北京证券交易所上市进展暨2024年财务数据披露的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502211643362943",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-21 17:34:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-21 12:00:00",
+      "source_type": "324",
+      "title": "深科技:2025年2月21日投资者关系活动记录表",
+      "title_ch": "深科技:2025年2月21日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502201643331759",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-20 19:22:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-21 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于股东股份减持计划完成暨减持结果的公告",
+      "title_ch": "深科技:关于股东股份减持计划完成暨减持结果的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412201641382158",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-20 19:15:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-21 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于持股5%以上股东权益变动的提示性公告",
+      "title_ch": "深科技:关于持股5%以上股东权益变动的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412201641382157",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-20 19:15:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-21 12:00:00",
+      "source_type": "331",
+      "title": "深科技:简式权益变动报告书",
+      "title_ch": "深科技:简式权益变动报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412061641214672",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-06 20:26:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-07 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于控股子公司在北京证券交易所上市进展暨上市委员会审核通过的公告",
+      "title_ch": "深科技:关于控股子公司在北京证券交易所上市进展暨上市委员会审核通过的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412051641191945",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-05 16:15:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-06 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于参加2024年度深圳辖区上市公司投资者网上集体接待日活动的公告",
+      "title_ch": "深科技:关于参加2024年度深圳辖区上市公司投资者网上集体接待日活动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411211641010545",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-21 18:05:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-21 12:00:00",
+      "source_type": "324",
+      "title": "深科技:2024年11月21日投资者关系活动记录表",
+      "title_ch": "深科技:2024年11月21日投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411191640961363",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-19 16:58:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-20 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年度(第二次)临时股东大会法律意见书",
+      "title_ch": "深科技:2024年度(第二次)临时股东大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411191640961372",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-19 16:58:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-20 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年度(第二次)临时股东大会决议公告",
+      "title_ch": "深科技:2024年度(第二次)临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411011640675595",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004003",
+          "column_name": "股东/实际控制人股份减持"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-01 19:01:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-02 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于持股5%以上股东减持股份预披露公告",
+      "title_ch": "深科技:关于持股5%以上股东减持股份预披露公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640576753",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 19:32:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:中国电子财务有限责任公司风险评估专项审计报告(2024年9月30日)",
+      "title_ch": "深科技:中国电子财务有限责任公司风险评估专项审计报告(2024年9月30日)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640576754",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 19:32:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第六次会议决议公告",
+      "title_ch": "深科技:第十届董事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640576758",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 19:31:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年第四次独立董事专门会议决议",
+      "title_ch": "深科技:2024年第四次独立董事专门会议决议",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640576768",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 19:31:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:2024年三季度报告",
+      "title_ch": "深科技:2024年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640576771",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 19:31:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届监事会第六次会议决议公告",
+      "title_ch": "深科技:第十届监事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640576772",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 19:31:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于续聘会计师事务所的公告",
+      "title_ch": "深科技:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640576764",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 19:31:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于召开2024年度(第二次)临时股东大会的通知",
+      "title_ch": "深科技:关于召开2024年度(第二次)临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410241640464871",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-24 17:26:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届监事会第五次会议决议公告",
+      "title_ch": "深科技:第十届监事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410241640464822",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-24 17:25:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于深圳长城开发科技股份有限公司调整2022年股票期权激励计划首次授予及预留授予的行权价格之法律意见书",
+      "title_ch": "深科技:关于深圳长城开发科技股份有限公司调整2022年股票期权激励计划首次授予及预留授予的行权价格之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410241640464826",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-24 17:26:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:第十届董事会第五次会议决议公告",
+      "title_ch": "深科技:第十届董事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410241640464825",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "39906555155226",
+          "market_code": "0",
+          "short_name": "深科技",
+          "stock_code": "000021"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007001006",
+          "column_name": "股权激励行权价（数量）调整"
+        },
+        {
+          "column_code": "001002007001007001",
+          "column_name": "股权激励进展公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-24 17:25:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-25 12:00:00",
+      "source_type": "331",
+      "title": "深科技:关于调整2022年股票期权激励计划首次授予及预留授予的行权价格的公告",
+      "title_ch": "深科技:关于调整2022年股票期权激励计划首次授予及预留授予的行权价格的公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 214,
+  "last_query_fetched": 214
+}

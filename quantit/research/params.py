@@ -72,8 +72,8 @@ def hk_primary(path: str | Path | None = None) -> str:
 
 def cn_primary(path: str | Path | None = None) -> str:
     data = load_active_params(path)
-    value = data.get("cn_primary") or "cn_etf_rotation"
-    return str(value)
+    value = data.get("cn_primary")
+    return "cn_quality_book" if not value or value == "cn_etf_rotation" else str(value)
 
 
 def write_active_params(payload: dict[str, Any], path: str | Path | None = None) -> Path:

@@ -1,0 +1,5971 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610231830839473",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-23 16:05:33:319",
+      "eiTime": "2026-10-23 16:06:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-24 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2026年第三季度业绩说明会的公告",
+      "title_ch": "首创环保:首创环保关于召开2026年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609301830043319",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-30 16:23:00:680",
+      "eiTime": "2026-09-30 16:22:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-30 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2026年9月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2026年9月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609011828873286",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-01 15:33:51:874",
+      "eiTime": "2026-09-01 15:33:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-01 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2026年8月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2026年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608301828734438",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-30 15:32:02:349",
+      "eiTime": "2026-08-30 15:33:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "首创环保:首创环保关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608301828733874",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-30 15:31:56:444",
+      "eiTime": "2026-08-30 15:36:30:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600008%26fn%3D%E9%A6%96%E5%88%9B%E7%8E%AF%E4%BF%9D%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600008%26fn%3D%E9%A6%96%E5%88%9B%E7%8E%AF%E4%BF%9D%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2026年半年度报告",
+      "title_ch": "首创环保:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608301828734157",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-30 15:31:27:379",
+      "eiTime": "2026-08-30 15:32:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2026年半年度报告摘要",
+      "title_ch": "首创环保:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608201828219535",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "2026-08-20 21:41:53:289",
+      "eiTime": "2026-08-20 21:42:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-21 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于对外投资河南省新乡市延津县垃圾焚烧供热供汽项目的公告",
+      "title_ch": "首创环保:首创环保关于对外投资河南省新乡市延津县垃圾焚烧供热供汽项目的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608201828219536",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-08-20 21:41:42:374",
+      "eiTime": "2026-08-20 21:42:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-21 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于公司董事、高级管理人员离任的公告",
+      "title_ch": "首创环保:首创环保关于公司董事、高级管理人员离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607301827489473",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-07-30 16:27:32:326",
+      "eiTime": "2026-07-30 16:28:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2026年度第五次临时会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2026年度第五次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607171827056019",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-07-17 16:19:30:617",
+      "eiTime": "2026-07-17 16:19:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于银行间债务融资工具(DFI)注册申请获准的公告",
+      "title_ch": "首创环保:首创环保关于银行间债务融资工具(DFI)注册申请获准的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606301826592034",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-30 17:19:27:296",
+      "eiTime": "2026-06-30 17:20:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-01 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2026年第三次临时股东会决议公告",
+      "title_ch": "首创环保:首创环保2026年第三次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606301826592031",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-30 17:19:19:304",
+      "eiTime": "2026-06-30 17:19:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-01 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2026年第三次临时股东会的法律意见书",
+      "title_ch": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2026年第三次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606221823737071",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-06-22 16:14:35:497",
+      "eiTime": "2026-06-22 16:18:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-23 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2026年第三次临时股东会会议资料",
+      "title_ch": "首创环保:首创环保2026年第三次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606121823506667",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-06-12 15:38:17:298",
+      "eiTime": "2026-06-12 15:39:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-13 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2026年第三次临时股东会的通知",
+      "title_ch": "首创环保:首创环保关于召开2026年第三次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606101823422061",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-06-10 16:19:16:298",
+      "eiTime": "2026-06-10 16:20:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年年度权益分派实施公告",
+      "title_ch": "首创环保:首创环保2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606091823391117",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-09 16:23:55:438",
+      "eiTime": "2026-06-09 16:24:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-10 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2026年度第四次临时会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2026年度第四次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823022055",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-29 18:08:24:935",
+      "eiTime": "2026-05-29 18:09:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2025年年度股东会的法律意见书",
+      "title_ch": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2025年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823022053",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-29 18:08:24:413",
+      "eiTime": "2026-05-29 18:09:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年年度股东会决议公告",
+      "title_ch": "首创环保:首创环保2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822649405",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-05-21 18:06:23:294",
+      "eiTime": "2026-05-21 18:06:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年年度股东会会议资料",
+      "title_ch": "首创环保:首创环保2025年年度股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822648018",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-05-21 17:37:20:674",
+      "eiTime": "2026-05-21 17:38:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司董事、高级管理人员薪酬管理制度",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司董事、高级管理人员薪酬管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822648015",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006002",
+          "column_name": "获得补贴（资助）"
+        }
+      ],
+      "display_time": "2026-05-21 17:37:13:425",
+      "eiTime": "2026-05-21 17:38:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于为控股子公司提供财务资助的公告",
+      "title_ch": "首创环保:首创环保关于为控股子公司提供财务资助的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822648017",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-05-21 17:37:13:418",
+      "eiTime": "2026-05-21 17:38:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司董事、高级管理人员离职管理制度",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司董事、高级管理人员离职管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822648014",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006004",
+          "column_name": "重大合同"
+        },
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "2026-05-21 17:37:13:414",
+      "eiTime": "2026-05-21 17:37:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于对外投资暨签署安徽省铜陵市义安区区域城乡供水能力提升EPCO项目合同的公告",
+      "title_ch": "首创环保:首创环保关于对外投资暨签署安徽省铜陵市义安区区域城乡供水能力提升EPCO项目合同的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822648016",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-21 17:37:13:211",
+      "eiTime": "2026-05-21 17:38:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2026年度第三次临时会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2026年度第三次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605081822072326",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-05-08 16:47:21:540",
+      "eiTime": "2026-05-08 16:48:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-09 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2025年年度股东会的通知",
+      "title_ch": "首创环保:首创环保关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821844636",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-04-30 17:27:46:567",
+      "eiTime": "2026-04-30 17:27:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2026年4月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2026年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821753630",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-29 17:52:59:423",
+      "eiTime": "2026-04-29 17:53:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2026年第一季度报告",
+      "title_ch": "首创环保:首创环保2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821753575",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-04-29 17:52:50:673",
+      "eiTime": "2026-04-29 17:53:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于公司总会计师、副总经理变动的公告",
+      "title_ch": "首创环保:首创环保关于公司总会计师、副总经理变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821753576",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-29 17:52:50:548",
+      "eiTime": "2026-04-29 17:53:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2026年度第二次会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2026年度第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604131821154517",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-13 17:22:49:355",
+      "eiTime": "2026-04-13 17:23:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-14 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2025年度业绩说明会的公告",
+      "title_ch": "首创环保:首创环保关于召开2025年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124022",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:43:464",
+      "eiTime": "2026-04-10 19:33:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2026年度第一次会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2026年度第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124011",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:43:432",
+      "eiTime": "2026-04-10 19:32:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年年度报告摘要",
+      "title_ch": "首创环保:首创环保2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124019",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:43:463",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2025年度独立董事述职报告(王涌)",
+      "title_ch": "首创环保:2025年度独立董事述职报告(王涌)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124044",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:43:355",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于2025年度“提质增效重回报”行动方案的评估报告暨2026年度“提质增效重回报”行动方案的公告",
+      "title_ch": "首创环保:首创环保关于2025年度“提质增效重回报”行动方案的评估报告暨2026年度“提质增效重回报”行动方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124014",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:33:405",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于2025年度利润分配预案的公告",
+      "title_ch": "首创环保:首创环保关于2025年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124033",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:33:384",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:关于2025年度会计师事务所的履职情况评估报告",
+      "title_ch": "首创环保:关于2025年度会计师事务所的履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124017",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:33:384",
+      "eiTime": "2026-04-10 19:36:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:关于北京首创生态环保集团股份有限公司2025年非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_ch": "首创环保:关于北京首创生态环保集团股份有限公司2025年非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124042",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:33:322",
+      "eiTime": "2026-04-10 19:32:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:董事会审计委员会对会计师事务所履行监督职责情况的报告",
+      "title_ch": "首创环保:董事会审计委员会对会计师事务所履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124004",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:533",
+      "eiTime": "2026-04-10 19:32:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年度内部控制评价报告",
+      "title_ch": "首创环保:首创环保2025年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124005",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:439",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于会计政策变更的公告",
+      "title_ch": "首创环保:首创环保关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821123988",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:668",
+      "eiTime": "2026-04-10 19:36:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年度审计报告",
+      "title_ch": "首创环保:首创环保2025年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124003",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:438",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于续聘会计师事务所的公告",
+      "title_ch": "首创环保:首创环保关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821123989",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:425",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于公司董事、高级管理人员2025年薪酬情况及2026年薪酬方案的公告",
+      "title_ch": "首创环保:首创环保关于公司董事、高级管理人员2025年薪酬情况及2026年薪酬方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124001",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:482",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:董事会对独立董事独立性自查情况的专项报告",
+      "title_ch": "首创环保:董事会对独立董事独立性自查情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821123991",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:478",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2025年度独立董事述职报告(李艺)",
+      "title_ch": "首创环保:2025年度独立董事述职报告(李艺)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821123994",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:410",
+      "eiTime": "2026-04-10 19:33:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025可持续发展报告",
+      "title_ch": "首创环保:首创环保2025可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124002",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:438",
+      "eiTime": "2026-04-10 19:32:52:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600008%26fn%3D%E9%A6%96%E5%88%9B%E7%8E%AF%E4%BF%9D%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600008%26fn%3D%E9%A6%96%E5%88%9B%E7%8E%AF%E4%BF%9D%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年年度报告",
+      "title_ch": "首创环保:首创环保2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821123993",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:439",
+      "eiTime": "2026-04-10 19:32:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年度可持续发展报告摘要",
+      "title_ch": "首创环保:首创环保2025年度可持续发展报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821123990",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:437",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2025年度独立董事述职报告(王巍)",
+      "title_ch": "首创环保:2025年度独立董事述职报告(王巍)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821124000",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:439",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于为子公司提供2026年非融资性保函额度的公告",
+      "title_ch": "首创环保:首创环保关于为子公司提供2026年非融资性保函额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821123992",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:437",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2025年度独立董事述职报告(刘俊勇)",
+      "title_ch": "首创环保:2025年度独立董事述职报告(刘俊勇)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821123995",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:426",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于计提资产减值准备的公告",
+      "title_ch": "首创环保:首创环保关于计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821123997",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:426",
+      "eiTime": "2026-04-10 19:36:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年度内部控制审计报告",
+      "title_ch": "首创环保:首创环保2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604101821123996",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-10 19:32:27:409",
+      "eiTime": "2026-04-10 19:33:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-11 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2025年度董事会审计委员会履职情况报告",
+      "title_ch": "首创环保:2025年度董事会审计委员会履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604091821092734",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-04-09 17:53:53:290",
+      "eiTime": "2026-04-09 17:54:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-10 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2026年第二次临时股东会的法律意见书",
+      "title_ch": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2026年第二次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604091821092732",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-04-09 17:53:50:628",
+      "eiTime": "2026-04-09 17:54:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-10 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2026年第二次临时股东会决议公告",
+      "title_ch": "首创环保:首创环保2026年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604011820950990",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-04-01 16:45:00:948",
+      "eiTime": "2026-04-01 16:45:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-02 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2026年第二次临时股东会会议资料",
+      "title_ch": "首创环保:首创环保2026年第二次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603311820915113",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-03-31 16:35:04:500",
+      "eiTime": "2026-03-31 16:34:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-31 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2026年3月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2026年3月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603241820719237",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-03-24 15:42:54:385",
+      "eiTime": "2026-03-24 15:43:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-25 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2026年第二次临时股东会的通知",
+      "title_ch": "首创环保:首创环保关于召开2026年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603021820182742",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-03-02 15:33:45:517",
+      "eiTime": "2026-03-02 15:32:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-02 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2026年2月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2026年2月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602051819791305",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-02-05 17:37:26:464",
+      "eiTime": "2026-02-05 17:38:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-06 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2026年度第一次临时会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2026年度第一次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602051819791301",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-02-05 17:37:26:463",
+      "eiTime": "2026-02-05 17:38:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-06 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2026年第一次临时股东会召开之法律意见书",
+      "title_ch": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2026年第一次临时股东会召开之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602051819791299",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-02-05 17:37:17:298",
+      "eiTime": "2026-02-05 17:38:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-06 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2026年第一次临时股东会决议公告",
+      "title_ch": "首创环保:首创环保2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602051819791297",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-02-05 17:37:17:263",
+      "eiTime": "2026-02-05 17:38:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-06 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于注册发行银行间债务融资工具(DFI)的公告",
+      "title_ch": "首创环保:首创环保关于注册发行银行间债务融资工具(DFI)的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601301818587689",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-01-30 18:08:42:651",
+      "eiTime": "2026-01-30 18:08:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-30 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2026年1月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2026年1月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601281818504234",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-01-28 16:05:14:326",
+      "eiTime": "2026-01-28 16:06:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-29 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2026年第一次临时股东会会议资料",
+      "title_ch": "首创环保:首创环保2026年第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601231818338740",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-01-23 20:05:20:584",
+      "eiTime": "2026-01-23 20:06:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-24 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于开展公募REITs新购入不动产项目申报工作的进展公告",
+      "title_ch": "首创环保:首创环保关于开展公募REITs新购入不动产项目申报工作的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601201818155982",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-01-20 17:02:48:489",
+      "eiTime": "2026-01-20 17:03:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-21 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2026年第一次临时股东会的通知",
+      "title_ch": "首创环保:首创环保关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601041814691815",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-01-04 15:31:27:788",
+      "eiTime": "2026-01-04 15:32:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-05 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年半年度权益分派实施公告",
+      "title_ch": "首创环保:首创环保2025年半年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512311812000699",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-12-31 15:51:57:598",
+      "eiTime": "2025-12-31 15:51:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2025年12月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2025年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512251807960609",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006006",
+          "column_name": "借贷"
+        }
+      ],
+      "display_time": "2025-12-25 18:09:32:396",
+      "eiTime": "2025-12-25 18:10:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-26 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于2026年向金融机构申请综合授信额度的公告",
+      "title_ch": "首创环保:首创环保关于2026年向金融机构申请综合授信额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512251807960612",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-25 18:09:32:399",
+      "eiTime": "2025-12-25 18:10:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-26 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年第五次临时股东会决议公告",
+      "title_ch": "首创环保:首创环保2025年第五次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512251807960611",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-25 18:09:32:370",
+      "eiTime": "2025-12-25 18:09:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-26 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2025年第五次临时股东会召开之法律意见书",
+      "title_ch": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2025年第五次临时股东会召开之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512251807960613",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "2025-12-25 18:09:32:389",
+      "eiTime": "2025-12-25 18:10:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-26 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于投资长垣市城市供水特许经营项目的公告",
+      "title_ch": "首创环保:首创环保关于投资长垣市城市供水特许经营项目的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512251807960610",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2025-12-25 18:09:32:369",
+      "eiTime": "2025-12-25 18:10:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-26 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于为控股子公司提供担保的公告",
+      "title_ch": "首创环保:首创环保关于为控股子公司提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512251807960608",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-25 18:09:32:369",
+      "eiTime": "2025-12-25 18:10:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-26 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于公司董事长、副董事长、董事、总经理及法定代表人变动的公告",
+      "title_ch": "首创环保:首创环保关于公司董事长、副董事长、董事、总经理及法定代表人变动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512251807960568",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-25 18:09:22:346",
+      "eiTime": "2025-12-25 18:10:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-26 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司关联交易管理办法",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司关联交易管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512251807960566",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-25 18:09:22:345",
+      "eiTime": "2025-12-25 18:10:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-26 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2025年度第十一次临时会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2025年度第十一次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512251807960567",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-12-25 18:09:22:346",
+      "eiTime": "2025-12-25 18:10:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-26 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司内部审计管理办法",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司内部审计管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512171802387149",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-17 16:17:02:311",
+      "eiTime": "2025-12-17 16:17:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于选举职工代表董事的公告",
+      "title_ch": "首创环保:首创环保关于选举职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512171802385997",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-12-17 16:15:03:325",
+      "eiTime": "2025-12-17 16:15:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年第五次临时股东会会议资料",
+      "title_ch": "首创环保:首创环保2025年第五次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512091797014697",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-12-09 17:28:47:284",
+      "eiTime": "2025-12-09 17:29:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-10 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2025年第五次临时股东会的通知",
+      "title_ch": "首创环保:首创环保关于召开2025年第五次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511281789990977",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-28 16:47:36:585",
+      "eiTime": "2025-11-28 16:47:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-28 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2025年11月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2025年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511271789380526",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006002",
+          "column_name": "获得补贴（资助）"
+        }
+      ],
+      "display_time": "2025-11-27 17:37:04:475",
+      "eiTime": "2025-11-27 17:38:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-28 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于为控股子公司提供财务资助的公告",
+      "title_ch": "首创环保:首创环保关于为控股子公司提供财务资助的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511271789380525",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-11-27 17:37:04:462",
+      "eiTime": "2025-11-27 17:38:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-28 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2025年度第十次临时会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2025年度第十次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201785005633",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-11-20 18:25:09:292",
+      "eiTime": "2025-11-20 18:26:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2025年第四次临时股东会召开之法律意见书",
+      "title_ch": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2025年第四次临时股东会召开之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201785005632",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-11-20 18:25:09:291",
+      "eiTime": "2025-11-20 18:26:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年第四次临时股东会决议公告",
+      "title_ch": "首创环保:首创环保2025年第四次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511171783043919",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-17 15:34:01:670",
+      "eiTime": "2025-11-17 15:35:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2025年第三季度业绩说明会的公告",
+      "title_ch": "首创环保:首创环保关于召开2025年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511121779987412",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-11-12 17:40:10:691",
+      "eiTime": "2025-11-12 17:40:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-13 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年第四次临时股东会会议资料",
+      "title_ch": "首创环保:首创环保2025年第四次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511031774373901",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-03 15:32:30:513",
+      "eiTime": "2025-11-03 15:32:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-03 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2025年10月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2025年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771966395",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006002",
+          "column_name": "获得补贴（资助）"
+        }
+      ],
+      "display_time": "2025-10-30 17:54:36:374",
+      "eiTime": "2025-10-30 17:55:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于为控股子公司提供财务资助的公告",
+      "title_ch": "首创环保:首创环保关于为控股子公司提供财务资助的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771966397",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-30 17:54:36:075",
+      "eiTime": "2025-10-30 17:55:11:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600008%26fn%3D%E9%A6%96%E5%88%9B%E7%8E%AF%E4%BF%9D%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600008%26fn%3D%E9%A6%96%E5%88%9B%E7%8E%AF%E4%BF%9D%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年第三季度报告",
+      "title_ch": "首创环保:首创环保2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771966386",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-10-30 17:54:36:021",
+      "eiTime": "2025-10-30 17:55:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2025年第四次临时股东会的通知",
+      "title_ch": "首创环保:首创环保关于召开2025年第四次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771966387",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 17:54:35:937",
+      "eiTime": "2025-10-30 17:55:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司董事、高级管理人员所持本公司股份及其变动管理办法",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司董事、高级管理人员所持本公司股份及其变动管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771966388",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-30 17:54:35:896",
+      "eiTime": "2025-10-30 17:55:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2025年度第四次会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2025年度第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771966390",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 17:54:35:820",
+      "eiTime": "2025-10-30 17:55:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司募集资金管理办法",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司募集资金管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771966403",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-30 17:54:35:820",
+      "eiTime": "2025-10-30 17:55:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司内幕信息知情人登记管理制度",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司内幕信息知情人登记管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771966400",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006002",
+          "column_name": "获得补贴（资助）"
+        }
+      ],
+      "display_time": "2025-10-30 17:54:35:795",
+      "eiTime": "2025-10-30 17:55:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于为控股子公司提供财务资助的公告",
+      "title_ch": "首创环保:首创环保关于为控股子公司提供财务资助的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509301753434117",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-09-30 16:16:24:445",
+      "eiTime": "2025-09-30 16:15:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2025年9月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2025年9月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752891870",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-29 19:26:34:343",
+      "eiTime": "2025-09-29 19:27:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2025年度第九次临时会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2025年度第九次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752891871",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-29 19:26:34:552",
+      "eiTime": "2025-09-29 19:27:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于公司高级管理人员离任的公告",
+      "title_ch": "首创环保:首创环保关于公司高级管理人员离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509291752891869",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-09-29 19:26:34:343",
+      "eiTime": "2025-09-29 19:27:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于2025年中期利润分配预案的公告",
+      "title_ch": "首创环保:首创环保关于2025年中期利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509091740741808",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-09 16:16:21:291",
+      "eiTime": "2025-09-09 16:17:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-10 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "首创环保:首创环保关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736477607",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-29 17:24:20:705",
+      "eiTime": "2025-08-29 17:24:48:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600008%26fn%3D%E9%A6%96%E5%88%9B%E7%8E%AF%E4%BF%9D%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600008%26fn%3D%E9%A6%96%E5%88%9B%E7%8E%AF%E4%BF%9D%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年半年度报告",
+      "title_ch": "首创环保:首创环保2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736477604",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-29 17:24:20:680",
+      "eiTime": "2025-08-29 17:25:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于2025年度“提质增效重回报”行动方案的半年度评估报告",
+      "title_ch": "首创环保:首创环保关于2025年度“提质增效重回报”行动方案的半年度评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736477603",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-29 17:24:20:627",
+      "eiTime": "2025-08-29 17:24:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年半年度报告摘要",
+      "title_ch": "首创环保:首创环保2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736477609",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "2025-08-29 17:24:20:630",
+      "eiTime": "2025-08-29 17:25:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于山西省太原市城南污水处理厂水质提升BOT项目的进展公告",
+      "title_ch": "首创环保:首创环保关于山西省太原市城南污水处理厂水质提升BOT项目的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736477608",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-29 17:24:20:629",
+      "eiTime": "2025-08-29 17:25:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2025年度第三次会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2025年度第三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736477610",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-08-29 17:24:20:630",
+      "eiTime": "2025-08-29 17:25:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:关于变更公司证券事务代表的公告",
+      "title_ch": "首创环保:关于变更公司证券事务代表的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736477606",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "2025-08-29 17:24:20:626",
+      "eiTime": "2025-08-29 17:25:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于广东省茂名市水东湾城区引罗供水工程PPP项目协商提前终止的公告",
+      "title_ch": "首创环保:首创环保关于广东省茂名市水东湾城区引罗供水工程PPP项目协商提前终止的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736458154",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050005",
+          "column_name": "其他投资者关系"
+        }
+      ],
+      "display_time": "2025-08-29 16:33:12:721",
+      "eiTime": "2025-08-29 16:32:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:2025年8月投资者调研报告",
+      "title_ch": "首创环保:2025年8月投资者调研报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736032917",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-08-28 17:29:27:396",
+      "eiTime": "2025-08-28 17:30:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年第三次临时股东会决议公告",
+      "title_ch": "首创环保:首创环保2025年第三次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736032914",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-08-28 17:29:27:396",
+      "eiTime": "2025-08-28 17:30:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2025年第三次临时股东会召开之法律意见书",
+      "title_ch": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2025年第三次临时股东会召开之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508201731075050",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-08-20 16:05:46:362",
+      "eiTime": "2025-08-20 16:06:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-21 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年第三次临时股东会会议资料",
+      "title_ch": "首创环保:首创环保2025年第三次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508121726184018",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-12 17:28:02:398",
+      "eiTime": "2025-08-12 17:28:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-13 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2025年第三次临时股东会的通知",
+      "title_ch": "首创环保:首创环保关于召开2025年第三次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507311718966361",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-07-31 15:54:45:652",
+      "eiTime": "2025-07-31 15:54:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-31 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2025年7月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2025年7月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710640181",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-07-17 17:48:00:923",
+      "eiTime": "2025-07-17 17:48:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司董事会秘书工作办法",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司董事会秘书工作办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710640189",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-07-17 17:48:00:727",
+      "eiTime": "2025-07-17 17:48:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司董事会薪酬与考核委员会实施细则",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司董事会薪酬与考核委员会实施细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710640182",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-07-17 17:48:00:957",
+      "eiTime": "2025-07-17 17:48:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2025年度第七次临时会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2025年度第七次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710640192",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-07-17 17:48:00:957",
+      "eiTime": "2025-07-17 17:48:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司股东会议事规则",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司股东会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710640187",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-07-17 17:48:00:956",
+      "eiTime": "2025-07-17 17:48:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2025年第二次临时股东会召开之法律意见书",
+      "title_ch": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2025年第二次临时股东会召开之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710640183",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-07-17 17:48:00:786",
+      "eiTime": "2025-07-17 17:49:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司董事会议事规则",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司董事会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710640184",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-07-17 17:48:00:736",
+      "eiTime": "2025-07-17 17:48:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司公司章程(2025年7月)",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司公司章程(2025年7月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710640186",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-07-17 17:48:00:728",
+      "eiTime": "2025-07-17 17:48:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司董事会提名委员会实施细则",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司董事会提名委员会实施细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710640191",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-07-17 17:48:00:736",
+      "eiTime": "2025-07-17 17:48:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司董事会审计委员会实施细则",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司董事会审计委员会实施细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710640180",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-07-17 17:48:00:735",
+      "eiTime": "2025-07-17 17:48:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创生态环保集团股份有限公司独立董事工作细则",
+      "title_ch": "首创环保:北京首创生态环保集团股份有限公司独立董事工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710640190",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-07-17 17:48:00:772",
+      "eiTime": "2025-07-17 17:48:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年第二次临时股东会决议公告",
+      "title_ch": "首创环保:首创环保2025年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507171710640185",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-07-17 17:48:00:736",
+      "eiTime": "2025-07-17 17:48:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于取消监事会并修订《公司章程》及部分治理制度的公告",
+      "title_ch": "首创环保:首创环保关于取消监事会并修订《公司章程》及部分治理制度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507091705782583",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-07-09 16:13:58:398",
+      "eiTime": "2025-07-09 16:14:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-10 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年第二次临时股东会会议资料",
+      "title_ch": "首创环保:首创环保2025年第二次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507011701050164",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-07-01 18:03:49:264",
+      "eiTime": "2025-07-01 18:06:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-02 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2025年第二次临时股东会的通知",
+      "title_ch": "首创环保:首创环保关于召开2025年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506301700397045",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-06-30 16:40:36:647",
+      "eiTime": "2025-06-30 16:39:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-30 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2025年6月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2025年6月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506261698022857",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-26 17:42:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-27 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2025年度第五次临时会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2025年度第五次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506061685910724",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-06 16:55:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-07 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2024年年度权益分派实施公告",
+      "title_ch": "首创环保:首创环保2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505301681833040",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-30 16:30:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2025年5月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2025年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681286575",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 18:06:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2024年年度股东会决议公告",
+      "title_ch": "首创环保:首创环保2024年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505291681286573",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-29 18:07:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2024年年度股东会召开之法律意见书",
+      "title_ch": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2024年年度股东会召开之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505211676655399",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-21 18:34:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-22 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2024年年度股东会会议资料",
+      "title_ch": "首创环保:首创环保2024年年度股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505211676651799",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-21 18:23:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-22 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2024年年度股东会补充公告",
+      "title_ch": "首创环保:首创环保2024年年度股东会补充公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504301665109427",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-30 17:45:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2025年4月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2025年4月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664514920",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:54:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届监事会2025年度第二次会议决议公告",
+      "title_ch": "首创环保:首创环保第九届监事会2025年度第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664514921",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:54:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年第一季度报告",
+      "title_ch": "首创环保:首创环保2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664514924",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:54:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2025年度第二次会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2025年度第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664514923",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 17:54:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于投资山东省烟台市八角污水处理厂及配套附属设施建设项目的公告",
+      "title_ch": "首创环保:首创环保关于投资山东省烟台市八角污水处理厂及配套附属设施建设项目的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889942",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:13:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2024年度董事会审计委员会履职情况报告",
+      "title_ch": "首创环保:2024年度董事会审计委员会履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889929",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2024年度内部控制评价报告",
+      "title_ch": "首创环保:首创环保2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889936",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2024年度业绩说明会的公告",
+      "title_ch": "首创环保:首创环保关于召开2024年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889928",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于2024年度会计师事务所履职情况评估报告",
+      "title_ch": "首创环保:首创环保关于2024年度会计师事务所履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889926",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:16:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:关于北京首创生态环保集团股份有限公司非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_ch": "首创环保:关于北京首创生态环保集团股份有限公司非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889925",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2024年年度股东会的通知",
+      "title_ch": "首创环保:首创环保关于召开2024年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889934",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2024年年度报告摘要",
+      "title_ch": "首创环保:首创环保2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889919",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:16:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:内控审计报告",
+      "title_ch": "首创环保:内控审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889931",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:13:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保集团2024可持续发展报告",
+      "title_ch": "首创环保:首创环保集团2024可持续发展报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889923",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:13:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于计提资产减值准备的公告",
+      "title_ch": "首创环保:首创环保关于计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889944",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2024年度独立董事述职报告(刘俊勇)",
+      "title_ch": "首创环保:2024年度独立董事述职报告(刘俊勇)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889916",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于2024年度利润分配预案的公告",
+      "title_ch": "首创环保:首创环保关于2024年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889917",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2024年度独立董事述职报告(刘俏—已离任)",
+      "title_ch": "首创环保:2024年度独立董事述职报告(刘俏—已离任)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889918",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:13:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届监事会2025年度第一次会议决议公告",
+      "title_ch": "首创环保:首创环保第九届监事会2025年度第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889939",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:13:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2024年度独立董事述职报告(车丕照—已离任)",
+      "title_ch": "首创环保:2024年度独立董事述职报告(车丕照—已离任)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889943",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:13:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:审计报告",
+      "title_ch": "首创环保:审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889920",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于会计政策变更的公告",
+      "title_ch": "首创环保:首创环保关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889932",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2024年度独立董事述职报告(李艺)",
+      "title_ch": "首创环保:2024年度独立董事述职报告(李艺)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889924",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2024年度独立董事述职报告(王巍)",
+      "title_ch": "首创环保:2024年度独立董事述职报告(王巍)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889933",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于为子公司提供2025年非融资性保函额度的公告",
+      "title_ch": "首创环保:首创环保关于为子公司提供2025年非融资性保函额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889922",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:13:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2024年度独立董事述职报告(孟焰—已离任)",
+      "title_ch": "首创环保:2024年度独立董事述职报告(孟焰—已离任)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889937",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006018",
+          "column_name": "自查报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:董事会对独立董事独立性自查情况的专项报告",
+      "title_ch": "首创环保:董事会对独立董事独立性自查情况的专项报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889927",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:13:11:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600008%26fn%3D%E9%A6%96%E5%88%9B%E7%8E%AF%E4%BF%9D%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600008%26fn%3D%E9%A6%96%E5%88%9B%E7%8E%AF%E4%BF%9D%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2024年年度报告",
+      "title_ch": "首创环保:首创环保2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889930",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于续聘会计师事务所的公告",
+      "title_ch": "首创环保:首创环保关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889935",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:董事会审计委员会对会计师事务所履行监督职责情况的报告",
+      "title_ch": "首创环保:董事会审计委员会对会计师事务所履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889938",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2024年度独立董事述职报告(王涌)",
+      "title_ch": "首创环保:2024年度独立董事述职报告(王涌)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889921",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2025年度第一次会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2025年度第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889941",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于开展2025年度“提质增效重回报”行动方案的公告",
+      "title_ch": "首创环保:首创环保关于开展2025年度“提质增效重回报”行动方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654889940",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 20:12:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:2024年度独立董事述职报告(徐祖信—已离任)",
+      "title_ch": "首创环保:2024年度独立董事述职报告(徐祖信—已离任)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503311649623849",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-31 17:35:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-31 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2025年3月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2025年3月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503031644005780",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-03 17:57:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-03 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2025年2月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2025年2月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502251643482991",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-25 17:22:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-26 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2025年第一次临时股东会召开之法律意见书",
+      "title_ch": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2025年第一次临时股东会召开之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502251643482990",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-25 17:22:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-26 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年第一次临时股东会决议公告",
+      "title_ch": "首创环保:首创环保2025年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502171643167412",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-17 16:32:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-18 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2025年第一次临时股东会会议资料",
+      "title_ch": "首创环保:首创环保2025年第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501241642522087",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-24 17:00:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-24 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2025年1月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2025年1月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501231642487681",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-23 17:43:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-24 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于向专业投资者公开发行公司债券获中国证监会同意注册批复的公告",
+      "title_ch": "首创环保:首创环保关于向专业投资者公开发行公司债券获中国证监会同意注册批复的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501231642487682",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-23 17:43:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-24 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2025年第一次临时股东会的通知",
+      "title_ch": "首创环保:首创环保关于召开2025年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501221642451401",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-22 16:59:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-23 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2024年年度业绩预增公告",
+      "title_ch": "首创环保:首创环保2024年年度业绩预增公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412311641489435",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-31 15:58:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2024年12月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2024年12月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412301641473113",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-30 17:22:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于为子公司发行债券提供担保的公告",
+      "title_ch": "首创环保:首创环保关于为子公司发行债券提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412301641473116",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006006",
+          "column_name": "借贷"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-30 17:22:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于2025年向金融机构申请综合授信额度的公告",
+      "title_ch": "首创环保:首创环保关于2025年向金融机构申请综合授信额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412301641473117",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-30 17:22:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2024年度第九次临时会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2024年度第九次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412261641436504",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-26 16:58:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-27 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于北京首创环境投资有限公司为其子公司提供担保额度的进展公告",
+      "title_ch": "首创环保:首创环保关于北京首创环境投资有限公司为其子公司提供担保额度的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412021641135940",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-02 15:34:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-02 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2024年11月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2024年11月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411281641109758",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-28 21:16:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-29 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京首创城市发展集团有限公司拟转让其持有的北京新大都实业有限公司100%股权所涉及的股东全部权益价值资产评估报告摘要",
+      "title_ch": "首创环保:北京首创城市发展集团有限公司拟转让其持有的北京新大都实业有限公司100%股权所涉及的股东全部权益价值资产评估报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411281641106154",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-28 18:00:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-29 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届监事会2024年度第二次临时会议决议公告",
+      "title_ch": "首创环保:首创环保第九届监事会2024年度第二次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411281641106153",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-28 18:00:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-29 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2024年度第七次临时会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2024年度第七次临时会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411281641106155",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-28 17:59:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-29 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于收购北京新大都实业有限公司100%股权暨关联交易的公告",
+      "title_ch": "首创环保:首创环保关于收购北京新大都实业有限公司100%股权暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411141640886846",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-14 17:52:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-15 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2024年第四次临时股东会决议公告",
+      "title_ch": "首创环保:首创环保2024年第四次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411141640886847",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-14 17:52:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-15 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2024年第四次临时股东会召开之法律意见书",
+      "title_ch": "首创环保:北京天达共和律师事务所关于北京首创生态环保集团股份有限公司2024年第四次临时股东会召开之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411051640724013",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-05 17:03:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-06 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2024年第四次临时股东会会议资料",
+      "title_ch": "首创环保:首创环保2024年第四次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410311640643295",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-31 17:10:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "311",
+      "title": "首创环保:投资者关系活动记录表(2024年10月)",
+      "title_ch": "首创环保:投资者关系活动记录表(2024年10月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640573791",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保2024年第三季度报告",
+      "title_ch": "首创环保:首创环保2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640573792",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:33:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届监事会2024年度第四次会议决议公告",
+      "title_ch": "首创环保:首创环保第九届监事会2024年度第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640573789",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:33:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保第九届董事会2024年度第四次会议决议公告",
+      "title_ch": "首创环保:首创环保第九届董事会2024年度第四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640573790",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:33:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "首创环保:首创环保关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640573793",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:33:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于召开2024年第四次临时股东会的通知",
+      "title_ch": "首创环保:首创环保关于召开2024年第四次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640573794",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:32:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于公开发行公司债券预案公告",
+      "title_ch": "首创环保:首创环保关于公开发行公司债券预案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640573795",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "17570359418581",
+          "market_code": "1",
+          "short_name": "首创环保",
+          "stock_code": "600008"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 18:33:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "首创环保:首创环保关于计提资产减值准备的公告",
+      "title_ch": "首创环保:首创环保关于计提资产减值准备的公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 202,
+  "last_query_fetched": 202
+}

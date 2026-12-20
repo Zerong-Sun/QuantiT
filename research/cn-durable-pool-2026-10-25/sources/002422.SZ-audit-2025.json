@@ -1,0 +1,51 @@
+{
+  "data": {
+    "art_code": "AN202604021820990560",
+    "attach_list": [
+      {
+        "attach_size": 593,
+        "attach_type": "0",
+        "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604021820990560_1.pdf?1775165295000.pdf",
+        "seq": 1
+      }
+    ],
+    "attach_list_ch": [
+      {
+        "attach_size": 593,
+        "attach_type": "0",
+        "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604021820990560_1.pdf?1775165295000.pdf",
+        "seq": 1
+      }
+    ],
+    "attach_list_en": [],
+    "attach_size": "593",
+    "attach_type": "0",
+    "attach_url": "https://pdf.dfcfw.com/pdf/H2_AN202604021820990560_1.pdf?1775165295000.pdf",
+    "attach_url_web": "https://pdf.dfcfw.com/pdf/H2_AN202604021820990560_1.pdf?1775165295000.pdf",
+    "eitime": "2026-04-02 20:54:52",
+    "extend": {},
+    "is_ai_summary": 0,
+    "is_rich": 0,
+    "is_rich2": 0,
+    "language": "0",
+    "notice_content": "\n          证券代码：002422                证券简称：科伦药业                公告编号：2026-018\n\n    四川科伦药业股份有限公司 2025 年年度报告摘要\n\n一、重要提示\n本年度报告摘要来自年度报告全文，为全面了解本公司的经营成果、财务状况及未来发展规划，投资者应当到证监会指\n定媒体仔细阅读年度报告全文。\n所有董事均已出席了审议本报告的董事会会议。\n非标准审计意见提示\n□适用 不适用\n董事会审议的报告期利润分配预案或公积金转增股本预案\n适用 □不适用\n是否以公积金转增股本\n□是 否\n……\n",
+    "notice_date": "2026-04-03 00:00:00",
+    "notice_title": "科伦药业:2025年年度报告摘要",
+    "page_size": 1,
+    "page_size_ch": 0,
+    "page_size_cht": 0,
+    "page_size_en": 0,
+    "security": [
+      {
+        "market_uni": "0",
+        "short_name": "科伦药业",
+        "short_name_ch": "科伦药业",
+        "short_name_cht": "科倫藥業",
+        "short_name_en": "KELUN PHARMA",
+        "stock": "002422"
+      }
+    ],
+    "short_name": "科伦药业"
+  },
+  "success": 1
+}

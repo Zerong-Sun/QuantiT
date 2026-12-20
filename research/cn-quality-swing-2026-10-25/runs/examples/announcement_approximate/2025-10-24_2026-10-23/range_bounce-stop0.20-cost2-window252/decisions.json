@@ -1,0 +1,134 @@
+[
+  {
+    "date": "2026-03-26",
+    "symbol": "000756.SZ",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.2136573801218243,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-03-31",
+    "symbol": "000756.SZ",
+    "action": "exit",
+    "reason": "质量失效",
+    "target": 0.0,
+    "range_position": 0.31794685705619036,
+    "floating_return": 0.041080642616996066,
+    "quality_ok": false,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-05-07",
+    "symbol": "000756.SZ",
+    "action": "add",
+    "reason": "区间低位首笔40%",
+    "target": 0.06,
+    "range_position": 0.1856352125035703,
+    "floating_return": null,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-06-03",
+    "symbol": "000756.SZ",
+    "action": "add",
+    "reason": "实际成交后第2笔加仓",
+    "target": 0.10653207185238742,
+    "range_position": -0.014198905964768967,
+    "floating_return": -0.08445012378982264,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-06-17",
+    "symbol": "000756.SZ",
+    "action": "add",
+    "reason": "实际成交后第3笔加仓",
+    "target": 0.13468487935152906,
+    "range_position": -0.030201164183383963,
+    "floating_return": -0.12856709556444978,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-06-24",
+    "symbol": "000756.SZ",
+    "action": "reduce",
+    "reason": "仓位上限收缩",
+    "target": 0.15,
+    "range_position": 0.36129018710559513,
+    "floating_return": 0.0663858138046407,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-06-30",
+    "symbol": "000756.SZ",
+    "action": "reduce",
+    "reason": "仓位上限收缩",
+    "target": 0.15,
+    "range_position": 0.3580644860234656,
+    "floating_return": 0.0648828407197437,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-07-01",
+    "symbol": "000756.SZ",
+    "action": "reduce",
+    "reason": "仓位上限收缩",
+    "target": 0.15,
+    "range_position": 0.4467742211451565,
+    "floating_return": 0.1062156397566314,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-07-06",
+    "symbol": "000756.SZ",
+    "action": "reduce",
+    "reason": "仓位上限收缩",
+    "target": 0.15,
+    "range_position": 0.4709677569882672,
+    "floating_return": 0.11748818873527433,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-07-14",
+    "symbol": "000756.SZ",
+    "action": "reduce",
+    "reason": "仓位上限收缩",
+    "target": 0.15,
+    "range_position": 0.427419392470668,
+    "floating_return": 0.09527516635673572,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-07-15",
+    "symbol": "000756.SZ",
+    "action": "reduce",
+    "reason": "本轮持股分批兑现第1档",
+    "target": 0.10674476940436796,
+    "range_position": 0.5193548286744886,
+    "floating_return": 0.13803588514166476,
+    "quality_ok": true,
+    "financial_fresh": true
+  },
+  {
+    "date": "2026-09-23",
+    "symbol": "000756.SZ",
+    "action": "exit",
+    "reason": "盈利后回撤退出",
+    "target": 0.0,
+    "range_position": 0.4424413477078048,
+    "floating_return": 0.09002379855357989,
+    "quality_ok": true,
+    "financial_fresh": true
+  }
+]

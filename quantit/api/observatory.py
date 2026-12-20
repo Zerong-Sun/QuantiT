@@ -50,7 +50,7 @@ def attach_observatory_routes(app: FastAPI, worker):
                         headers={"Content-Disposition": f'attachment; filename="{key}-{view}-{years}y.csv"'})
 
     @app.get("/api/v1/observatory/news")
-    def news(region: Literal["ALL", "US", "CN", "GLOBAL"] = "ALL",
+    def news(region: Literal["ALL", "US", "CN", "JP", "EU", "HK", "GLOBAL"] = "ALL",
              tag: str = Query("", max_length=30), q: str = Query("", max_length=100),
              days: int = Query(7)):
         if days not in {0, 7, 30}:
@@ -65,7 +65,8 @@ def attach_observatory_routes(app: FastAPI, worker):
                 continue
             if q and q.casefold() not in article["title"].casefold():
                 continue
-            if cutoff and (not article.get("published_at") or article["published_at"] < cutoff):
+            published = article.get("published_at")
+            if cutoff and (not published or (published < (cutoff[:10] if len(published) == 10 else cutoff))):
                 continue
             results.append(article)
         sources = []
@@ -79,4 +80,4 @@ def attach_observatory_routes(app: FastAPI, worker):
         return {"articles": results[:300], "matched_count": len(results), "sources": sources,
                 "truncated": len(results) > 300,
                 "updated_at": data.get("updated_at"),
-                "note": "公开 RSS 定时抓取，非实时快讯或完整历史档案。风险标签来自标题关键词，不代表已核实的风险判断。"}
+                "note": "公开订阅源与香港金管局接口定时抓取，非实时快讯或完整历史档案。风险标签来自标题关键词，不代表已核实的风险判断。"}

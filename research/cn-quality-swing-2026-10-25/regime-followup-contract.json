@@ -1,0 +1,287 @@
+{
+  "status": "Post-discovery exploratory improvement; not untouched out-of-sample validation",
+  "motivation": "Counterexamples lost money on falling channels; test pausing additions when 60-day mean falls >8% over 60 sessions or 252-day floor falls >10% over 63 sessions.",
+  "risk": "Single-name weighted-cost stop15%; same filled three-tranche ladder; no leverage.",
+  "jobs": [
+    [
+      "examples",
+      "price_only",
+      "control15",
+      "2021-10-24",
+      "2022-10-23",
+      {
+        "regime_guard": false
+      }
+    ],
+    [
+      "examples",
+      "price_only",
+      "guard15",
+      "2021-10-24",
+      "2022-10-23",
+      {
+        "regime_guard": true
+      }
+    ],
+    [
+      "quality",
+      "announcement_approximate",
+      "control15",
+      "2021-10-24",
+      "2022-10-23",
+      {
+        "hybrid": true,
+        "regime_guard": false
+      }
+    ],
+    [
+      "quality",
+      "announcement_approximate",
+      "guard15",
+      "2021-10-24",
+      "2022-10-23",
+      {
+        "hybrid": true,
+        "regime_guard": true
+      }
+    ],
+    [
+      "examples",
+      "price_only",
+      "control15",
+      "2022-10-24",
+      "2023-10-23",
+      {
+        "regime_guard": false
+      }
+    ],
+    [
+      "examples",
+      "price_only",
+      "guard15",
+      "2022-10-24",
+      "2023-10-23",
+      {
+        "regime_guard": true
+      }
+    ],
+    [
+      "quality",
+      "announcement_approximate",
+      "control15",
+      "2022-10-24",
+      "2023-10-23",
+      {
+        "hybrid": true,
+        "regime_guard": false
+      }
+    ],
+    [
+      "quality",
+      "announcement_approximate",
+      "guard15",
+      "2022-10-24",
+      "2023-10-23",
+      {
+        "hybrid": true,
+        "regime_guard": true
+      }
+    ],
+    [
+      "examples",
+      "price_only",
+      "control15",
+      "2023-10-24",
+      "2024-10-23",
+      {
+        "regime_guard": false
+      }
+    ],
+    [
+      "examples",
+      "price_only",
+      "guard15",
+      "2023-10-24",
+      "2024-10-23",
+      {
+        "regime_guard": true
+      }
+    ],
+    [
+      "quality",
+      "announcement_approximate",
+      "control15",
+      "2023-10-24",
+      "2024-10-23",
+      {
+        "hybrid": true,
+        "regime_guard": false
+      }
+    ],
+    [
+      "quality",
+      "announcement_approximate",
+      "guard15",
+      "2023-10-24",
+      "2024-10-23",
+      {
+        "hybrid": true,
+        "regime_guard": true
+      }
+    ],
+    [
+      "examples",
+      "price_only",
+      "control15",
+      "2024-10-24",
+      "2025-10-23",
+      {
+        "regime_guard": false
+      }
+    ],
+    [
+      "examples",
+      "price_only",
+      "guard15",
+      "2024-10-24",
+      "2025-10-23",
+      {
+        "regime_guard": true
+      }
+    ],
+    [
+      "quality",
+      "announcement_approximate",
+      "control15",
+      "2024-10-24",
+      "2025-10-23",
+      {
+        "hybrid": true,
+        "regime_guard": false
+      }
+    ],
+    [
+      "quality",
+      "announcement_approximate",
+      "guard15",
+      "2024-10-24",
+      "2025-10-23",
+      {
+        "hybrid": true,
+        "regime_guard": true
+      }
+    ],
+    [
+      "examples",
+      "price_only",
+      "control15",
+      "2025-10-24",
+      "2026-10-23",
+      {
+        "regime_guard": false
+      }
+    ],
+    [
+      "examples",
+      "price_only",
+      "guard15",
+      "2025-10-24",
+      "2026-10-23",
+      {
+        "regime_guard": true
+      }
+    ],
+    [
+      "quality",
+      "announcement_approximate",
+      "control15",
+      "2025-10-24",
+      "2026-10-23",
+      {
+        "hybrid": true,
+        "regime_guard": false
+      }
+    ],
+    [
+      "quality",
+      "announcement_approximate",
+      "guard15",
+      "2025-10-24",
+      "2026-10-23",
+      {
+        "hybrid": true,
+        "regime_guard": true
+      }
+    ],
+    [
+      "quality",
+      "strict",
+      "control15",
+      "2025-10-24",
+      "2026-10-23",
+      {
+        "hybrid": true,
+        "regime_guard": false
+      }
+    ],
+    [
+      "quality",
+      "strict",
+      "guard15",
+      "2025-10-24",
+      "2026-10-23",
+      {
+        "hybrid": true,
+        "regime_guard": true
+      }
+    ],
+    [
+      "examples",
+      "price_only",
+      "size0.15",
+      "2025-10-24",
+      "2026-10-23",
+      {
+        "max_name_weight": 0.15,
+        "max_sector_weight": 0.5,
+        "max_gross": 0.9
+      }
+    ],
+    [
+      "examples",
+      "announcement_approximate",
+      "size0.15",
+      "2025-10-24",
+      "2026-10-23",
+      {
+        "max_name_weight": 0.15,
+        "max_sector_weight": 0.5,
+        "max_gross": 0.9
+      }
+    ],
+    [
+      "examples",
+      "price_only",
+      "size0.25",
+      "2025-10-24",
+      "2026-10-23",
+      {
+        "max_name_weight": 0.25,
+        "max_sector_weight": 0.5,
+        "max_gross": 0.9
+      }
+    ],
+    [
+      "examples",
+      "announcement_approximate",
+      "size0.25",
+      "2025-10-24",
+      "2026-10-23",
+      {
+        "max_name_weight": 0.25,
+        "max_sector_weight": 0.5,
+        "max_gross": 0.9
+      }
+    ]
+  ]
+}

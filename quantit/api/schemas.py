@@ -194,6 +194,7 @@ class RunnerOut(BaseModel):
     watchlists: dict
     actions: List[RunnerActionOut]
     books: dict = Field(default_factory=dict)
+    paused_strategies: dict[str, str] = Field(default_factory=dict)
     auto_books: List[str] = Field(default_factory=list)
     recovery: dict = Field(default_factory=dict)
 
@@ -215,10 +216,13 @@ class PortfolioPositionOut(BaseModel):
     unrealized_pct: Optional[float] = None
     day_pnl: Optional[float] = None
     weight: float = 0.0
+    mark_day: Optional[str] = None
     mark_source: str = "quote"
 
 
 class PortfolioBookOut(BaseModel):
+    last_buy: Optional[datetime] = None
+    last_sell: Optional[datetime] = None
     market_id: str
     currency: str
     cash: float

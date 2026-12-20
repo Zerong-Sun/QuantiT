@@ -160,7 +160,7 @@ class TestCompositeProvider:
             composite.fetch("510300.SS", "2024-05-01", "2024-06-07")
 
     def test_stale_csv_falls_back_to_yahoo(self) -> None:
-        # The production chain used by CNAdapter and load_cn_theme_scores:
+        # The production chain used by CNAdapter:
         # stale CSV + down AkShare must hand the request to Yahoo, not return
         # the stale slice.
         ak = FakeProvider({}, fail={"510300.SS"})
@@ -316,33 +316,20 @@ regimes:
 class TestCatalogAndSignals:
     def test_catalog_lists_cn(self) -> None:
         entries = list_strategies("cn")
-        assert [e["id"] for e in entries] == ["cn_quality_book", "cn_etf_rotation"]
-        entry = get_strategy("cn_etf_rotation")
-        assert entry is not None
-        assert "cn" in entry["markets"]
-        assert "semis" in (entry.get("universe") or {})
-        assert entry["book_id"] == "cn_etf"
+        assert [e["id"] for e in entries] == ["cn_quality_book"]
+        assert get_strategy("cn_etf_rotation") is None
+        assert not list_strategies("cn_etf")
         quality = get_strategy("cn_quality_book")
         assert quality is not None
         assert "cn" in quality["markets"]
         assert quality["book_id"] == "cn"
         assert "quality" in (quality.get("universe") or {})
 
-    def test_evaluate_member_and_outsider(self) -> None:
-        inside = evaluate_signals("cn", "512480.SS", _ohlcv())
-        assert {s["strategy_id"] for s in inside["signals"]} == {"cn_quality_book", "cn_etf_rotation"}
-        etf = next(s for s in inside["signals"] if s["strategy_id"] == "cn_etf_rotation")
-        assert etf["action"] == "watch"
-        outside = evaluate_signals("cn", "600519.SS", _ohlcv())
-        quality = next(s for s in outside["signals"] if s["strategy_id"] == "cn_quality_book")
-        assert quality["action"] == "watch"
-
-    def test_signal_accepts_unnormalized_ticker(self) -> None:
-        inside = evaluate_signals("cn", "512480.sh", _ohlcv())
-        sig = next(s for s in inside["signals"] if s["strategy_id"] == "cn_etf_rotation")
-        assert sig["action"] == "watch"
-        assert sig["values"]["theme"] == "semis"
-        assert "Semiconductor" in sig["values"]["name"]
+    @pytest.mark.parametrize("symbol", ["512480.SS", "512480.sh"])
+    def test_no_rotation_signal(self, symbol) -> None:
+        inside = evaluate_signals("cn", symbol, _ohlcv())
+        assert [s["strategy_id"] for s in inside["signals"]] == ["cn_quality_book"]
+        assert evaluate_signals("cn_etf", symbol, _ohlcv())["signals"] == []
 
 
 class TestPaperCostsAndRunner:
@@ -406,44 +393,19 @@ class TestPaperCostsAndRunner:
         assert sell.status == "rejected"
         assert "t+1" in (sell.reject_reason or "").lower()
 
-    def test_runner_rebalances_mid_month(self) -> None:
-        frames = {
-            "510300.SS": _ohlcv(n=45, start="2024-05-01", start_price=3.5),
-            "512480.SS": _ohlcv(n=45, start="2024-05-01", start_price=1.0),
-        }
-        broker = self._broker(frames, datetime(2024, 5, 15, 10, 0, 0))
+    @pytest.mark.parametrize("recovery_mode", [False, True])
+    def test_removed_rotation_cannot_run_even_with_force(self, recovery_mode) -> None:
+        frames = {"510300.SS": _ohlcv(n=5, start="2024-06-03", start_price=3.5)}
+        broker = self._broker(frames, datetime(2024, 6, 10, 10, 0, 0))
         broker.ensure_accounts()
-        idx = frames["510300.SS"].index
-        scores = pd.DataFrame(
-            {"semis": [2.0] * len(idx), "ev": [-1.0] * len(idx), "healthcare": [-1.0] * len(idx), "defense": [-1.0] * len(idx)},
-            index=idx,
-        )
-        runner = PaperRunner(broker, us_watch=(), hk_warrants=(), hk_scores=None, cn_scores=scores)
-        actions = runner.tick(markets=("cn_etf",))
-        cn_fills = [a for a in actions if a["market_id"] == "cn_etf" and a["status"] == "filled"]
-        assert cn_fills
-        again = runner.tick(markets=("cn_etf",))
-        assert [a for a in again if a["market_id"] == "cn_etf"] == []
-
-    def test_runner_rebalances_in_lots_of_100(self) -> None:
-        frames = {
-            "510300.SS": _ohlcv(n=45, start="2024-05-01", start_price=3.5),
-            "512480.SS": _ohlcv(n=45, start="2024-05-01", start_price=1.0),
-        }
-        # 2024-05-31 is Friday, last session of May.
-        broker = self._broker(frames, datetime(2024, 5, 31, 15, 0, 0))
-        broker.ensure_accounts()
-        idx = frames["510300.SS"].index
-        scores = pd.DataFrame(
-            {"semis": [2.0] * len(idx), "ev": [-1.0] * len(idx), "healthcare": [-1.0] * len(idx), "defense": [-1.0] * len(idx)},
-            index=idx,
-        )
-        runner = PaperRunner(broker, us_watch=(), hk_warrants=(), hk_scores=None, cn_scores=scores)
-        actions = runner.tick(markets=("cn_etf",))
-        cn_fills = [a for a in actions if a["market_id"] == "cn_etf" and a["status"] == "filled"]
-        assert cn_fills
-        for row in cn_fills:
-            assert row["quantity"] % 100 == 0
-        snap = runner.snapshot()
-        assert "cn_etf" in snap["watchlists"]
-        assert "512480.SS" in snap["watchlists"]["cn_etf"]
+        assert broker.place_order("cn_etf", "510300.SS", "buy", 100).status == "filled"
+        before = broker.get_account("cn_etf").cash
+        runner = PaperRunner(broker, recovery_mode=recovery_mode)
+        for force in (False, True):
+            with pytest.raises(ValueError, match="Retired"):
+                runner.tick(markets=("cn_etf",), force=force)
+        assert "cn_etf" not in runner.snapshot()["watchlists"]
+        assert "cn_etf" not in runner.snapshot()["auto_books"]
+        assert broker.get_account("cn_etf").cash == before
+        assert broker.get_position("cn_etf", "510300.SS").quantity == 100
+        assert len(broker.list_orders("cn_etf")) == 1

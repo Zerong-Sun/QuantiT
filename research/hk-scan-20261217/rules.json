@@ -1,0 +1,6 @@
+{
+ "start":"2026-10-01", "capital":1000000, "slots":5,
+ "priority":["AA","A+","A","B+"], "min_turnover":100000000,
+ "close_location":0.65, "stop":0.04, "take":0.06, "sessions":5,
+ "one_way":0.0025, "borrow":0.03
+}

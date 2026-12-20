@@ -15,6 +15,7 @@ from pathlib import Path
 
 import pandas as pd
 
+from closeloop.data.listing_events import DELISTED
 from closeloop.data.ingest import attach_cap, panel_from_csv_dir, write_qlib_layout
 
 
@@ -32,18 +33,31 @@ def refresh(source: Path, destination: Path, end: str, workers: int = 4) -> dict
 
         path = raw / f"{instrument}.csv"
         try:
+            cutoff = DELISTED.get(instrument)
+            if cutoff and end >= cutoff:
+                prior = old.xs(instrument, level="instrument", axis=1)
+                bars = prior.loc[prior.index < pd.Timestamp(cutoff), ["open","high","low","close","volume"]].dropna()
+                if bars.empty:
+                    raise ValueError("No pre-delisting observations")
+                bars.rename_axis("date").to_csv(path)
+                return {"instrument": instrument, "delisted": cutoff, "rows": len(bars),
+                        "last": str(bars.index.max().date()), "source": "frozen pre-delisting panel"}
             if path.exists():
                 bars = pd.read_csv(path, parse_dates=["date"]).set_index("date")
             else:
                 suffix = ".SS" if instrument.startswith("SH") else ".SZ"
-                bars = yf.Ticker(instrument[2:] + suffix).history(
-                    start=start, end=str((pd.Timestamp(end)+pd.Timedelta(days=1)).date()),
-                    auto_adjust=True, timeout=15,
-                )
-                bars = bars.rename(columns=str.lower)[["open", "high", "low", "close", "volume"]]
-                bars.index = pd.DatetimeIndex(bars.index).tz_localize(None)
-                bars.index.name = "date"
-                bars.to_csv(path)
+                try:
+                    bars = yf.Ticker(instrument[2:] + suffix).history(
+                        start=start, end=str((pd.Timestamp(end)+pd.Timedelta(days=1)).date()),
+                        auto_adjust=True, timeout=15,
+                    )
+                    bars = bars.rename(columns=str.lower)[["open", "high", "low", "close", "volume"]]
+                    bars.index = pd.DatetimeIndex(bars.index).tz_localize(None)
+                    bars.index.name = "date"
+                    bars.to_csv(path)
+                except Exception:
+                    # Provider exceptions should take the same fallback as an empty response.
+                    bars = pd.DataFrame()
             if bars.empty or bars.index.max().normalize() < pd.Timestamp(end):
                 import akshare as ak
 

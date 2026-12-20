@@ -79,6 +79,11 @@ CN_STOCK_UNIVERSE: dict[str, str] = {
     "688981.SS": "SMIC",
 }
 
+from quantit.data.cn_quality_pool import CANDIDATES
+CN_STOCK_UNIVERSE = {**{s: row["name"] for s, row in CANDIDATES.items()}, **CN_STOCK_UNIVERSE}
+from quantit.data.cn_durable_pool import DURABLE_CANDIDATES
+CN_STOCK_UNIVERSE = {**{s: row["name"] for s, row in DURABLE_CANDIDATES.items()}, **CN_STOCK_UNIVERSE}
+
 CN_UNIVERSE: dict[str, str] = {**CN_STOCK_UNIVERSE, **CN_ETF_NAMES}
 
 

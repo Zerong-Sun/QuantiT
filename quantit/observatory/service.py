@@ -79,7 +79,7 @@ class ObservatoryWorker:
                 groups = {}
                 for key, meta in SERIES.items():
                     if meta["dataset"] != "local":
-                        groups.setdefault((meta["provider"], meta["dataset"]), []).append(key)
+                        groups.setdefault((meta["provider"], meta["dataset"], meta.get("country")), []).append(key)
                 with ThreadPoolExecutor(max_workers=4) as executor:
                     jobs = {executor.submit(download_dataset, *group): keys for group, keys in groups.items()}
                     for job in as_completed(jobs):
@@ -119,7 +119,7 @@ class ObservatoryWorker:
                 for source_id, source in NEWS_SOURCES.items():
                     try:
                         payload = get_bytes(source["url"])
-                        evidence = archive(self.root, payload, "xml")
+                        evidence = archive(self.root, payload, "json" if source.get("format") == "hkma_json" else "xml")
                         for article in parse_news(payload, source_id, source):
                             old = articles.get(article["id"], {})
                             articles[article["id"]] = {**article, "first_seen": old.get("first_seen", now.isoformat())}

@@ -211,3 +211,43 @@ class TestStrategyExperimentRoutes:
         assert "不可读" in result.json()["detail"]
         path.write_text('{"strategies":[{"id":"incomplete"}]}')
         assert client.get("/api/v1/closeloop/experiments").status_code == 503
+
+
+def test_paused_etf_stays_visible_but_cannot_be_forced(client):
+    before = client.get("/api/v1/accounts").json()
+    assert any(book["market_id"] == "cn_etf" for book in before)
+    snap = client.get("/api/v1/runner").json()
+    assert "cn_etf" in snap["paused_strategies"]
+    assert "cn_etf" not in snap["auto_books"]
+    for force in ("true", "false"):
+        assert client.post("/api/v1/runner/tick?market=cn_etf&force="+force).status_code == 409
+    assert client.get("/api/v1/accounts").json() == before
+
+
+def test_old_catalog_cannot_restore_retired_candidates(tmp_path):
+    import json
+    from quantit.api.factor_lab import signature, snapshot
+
+    data = {"strategies": [{"id": key, "name": key} for key in (
+        "cn_reversal", "hk_reversal", "industry_reversal", "us_reversal", "daily_momentum_20",
+        "daily_alpha158_lgbm_h5", "us_mom")],
+        "factors": [{"id": "alpha158_feature", "name": "Alpha158 feature"}]}
+    (tmp_path / "catalog.json").write_text(json.dumps(data))
+    result = json.loads(snapshot(tuple(signature(tmp_path)))[0])
+    assert [s["id"] for s in result["strategies"]] == ["us_mom"]
+    assert result["factors"] == data["factors"]
+
+
+def test_archived_models_keep_losses_without_fresh_targets(client, tmp_path, monkeypatch):
+    import json
+    path = tmp_path / "experiment.json"
+    path.write_text(json.dumps({"strategies": [{
+        "id": "momentum_60", "latest_ranking": ["ABC"], "latest_signal_date": "2026-12-01",
+        "portfolio": {}, "test": {"net_return": -0.3}, "ic": {}, "double_cost_test": {},
+        "folds": [], "gate_reasons": [], "promotion_blockers": [],
+    }]}))
+    monkeypatch.setenv("QUANTIT_EXPERIMENT_REPORT", str(path))
+    item = client.get("/api/v1/closeloop/experiments").json()["strategies"][0]
+    assert item["mode"] == "archived"
+    assert item["test"]["net_return"] == -0.3
+    assert not item["latest_ranking"] and item["latest_signal_date"] is None

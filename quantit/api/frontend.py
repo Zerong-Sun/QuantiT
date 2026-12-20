@@ -6,8 +6,20 @@ import os
 from pathlib import Path
 
 from fastapi import FastAPI
-from fastapi.responses import FileResponse, HTMLResponse
+from fastapi.responses import FileResponse, HTMLResponse, Response
 from fastapi.staticfiles import StaticFiles
+
+from .strategy_lab import attach_strategy_lab
+
+# Keep the built UI and the install instructions addressable at the same
+# paths. Unknown API paths must remain real 404s instead of returning HTML.
+PAGES = (
+    "overview", "portfolio", "history", "coverage",
+    "watchlist", "indices", "observatory",
+    "desk", "strategy-paper", "hk-auto", "us-auto",
+    "factor-lab", "equity-lab", "equity-risk", "system-risk",
+    "futures", "round3", "library", "research", "compare",
+)
 
 _FALLBACK = """<!doctype html>
 <html lang="zh-CN">
@@ -52,40 +64,33 @@ def frontend_dist() -> Path | None:
 
 
 def mount_frontend(app: FastAPI) -> None:
+    attach_strategy_lab(app)
+
+    def paper_snapshot(book):
+        import json
+        root = Path.home() / ".quantit" / book
+        def read(name):
+            path = root / name
+            return json.loads(path.read_text()) if path.is_file() else None
+        return {"report": read("report.json"), "status": read("status.json")}
+
+    @app.get("/api/v1/hk-auto")
+    def hk_auto():
+        return paper_snapshot("hk-auto")
+
+    @app.get("/api/v1/us-auto")
+    def us_auto():
+        return paper_snapshot("us-auto")
+
     dist = frontend_dist()
-    if dist is None:
-        @app.get("/observatory", include_in_schema=False)
-        @app.get("/history", include_in_schema=False)
-        @app.get("/desk", include_in_schema=False)
-        @app.get("/", include_in_schema=False)
-        def ui_fallback() -> HTMLResponse:
+    if dist and (dist / "assets").is_dir():
+        app.mount("/assets", StaticFiles(directory=str(dist / "assets")), name="assets")
+
+    def ui_index() -> Response:
+        if dist is None:
             return HTMLResponse(_FALLBACK)
-
-        @app.get("/portfolio", include_in_schema=False)
-        def ui_portfolio_fallback() -> HTMLResponse:
-            return HTMLResponse(_FALLBACK)
-
-        @app.get("/research", include_in_schema=False)
-        def ui_research_fallback() -> HTMLResponse:
-            return HTMLResponse(_FALLBACK)
-
-        return
-
-    assets = dist / "assets"
-    if assets.is_dir():
-        app.mount("/assets", StaticFiles(directory=str(assets)), name="assets")
-
-    @app.get("/observatory", include_in_schema=False)
-    @app.get("/history", include_in_schema=False)
-    @app.get("/desk", include_in_schema=False)
-    @app.get("/", include_in_schema=False)
-    def ui_index() -> FileResponse:
         return FileResponse(dist / "index.html")
 
-    @app.get("/portfolio", include_in_schema=False)
-    def ui_portfolio() -> FileResponse:
-        return FileResponse(dist / "index.html")
-
-    @app.get("/research", include_in_schema=False)
-    def ui_research() -> FileResponse:
-        return FileResponse(dist / "index.html")
+    for page in ("", *PAGES):
+        app.add_api_route("/" + page, ui_index, methods=["GET"],
+                          name="ui_" + (page or "index"), include_in_schema=False)

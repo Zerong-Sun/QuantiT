@@ -23,7 +23,6 @@ Thumbs.db
 *~
 examples/backtest_report.html
 examples/hk_tech_rotation_report.html
-examples/cn_etf_rotation_report.html
 materials/etf_history_clean.csv
 web/node_modules/
 web/dist/
@@ -31,3 +30,14 @@ closeloop/artifacts/library/*.json
 closeloop/artifacts/library/REPORT.md
 closeloop/artifacts/trace.jsonl
 closeloop/artifacts/outbox/*.json
+.agent-scratch/
+.ruff_cache/
+.quantit/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+.env.*
+!.env.example

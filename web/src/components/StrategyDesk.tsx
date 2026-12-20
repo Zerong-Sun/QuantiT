@@ -1,3 +1,4 @@
+import { CNQualityPool } from "./CNQualityPool";
 import type { Strategy } from "../types";
 import { instrumentLabel, usesNameCodeLabel } from "../markets/display";
 
@@ -21,7 +22,7 @@ export function StrategyDesk({
 }) {
   const selected = strategies.find((s) => s.id === selectedId) ?? strategies[0];
   if (!selected) {
-    return <p className="empty">No strategies registered.</p>;
+    return <p className="empty">{market === "cn_etf" ? "行业轮动策略已删除，归档账户仅支持手动管理。历史回放保留在逐日历史的归档区。" : "该账户没有已注册策略。"}</p>;
   }
   const bookMarket =
     selected.markets.find((id) => usesNameCodeLabel(id)) ?? selected.markets[0] ?? market;
@@ -50,9 +51,9 @@ export function StrategyDesk({
               {selected.class_name} · {selected.horizon}
               {selected.book_id === market || selected.markets.includes(market)
                 ? selected.book_id
-                  ? ` · live on ${selected.book_id}`
-                  : " · applies to this market"
-                : " · other market"}
+                  ? ` · 关联账户 ${selected.book_id}`
+                  : " · 适用于当前市场"
+                : " · 其他市场"}
             </p>
           </div>
         </header>
@@ -93,7 +94,8 @@ export function StrategyDesk({
             </p>
           </>
         ) : null}
-        {selected.universe ? (
+        {selected.id === "cn_quality_book" ? <CNQualityPool /> : null}
+        {selected.universe && selected.id !== "cn_quality_book" ? (
           <>
             <h4>Universe</h4>
             <div className="universe">

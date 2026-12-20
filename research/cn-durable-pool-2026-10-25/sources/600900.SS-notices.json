@@ -1,0 +1,5899 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610121830355812",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-10-12 15:31:55:557",
+      "eiTime": "2026-10-12 15:32:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-13 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2026年三季度发电量完成情况公告",
+      "title_ch": "长江电力:长江电力2026年三季度发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608301828733966",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-30 15:32:01:660",
+      "eiTime": "2026-08-30 15:33:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2026年半年度报告摘要",
+      "title_ch": "长江电力:长江电力2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608301828734474",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-30 15:31:57:426",
+      "eiTime": "2026-08-30 15:32:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于三峡财务有限责任公司的风险持续评估报告",
+      "title_ch": "长江电力:长江电力关于三峡财务有限责任公司的风险持续评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608301828734088",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-30 15:31:53:566",
+      "eiTime": "2026-08-30 15:32:35:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600900%26fn%3D%E9%95%BF%E6%B1%9F%E7%94%B5%E5%8A%9B%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600900%26fn%3D%E9%95%BF%E6%B1%9F%E7%94%B5%E5%8A%9B%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2026年半年度报告",
+      "title_ch": "长江电力:长江电力2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608301828734281",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-30 15:31:53:635",
+      "eiTime": "2026-08-30 15:33:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "长江电力:长江电力关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608301828734174",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-30 15:31:53:441",
+      "eiTime": "2026-08-30 15:33:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第七届董事会第三次会议决议公告",
+      "title_ch": "长江电力:长江电力第七届董事会第三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828359848",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-08-24 15:35:31:307",
+      "eiTime": "2026-08-24 15:36:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:北京市天元律师事务所关于中国长江电力股份有限公司控股股东增持公司股份的专项核查意见",
+      "title_ch": "长江电力:北京市天元律师事务所关于中国长江电力股份有限公司控股股东增持公司股份的专项核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608241828359847",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2026-08-24 15:35:29:245",
+      "eiTime": "2026-08-24 15:36:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-25 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于控股股东增持股份结果的公告",
+      "title_ch": "长江电力:长江电力关于控股股东增持股份结果的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608051827667227",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-08-05 15:31:51:451",
+      "eiTime": "2026-08-05 15:32:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于公司总法律顾问辞职的公告",
+      "title_ch": "长江电力:长江电力关于公司总法律顾问辞职的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607171827055006",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-07-17 15:44:31:249",
+      "eiTime": "2026-07-17 15:45:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-18 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于公司控股股东发行可交换公司债券对持有的部分本公司A股股票办理补充担保及信托登记的公告",
+      "title_ch": "长江电力:长江电力关于公司控股股东发行可交换公司债券对持有的部分本公司A股股票办理补充担保及信托登记的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607091826845795",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-07-09 17:02:53:216",
+      "eiTime": "2026-07-09 17:04:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-10 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年年度权益分派实施公告",
+      "title_ch": "长江电力:长江电力2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607061826746377",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-07-06 16:50:00:702",
+      "eiTime": "2026-07-06 16:50:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-07 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第七届董事会第二次会议决议公告",
+      "title_ch": "长江电力:长江电力第七届董事会第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607061826746376",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-07-06 16:49:50:608",
+      "eiTime": "2026-07-06 16:50:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-07 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2026年半年度发电量完成情况公告",
+      "title_ch": "长江电力:长江电力2026年半年度发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606241823808740",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-24 15:59:17:289",
+      "eiTime": "2026-06-24 16:00:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-25 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第七届董事会第一次会议决议公告",
+      "title_ch": "长江电力:长江电力第七届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606231823775513",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-23 18:15:03:348",
+      "eiTime": "2026-06-23 18:15:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-24 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2026年第一次临时股东会决议公告",
+      "title_ch": "长江电力:长江电力2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606231823775514",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-23 18:15:03:322",
+      "eiTime": "2026-06-23 18:15:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-24 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:北京市天元律师事务所关于中国长江电力股份有限公司2026年第一次临时股东会的法律意见",
+      "title_ch": "长江电力:北京市天元律师事务所关于中国长江电力股份有限公司2026年第一次临时股东会的法律意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294671",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-06-05 17:20:17:940",
+      "eiTime": "2026-06-05 17:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2026年第一次临时股东会资料",
+      "title_ch": "长江电力:长江电力2026年第一次临时股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294672",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-06-05 17:20:58:674",
+      "eiTime": "2026-06-05 17:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:独立董事候选人声明与承诺(王方)",
+      "title_ch": "长江电力:独立董事候选人声明与承诺(王方)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294666",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-06-05 17:20:41:925",
+      "eiTime": "2026-06-05 17:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:独立董事提名人声明与承诺(李建伟)",
+      "title_ch": "长江电力:独立董事提名人声明与承诺(李建伟)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294664",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-06-05 17:21:59:385",
+      "eiTime": "2026-06-05 17:13:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:独立董事候选人声明与承诺(孙正运)",
+      "title_ch": "长江电力:独立董事候选人声明与承诺(孙正运)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294669",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-06-05 17:20:38:604",
+      "eiTime": "2026-06-05 17:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:独立董事提名人声明与承诺(孙正运)",
+      "title_ch": "长江电力:独立董事提名人声明与承诺(孙正运)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294665",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-06-05 17:20:34:817",
+      "eiTime": "2026-06-05 17:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:独立董事提名人声明与承诺(赵新炎)",
+      "title_ch": "长江电力:独立董事提名人声明与承诺(赵新炎)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294663",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-06-05 17:20:53:824",
+      "eiTime": "2026-06-05 17:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:独立董事候选人声明与承诺(张咸阳)",
+      "title_ch": "长江电力:独立董事候选人声明与承诺(张咸阳)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294668",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-05 17:20:34:817",
+      "eiTime": "2026-06-05 17:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于董事会换届选举的公告",
+      "title_ch": "长江电力:长江电力关于董事会换届选举的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294662",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-05 17:20:17:940",
+      "eiTime": "2026-06-05 17:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力6届54次董事会决议公告",
+      "title_ch": "长江电力:长江电力6届54次董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294670",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-06-05 17:20:53:824",
+      "eiTime": "2026-06-05 17:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:独立董事提名人声明与承诺(张咸阳)",
+      "title_ch": "长江电力:独立董事提名人声明与承诺(张咸阳)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294674",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-06-05 17:20:37:756",
+      "eiTime": "2026-06-05 17:13:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:独立董事候选人声明与承诺(赵新炎)",
+      "title_ch": "长江电力:独立董事候选人声明与承诺(赵新炎)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294667",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2026-06-05 17:21:50:096",
+      "eiTime": "2026-06-05 17:13:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:独立董事候选人声明与承诺(李建伟)",
+      "title_ch": "长江电力:独立董事候选人声明与承诺(李建伟)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294673",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2026-06-05 17:21:50:096",
+      "eiTime": "2026-06-05 17:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:独立董事提名人声明与承诺(王方)",
+      "title_ch": "长江电力:独立董事提名人声明与承诺(王方)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294676",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-06-05 17:20:53:824",
+      "eiTime": "2026-06-05 17:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力提名委员会关于独立董事候选人任职资格的审查意见",
+      "title_ch": "长江电力:长江电力提名委员会关于独立董事候选人任职资格的审查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823294675",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-06-05 17:21:59:385",
+      "eiTime": "2026-06-05 17:14:08:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2026年第一次临时股东会通知",
+      "title_ch": "长江电力:长江电力2026年第一次临时股东会通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822648613",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-05-21 17:50:24:532",
+      "eiTime": "2026-05-21 17:51:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:北京市天元律师事务所关于中国长江电力股份有限公司2025年年度股东会的法律意见",
+      "title_ch": "长江电力:北京市天元律师事务所关于中国长江电力股份有限公司2025年年度股东会的法律意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605211822648614",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-05-21 17:50:18:420",
+      "eiTime": "2026-05-21 17:51:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-22 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年年度股东会决议公告",
+      "title_ch": "长江电力:长江电力2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604301821836329",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-04-30 16:30:13:260",
+      "eiTime": "2026-04-30 16:30:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-01 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年年度股东会资料",
+      "title_ch": "长江电力:长江电力2025年年度股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763631",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:20:735",
+      "eiTime": "2026-04-29 19:17:53:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600900%26fn%3D%E9%95%BF%E6%B1%9F%E7%94%B5%E5%8A%9B%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600900%26fn%3D%E9%95%BF%E6%B1%9F%E7%94%B5%E5%8A%9B%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年年度报告",
+      "title_ch": "长江电力:长江电力2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763584",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:822",
+      "eiTime": "2026-04-29 19:20:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_ch": "长江电力:长江电力2025年度非经营性资金占用及其他关联资金往来的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763562",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:15:911",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于召开2025年年度股东会的通知",
+      "title_ch": "长江电力:长江电力关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763592",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:279",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于召开2025年度暨2026年一季度业绩说明会的公告",
+      "title_ch": "长江电力:长江电力关于召开2025年度暨2026年一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763569",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:15:861",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2026年“提质增效重回报”行动方案公告",
+      "title_ch": "长江电力:长江电力2026年“提质增效重回报”行动方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763553",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:269",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于2025年度内部控制审计会计师事务所履职情况的评估报告",
+      "title_ch": "长江电力:长江电力关于2025年度内部控制审计会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763554",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:15:797",
+      "eiTime": "2026-04-29 19:20:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年度内部控制审计报告",
+      "title_ch": "长江电力:长江电力2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763557",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:277",
+      "eiTime": "2026-04-29 19:17:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力董事会审计委员会2025年度工作报告",
+      "title_ch": "长江电力:长江电力董事会审计委员会2025年度工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763590",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:762",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力董事会审计委员会2025年度对会计师事务所履行监督职责情况的报告",
+      "title_ch": "长江电力:长江电力董事会审计委员会2025年度对会计师事务所履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763550",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:762",
+      "eiTime": "2026-04-29 19:20:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年度审计报告",
+      "title_ch": "长江电力:长江电力2025年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763556",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:764",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第五十三次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第五十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763563",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:15:818",
+      "eiTime": "2026-04-29 19:17:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2026年一季度报告",
+      "title_ch": "长江电力:长江电力2026年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763551",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:15:793",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年度独立董事述职报告(黄德林)",
+      "title_ch": "长江电力:长江电力2025年度独立董事述职报告(黄德林)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763574",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:822",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年内部控制评价报告",
+      "title_ch": "长江电力:长江电力2025年内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763561",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:15:793",
+      "eiTime": "2026-04-29 19:18:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于三峡财务有限责任公司的风险持续评估报告",
+      "title_ch": "长江电力:长江电力关于三峡财务有限责任公司的风险持续评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763593",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:761",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年年度报告摘要",
+      "title_ch": "长江电力:长江电力2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763583",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001005",
+          "column_name": "年度财务报告"
+        },
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:760",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于2025年度财务报表审计会计师事务所履职情况的评估报告",
+      "title_ch": "长江电力:长江电力关于2025年度财务报表审计会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763577",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:269",
+      "eiTime": "2026-04-29 19:17:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年度环境、社会和公司治理报告",
+      "title_ch": "长江电力:长江电力2025年度环境、社会和公司治理报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763565",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:764",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年度利润分配方案公告",
+      "title_ch": "长江电力:长江电力2025年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763560",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:762",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年度环境、社会和公司治理报告摘要",
+      "title_ch": "长江电力:长江电力2025年度环境、社会和公司治理报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763594",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:15:793",
+      "eiTime": "2026-04-29 19:18:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力董事会关于独立董事独立性自查情况的专项意见",
+      "title_ch": "长江电力:长江电力董事会关于独立董事独立性自查情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763578",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:763",
+      "eiTime": "2026-04-29 19:18:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年度独立董事述职报告(孙正运)",
+      "title_ch": "长江电力:长江电力2025年度独立董事述职报告(孙正运)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763559",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:15:793",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年度独立董事述职报告(李文中)",
+      "title_ch": "长江电力:长江电力2025年度独立董事述职报告(李文中)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763595",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:269",
+      "eiTime": "2026-04-29 19:20:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_ch": "长江电力:长江电力2025年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821763571",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-04-29 19:17:16:762",
+      "eiTime": "2026-04-29 19:18:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年度独立董事述职报告(黄峰)",
+      "title_ch": "长江电力:长江电力2025年度独立董事述职报告(黄峰)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821296210",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-17 17:27:50:720",
+      "eiTime": "2026-04-17 17:28:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第五十二次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第五十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821296204",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-04-17 17:27:50:719",
+      "eiTime": "2026-04-17 17:28:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于续聘内部控制审计机构的公告",
+      "title_ch": "长江电力:长江电力关于续聘内部控制审计机构的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821296205",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-17 17:27:50:717",
+      "eiTime": "2026-04-17 17:28:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:中国长江电力股份有限公司投资、担保、借贷管理制度",
+      "title_ch": "长江电力:中国长江电力股份有限公司投资、担保、借贷管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821296207",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-17 17:27:50:721",
+      "eiTime": "2026-04-17 17:28:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:中信证券股份有限公司关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之标的资产减值测试情况的核查意见",
+      "title_ch": "长江电力:中信证券股份有限公司关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之标的资产减值测试情况的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821296208",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-17 17:27:50:717",
+      "eiTime": "2026-04-17 17:28:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于续聘财务报表审计机构的公告",
+      "title_ch": "长江电力:长江电力关于续聘财务报表审计机构的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821296211",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-04-17 17:27:50:717",
+      "eiTime": "2026-04-17 17:28:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2026年度日常关联交易公告",
+      "title_ch": "长江电力:长江电力2026年度日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821296206",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003007",
+          "column_name": "重组进展公告"
+        },
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-17 17:27:50:719",
+      "eiTime": "2026-04-17 17:28:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力重大资产重组相关资产减值测试审核报告",
+      "title_ch": "长江电力:长江电力重大资产重组相关资产减值测试审核报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604171821296212",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-04-17 17:27:50:717",
+      "eiTime": "2026-04-17 17:28:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-18 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:华泰联合证券有限责任公司关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之标的资产减值测试情况的核查意见",
+      "title_ch": "长江电力:华泰联合证券有限责任公司关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之标的资产减值测试情况的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604091821085993",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-04-09 15:33:15:652",
+      "eiTime": "2026-04-09 15:34:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-10 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2026年第一季度发电量完成情况公告",
+      "title_ch": "长江电力:长江电力2026年第一季度发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602261820059019",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-02-26 15:33:19:289",
+      "eiTime": "2026-02-26 15:34:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-27 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于2025年度利润分配预案相关事项征求投资者意见的公告",
+      "title_ch": "长江电力:长江电力关于2025年度利润分配预案相关事项征求投资者意见的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602121819898085",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-02-12 15:36:23:279",
+      "eiTime": "2026-02-12 15:37:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-13 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于公司控股股东发行可交换公司债券对持有的部分本公司A股股票办理补充担保及信托登记的公告",
+      "title_ch": "长江电力:长江电力关于公司控股股东发行可交换公司债券对持有的部分本公司A股股票办理补充担保及信托登记的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602091819834338",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-02-09 16:35:54:365",
+      "eiTime": "2026-02-09 16:36:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-10 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第五十一次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第五十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602041819769289",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-02-04 16:37:41:312",
+      "eiTime": "2026-02-04 16:38:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-05 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年中期权益分派实施公告",
+      "title_ch": "长江电力:长江电力2025年中期权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601281818507910",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-01-28 17:36:38:402",
+      "eiTime": "2026-01-28 17:37:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-29 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:中信证券股份有限公司关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易部分限售股份上市流通的核查意见",
+      "title_ch": "长江电力:中信证券股份有限公司关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易部分限售股份上市流通的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601281818507913",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002003",
+          "column_name": "限售股份上市流通"
+        },
+        {
+          "column_code": "001002007003007",
+          "column_name": "重组进展公告"
+        }
+      ],
+      "display_time": "2026-01-28 17:36:38:385",
+      "eiTime": "2026-01-28 17:37:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-29 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于重大资产重组之部分限售股份上市流通的公告",
+      "title_ch": "长江电力:长江电力关于重大资产重组之部分限售股份上市流通的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601281818507911",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-01-28 17:36:38:307",
+      "eiTime": "2026-01-28 17:37:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-29 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:华泰联合证券有限责任公司关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易部分限售股份上市流通的核查意见",
+      "title_ch": "长江电力:华泰联合证券有限责任公司关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易部分限售股份上市流通的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601221818272208",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-01-22 15:35:14:364",
+      "eiTime": "2026-01-22 15:36:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-23 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于选举职工代表董事的公告",
+      "title_ch": "长江电力:长江电力关于选举职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601131816976205",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "2026-01-13 15:34:01:250",
+      "eiTime": "2026-01-13 15:35:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-14 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年度业绩快报公告",
+      "title_ch": "长江电力:长江电力2025年度业绩快报公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601051815378174",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2026-01-05 15:48:54:606",
+      "eiTime": "2026-01-05 15:50:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年发电量完成情况公告",
+      "title_ch": "长江电力:长江电力2025年发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811357349",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2025-12-30 17:34:21:375",
+      "eiTime": "2025-12-30 17:35:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年中期利润分配方案公告",
+      "title_ch": "长江电力:长江电力2025年中期利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797675988",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-10 17:12:08:428",
+      "eiTime": "2025-12-10 17:13:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第四十九次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第四十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512081796417712",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        },
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2025-12-08 19:13:56:349",
+      "eiTime": "2025-12-08 19:14:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-09 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于控股股东增持计划进展暨权益变动触及1%刻度的提示性公告",
+      "title_ch": "长江电力:长江电力关于控股股东增持计划进展暨权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201784980235",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-11-20 17:34:09:323",
+      "eiTime": "2025-11-20 17:35:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:北京市天元律师事务所关于中国长江电力股份有限公司2025年第三次临时股东会的法律意见",
+      "title_ch": "长江电力:北京市天元律师事务所关于中国长江电力股份有限公司2025年第三次临时股东会的法律意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511201784980236",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-11-20 17:34:09:301",
+      "eiTime": "2025-11-20 17:35:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-21 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年第三次临时股东会决议公告",
+      "title_ch": "长江电力:长江电力2025年第三次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510311772533628",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-10-31 15:33:07:338",
+      "eiTime": "2025-10-31 15:33:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-01 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年第三次临时股东会资料",
+      "title_ch": "长江电力:长江电力2025年第三次临时股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771997244",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-30 19:00:49:507",
+      "eiTime": "2025-10-30 19:01:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第四十八次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第四十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771997245",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-10-30 19:00:49:462",
+      "eiTime": "2025-10-30 19:01:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于聘任姜德政先生为副总经理的公告",
+      "title_ch": "长江电力:长江电力关于聘任姜德政先生为副总经理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771997241",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-10-30 19:00:49:508",
+      "eiTime": "2025-10-30 19:01:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于召开2025年第三次临时股东会的通知",
+      "title_ch": "长江电力:长江电力关于召开2025年第三次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771997240",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-30 19:00:49:470",
+      "eiTime": "2025-10-30 19:01:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于召开2025年三季度业绩说明会的公告",
+      "title_ch": "长江电力:长江电力关于召开2025年三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771997246",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2025-10-30 19:00:49:507",
+      "eiTime": "2025-10-30 19:01:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于变更财务报表审计机构的公告",
+      "title_ch": "长江电力:长江电力关于变更财务报表审计机构的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510301771997247",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-30 19:00:49:461",
+      "eiTime": "2025-10-30 19:01:25:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600900%26fn%3D%E9%95%BF%E6%B1%9F%E7%94%B5%E5%8A%9B%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600900%26fn%3D%E9%95%BF%E6%B1%9F%E7%94%B5%E5%8A%9B%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年第三季度报告",
+      "title_ch": "长江电力:长江电力2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510241768195239",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006006",
+          "column_name": "借贷"
+        },
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-24 17:30:56:189",
+      "eiTime": "2025-10-24 17:32:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-25 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于控股股东增持进展及获得增持专项贷款承诺函的公告",
+      "title_ch": "长江电力:长江电力关于控股股东增持进展及获得增持专项贷款承诺函的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510131761412514",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-13 17:41:19:363",
+      "eiTime": "2025-10-13 17:42:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-14 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第四十七次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第四十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510121760727746",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-10-12 15:31:46:508",
+      "eiTime": "2025-10-12 15:32:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-13 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年三季度发电量完成情况公告",
+      "title_ch": "长江电力:长江电力2025年三季度发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509281752174611",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-28 15:55:25:527",
+      "eiTime": "2025-09-28 15:56:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-29 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于魏玲女士不再担任内部审计机构负责人的公告",
+      "title_ch": "长江电力:长江电力关于魏玲女士不再担任内部审计机构负责人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509051739228798",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2025-09-05 16:42:18:608",
+      "eiTime": "2025-09-05 16:43:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-06 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于控股股东增持股份进展公告",
+      "title_ch": "长江电力:长江电力关于控股股东增持股份进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509011737682608",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-09-01 16:45:39:261",
+      "eiTime": "2025-09-01 16:46:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-02 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-02 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "长江电力:长江电力关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736547603",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-29 20:15:09:568",
+      "eiTime": "2025-08-29 20:17:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年半年度报告摘要",
+      "title_ch": "长江电力:长江电力2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736547605",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-29 20:15:09:426",
+      "eiTime": "2025-08-29 20:17:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:中国长江电力股份有限公司关于三峡财务有限责任公司的风险持续评估报告",
+      "title_ch": "长江电力:中国长江电力股份有限公司关于三峡财务有限责任公司的风险持续评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736547602",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-08-29 20:15:09:567",
+      "eiTime": "2025-08-29 20:17:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于调整副总经理的公告",
+      "title_ch": "长江电力:长江电力关于调整副总经理的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736547601",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 20:15:09:578",
+      "eiTime": "2025-08-29 20:17:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:中国长江电力股份有限公司高级管理人员任期制和契约化管理办法",
+      "title_ch": "长江电力:中国长江电力股份有限公司高级管理人员任期制和契约化管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736547600",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-29 20:15:09:465",
+      "eiTime": "2025-08-29 20:17:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第四十六次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第四十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736547604",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-29 20:15:09:246",
+      "eiTime": "2025-08-29 20:17:20:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600900%26fn%3D%E9%95%BF%E6%B1%9F%E7%94%B5%E5%8A%9B%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600900%26fn%3D%E9%95%BF%E6%B1%9F%E7%94%B5%E5%8A%9B%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年半年度报告",
+      "title_ch": "长江电力:长江电力2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736547598",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 20:14:58:247",
+      "eiTime": "2025-08-29 20:17:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:中国长江电力股份有限公司内部审计管理制度",
+      "title_ch": "长江电力:中国长江电力股份有限公司内部审计管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508221732359165",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2025-08-22 17:18:36:214",
+      "eiTime": "2025-08-22 17:19:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-23 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于控股股东增持股份计划的公告",
+      "title_ch": "长江电力:长江电力关于控股股东增持股份计划的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728052580",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-08-15 17:33:13:243",
+      "eiTime": "2025-08-15 17:34:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年第二次临时股东会决议公告",
+      "title_ch": "长江电力:长江电力2025年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728052581",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-08-15 17:33:13:245",
+      "eiTime": "2025-08-15 17:33:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:北京德恒律师事务所关于中国长江电力股份有限公司2025年第二次临时股东会的法律意见",
+      "title_ch": "长江电力:北京德恒律师事务所关于中国长江电力股份有限公司2025年第二次临时股东会的法律意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508151728052577",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-15 17:33:13:207",
+      "eiTime": "2025-08-15 17:33:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-16 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于取消监事会的公告",
+      "title_ch": "长江电力:长江电力关于取消监事会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508141727457231",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-14 18:44:54:270",
+      "eiTime": "2025-08-14 18:45:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-15 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第四十五次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第四十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508141727457232",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-14 18:44:54:230",
+      "eiTime": "2025-08-14 18:45:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-15 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于未来五年(2026-2030年)股东分红回报规划的公告",
+      "title_ch": "长江电力:长江电力关于未来五年(2026-2030年)股东分红回报规划的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507301718425031",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-07-30 18:13:34:317",
+      "eiTime": "2025-07-30 18:14:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年第二次临时股东会资料",
+      "title_ch": "长江电力:长江电力2025年第二次临时股东会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507301718417215",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-07-30 17:57:29:323",
+      "eiTime": "2025-07-30 17:57:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于召开2025年第二次临时股东会的通知",
+      "title_ch": "长江电力:长江电力关于召开2025年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507301718417218",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-07-30 17:57:29:267",
+      "eiTime": "2025-07-30 17:57:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第四十四次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第四十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507301718417213",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "2025-07-30 17:57:29:258",
+      "eiTime": "2025-07-30 17:57:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年半年度业绩快报公告",
+      "title_ch": "长江电力:长江电力2025年半年度业绩快报公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507181711275854",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2025-07-18 18:35:07:213",
+      "eiTime": "2025-07-18 18:35:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-19 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于公司控股股东发行可交换公司债券对持有的部分本公司A股股票办理补充担保及信托登记的公告",
+      "title_ch": "长江电力:长江电力关于公司控股股东发行可交换公司债券对持有的部分本公司A股股票办理补充担保及信托登记的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507101706449257",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-07-10 18:52:49:426",
+      "eiTime": "2025-07-10 18:53:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-11 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年年度权益分派实施公告",
+      "title_ch": "长江电力:长江电力2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507091705758327",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "2025-07-09 15:31:26:482",
+      "eiTime": "2025-07-09 15:32:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-10 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年半年度发电量完成情况公告",
+      "title_ch": "长江电力:长江电力2025年半年度发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698612353",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-06-27 16:56:29:322",
+      "eiTime": "2025-06-27 16:57:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第四十三次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第四十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698612351",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-06-27 16:56:29:356",
+      "eiTime": "2025-06-27 16:57:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:中国长江电力股份有限公司章程(修订稿)",
+      "title_ch": "长江电力:中国长江电力股份有限公司章程(修订稿)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698612355",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-06-27 16:56:29:307",
+      "eiTime": "2025-06-27 16:57:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年度日常关联交易公告",
+      "title_ch": "长江电力:长江电力2025年度日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698612348",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-06-27 16:56:29:199",
+      "eiTime": "2025-06-27 16:57:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:中国长江电力股份有限公司股东会议事规则(修订稿)",
+      "title_ch": "长江电力:中国长江电力股份有限公司股东会议事规则(修订稿)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505221677233855",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-22 18:19:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-23 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:北京德恒律师事务所关于中国长江电力股份有限公司2024年年度股东大会的法律意见",
+      "title_ch": "长江电力:北京德恒律师事务所关于中国长江电力股份有限公司2024年年度股东大会的法律意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505221677233851",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-22 18:20:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-23 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年年度股东大会决议公告",
+      "title_ch": "长江电力:长江电力2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505141672762607",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-14 17:13:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-15 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:中信证券关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之2024年度持续督导意见",
+      "title_ch": "长江电力:中信证券关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之2024年度持续督导意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505141672762608",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-14 17:13:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-15 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:华泰联合证券关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之2024年度持续督导意见",
+      "title_ch": "长江电力:华泰联合证券关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之2024年度持续督导意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504301665057478",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-30 15:57:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-01 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年年度股东大会资料",
+      "title_ch": "长江电力:长江电力2024年年度股东大会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579764",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:华泰联合证券有限责任公司关于中国长江电力股份有限公司金融服务协议及相关风险控制措施执行情况的专项核查意见",
+      "title_ch": "长江电力:华泰联合证券有限责任公司关于中国长江电力股份有限公司金融服务协议及相关风险控制措施执行情况的专项核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579781",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力董事会审计委员会2024年度工作报告",
+      "title_ch": "长江电力:长江电力董事会审计委员会2024年度工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579759",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:中信证券股份有限公司关于中国长江电力股份有限公司金融服务协议及相关风险控制措施执行情况的核查意见",
+      "title_ch": "长江电力:中信证券股份有限公司关于中国长江电力股份有限公司金融服务协议及相关风险控制措施执行情况的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664578951",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届监事会第十六次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届监事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579761",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001005",
+          "column_name": "年度财务报告"
+        },
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于2024年度财务报表审计会计师事务所履职情况的评估报告",
+      "title_ch": "长江电力:长江电力关于2024年度财务报表审计会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579763",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度环境、社会和治理(ESG)报告",
+      "title_ch": "长江电力:长江电力2024年度环境、社会和治理(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579783",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度利润分配方案公告",
+      "title_ch": "长江电力:长江电力2024年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579771",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于召开2024年年度股东大会的通知",
+      "title_ch": "长江电力:长江电力关于召开2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664578955",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度独立董事述职报告(黄峰)",
+      "title_ch": "长江电力:长江电力2024年度独立董事述职报告(黄峰)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579782",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于三峡财务有限责任公司风险评估报告",
+      "title_ch": "长江电力:长江电力关于三峡财务有限责任公司风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664578956",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度独立董事述职报告(孙正运)",
+      "title_ch": "长江电力:长江电力2024年度独立董事述职报告(孙正运)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579757",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:22:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度内部控制审计报告",
+      "title_ch": "长江电力:长江电力2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664578952",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度独立董事述职报告(张必贻)",
+      "title_ch": "长江电力:长江电力2024年度独立董事述职报告(张必贻)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579784",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度独立董事述职报告(燕桦)",
+      "title_ch": "长江电力:长江电力2024年度独立董事述职报告(燕桦)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579758",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力董事会关于独立董事独立性自查情况的专项意见",
+      "title_ch": "长江电力:长江电力董事会关于独立董事独立性自查情况的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579776",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003007",
+          "column_name": "重组进展公告"
+        },
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力重大资产重组相关资产减值测试审核报告",
+      "title_ch": "长江电力:长江电力重大资产重组相关资产减值测试审核报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579770",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度独立董事述职报告(文秉友)",
+      "title_ch": "长江电力:长江电力2024年度独立董事述职报告(文秉友)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579779",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第四十二次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第四十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579768",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度内部控制评价报告",
+      "title_ch": "长江电力:长江电力2024年度内部控制评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579777",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度审计报告",
+      "title_ch": "长江电力:长江电力2024年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579767",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度“提质增效重回报”行动方案执行情况评估报告",
+      "title_ch": "长江电力:长江电力2024年度“提质增效重回报”行动方案执行情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664578954",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度独立董事述职报告(黄德林)",
+      "title_ch": "长江电力:长江电力2024年度独立董事述职报告(黄德林)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579778",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年一季度报告",
+      "title_ch": "长江电力:长江电力2025年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579766",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力控股股东及其他关联方资金占用情况的专项说明",
+      "title_ch": "长江电力:长江电力控股股东及其他关联方资金占用情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579769",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于2024年度内部控制审计会计师事务所履职情况的评估报告",
+      "title_ch": "长江电力:长江电力关于2024年度内部控制审计会计师事务所履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579780",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年年度报告摘要",
+      "title_ch": "长江电力:长江电力2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579775",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:华泰联合证券有限责任公司关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之标的资产减值测试情况的核查意见",
+      "title_ch": "长江电力:华泰联合证券有限责任公司关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之标的资产减值测试情况的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579773",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600900%26fn%3D%E9%95%BF%E6%B1%9F%E7%94%B5%E5%8A%9B%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600900%26fn%3D%E9%95%BF%E6%B1%9F%E7%94%B5%E5%8A%9B%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年年度报告",
+      "title_ch": "长江电力:长江电力2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579772",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:中信证券股份有限公司关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之标的资产减值测试情况的核查意见",
+      "title_ch": "长江电力:中信证券股份有限公司关于中国长江电力股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之标的资产减值测试情况的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579774",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:中国长江电力股份有限公司市值管理制度",
+      "title_ch": "长江电力:中国长江电力股份有限公司市值管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664578953",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力董事会审计委员会2024年度对会计师事务所履行监督职责情况的报告",
+      "title_ch": "长江电力:长江电力董事会审计委员会2024年度对会计师事务所履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579760",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度独立董事述职报告(李文中)",
+      "title_ch": "长江电力:长江电力2024年度独立董事述职报告(李文中)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579765",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于与三峡财务有限责任公司开展金融业务的风险处置预案",
+      "title_ch": "长江电力:长江电力关于与三峡财务有限责任公司开展金融业务的风险处置预案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664579762",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 20:19:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_ch": "长江电力:长江电力2024年度涉及财务公司关联交易的存款、贷款等金融业务的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663884534",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003005",
+          "column_name": "股权转让"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 16:40:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于国有股份无偿划转完成过户的公告",
+      "title_ch": "长江电力:长江电力关于国有股份无偿划转完成过户的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662300702",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 19:38:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于王洪先生不再担任公司董事的公告",
+      "title_ch": "长江电力:长江电力关于王洪先生不再担任公司董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662300701",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 19:38:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于张星燎先生不再担任公司董事的公告",
+      "title_ch": "长江电力:长江电力关于张星燎先生不再担任公司董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662300703",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 19:37:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:北京德恒律师事务所关于中国长江电力股份有限公司2025年第一次临时股东大会的法律意见",
+      "title_ch": "长江电力:北京德恒律师事务所关于中国长江电力股份有限公司2025年第一次临时股东大会的法律意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662300700",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 19:38:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于何红心先生当选公司副董事长的公告",
+      "title_ch": "长江电力:长江电力关于何红心先生当选公司副董事长的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662300698",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 19:38:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第四十一次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第四十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662300699",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 19:38:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于盛翔先生不再担任公司监事的公告",
+      "title_ch": "长江电力:长江电力关于盛翔先生不再担任公司监事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662300696",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 19:38:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年第一次临时股东大会决议公告",
+      "title_ch": "长江电力:长江电力2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504251662300697",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-25 19:38:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-26 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于刘海波先生当选公司董事的公告",
+      "title_ch": "长江电力:长江电力关于刘海波先生当选公司董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504241661696549",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-24 18:45:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-25 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于召开2024年度暨2025年一季度业绩说明会的公告",
+      "title_ch": "长江电力:长江电力关于召开2024年度暨2025年一季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653907917",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 21:16:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于召开2025年第一次临时股东大会的通知",
+      "title_ch": "长江电力:长江电力关于召开2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653907921",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 21:16:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第四十次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第四十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504091653871144",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-09 19:49:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-10 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年第一次临时股东大会资料",
+      "title_ch": "长江电力:长江电力2025年第一次临时股东大会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504081653101697",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-08 08:31:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-08 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2025年第一季度发电量完成情况公告",
+      "title_ch": "长江电力:长江电力2025年第一季度发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503071644149255",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-07 16:36:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-08 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于调整职工代表监事的公告",
+      "title_ch": "长江电力:长江电力关于调整职工代表监事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502281643607423",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-28 16:33:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-01 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于2024年度利润分配预案相关事项征求投资者意见的公告",
+      "title_ch": "长江电力:长江电力关于2024年度利润分配预案相关事项征求投资者意见的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502191643267962",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-19 17:08:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-20 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第三十九次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第三十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502111642973500",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003005",
+          "column_name": "股权转让"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-11 17:08:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-12 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于国有股份无偿划转的提示性公告",
+      "title_ch": "长江电力:长江电力关于国有股份无偿划转的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501241642521170",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-24 16:41:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-25 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-25 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于公司控股股东发行可交换公司债券对持有的部分本公司A股股票办理补充担保及信托登记的公告",
+      "title_ch": "长江电力:长江电力关于公司控股股东发行可交换公司债券对持有的部分本公司A股股票办理补充担保及信托登记的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501221642452282",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-22 17:18:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-23 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第三十八次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第三十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501201642368269",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004002",
+          "column_name": "业绩快报"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-20 17:35:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-21 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年度业绩快报公告",
+      "title_ch": "长江电力:长江电力2024年度业绩快报公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501151641934301",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-15 16:12:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-16 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年中期权益分派实施公告",
+      "title_ch": "长江电力:长江电力2024年中期权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501091641870552",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-09 16:21:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-10 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第三十七次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第三十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501091641870551",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-09 16:20:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-10 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于调整财务总监的公告",
+      "title_ch": "长江电力:长江电力关于调整财务总监的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501071641836787",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004013",
+          "column_name": "月度经营情况"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-07 15:31:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-08 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年发电量完成情况公告",
+      "title_ch": "长江电力:长江电力2024年发电量完成情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412301641475548",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-30 18:42:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:北京德恒律师事务所关于中国长江电力股份有限公司2024年第四次临时股东大会的见证法律意见",
+      "title_ch": "长江电力:北京德恒律师事务所关于中国长江电力股份有限公司2024年第四次临时股东大会的见证法律意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412301641475550",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-30 18:42:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年第四次临时股东大会决议公告",
+      "title_ch": "长江电力:长江电力2024年第四次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412301641475545",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001010",
+          "column_name": "公司其他基本信息变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-30 18:42:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于变更投资者热线电话及传真号码的公告",
+      "title_ch": "长江电力:长江电力关于变更投资者热线电话及传真号码的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412161641315870",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-16 17:26:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-17 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年第四次临时股东大会资料",
+      "title_ch": "长江电力:长江电力2024年第四次临时股东大会资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412131641300313",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-13 19:57:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-14 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年中期利润分配方案公告",
+      "title_ch": "长江电力:长江电力2024年中期利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412131641300314",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-13 19:56:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-14 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于召开2024年第四次临时股东大会的通知",
+      "title_ch": "长江电力:长江电力关于召开2024年第四次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412131641300315",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-13 19:57:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-14 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第三十六次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第三十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412021641142374",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003005",
+          "column_name": "股权转让"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-02 17:53:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-03 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于转让清能集团股权及相关债权完成情况的公告",
+      "title_ch": "长江电力:长江电力关于转让清能集团股权及相关债权完成情况的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411181640940538",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-18 17:30:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-19 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年“提质增效重回报”行动方案公告",
+      "title_ch": "长江电力:长江电力2024年“提质增效重回报”行动方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411141640880672",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003005",
+          "column_name": "股权转让"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-14 15:34:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-15 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于转让清能集团股权及相关债权进展的公告",
+      "title_ch": "长江电力:长江电力关于转让清能集团股权及相关债权进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411121640833729",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-12 17:22:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-13 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于莫锦和先生不再担任公司监事的公告",
+      "title_ch": "长江电力:长江电力关于莫锦和先生不再担任公司监事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640601791",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:25:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力2024年第三季度报告",
+      "title_ch": "长江电力:长江电力2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640601787",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 17:25:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力第六届董事会第三十五次会议决议公告",
+      "title_ch": "长江电力:长江电力第六届董事会第三十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410251640508603",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "45144579742235",
+          "market_code": "1",
+          "short_name": "长江电力",
+          "stock_code": "600900"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-25 17:43:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-26 12:00:00",
+      "source_type": "31",
+      "title": "长江电力:长江电力关于召开2024年第三季度业绩说明会的公告",
+      "title_ch": "长江电力:长江电力关于召开2024年第三季度业绩说明会的公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 198,
+  "last_query_fetched": 198
+}

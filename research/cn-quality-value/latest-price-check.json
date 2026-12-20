@@ -1,0 +1,170 @@
+[
+  {
+    "symbol": "000333.SZ",
+    "day": "2026-10-23",
+    "yahoo_close": 85.58999633789062,
+    "tencent_close": 85.59,
+    "status": "matched"
+  },
+  {
+    "symbol": "000651.SZ",
+    "day": "2026-10-23",
+    "yahoo_close": 37.22999954223633,
+    "tencent_close": 37.23,
+    "status": "matched"
+  },
+  {
+    "symbol": "600690.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 19.649999618530273,
+    "tencent_close": 19.65,
+    "status": "matched"
+  },
+  {
+    "symbol": "600660.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 52.65999984741211,
+    "tencent_close": 52.66,
+    "status": "matched"
+  },
+  {
+    "symbol": "000338.SZ",
+    "day": "2026-10-23",
+    "yahoo_close": 21.489999771118164,
+    "tencent_close": 21.49,
+    "status": "matched"
+  },
+  {
+    "symbol": "600741.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 15.109999656677246,
+    "tencent_close": 15.11,
+    "status": "matched"
+  },
+  {
+    "symbol": "002032.SZ",
+    "day": "2026-10-23",
+    "yahoo_close": 41.779998779296875,
+    "tencent_close": 41.78,
+    "status": "matched"
+  },
+  {
+    "symbol": "002372.SZ",
+    "day": "2026-10-23",
+    "yahoo_close": 8.270000457763672,
+    "tencent_close": 8.27,
+    "status": "matched"
+  },
+  {
+    "symbol": "600519.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 1335.0,
+    "tencent_close": 1335.0,
+    "status": "matched"
+  },
+  {
+    "symbol": "000858.SZ",
+    "day": "2026-10-23",
+    "yahoo_close": 73.86000061035156,
+    "tencent_close": 73.86,
+    "status": "matched"
+  },
+  {
+    "symbol": "600600.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 50.4900016784668,
+    "tencent_close": 50.49,
+    "status": "matched"
+  },
+  {
+    "symbol": "600887.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 28.190000534057617,
+    "tencent_close": 28.19,
+    "status": "matched"
+  },
+  {
+    "symbol": "000895.SZ",
+    "day": "2026-10-23",
+    "yahoo_close": 23.729999542236328,
+    "tencent_close": 23.73,
+    "status": "matched"
+  },
+  {
+    "symbol": "603288.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 34.529998779296875,
+    "tencent_close": 34.53,
+    "status": "matched"
+  },
+  {
+    "symbol": "600900.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 29.450000762939453,
+    "tencent_close": 29.45,
+    "status": "matched"
+  },
+  {
+    "symbol": "600025.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 10.149999618530273,
+    "tencent_close": 10.15,
+    "status": "matched"
+  },
+  {
+    "symbol": "600886.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 15.680000305175781,
+    "tencent_close": 15.68,
+    "status": "matched"
+  },
+  {
+    "symbol": "600036.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 41.77000045776367,
+    "tencent_close": 41.77,
+    "status": "matched"
+  },
+  {
+    "symbol": "601398.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 8.319999694824219,
+    "tencent_close": 8.32,
+    "status": "matched"
+  },
+  {
+    "symbol": "600276.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 47.02000045776367,
+    "tencent_close": 47.02,
+    "status": "matched"
+  },
+  {
+    "symbol": "000538.SZ",
+    "day": "2026-10-23",
+    "yahoo_close": 52.400001525878906,
+    "tencent_close": 52.4,
+    "status": "matched"
+  },
+  {
+    "symbol": "600085.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 24.639999389648438,
+    "tencent_close": 24.64,
+    "status": "matched"
+  },
+  {
+    "symbol": "600406.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 23.420000076293945,
+    "tencent_close": 23.42,
+    "status": "matched"
+  },
+  {
+    "symbol": "601006.SS",
+    "day": "2026-10-23",
+    "yahoo_close": 4.829999923706055,
+    "tencent_close": 4.83,
+    "status": "matched"
+  }
+]

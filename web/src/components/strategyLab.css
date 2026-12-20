@@ -1,0 +1,37 @@
+.sl { font-variant-numeric:tabular-nums; }
+.sl-layout,.sl-pair { display:grid; grid-template-columns:minmax(0,1.7fr) minmax(315px,1fr); gap:18px; align-items:start; }
+.sl-pair { grid-template-columns:repeat(2,minmax(0,1fr)); margin:18px 0; }
+.sl .fl-detail { margin:0 0 18px; }
+.sl .fl-detail h2 { margin:0 0 12px; font-size:19px; }
+.sl .fl-segment { margin-top:8px; }
+.sl .fl-detail p { margin:10px 0; line-height:1.8; }
+.sl-side .fl-flex { margin-bottom:14px; }
+.sl-download { text-decoration:none; color:white; background:#185b44; border-radius:7px; padding:9px 17px; white-space:nowrap; }
+.sl-warn { background:#fff1de; color:#904418; padding:4px 10px; font-size:12px; border-radius:5px; }
+.sl-verdict { background:#f1f6f4; border-radius:7px; padding:11px 15px; font-size:13px; }
+.sl-scroll { max-height:326px; overflow:auto; margin:9px 0 15px; }
+.sl table { font-size:13px; width:100%; min-width:0; border-collapse:separate; border-spacing:0; }
+.sl th,.sl td { white-space:nowrap; text-align:right; padding:9px 12px; border:0; border-bottom:1px solid var(--line-light); }
+.sl tr>*:first-child { text-align:left; }
+.sl th { position:sticky; top:0; background:#f5f8f6; color:#52665a; }
+.sl .sl-selected { background:#e8f4ed; font-weight:600; }
+.sl-line { display:flex; justify-content:space-between; gap:14px; padding:5px 0; border-bottom:1px solid var(--line-light); color:#4c6259; font-size:13px; }
+.sl-curve { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.sl-curve div { padding:14px; background:#eef5f2; border-radius:7px; }
+.sl-curve span { color:#52665a; font-size:13px; }
+.sl-curve strong { display:block; font-size:22px; font-weight:600; }
+@media(max-width:1000px) {
+  .sl-layout,.sl-pair { grid-template-columns:100%; gap:0; }
+  .sl .page-heading { flex-wrap:wrap; gap:14px; }
+}
+@media(max-width:600px) {
+  .sl .fl-stats { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .sl-curve { gap:4px; }
+  .sl-curve div { padding:6px; }
+  .sl-curve span { font-size:11px; }
+  .sl-curve strong { font-size:16px; }
+  .sl .fl-detail label { flex-wrap:wrap; }
+  .sl .fl-segment button { font-size:12px; }
+}
+.sl .page-heading { display:flex; }
+.sl .sl-download { display:inline-block; }

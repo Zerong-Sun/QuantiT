@@ -1,0 +1,209 @@
+{
+  "snapshot": "20261024T152126415988Z",
+  "pool_version": "cn-quality-value-v1-2026-10-24",
+  "fetched_at": "2026-10-24T15:21:26.415988+00:00",
+  "end": "2026-10-23",
+  "symbols": {
+    "000333.SZ": {
+      "bars": 2427,
+      "first": "2016-10-24",
+      "last": "2026-10-23",
+      "financial_reports": 79
+    },
+    "000651.SZ": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 113
+    },
+    "600690.SS": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 119
+    },
+    "600660.SS": {
+      "bars": 2427,
+      "first": "2016-10-24",
+      "last": "2026-10-23",
+      "financial_reports": 117
+    },
+    "000338.SZ": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 86
+    },
+    "600741.SS": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 113
+    },
+    "002032.SZ": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 96
+    },
+    "002372.SZ": {
+      "bars": 4030,
+      "first": "2010-03-18",
+      "last": "2026-10-23",
+      "financial_reports": 73
+    },
+    "600519.SS": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 103
+    },
+    "000858.SZ": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 111
+    },
+    "600600.SS": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 117
+    },
+    "600887.SS": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 114
+    },
+    "000895.SZ": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 108
+    },
+    "603288.SS": {
+      "bars": 3087,
+      "first": "2014-02-11",
+      "last": "2026-10-23",
+      "financial_reports": 59
+    },
+    "600900.SS": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 96
+    },
+    "600025.SS": {
+      "bars": 2138,
+      "first": "2017-12-25",
+      "last": "2026-10-23",
+      "financial_reports": 80
+    },
+    "600886.SS": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 112
+    },
+    "600036.SS": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 102
+    },
+    "601398.SS": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 85
+    },
+    "600276.SS": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 105
+    },
+    "000538.SZ": {
+      "bars": 2427,
+      "first": "2016-10-24",
+      "last": "2026-10-23",
+      "financial_reports": 119
+    },
+    "600085.SS": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 111
+    },
+    "600406.SS": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 98
+    },
+    "601006.SS": {
+      "bars": 4078,
+      "first": "2010-01-04",
+      "last": "2026-10-23",
+      "financial_reports": 87
+    }
+  },
+  "errors": {},
+  "sha256": {
+    "source/000333.SZ-financial.json": "f1f6e58e43244ea3cd646463ca90acb27ba5e799d78e3a067377d2d91104eb0a",
+    "source/000333.SZ-prices.json": "f8c7d43202a5acea4310d1eea26e0b5c6f2e99152c0bd8a253239e3ab2a53f6a",
+    "source/000338.SZ-financial.json": "fb269e955e774dc3a9c4f6344f5512aa9ac5dc09023cb2575194f23fe16b5e83",
+    "source/000338.SZ-prices.json": "4774e52bf4b85afa3f800b53ed1c9a0e82ccadf01ac16e810262c1fa424db598",
+    "source/000538.SZ-financial.json": "4249930235d832bd44decace6a56679aa2a219179806b5a18efe6bbc732dc9d4",
+    "source/000538.SZ-prices.json": "83307e070f4da04733bc56ddf2e89a52aa63233e147dda8fece89ea18de644bc",
+    "source/000651.SZ-financial.json": "1317c2433e0727c23628d57b1463a722307c2243654af985cd9f899fb14f914e",
+    "source/000651.SZ-prices.json": "7e3b896da9809993941523121e49ae80c45798620c1dc2c3f7ec276d3be7cd8f",
+    "source/000858.SZ-financial.json": "c64cd9db10ed5df7b6826d384f43f417d77375e8af973ccd3187dcad716dd30c",
+    "source/000858.SZ-prices.json": "176b210680e39bd479f54ee3b81affd0801ea6613541df4b8275402a926684cd",
+    "source/000895.SZ-financial.json": "1286a211699dcb7624284a3208ba4ff9cd2a96e9a5a9ee0f506eaf0a7c6e46f3",
+    "source/000895.SZ-prices.json": "ae627e0043653f1cf98ddf6a4fe7b9118dedefd9a9c4fb8d485118cabc6d0f85",
+    "source/002032.SZ-financial.json": "ee640d9b6cce44b3e6f328149c7f38ecacd0a39519f5218150331fcdbb78f3df",
+    "source/002032.SZ-prices.json": "f164f9a80144258f9e5d697a3999f1b5837e8eda9658850ec8b3bd691903837a",
+    "source/002372.SZ-financial.json": "bf82f2ff60369884fa1cb3013c49de5f2c825443a71f7a68b5b83075ed05f192",
+    "source/002372.SZ-prices.json": "6debce50f5fe15979910a059886079549343e9a3babafda4c9981c68bd6c605d",
+    "source/600025.SS-financial.json": "cfbe59a87c6191f7e22aa474ba1d020640dc1a4777708e33bb5bf9066bc9cdb6",
+    "source/600025.SS-prices.json": "3b9085e873bfc87c4a37f1ed43e1941c7e4a0c8f086e64035624b561c8c72bdb",
+    "source/600036.SS-financial.json": "32cff6459e73976a72896538a83b138915906c8da8e1b3f89aca92be2b4e7656",
+    "source/600036.SS-prices.json": "a1c5a12d88fcd2ccc8081bc615ee9d58dd074f18b58ca2875c596c19da1b6650",
+    "source/600085.SS-financial.json": "fd4a1bee7cdcee45b1c8e69c65a130ff407de7d16df1ab7c636fa0591d4416fb",
+    "source/600085.SS-prices.json": "a0c0d40b2192440ec1695bb2fcb2baa9982067e350a6490f5372000d8fb39ff3",
+    "source/600276.SS-financial.json": "69193584e035fb82ce447f873b88388a7a610d6d48cb5286e77e10643e6b58f3",
+    "source/600276.SS-prices.json": "898fb2cf8d72258e7020c856388a0d1feee79de02c116c26787ed984da39d55c",
+    "source/600406.SS-financial.json": "07c8101079c34aa8913e65b6471da7a1cf6a48f79fe97d060b9543edf56bee4f",
+    "source/600406.SS-prices.json": "c67d847ae851104fc0be6561afdbf221c16d2d6f172f9d149d43e3aa34c2d9f5",
+    "source/600519.SS-financial.json": "c55c88a9c0e0aa17631599be1098474ad0f57648c17be407a325489127cc51f5",
+    "source/600519.SS-prices.json": "d71aad0917598802fcd4cc10d3e1a5d30e9bdad0237183362565d60601a73c09",
+    "source/600600.SS-financial.json": "10aa0ed3cc327597e5e34a6c5d4c3d1a8ab4017510f7b55becc3ebe9f81d1d46",
+    "source/600600.SS-prices.json": "e96a796b0b5b5308df340fe92ad644e69772a4def37fe5c1f2cfa80638c175dc",
+    "source/600660.SS-financial.json": "0de442b88fc360e5e34ac52bbae22866c6cd8346cb385ef9e3ffd0705b522cf8",
+    "source/600660.SS-prices.json": "4f3b333e4fa307010ca16d62c0f1375689b033cfef5d84342708755bb0f77d02",
+    "source/600690.SS-financial.json": "248feb47fddf10f0ed706f6dc2c2e1643eb673ea7c58ca9e92240d6ea11c9daa",
+    "source/600690.SS-prices.json": "3a17a51248c1f4619655a13d267db6e325e78fc9be836f27424b5d11377c820d",
+    "source/600741.SS-financial.json": "c0f6e5377c4993e3efab203edc42dc8243fca30a16ba25804a70075a583c1cb4",
+    "source/600741.SS-prices.json": "0b93d255d34f87854b890f0e4d7e0002b0acd08e70b2bcde33e3b1479b5d9479",
+    "source/600886.SS-financial.json": "9a0e76fec588d5c474463e946f66eddb94ba7d411244aa4535601d9af2b183fd",
+    "source/600886.SS-prices.json": "25d05cc892824f6eb12ce290c4bee44c5efa0c812dc38b06941ef9d7ea55461a",
+    "source/600887.SS-financial.json": "95f1abc2eeb57069ba30e4bb0ea9c027cad29bf00d670b00ca66598254a13851",
+    "source/600887.SS-prices.json": "f3f6422b0b67482411591cb8c9d56b0de43bf4a8aa20a4cb5154791fa2e65b82",
+    "source/600900.SS-financial.json": "3186baa8b18993850c022ec3e72a96a51c83831010a018e5e1a74cdcf3ed4040",
+    "source/600900.SS-prices.json": "59fa2fd0e44dd62d1c748c33a262df7b2be9464641f52ef83476b82ebd2a00c5",
+    "source/601006.SS-financial.json": "3210b8633757f96323e597affc9533d51ef7dc93e9361c3c44ab4b4e0c4c5a23",
+    "source/601006.SS-prices.json": "a0fe323ac31de631c5d8a0c4e4352b71430599a5bc6834e8d7603b87ef856b3c",
+    "source/601398.SS-financial.json": "086fd46674e90e38afb8a6f5f5bbbda8d232582757d746f86bf1bdb0cd3c46ce",
+    "source/601398.SS-prices.json": "d266d27d87f041e0ef4f9b5428b977db40a0b26727075286cc6cbccd84b17d5a",
+    "source/603288.SS-financial.json": "26e93489b0aea4ceab400a54e7b28ab67e512b72274bd21c932624800057c79c",
+    "source/603288.SS-prices.json": "e1d6475c8b349ff468fe80eaf0ab996e7fec9acda0a093311e85761047df0c9e"
+  },
+  "limitations": [
+    "Current candidate list: survivor/selection bias",
+    "Latest vendor financial snapshot, not archival vintages; later notice/update date plus one day used",
+    "Per-share TTM may be affected by capital changes; requires filing verification",
+    "Yahoo prices/actions require independent validation"
+  ]
+}

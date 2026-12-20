@@ -1,0 +1,6780 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610231830844365",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-10-23 17:07:00:792",
+      "eiTime": "2026-10-23 17:06:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-24 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年第一次临时股东会会议资料(更新版)",
+      "title_ch": "宁沪高速:2026年第一次临时股东会会议资料(更新版)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610211830767600",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-10-21 19:53:30:868",
+      "eiTime": "2026-10-21 19:52:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-22 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于本公司现金收购江苏苏锡常南部高速公路有限公司100%股权暨关联交易的进展公告",
+      "title_ch": "宁沪高速:关于本公司现金收购江苏苏锡常南部高速公路有限公司100%股权暨关联交易的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610211830767601",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-21 19:52:51:835",
+      "eiTime": "2026-10-21 19:52:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-22 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:江苏交通控股有限公司、无锡市交通产业集团有限公司和常州交通控股集团有限公司拟转让各自持有的江苏苏锡常南部高速公路有限公司股权涉及的该公司股东全部权益价值资产评估报告",
+      "title_ch": "宁沪高速:江苏交通控股有限公司、无锡市交通产业集团有限公司和常州交通控股集团有限公司拟转让各自持有的江苏苏锡常南部高速公路有限公司股权涉及的该公司股东全部权益价值资产评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610191830683864",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-10-19 16:34:24:554",
+      "eiTime": "2026-10-19 16:34:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-20 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第一次临时股东会会议资料",
+      "title_ch": "宁沪高速:第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610081830210518",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-08 16:53:00:408",
+      "eiTime": "2026-10-08 16:52:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-09 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:日常关联交易/持续关连交易补充公告",
+      "title_ch": "宁沪高速:日常关联交易/持续关连交易补充公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609301830042085",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-30 15:59:54:742",
+      "eiTime": "2026-09-30 15:59:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-01 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年第一次临时股东会通函",
+      "title_ch": "宁沪高速:2026年第一次临时股东会通函",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609301830040101",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-09-30 15:38:09:700",
+      "eiTime": "2026-09-30 15:37:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-01 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于召开2026年第一次临时股东会的通知",
+      "title_ch": "宁沪高速:关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609151829418346",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2026-09-15 17:56:30:847",
+      "eiTime": "2026-09-15 17:52:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-16 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_ch": "宁沪高速:关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609021828920740",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-09-02 16:00:18:664",
+      "eiTime": "2026-09-02 15:59:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-03 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年度第二、三期中期票据发行情况公告",
+      "title_ch": "宁沪高速:2026年度第二、三期中期票据发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828547492",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-08-27 17:52:33:767",
+      "eiTime": "2026-08-27 17:52:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于本公司现金收购江苏苏锡常南部高速公路有限公司100%股权暨关联交易的进展公告",
+      "title_ch": "宁沪高速:关于本公司现金收购江苏苏锡常南部高速公路有限公司100%股权暨关联交易的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828547490",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-08-27 17:52:33:694",
+      "eiTime": "2026-08-27 17:52:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年中期利润分配方案公告",
+      "title_ch": "宁沪高速:2026年中期利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828547485",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-27 17:52:07:055",
+      "eiTime": "2026-08-27 17:51:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第二十五次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第二十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828547488",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-27 17:52:07:044",
+      "eiTime": "2026-08-27 17:51:42:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600377%26fn%3D%E5%AE%81%E6%B2%AA%E9%AB%98%E9%80%9F%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600377%26fn%3D%E5%AE%81%E6%B2%AA%E9%AB%98%E9%80%9F%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年半年度报告",
+      "title_ch": "宁沪高速:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828547486",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-08-27 17:52:00:702",
+      "eiTime": "2026-08-27 17:51:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:日常关联交易公告",
+      "title_ch": "宁沪高速:日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828547487",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        }
+      ],
+      "display_time": "2026-08-27 17:52:00:885",
+      "eiTime": "2026-08-27 17:51:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于向本公司全资子公司增资的公告",
+      "title_ch": "宁沪高速:关于向本公司全资子公司增资的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828547491",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-27 17:52:00:839",
+      "eiTime": "2026-08-27 17:51:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于对江苏交通控股集团财务有限公司风险评估报告的公告",
+      "title_ch": "宁沪高速:关于对江苏交通控股集团财务有限公司风险评估报告的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608271828547489",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-27 17:52:00:741",
+      "eiTime": "2026-08-27 17:51:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-28 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年半年度报告摘要",
+      "title_ch": "宁沪高速:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608211828256134",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-08-21 15:37:30:692",
+      "eiTime": "2026-08-21 15:34:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:江苏苏锡常南部高速公路有限公司2025年净资产审计报告(盖章版)",
+      "title_ch": "宁沪高速:江苏苏锡常南部高速公路有限公司2025年净资产审计报告(盖章版)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608201828211147",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-08-20 18:18:57:706",
+      "eiTime": "2026-08-20 18:18:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-21 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:北京大成(南京)律师事务所关于江苏宁沪高速公路股份有限公司拟收购江苏苏锡常南部高速公路有限公司100%股权事宜法律意见书",
+      "title_ch": "宁沪高速:北京大成(南京)律师事务所关于江苏宁沪高速公路股份有限公司拟收购江苏苏锡常南部高速公路有限公司100%股权事宜法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608201828211153",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-20 18:17:30:696",
+      "eiTime": "2026-08-20 18:17:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-21 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于召开2026年半年度业绩说明会的公告",
+      "title_ch": "宁沪高速:关于召开2026年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608201828211150",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-08-20 18:16:54:661",
+      "eiTime": "2026-08-20 18:16:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-21 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第二十四次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第二十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608201828211148",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-20 18:16:51:629",
+      "eiTime": "2026-08-20 18:16:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-21 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:江苏交通控股有限公司、无锡市交通产业集团有限公司和常州交通控股集团有限公司拟转让各自持有的江苏苏锡常南部高速公路有限公司股权涉及的该公司股东全部权益价值资产评估报告",
+      "title_ch": "宁沪高速:江苏交通控股有限公司、无锡市交通产业集团有限公司和常州交通控股集团有限公司拟转让各自持有的江苏苏锡常南部高速公路有限公司股权涉及的该公司股东全部权益价值资产评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608201828211149",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003004",
+          "column_name": "收购出售资产/股权"
+        },
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-08-20 18:16:51:627",
+      "eiTime": "2026-08-20 18:16:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-21 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于本公司现金收购江苏苏锡常南部高速公路有限公司100%股权暨关联交易的公告",
+      "title_ch": "宁沪高速:关于本公司现金收购江苏苏锡常南部高速公路有限公司100%股权暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608201828211151",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-20 18:16:51:656",
+      "eiTime": "2026-08-20 18:16:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-21 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:江苏宁沪高速公路股份有限公司2026年度“提质增效重回报”2.0行动方案",
+      "title_ch": "宁沪高速:江苏宁沪高速公路股份有限公司2026年度“提质增效重回报”2.0行动方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608201828211152",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-08-20 18:16:51:629",
+      "eiTime": "2026-08-20 18:16:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-21 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:江苏苏锡常南部高速公路有限公司2025年净资产审计报告",
+      "title_ch": "宁沪高速:江苏苏锡常南部高速公路有限公司2025年净资产审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608121827903137",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-12 15:48:06:629",
+      "eiTime": "2026-08-12 15:47:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-13 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年度第十期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2026年度第十期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608051827669968",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-08-05 16:37:54:725",
+      "eiTime": "2026-08-05 16:37:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-06 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年度第九期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2026年度第九期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608041827624141",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-08-04 17:41:24:766",
+      "eiTime": "2026-08-04 17:41:02:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-05 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于公司董事会战略委员会提议实施2026年中期利润分配的提示性公告",
+      "title_ch": "宁沪高速:关于公司董事会战略委员会提议实施2026年中期利润分配的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607031826701194",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-07-03 18:15:06:769",
+      "eiTime": "2026-07-03 18:14:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-04 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年年度权益分派实施公告",
+      "title_ch": "宁沪高速:2025年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606151823575260",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-15 18:41:00:661",
+      "eiTime": "2026-06-15 18:40:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-16 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:北京大成(南京)律师事务所关于江苏宁沪高速公路股份有限公司2025年年度股东会的法律意见书",
+      "title_ch": "宁沪高速:北京大成(南京)律师事务所关于江苏宁沪高速公路股份有限公司2025年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606151823575262",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-06-15 18:38:45:839",
+      "eiTime": "2026-06-15 18:38:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-16 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第二十三次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第二十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606151823575266",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-15 18:38:51:738",
+      "eiTime": "2026-06-15 18:38:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-16 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于变更公司证券事务代表的公告",
+      "title_ch": "宁沪高速:关于变更公司证券事务代表的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606151823575258",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-06-15 18:38:15:674",
+      "eiTime": "2026-06-15 18:37:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-16 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年年度股东会决议公告",
+      "title_ch": "宁沪高速:2025年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606101823422544",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-06-10 16:36:06:669",
+      "eiTime": "2026-06-10 16:35:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-11 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年度第一期中期票据发行情况公告",
+      "title_ch": "宁沪高速:2026年度第一期中期票据发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606101823422545",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-06-10 16:36:06:664",
+      "eiTime": "2026-06-10 16:35:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-11 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年度第八期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2026年度第八期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606091823392839",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "2026-06-09 17:03:21:858",
+      "eiTime": "2026-06-09 17:02:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-10 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于本公司对外投资的进展公告",
+      "title_ch": "宁沪高速:关于本公司对外投资的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606051823291497",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2026-06-05 17:24:41:585",
+      "eiTime": "2026-06-05 16:21:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-06 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年年度股东会会议资料",
+      "title_ch": "宁沪高速:2025年年度股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605311823107070",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-31 17:22:06:290",
+      "eiTime": "2026-05-31 17:21:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-01 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年年度股东会补充通函",
+      "title_ch": "宁沪高速:2025年年度股东会补充通函",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605311823107056",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003002001",
+          "column_name": "增加股东大会议案"
+        }
+      ],
+      "display_time": "2026-05-31 17:21:51:292",
+      "eiTime": "2026-05-31 17:21:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-01 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于2025年年度股东会增加临时提案的公告",
+      "title_ch": "宁沪高速:关于2025年年度股东会增加临时提案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822689269",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-22 18:09:27:789",
+      "eiTime": "2026-05-22 18:08:57:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-23 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:日常关联/持续关连交易公告",
+      "title_ch": "宁沪高速:日常关联/持续关连交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822689270",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-22 18:09:00:840",
+      "eiTime": "2026-05-22 18:08:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-23 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年年度股东会通函",
+      "title_ch": "宁沪高速:2025年年度股东会通函",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605221822684248",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-05-22 16:33:48:070",
+      "eiTime": "2026-05-22 16:23:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-23 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于召开2025年年度股东会的通知",
+      "title_ch": "宁沪高速:关于召开2025年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605201822491909",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-20 16:43:27:606",
+      "eiTime": "2026-05-20 16:42:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-21 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第二十二次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第二十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821748735",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-29 17:14:46:167",
+      "eiTime": "2026-04-29 17:14:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年第一季度报告",
+      "title_ch": "宁沪高速:2026年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821748737",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-04-29 17:14:46:171",
+      "eiTime": "2026-04-29 17:14:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:董事、高级管理人员薪酬管理办法",
+      "title_ch": "宁沪高速:董事、高级管理人员薪酬管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821748740",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-04-29 17:14:46:166",
+      "eiTime": "2026-04-29 17:14:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于续聘会计师事务所的公告",
+      "title_ch": "宁沪高速:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821748753",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-04-29 17:14:01:152",
+      "eiTime": "2026-04-29 17:13:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第二十一次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第二十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821748755",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "2026-04-29 17:13:58:245",
+      "eiTime": "2026-04-29 17:13:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:对外投资公告",
+      "title_ch": "宁沪高速:对外投资公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821748748",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 17:13:58:239",
+      "eiTime": "2026-04-29 17:13:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度“提质增效重回报”行动方案的评估报告暨2026年度“提质增效重回报”行动方案",
+      "title_ch": "宁沪高速:2025年度“提质增效重回报”行动方案的评估报告暨2026年度“提质增效重回报”行动方案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821748743",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-04-29 17:13:58:238",
+      "eiTime": "2026-04-29 17:13:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于面向专业投资者公开发行公司债券预案公告",
+      "title_ch": "宁沪高速:关于面向专业投资者公开发行公司债券预案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604281821673661",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-04-28 17:13:55:076",
+      "eiTime": "2026-04-28 17:13:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-29 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于公司董事离任的公告",
+      "title_ch": "宁沪高速:关于公司董事离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604221821447001",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        }
+      ],
+      "display_time": "2026-04-22 16:55:21:969",
+      "eiTime": "2026-04-22 16:55:00:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-23 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于向本公司控股子公司再度增资的进展公告",
+      "title_ch": "宁沪高速:关于向本公司控股子公司再度增资的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604151821235035",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-04-15 15:47:51:613",
+      "eiTime": "2026-04-15 15:47:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-16 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年度第七期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2026年度第七期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820838981",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-29 17:33:45:274",
+      "eiTime": "2026-03-29 17:33:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:江苏宁沪高速公路股份有限公司2025年环境、社会和公司治理(ESG)报告摘要",
+      "title_ch": "宁沪高速:江苏宁沪高速公路股份有限公司2025年环境、社会和公司治理(ESG)报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820838979",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "2026-03-29 17:33:18:309",
+      "eiTime": "2026-03-29 17:32:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:江苏宁沪高速公路股份有限公司2025年环境、社会和公司治理(ESG)报告",
+      "title_ch": "宁沪高速:江苏宁沪高速公路股份有限公司2025年环境、社会和公司治理(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820838980",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-03-29 17:33:18:333",
+      "eiTime": "2026-03-29 17:32:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:日常关联交易公告",
+      "title_ch": "宁沪高速:日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837010",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-29 15:33:33:469",
+      "eiTime": "2026-03-29 15:32:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:审计委员会对会计师事务所2025年度履行监督职责情况报告",
+      "title_ch": "宁沪高速:审计委员会对会计师事务所2025年度履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837011",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:48:417",
+      "eiTime": "2026-03-29 15:32:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度独立董事述职报告-谭世俊",
+      "title_ch": "宁沪高速:2025年度独立董事述职报告-谭世俊",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837007",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:48:418",
+      "eiTime": "2026-03-29 15:32:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年年度利润分配方案公告",
+      "title_ch": "宁沪高速:2025年年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837003",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:48:303",
+      "eiTime": "2026-03-29 15:32:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度内部控制审计报告",
+      "title_ch": "宁沪高速:2025年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837022",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:54:589",
+      "eiTime": "2026-03-29 15:32:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度独立董事述职报告-孙立军",
+      "title_ch": "宁沪高速:2025年度独立董事述职报告-孙立军",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837014",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        },
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:49:001",
+      "eiTime": "2026-03-29 15:32:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:董事会对独立董事独立性评估的专项意见",
+      "title_ch": "宁沪高速:董事会对独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837016",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:54:586",
+      "eiTime": "2026-03-29 15:32:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:审计委员会2025年度履职情况报告",
+      "title_ch": "宁沪高速:审计委员会2025年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837004",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:48:414",
+      "eiTime": "2026-03-29 15:32:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度独立董事述职报告-顾朝阳",
+      "title_ch": "宁沪高速:2025年度独立董事述职报告-顾朝阳",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837006",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:48:417",
+      "eiTime": "2026-03-29 15:32:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于洛德汇智基金投资事项的进展公告",
+      "title_ch": "宁沪高速:关于洛德汇智基金投资事项的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837000",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:54:586",
+      "eiTime": "2026-03-29 15:32:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度独立董事述职报告-徐光华",
+      "title_ch": "宁沪高速:2025年度独立董事述职报告-徐光华",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837018",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:48:418",
+      "eiTime": "2026-03-29 15:32:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于调整与江苏交通控股集团财务有限公司的金融服务关联交易额度的公告",
+      "title_ch": "宁沪高速:关于调整与江苏交通控股集团财务有限公司的金融服务关联交易额度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837005",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:48:396",
+      "eiTime": "2026-03-29 15:32:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度独立董事述职报告-葛扬",
+      "title_ch": "宁沪高速:2025年度独立董事述职报告-葛扬",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837017",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:49:071",
+      "eiTime": "2026-03-29 15:32:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于委任首席独立非执行董事的公告",
+      "title_ch": "宁沪高速:关于委任首席独立非执行董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837009",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:12:441",
+      "eiTime": "2026-03-29 15:31:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第二十次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第二十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837020",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:09:320",
+      "eiTime": "2026-03-29 15:31:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年年度审计报告",
+      "title_ch": "宁沪高速:2025年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837021",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:09:336",
+      "eiTime": "2026-03-29 15:31:36:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600377%26fn%3D%E5%AE%81%E6%B2%AA%E9%AB%98%E9%80%9F%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600377%26fn%3D%E5%AE%81%E6%B2%AA%E9%AB%98%E9%80%9F%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年年度报告",
+      "title_ch": "宁沪高速:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837008",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:09:335",
+      "eiTime": "2026-03-29 15:31:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于对江苏交通控股集团财务有限公司风险评估报告的公告",
+      "title_ch": "宁沪高速:关于对江苏交通控股集团财务有限公司风险评估报告的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837019",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:09:321",
+      "eiTime": "2026-03-29 15:31:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年年度报告摘要",
+      "title_ch": "宁沪高速:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837015",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:09:365",
+      "eiTime": "2026-03-29 15:31:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度涉及财务公司关联交易的存款、贷款等金融业务汇总表的专项说明",
+      "title_ch": "宁沪高速:2025年度涉及财务公司关联交易的存款、贷款等金融业务汇总表的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837013",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:09:321",
+      "eiTime": "2026-03-29 15:31:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于江苏宁沪高速公路股份有限公司非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_ch": "宁沪高速:关于江苏宁沪高速公路股份有限公司非经营性资金占用及其他关联资金往来情况汇总表的专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837012",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:09:338",
+      "eiTime": "2026-03-29 15:31:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于会计师事务所2025年度履职情况评估报告",
+      "title_ch": "宁沪高速:关于会计师事务所2025年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837002",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:09:366",
+      "eiTime": "2026-03-29 15:31:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度内部控制自我评价报告",
+      "title_ch": "宁沪高速:2025年度内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603291820837001",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006006",
+          "column_name": "借贷"
+        }
+      ],
+      "display_time": "2026-03-29 15:32:09:320",
+      "eiTime": "2026-03-29 15:31:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于向控股子公司提供借款的公告",
+      "title_ch": "宁沪高速:关于向控股子公司提供借款的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603251820742860",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-25 16:47:48:616",
+      "eiTime": "2026-03-25 16:47:17:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-26 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于召开2025年度业绩说明会的公告",
+      "title_ch": "宁沪高速:关于召开2025年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603041820266437",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-04 17:05:54:648",
+      "eiTime": "2026-03-04 17:05:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-05 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第十九次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第十九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603041820266436",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-03-04 17:05:54:848",
+      "eiTime": "2026-03-04 17:05:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-05 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于高级管理人员辞任及选举董事长、战略委员会召集人的公告",
+      "title_ch": "宁沪高速:关于高级管理人员辞任及选举董事长、战略委员会召集人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603031820224020",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2026-03-03 16:06:09:659",
+      "eiTime": "2026-03-03 16:05:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-04 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于董事长离任的公告",
+      "title_ch": "宁沪高速:关于董事长离任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202602041819768496",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-02-04 16:13:06:518",
+      "eiTime": "2026-02-04 16:12:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-02-05 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-02-05 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年度第三、四、五、六期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2026年度第三、四、五、六期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601221818273150",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2026-01-22 15:53:15:737",
+      "eiTime": "2026-01-22 15:52:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-23 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_ch": "宁沪高速:关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601141817011269",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-01-14 15:35:21:656",
+      "eiTime": "2026-01-14 15:34:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-15 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年度第二期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2026年度第二期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601071816787236",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-01-07 17:25:39:498",
+      "eiTime": "2026-01-07 17:25:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-08 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:江苏泰和律师事务所关于江苏宁沪高速公路股份有限公司控股股东及其一致行动人增持股份的法律意见书",
+      "title_ch": "宁沪高速:江苏泰和律师事务所关于江苏宁沪高速公路股份有限公司控股股东及其一致行动人增持股份的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601071816787235",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007004002",
+          "column_name": "股东/实际控制人股份增持"
+        }
+      ],
+      "display_time": "2026-01-07 17:25:39:492",
+      "eiTime": "2026-01-07 17:25:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-08 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于控股股东及其一致行动人累计增持公司股份达到2%的提示性公告",
+      "title_ch": "宁沪高速:关于控股股东及其一致行动人累计增持公司股份达到2%的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202601071816787233",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2026-01-07 17:25:39:494",
+      "eiTime": "2026-01-07 17:25:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-08 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2026年度第一期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2026年度第一期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512311811991245",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-31 15:34:33:672",
+      "eiTime": "2025-12-31 15:33:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-01-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-01-01 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于选举职工董事的公告",
+      "title_ch": "宁沪高速:关于选举职工董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811333581",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-30 16:51:18:608",
+      "eiTime": "2025-12-30 16:50:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第十八次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第十八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512301811333579",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        }
+      ],
+      "display_time": "2025-12-30 16:51:18:607",
+      "eiTime": "2025-12-30 16:50:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-31 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于拟向本公司控股子公司再度增资的公告",
+      "title_ch": "宁沪高速:关于拟向本公司控股子公司再度增资的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512181803107368",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-12-18 17:02:54:559",
+      "eiTime": "2025-12-18 17:02:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-19 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:北京大成(南京)律师事务所关于江苏宁沪高速公路股份有限公司2025年第一次临时股东会的法律意见书",
+      "title_ch": "宁沪高速:北京大成(南京)律师事务所关于江苏宁沪高速公路股份有限公司2025年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512181803107367",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-12-18 17:00:36:616",
+      "eiTime": "2025-12-18 17:00:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-19 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于本公司董事辞任的公告",
+      "title_ch": "宁沪高速:关于本公司董事辞任的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512181803107372",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-12-18 17:00:06:521",
+      "eiTime": "2025-12-18 16:59:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-19 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年第一次临时股东会决议公告",
+      "title_ch": "宁沪高速:2025年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512181803107371",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-18 17:00:06:515",
+      "eiTime": "2025-12-18 16:59:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-19 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:股东会议事规则",
+      "title_ch": "宁沪高速:股东会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512181803107369",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-18 17:00:06:540",
+      "eiTime": "2025-12-18 16:59:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-19 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:董事会议事规则",
+      "title_ch": "宁沪高速:董事会议事规则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512181803107370",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-18 17:00:06:517",
+      "eiTime": "2025-12-18 16:59:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-19 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:独立董事工作细则",
+      "title_ch": "宁沪高速:独立董事工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512181803107366",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-12-18 17:00:06:539",
+      "eiTime": "2025-12-18 16:59:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-19 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:公司章程",
+      "title_ch": "宁沪高速:公司章程",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512181803107284",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-12-18 16:59:54:558",
+      "eiTime": "2025-12-18 16:59:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-19 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_ch": "宁沪高速:关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797670842",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-10 17:02:34:269",
+      "eiTime": "2025-12-10 17:02:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第十七次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797670841",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-12-10 17:02:34:268",
+      "eiTime": "2025-12-10 17:02:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届监事会第十七次会议决议公告",
+      "title_ch": "宁沪高速:第十一届监事会第十七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797670844",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "2025-12-10 17:02:34:160",
+      "eiTime": "2025-12-10 17:02:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于对外投资事项的公告",
+      "title_ch": "宁沪高速:关于对外投资事项的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797670843",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-12-10 17:02:34:267",
+      "eiTime": "2025-12-10 17:02:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:江苏宁沪高速公路股份有限公司内部审计管理规定",
+      "title_ch": "宁沪高速:江苏宁沪高速公路股份有限公司内部审计管理规定",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202512101797662593",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "2025-12-10 16:46:54:773",
+      "eiTime": "2025-12-10 16:46:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-11 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年第一次临时股东会会议资料",
+      "title_ch": "宁沪高速:2025年第一次临时股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511301791216112",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-11-30 15:32:48:314",
+      "eiTime": "2025-11-30 15:32:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-01 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年第一次临时股东会通函",
+      "title_ch": "宁沪高速:2025年第一次临时股东会通函",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511301791216103",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-11-30 15:32:45:555",
+      "eiTime": "2025-11-30 15:32:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-12-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-12-01 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于召开2025年第一次临时股东会的通知",
+      "title_ch": "宁沪高速:关于召开2025年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511051775666269",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-11-05 17:20:57:636",
+      "eiTime": "2025-11-05 17:20:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-06 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于控股股东及其一致行动人权益变动触及5%整数倍的提示性公告",
+      "title_ch": "宁沪高速:关于控股股东及其一致行动人权益变动触及5%整数倍的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511051775666268",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002005",
+          "column_name": "权益变动报告书"
+        }
+      ],
+      "display_time": "2025-11-05 17:20:57:604",
+      "eiTime": "2025-11-05 17:20:42:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-06 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-06 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:简式权益变动报告书",
+      "title_ch": "宁沪高速:简式权益变动报告书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511031774487890",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2025-11-03 19:45:36:584",
+      "eiTime": "2025-11-03 19:44:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-03 12:00:00",
+      "source_type": "311",
+      "title": "宁沪高速:江苏宁沪高速公路股份有限公司2025年半年度业绩说明会记录",
+      "title_ch": "宁沪高速:江苏宁沪高速公路股份有限公司2025年半年度业绩说明会记录",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417503",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-29 21:15:17:748",
+      "eiTime": "2025-10-29 21:14:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第十六次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417500",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-29 21:15:17:664",
+      "eiTime": "2025-10-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:外部信息使用人管理制度",
+      "title_ch": "宁沪高速:外部信息使用人管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417498",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        }
+      ],
+      "display_time": "2025-10-29 21:15:17:669",
+      "eiTime": "2025-10-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于拟向本公司控股子公司提供同比例增资的公告",
+      "title_ch": "宁沪高速:关于拟向本公司控股子公司提供同比例增资的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417502",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-29 21:15:17:788",
+      "eiTime": "2025-10-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:独立董事工作细则(修订稿)",
+      "title_ch": "宁沪高速:独立董事工作细则(修订稿)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417499",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-29 21:15:17:748",
+      "eiTime": "2025-10-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届监事会第十六次会议决议公告",
+      "title_ch": "宁沪高速:第十一届监事会第十六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417507",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-29 21:15:17:726",
+      "eiTime": "2025-10-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:审计委员会工作细则",
+      "title_ch": "宁沪高速:审计委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417505",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-29 21:15:17:887",
+      "eiTime": "2025-10-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:提名委员会工作细则",
+      "title_ch": "宁沪高速:提名委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417508",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-29 21:15:17:886",
+      "eiTime": "2025-10-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:战略委员会工作细则",
+      "title_ch": "宁沪高速:战略委员会工作细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417504",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-29 21:15:17:726",
+      "eiTime": "2025-10-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:年报信息披露重大差错责任追究制度",
+      "title_ch": "宁沪高速:年报信息披露重大差错责任追究制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417513",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-29 21:15:17:842",
+      "eiTime": "2025-10-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:投资者关系工作制度",
+      "title_ch": "宁沪高速:投资者关系工作制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417512",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-29 21:15:17:717",
+      "eiTime": "2025-10-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:股东提名董事细则",
+      "title_ch": "宁沪高速:股东提名董事细则",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417497",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-29 21:14:49:952",
+      "eiTime": "2025-10-29 21:14:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关联交易管理制度",
+      "title_ch": "宁沪高速:关联交易管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417506",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "2025-10-29 21:14:49:866",
+      "eiTime": "2025-10-29 21:14:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于修订公司章程的公告",
+      "title_ch": "宁沪高速:关于修订公司章程的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417501",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-29 21:14:49:873",
+      "eiTime": "2025-10-29 21:14:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:内幕信息知情人管理制度",
+      "title_ch": "宁沪高速:内幕信息知情人管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417514",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-10-29 21:14:49:884",
+      "eiTime": "2025-10-29 21:14:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:信息披露管理制度",
+      "title_ch": "宁沪高速:信息披露管理制度",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417496",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-10-29 21:14:49:908",
+      "eiTime": "2025-10-29 21:14:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:公司章程(修订稿)",
+      "title_ch": "宁沪高速:公司章程(修订稿)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417509",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-29 21:14:49:873",
+      "eiTime": "2025-10-29 21:14:05:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600377%26fn%3D%E5%AE%81%E6%B2%AA%E9%AB%98%E9%80%9F%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600377%26fn%3D%E5%AE%81%E6%B2%AA%E9%AB%98%E9%80%9F%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年第三季度报告",
+      "title_ch": "宁沪高速:2025年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417510",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-29 21:14:49:865",
+      "eiTime": "2025-10-29 21:14:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:董事会议事规则(修订稿)",
+      "title_ch": "宁沪高速:董事会议事规则(修订稿)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417495",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        }
+      ],
+      "display_time": "2025-10-29 21:14:49:770",
+      "eiTime": "2025-10-29 21:14:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于向本公司控股子公司增资的进展公告",
+      "title_ch": "宁沪高速:关于向本公司控股子公司增资的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771417511",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-10-29 21:14:49:860",
+      "eiTime": "2025-10-29 21:14:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:股东会议事规则(修订稿)",
+      "title_ch": "宁沪高速:股东会议事规则(修订稿)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510291771300081",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-29 18:10:22:998",
+      "eiTime": "2025-10-29 16:51:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:日常关联持续关连交易公告",
+      "title_ch": "宁沪高速:日常关联持续关连交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510231767535890",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-10-23 16:12:27:763",
+      "eiTime": "2025-10-23 16:12:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-24 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于召开2025年三季度业绩说明会的公告",
+      "title_ch": "宁沪高速:关于召开2025年三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510151762616658",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2025-10-15 16:29:36:691",
+      "eiTime": "2025-10-15 16:29:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-16 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第十期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2025年度第十期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510091758917779",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2025-10-09 15:57:15:452",
+      "eiTime": "2025-10-09 15:56:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-10 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第九期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2025年度第九期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509301753428757",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-30 16:03:57:386",
+      "eiTime": "2025-09-30 16:03:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-01 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第十五次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509301753427244",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-30 16:03:57:485",
+      "eiTime": "2025-09-30 16:03:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-01 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届监事会第十五次会议决议公告",
+      "title_ch": "宁沪高速:第十一届监事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509301753427246",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-09-30 16:03:21:480",
+      "eiTime": "2025-09-30 16:02:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-01 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-01 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:日常关联交易公告",
+      "title_ch": "宁沪高速:日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509121742361280",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2025-09-12 15:59:36:542",
+      "eiTime": "2025-09-12 15:59:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-13 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第八期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2025年度第八期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736032159",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-28 17:27:36:509",
+      "eiTime": "2025-08-28 17:27:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:江苏宁沪高速公路股份有限公司关于对江苏交通控股集团财务有限公司风险评估报告",
+      "title_ch": "宁沪高速:江苏宁沪高速公路股份有限公司关于对江苏交通控股集团财务有限公司风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736032158",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-28 17:27:36:506",
+      "eiTime": "2025-08-28 17:27:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第十四次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736032160",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-28 17:27:36:479",
+      "eiTime": "2025-08-28 17:27:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届监事会第十四次会议决议公告",
+      "title_ch": "宁沪高速:第十一届监事会第十四次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736032161",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-28 17:27:01:604",
+      "eiTime": "2025-08-28 17:26:43:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600377%26fn%3D%E5%AE%81%E6%B2%AA%E9%AB%98%E9%80%9F%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600377%26fn%3D%E5%AE%81%E6%B2%AA%E9%AB%98%E9%80%9F%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年半年度报告",
+      "title_ch": "宁沪高速:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508281736032162",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-28 17:27:01:009",
+      "eiTime": "2025-08-28 17:26:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-29 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年半年度报告摘要",
+      "title_ch": "宁沪高速:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508271735411455",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2025-08-27 16:45:09:714",
+      "eiTime": "2025-08-27 16:44:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-28 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第七期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2025年度第七期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730497144",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2025-08-19 17:36:27:473",
+      "eiTime": "2025-08-19 17:35:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第六期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2025年度第六期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508191730497142",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-08-19 17:36:27:473",
+      "eiTime": "2025-08-19 17:35:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-20 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于召开2025年半年度业绩说明会的公告",
+      "title_ch": "宁沪高速:关于召开2025年半年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508131726785781",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2025-08-13 16:51:39:741",
+      "eiTime": "2025-08-13 16:51:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-14 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第五期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2025年度第五期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507251715416718",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-07-25 16:55:06:527",
+      "eiTime": "2025-07-25 16:54:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-26 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:日常关联/持续关连交易公告",
+      "title_ch": "宁沪高速:日常关联/持续关连交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507251715414377",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-07-25 16:47:15:625",
+      "eiTime": "2025-07-25 16:46:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-26 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届监事会第十三次会议决议公告",
+      "title_ch": "宁沪高速:第十一届监事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507251715414376",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2025-07-25 16:47:15:617",
+      "eiTime": "2025-07-25 16:46:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-26 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于洛德汇智基金延长存续期的公告",
+      "title_ch": "宁沪高速:关于洛德汇智基金延长存续期的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507251715414375",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-07-25 16:46:42:530",
+      "eiTime": "2025-07-25 16:46:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-26 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第十三次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第十三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507231714221607",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "2025-07-23 17:04:57:432",
+      "eiTime": "2025-07-23 17:04:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-24 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第四期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2025年度第四期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507221713630056",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2025-07-22 17:21:51:421",
+      "eiTime": "2025-07-22 17:21:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-23 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年年度权益分派实施公告",
+      "title_ch": "宁沪高速:2024年年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698670170",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-06-27 19:05:01:357",
+      "eiTime": "2025-06-27 19:04:26:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:北京大成(南京)律师事务所关于江苏宁沪高速公路股份有限公司2024年年度股东会的法律意见书",
+      "title_ch": "宁沪高速:北京大成(南京)律师事务所关于江苏宁沪高速公路股份有限公司2024年年度股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506271698670185",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-06-27 19:01:13:402",
+      "eiTime": "2025-06-27 19:00:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-28 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年年度股东会决议公告",
+      "title_ch": "宁沪高速:2024年年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506201694416328",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-20 16:43:01:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-21 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-21 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:日常关联/持续关连交易公告",
+      "title_ch": "宁沪高速:日常关联/持续关连交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506131690223309",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-13 16:21:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-14 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-14 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年年度股东会会议资料",
+      "title_ch": "宁沪高速:2024年年度股东会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506111688866174",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-11 16:26:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-12 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第三期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2025年度第三期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506101688270272",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003002001",
+          "column_name": "增加股东大会议案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-10 16:25:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-11 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于2024年年度股东会增加临时提案的公告",
+      "title_ch": "宁沪高速:关于2024年年度股东会增加临时提案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506091687670637",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-09 16:28:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-10 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于向关联人采购沥青及新材料的日常关联交易进展公告",
+      "title_ch": "宁沪高速:关于向关联人采购沥青及新材料的日常关联交易进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506031684192044",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-03 18:51:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-04 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年年度股东大会通函",
+      "title_ch": "宁沪高速:2024年年度股东大会通函",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506031684140887",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-03 16:49:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-04 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-04 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于召开2024年年度股东会的通知",
+      "title_ch": "宁沪高速:关于召开2024年年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505261679551420",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001002",
+          "column_name": "增资扩股"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-26 18:42:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于向本公司控股子公司增资的公告",
+      "title_ch": "宁沪高速:关于向本公司控股子公司增资的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505261679551423",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-26 18:41:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届监事会第十二次会议决议公告",
+      "title_ch": "宁沪高速:第十一届监事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505261679551421",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-26 18:41:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第十二次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505261679551422",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-26 18:41:58:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于向关联人采购沥青及新材料的日常关联交易公告",
+      "title_ch": "宁沪高速:关于向关联人采购沥青及新材料的日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663972742",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:47:55:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届监事会第十一次会议决议公告",
+      "title_ch": "宁沪高速:第十一届监事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663972731",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:47:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年第一季度报告",
+      "title_ch": "宁沪高速:2025年第一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663972732",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 19:47:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第十一次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504281663916308",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-28 17:45:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-29 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:日常关联/持续关连交易公告",
+      "title_ch": "宁沪高速:日常关联/持续关连交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504221660498617",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-22 16:05:35:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-23 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第四期中期票据发行情况公告",
+      "title_ch": "宁沪高速:2025年度第四期中期票据发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654811289",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 17:15:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第十次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504111654811290",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-11 17:15:50:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-12 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届监事会第十次会议决议公告",
+      "title_ch": "宁沪高速:第十一届监事会第十次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504101654163160",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-10 17:17:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-11 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第二期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2025年度第二期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647843224",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 20:46:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年年度审计报告",
+      "title_ch": "宁沪高速:2024年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826486",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:44:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年度内部控制审计报告",
+      "title_ch": "宁沪高速:2024年度内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826480",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:44:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_ch": "宁沪高速:2024年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826474",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:44:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年度涉及财务公司关联交易的存款、贷款等金融业务汇总表的专项说明",
+      "title_ch": "宁沪高速:2024年度涉及财务公司关联交易的存款、贷款等金融业务汇总表的专项说明",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826484",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:56:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600377%26fn%3D%E5%AE%81%E6%B2%AA%E9%AB%98%E9%80%9F%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D600377%26fn%3D%E5%AE%81%E6%B2%AA%E9%AB%98%E9%80%9F%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年年度报告",
+      "title_ch": "宁沪高速:2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826482",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届监事会第九次会议决议公告",
+      "title_ch": "宁沪高速:第十一届监事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826493",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006005",
+          "column_name": "签订协议"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于与江苏交通控股集团财务有限公司续签《金融服务协议》的关联交易公告",
+      "title_ch": "宁沪高速:关于与江苏交通控股集团财务有限公司续签《金融服务协议》的关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826475",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于续聘会计师事务所的公告",
+      "title_ch": "宁沪高速:关于续聘会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826491",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:审计委员会对会计师事务所2024年度履行监督职责情况报告",
+      "title_ch": "宁沪高速:审计委员会对会计师事务所2024年度履行监督职责情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826485",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年年度利润分配方案公告",
+      "title_ch": "宁沪高速:2024年年度利润分配方案公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826497",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年度独立董事述职报告-孙立军",
+      "title_ch": "宁沪高速:2024年度独立董事述职报告-孙立军",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826490",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年年度报告摘要",
+      "title_ch": "宁沪高速:2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826496",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第九次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第九次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826487",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于召开2024年度业绩说明会的公告",
+      "title_ch": "宁沪高速:关于召开2024年度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826479",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年度独立董事述职报告-谭世俊",
+      "title_ch": "宁沪高速:2024年度独立董事述职报告-谭世俊",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826495",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于对江苏交通控股集团财务有限公司风险评估报告",
+      "title_ch": "宁沪高速:关于对江苏交通控股集团财务有限公司风险评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826473",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003005",
+          "column_name": "ESG公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:江苏宁沪高速公路股份有限公司2024年环境、社会和公司治理(ESG)报告",
+      "title_ch": "宁沪高速:江苏宁沪高速公路股份有限公司2024年环境、社会和公司治理(ESG)报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826476",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:日常关联交易公告",
+      "title_ch": "宁沪高速:日常关联交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826483",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年度内部控制自我评价报告",
+      "title_ch": "宁沪高速:2024年度内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826481",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年度独立董事述职报告-徐光华",
+      "title_ch": "宁沪高速:2024年度独立董事述职报告-徐光华",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826489",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年度独立董事述职报告-葛扬",
+      "title_ch": "宁沪高速:2024年度独立董事述职报告-葛扬",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826477",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于在财务公司开展存贷款金融业务的风险处置预案",
+      "title_ch": "宁沪高速:关于在财务公司开展存贷款金融业务的风险处置预案",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826478",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:审计委员会2024年度履职情况报告",
+      "title_ch": "宁沪高速:审计委员会2024年度履职情况报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826472",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:董事会对独立董事独立性评估的专项意见",
+      "title_ch": "宁沪高速:董事会对独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826492",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于会计师事务所2024年度履职情况评估报告",
+      "title_ch": "宁沪高速:关于会计师事务所2024年度履职情况评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503261647826488",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-26 19:40:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-27 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年度独立董事述职报告-顾朝阳",
+      "title_ch": "宁沪高速:2024年度独立董事述职报告-顾朝阳",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503191644732738",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-19 17:14:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-20 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-20 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第一期超短期融资券发行情况公告",
+      "title_ch": "宁沪高速:2025年度第一期超短期融资券发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202502141643087918",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-02-14 16:59:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-02-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-02-15 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第三期中期票据发行情况公告",
+      "title_ch": "宁沪高速:2025年度第三期中期票据发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501151641934362",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-15 16:18:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-16 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第一期中期票据发行情况公告",
+      "title_ch": "宁沪高速:2025年度第一期中期票据发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501141641920833",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-14 17:21:48:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-15 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届监事会第八次会议决议公告",
+      "title_ch": "宁沪高速:第十一届监事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501141641920834",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-14 17:21:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-15 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第八次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501141641920836",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-14 17:21:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-15 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于向本公司控股子公司提供同比例增资暨关联交易的公告",
+      "title_ch": "宁沪高速:关于向本公司控股子公司提供同比例增资暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501141641919777",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-14 16:48:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-15 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关联/持续关连交易公告",
+      "title_ch": "宁沪高速:关联/持续关连交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501101641884024",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        },
+        {
+          "column_code": "003006003010001",
+          "column_name": "一般债券发行结果"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-10 16:18:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-11 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-11 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2025年度第二期中期票据发行情况公告",
+      "title_ch": "宁沪高速:2025年度第二期中期票据发行情况公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411251641056248",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-25 18:44:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-26 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于江苏宁沪高速公路股份有限公司2024年第二次临时股东大会的法律意见书",
+      "title_ch": "宁沪高速:关于江苏宁沪高速公路股份有限公司2024年第二次临时股东大会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411251641056251",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-25 18:41:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-26 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年第二次临时股东大会决议公告",
+      "title_ch": "宁沪高速:2024年第二次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411251641056249",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-25 18:41:54:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-26 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第七次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411251641056250",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-25 18:41:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-26 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届监事会第七次会议决议公告",
+      "title_ch": "宁沪高速:第十一届监事会第七次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411181640942108",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003004002",
+          "column_name": "股东大会资料"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-18 18:19:04:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-19 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-19 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年第二次临时股东大会会议资料",
+      "title_ch": "宁沪高速:2024年第二次临时股东大会会议资料",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411171640928247",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-17 15:53:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-18 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于投资建设阜宁至溧阳高速公路丹阳至金坛段项目的进展公告",
+      "title_ch": "宁沪高速:关于投资建设阜宁至溧阳高速公路丹阳至金坛段项目的进展公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411141640888707",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-14 18:25:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-15 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第六次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411141640888708",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-14 18:24:15:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-15 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于向本公司控股子公司提供同比例增资暨关联交易的公告",
+      "title_ch": "宁沪高速:关于向本公司控股子公司提供同比例增资暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411141640888709",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-14 18:23:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-15 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届监事会第六次会议决议公告",
+      "title_ch": "宁沪高速:第十一届监事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411141640884306",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-14 16:48:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-15 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:日常关联/持续关连交易公告",
+      "title_ch": "宁沪高速:日常关联/持续关连交易公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411121640832449",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-12 16:40:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-13 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年第二次临时股东大会通函",
+      "title_ch": "宁沪高速:2024年第二次临时股东大会通函",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202411081640788120",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-11-08 16:49:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-11-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-11-09 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于召开2024年第二次临时股东大会的通知",
+      "title_ch": "宁沪高速:关于召开2024年第二次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640568616",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 16:54:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届董事会第五次会议决议公告",
+      "title_ch": "宁沪高速:第十一届董事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640568615",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012001001",
+          "column_name": "对外项目投资"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 16:54:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于拟投资建设阜宁至溧阳高速公路丹阳至金坛段项目的公告",
+      "title_ch": "宁沪高速:关于拟投资建设阜宁至溧阳高速公路丹阳至金坛段项目的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640568598",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 16:54:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于董事变更的公告",
+      "title_ch": "宁沪高速:关于董事变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640568604",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 16:53:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:2024年第三季度报告",
+      "title_ch": "宁沪高速:2024年第三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640568599",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 16:53:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:第十一届监事会第五次会议决议公告",
+      "title_ch": "宁沪高速:第十一届监事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640568608",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 16:53:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:关于召开2024年三季度业绩说明会的公告",
+      "title_ch": "宁沪高速:关于召开2024年三季度业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410291640566896",
+      "codes": [
+        {
+          "ann_type": "A,SHA",
+          "inner_code": "21142663166875",
+          "market_code": "1",
+          "short_name": "宁沪高速",
+          "stock_code": "600377"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-29 16:26:22:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-30 12:00:00",
+      "source_type": "31",
+      "title": "宁沪高速:日常关联/持续关连交易公告",
+      "title_ch": "宁沪高速:日常关联/持续关连交易公告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 227,
+  "last_query_fetched": 227
+}

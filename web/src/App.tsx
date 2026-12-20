@@ -1,3 +1,12 @@
+import { StrategyLab } from "./components/StrategyLab";
+import { Round3 } from "./components/Round3";
+import { SystemRisk } from "./components/SystemRisk";
+import { EquityRisk } from "./components/EquityRisk";
+import { StrategyPaper } from "./components/StrategyPaper";
+import { UsAuto } from "./components/UsAuto";
+import { HkAuto } from "./components/HkAuto";
+import { FactorLab } from "./components/FactorLab";
+import { Coverage, Compare } from "./components/MarketData";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { api } from "./api";
 import { StrategyOverview, bookState } from "./components/StrategyOverview";
@@ -7,6 +16,12 @@ import { NotesBoard } from "./components/NotesBoard";
 import { CloseloopPage } from "./components/CloseloopPage";
 import { HistoryPage } from "./components/HistoryPage";
 import { ObservatoryPage } from "./components/ObservatoryPage";
+import { IndicesPage } from "./components/IndicesPage";
+import { TrendBooks } from "./components/TrendBooks";
+import { TrendLinePanel } from "./components/TrendLinePanel";
+import { Poly60Sg41Watchlist } from "./components/Poly60Sg41Watchlist";
+import { InstrumentProfileCard } from "./components/InstrumentProfileCard";
+import type { CrossEvent, OverlaySeries } from "./components/KLineChart";
 import { PortfolioPage } from "./components/PortfolioPage";
 import { ReasonBanner, signalRationale } from "./components/ReasonBanner";
 import { canSubmitOrder } from "./orderEligibility";
@@ -32,19 +47,18 @@ import type {
 
 const POLL_MS = 15_000;
 type DeskTab = "blotter" | "strategies" | "notes";
-type Page = "overview" | "desk" | "portfolio" | "research" | "history" | "observatory";
+const areas = [
+  { title: "组合监控", pages: [["overview", "运行总览"], ["portfolio", "资产组合"], ["history", "逐日历史"], ["coverage", "数据来源"]] },
+  { title: "市场观察", pages: [["watchlist", "观察股单"], ["indices", "指数看板"], ["observatory", "宏观、新闻与因子表现"]] },
+  { title: "模拟交易", pages: [["desk", "模拟交易"], ["strategy-paper", "策略模拟"], ["hk-auto", "港股多空"], ["us-auto", "美股多空"]] },
+  { title: "策略研究", pages: [["factor-lab", "因子研究室"], ["equity-lab", "美股策略验证"], ["equity-risk", "美股仓位风控"], ["system-risk", "系统风险与宏观事件"], ["futures", "美国期货"], ["round3", "第三轮验收"], ["library", "策略与股票池"], ["research", "模型实验与闭环"], ["compare", "趋势与因子检验"]] },
+] as const;
+type Page = typeof areas[number]["pages"][number][0];
 
 function readPage(): Page {
-  const path = window.location.pathname.replace(/\/+$/, "") || "/";
-  if (path.endsWith("/observatory") || window.location.hash === "#/observatory") return "observatory";
-  if (path.endsWith("/history") || window.location.hash === "#/history") return "history";
-  if (path.endsWith("/research") || window.location.hash === "#/research") {
-    return "research";
-  }
-  if (path.endsWith("/portfolio") || window.location.hash === "#/portfolio") {
-    return "portfolio";
-  }
-  return path.endsWith("/desk") || window.location.hash === "#/desk" ? "desk" : "overview";
+  const path = (location.hash.startsWith("#/") ? location.hash.slice(1) : location.pathname).replace(/\/+$/, "");
+  for (const area of areas) for (const [id] of area.pages) if (path === "/" + id) return id;
+  return "overview";
 }
 
 function fmt(n: number | null | undefined, digits = 2): string {
@@ -63,6 +77,8 @@ export function App() {
   const [instrument, setInstrument] = useState<Instrument | null>(null);
   const [quote, setQuote] = useState<Quote | null>(null);
   const [bars, setBars] = useState<Bar[]>([]);
+  const [trendOverlays, setTrendOverlays] = useState<OverlaySeries[]>([]);
+  const [trendCrosses, setTrendCrosses] = useState<CrossEvent[]>([]);
   const [accounts, setAccounts] = useState<Account[]>([]);
   const [positions, setPositions] = useState<Position[]>([]);
   const [orders, setOrders] = useState<Order[]>([]);
@@ -84,7 +100,13 @@ export function App() {
   const [blotterLoading, setBlotterLoading] = useState(true);
   const [deskLoading, setDeskLoading] = useState(true);
   const [page, setPage] = useState<Page>(readPage);
+  const area = areas.find(group => group.pages.some(([id]) => id === page))!;
+  const [libraryId, setLibraryId] = useState("");
+  const blotterGen = useRef(0);
   const symbolLoadGen = useRef(0);
+  const [watchPreset, setWatchPreset] = useState("");
+  const pendingSearch = useRef<AbortController | null>(null);
+  const pendingSymbol = useRef<AbortController | null>(null);
   const userLoadGen = useRef(0);
   const viewRef = useRef({ market: "us", symbol: "JNJ" });
   const seenTradeIds = useRef<Set<number> | null>(null);
@@ -99,58 +121,33 @@ export function App() {
       setBlotterLoading(true);
     }
     try {
-      const [acc, pos, ord, tr, run] = await Promise.all([
-        api.accounts(),
-        api.positions(),
-        api.orders(),
-        api.trades(),
-        api.runner(),
-      ]);
-      setAccounts(acc);
-      setPositions(pos);
-      setOrders(ord);
-      setTrades(tr);
-      setRunner(run);
-      const paper = tr;
-      const seen = seenTradeIds.current;
-      if (seen === null) {
-        seenTradeIds.current = new Set(paper.map((t) => t.id));
-      } else {
-        const fresh = paper.filter((t) => !seen.has(t.id));
-        for (const t of fresh) {
-          seen.add(t.id);
-        }
-        if (fresh.length) {
-          setTradeToasts((prev) => [...toastsFromTrades(fresh), ...prev].slice(0, 4));
-        }
-      }
-    } finally {
-      if (!opts?.quiet) {
-        setBlotterLoading(false);
-      }
-    }
-  }
-
-  async function loadDesk(opts?: { quiet?: boolean }) {
-    if (!opts?.quiet) {
-      setDeskLoading(true);
-    }
-    try {
-      const [cats, board] = await Promise.all([api.strategies(), api.notes()]);
-      setStrategies(cats);
-      setNotes(board);
-      setStrategyId((prev) => {
-        if (prev && cats.some((s) => s.id === prev)) {
-          return prev;
-        }
-        const match = cats.find((s) => s.markets.includes(market));
-        return match?.id ?? cats[0]?.id ?? "";
-      });
-    } finally {
-      if (!opts?.quiet) {
-        setDeskLoading(false);
-      }
-    }
+      const gen = ++blotterGen.current;
+      const ledger = page === "desk";
+      const jobs = [api.runner().then(v => { if (gen === blotterGen.current) setRunner(v); })];
+      if (ledger || page === "overview") jobs.push(api.accounts().then(v => { if (gen === blotterGen.current) setAccounts(v); }));
+      if (ledger) jobs.push(
+        api.positions(market).then(v => { if (gen === blotterGen.current) setPositions(v); }),
+        api.orders(market).then(v => { if (gen === blotterGen.current) setOrders(v); }),
+        api.trades(market).then(tr => {
+          if (gen !== blotterGen.current) return;
+          setTrades(tr);
+          const seen = seenTradeIds.current;
+          if (seen === null) {
+            seenTradeIds.current = new Set(tr.map((t) => t.id));
+          } else {
+            const fresh = tr.filter((t) => !seen.has(t.id));
+            for (const t of fresh) {
+              seen.add(t.id);
+            }
+            if (fresh.length) {
+              setTradeToasts((prev) => [...toastsFromTrades(fresh), ...prev].slice(0, 4));
+            }
+          }
+        }));
+      const results = await Promise.allSettled(jobs);
+      const failed = results.find(r => r.status === "rejected");
+      if (failed?.status === "rejected" && gen === blotterGen.current) throw failed.reason;
+    } finally { setBlotterLoading(false); }
   }
 
   async function loadSymbol(
@@ -163,7 +160,14 @@ export function App() {
     if (opts?.quiet && userLoadGen.current) {
       return;
     }
-    const gen = opts?.quiet ? symbolLoadGen.current : ++symbolLoadGen.current;
+    if (opts?.quiet && pendingSymbol.current) return;
+    pendingSymbol.current?.abort();
+    if (!opts?.quiet) pendingSearch.current?.abort();
+    const controller = new AbortController();
+    pendingSymbol.current = controller;
+    const {signal} = controller;
+    const timeout = window.setTimeout(() => controller.abort(), 30000);
+    const gen = ++symbolLoadGen.current;
     if (!opts?.quiet) {
       userLoadGen.current = gen;
     }
@@ -175,34 +179,47 @@ export function App() {
       setInstrument(null);
       setQuote(null);
       setBars([]);
+      setTrendOverlays([]);
+      setTrendCrosses([]);
       setSignals(null);
       setSelectedOrder(null);
       setMessage("");
       setSymbolLoading(true);
     }
     try {
-      const [inst, q, b, sig] = await Promise.all([
-        api.instrument(nextMarket, nextSymbol),
-        api.quote(nextMarket, nextSymbol),
-        api.bars(nextMarket, nextSymbol, nextInterval),
-        api.signals(nextMarket, nextSymbol),
-      ]);
-      if (gen !== symbolLoadGen.current) {
-        return;
+      const failures: string[] = [];
+      async function part<T>(label: string, request: Promise<T>, apply: (value: T) => void) {
+        try {
+          const value = await request;
+          if (gen === symbolLoadGen.current) apply(value);
+        } catch (err) { failures.push(label + "：" + String(err)); }
       }
-      setInstrument(inst);
-      setSymbolError("");
-      setQuote(q);
-      setBars(b);
-      setSignals(sig);
-      setSymbol(inst.symbol);
-      if (!opts?.quiet) setQuery(inst.symbol);
+      await Promise.all([
+        part("标的", api.instrument(nextMarket, nextSymbol, signal), inst => {
+          setInstrument(inst); setSymbol(inst.symbol);
+          if (!opts?.quiet) setQuery(inst.symbol);
+        }),
+        part("报价", api.quote(nextMarket, nextSymbol, signal), setQuote),
+        part("K 线", api.bars(nextMarket, nextSymbol, nextInterval, signal).catch(async reason => {
+          if (signal.aborted || nextInterval !== "1d" || opts?.quiet) throw reason;
+          const res = await fetch("/api/v1/desk/daily?" + new URLSearchParams({ market: nextMarket, symbol: nextSymbol }), {signal});
+          if (!res.ok) throw reason;
+          const saved: {bars: Bar[]} = await res.json();
+          if (!saved.bars.length) throw reason;
+          failures.push("仅展示已保存日线，截至 " + saved.bars[saved.bars.length - 1].time);
+          return saved.bars;
+        }), setBars),
+        part("策略信号", api.signals(nextMarket, nextSymbol, signal), setSignals),
+      ]);
+      if (gen === symbolLoadGen.current) setSymbolError(failures.join(" · "));
     } catch (err) {
       if (gen !== symbolLoadGen.current) {
         return;
       }
       setSymbolError(err instanceof Error ? err.message : String(err));
     } finally {
+      window.clearTimeout(timeout);
+      if (pendingSymbol.current === controller) pendingSymbol.current = null;
       if (!opts?.quiet && userLoadGen.current === gen) {
         userLoadGen.current = 0;
       }
@@ -213,7 +230,8 @@ export function App() {
   }
 
   function goPage(next: Page) {
-    const url = next === "observatory" ? "/observatory" : next === "history" ? "/history" : next === "portfolio" ? "/portfolio" : next === "research" ? "/research" : next === "desk" ? "/desk" : "/";
+    if (next === page) return;
+    const url = next === "overview" ? "/" : "/" + next;
     window.history.pushState({ page: next }, "", url);
     setPage(next);
     window.scrollTo(0, 0);
@@ -230,65 +248,103 @@ export function App() {
   }, []);
 
   useEffect(() => {
-    api.markets().then((list) => {
-      setMarkets(list);
-      const desk = list.filter((m) => (DESK_MARKET_IDS as readonly string[]).includes(m.id));
-      const first = desk[0]?.id ?? "us";
-      setMarket(first);
-      const sym = DEFAULT_SYMBOL[first] ?? "JNJ";
-      setSymbol(sym);
-      setQuery(sym);
-    }).catch((err: unknown) => {
-      setError(err instanceof Error ? err.message : String(err));
-      setSymbolLoading(false);
-    });
-    loadBlotter().catch((err: unknown) => setError(err instanceof Error ? err.message : String(err)));
-    loadDesk().catch((err: unknown) => setError(err instanceof Error ? err.message : String(err)));
+    api.markets().then(setMarkets).catch(err => setError(String(err)));
   }, []);
 
   useEffect(() => {
-    if (page === "desk" && !instrument && !userLoadGen.current) {
-      void loadSymbol(market, symbol);
-    }
+    if (page !== "desk" && page !== "library") return;
+    let active = true;
+    setDeskLoading(true);
+    api.strategies().then(cats => {
+      if (!active) return;
+      setStrategies(cats);
+      setStrategyId(cats.find(s => s.book_id === market)?.id ?? "");
+    }).catch(err => { if (active) setError(String(err)); })
+      .finally(() => { if (active) setDeskLoading(false); });
+    return () => { active = false; };
+  }, [page, market]);
+
+  useEffect(() => {
+    if (page === "desk" && desk === "notes") api.notes().then(setNotes).catch(err => setError(String(err)));
+  }, [page, desk]);
+
+  useEffect(() => {
+    if (page === "desk" && !userLoadGen.current) void loadSymbol(market, symbol);
+    return () => {
+      pendingSearch.current?.abort();
+      pendingSymbol.current?.abort();
+      symbolLoadGen.current++;
+      userLoadGen.current = 0;
+    };
   }, [page]);
 
   useEffect(() => {
+    seenTradeIds.current = null;
+    setTrades([]); setOrders([]); setPositions([]);
+    let active = true;
+    let timer: number;
+    async function poll() {
+      if (!document.hidden) {
+        try { await loadBlotter({ quiet: true }); } catch (err) { if (active) setError(String(err)); }
+      }
+      if (active) timer = window.setTimeout(poll, POLL_MS);
+    }
+    void poll();
+    return () => { active = false; ++blotterGen.current; window.clearTimeout(timer); };
+  }, [page, market]);
+
+  useEffect(() => {
+    if (page !== "desk") return;
     const timer = window.setInterval(() => {
-      loadBlotter({ quiet: true }).catch(() => undefined);
-      if (page !== "desk") {
-        return;
-      }
-      if (symbol) {
-        const view = viewRef.current;
-        loadSymbol(view.market, view.symbol, interval, { quiet: true }).catch(() => undefined);
-      }
-      api.notes().then(setNotes).catch(() => undefined);
-    }, POLL_MS);
+      if (!document.hidden && !symbolLoading && !pendingSearch.current) void loadSymbol(market, symbol, interval, { quiet: true });
+    }, 60000);
     return () => window.clearInterval(timer);
-  }, [page, market, symbol, interval]);
+  }, [page, market, symbol, interval, symbolLoading, symbolError]);
 
   async function onSearch(event: FormEvent) {
     event.preventDefault();
     if (submitting || symbolLoading || !query.trim()) return;
+    pendingSearch.current?.abort();
+    const search = new AbortController();
+    pendingSearch.current = search;
+    const searchTimeout = window.setTimeout(() => {
+      if (!search.signal.aborted) setError("标的搜索超时，请重试。");
+      search.abort();
+    }, 20000);
     const selection = symbolLoadGen.current;
     try {
-      const hits = await api.search(market, query.trim());
-      if (selection !== symbolLoadGen.current || market !== viewRef.current.market) return;
+      const hits = await api.search(market, query.trim(), search.signal);
+      if (search.signal.aborted || selection !== symbolLoadGen.current || market !== viewRef.current.market) return;
       if (!hits[0]) { setError("未找到标的，请检查代码。"); return; }
       await loadSymbol(market, hits[0].symbol);
-    } catch (err) { setError(err instanceof Error ? err.message : String(err)); }
+    } catch (err) {
+      if (!search.signal.aborted) setError(err instanceof Error ? err.message : String(err));
+    } finally {
+      window.clearTimeout(searchTimeout);
+      if (pendingSearch.current === search) pendingSearch.current = null;
+    }
+  }
+
+
+  async function openWatchlistSymbol(book: string, nextSymbol: string, preset: string, period: string) {
+    if (submitting) return;
+    setWatchPreset(preset);
+    setMarket(book); setSymbol(nextSymbol); setQuery(nextSymbol); setInterval(period);
+    goPage("desk");
   }
 
   async function switchMarket(id: string) {
     if (submitting) return;
+    setWatchPreset("");
     setMarket(id);
     const next = DEFAULT_SYMBOL[id] ?? query;
     setInterval("1d");
-    const match = strategies.find((s) => s.book_id === id) ?? strategies.find((s) => s.markets.includes(id));
+    const match = strategies.find((s) => s.book_id === id) ?? strategies.find((s) => !s.book_id && s.markets.includes(id));
     if (match) {
       setStrategyId(match.id);
     }
-    await loadSymbol(id, next, "1d");
+    if (page === "desk") await loadSymbol(id, next, "1d");
+    else { setSymbol(next); setQuery(next); }
   }
 
   async function submit(side: "buy" | "sell") {
@@ -342,11 +398,34 @@ export function App() {
       <header className="topbar">
         <button className="brand" onClick={() => goPage("overview")}>QuantiT <span>模拟交易</span></button>
         <nav className="pages" aria-label="主导航">
-          {([["overview", "策略总览"], ["desk", "交易工作台"], ["portfolio", "资产组合"], ["history", "逐日历史"], ["observatory", "宏观与事件"], ["research", "因子研究"]] as const).map(([id, title]) =>
-            <button key={id} aria-current={page === id ? "page" : undefined} className={page === id ? "active" : ""} onClick={() => goPage(id)}>{title}</button>)}
+          {areas.map(group => <button key={group.title} className={area === group ? "active" : ""}
+            aria-current={area === group ? "page" : undefined}
+            onClick={() => goPage(group.pages[0][0])}>{group.title}</button>)}
         </nav>
         <span className={`status-pill ${runner?.running ? "success" : "neutral"}`}>{runner ? runner.running ? "调度运行中" : "调度已暂停" : "连接中"}</span>
       </header>
+      {area.pages.length > 1 && <nav className="subpages" aria-label={area.title}>
+        {area.pages.map(([id, label]) => <button key={id} aria-current={id === page ? "page" : undefined}
+          onClick={() => goPage(id)}>{label}</button>)}
+      </nav>}
+      {page === "strategy-paper" && <StrategyPaper />}
+      {page === "us-auto" && <UsAuto />}
+      {page === "hk-auto" && <HkAuto />}
+      {page === "equity-lab" && <StrategyLab key="equity" kind="equity" />}
+      {page === "futures" && <StrategyLab key="futures" kind="futures" />}
+      {page === "round3" && <Round3 />}
+      {page === "system-risk" && <SystemRisk />}
+      {page === "equity-risk" && <EquityRisk />}
+      {page === "factor-lab" && <FactorLab />}
+      {page === "coverage" && <Coverage />}
+      {page === "compare" && <Compare />}
+      {page === "library" && <main className="overview-page">
+        <h1>策略与股票池</h1>
+        <TrendBooks />
+        <p className="hint">查看策略规则与适用账户。运行状态请查看组合监控。</p>
+        {deskLoading ? "加载策略中…" : <StrategyDesk strategies={strategies} selectedId={libraryId}
+          onSelect={setLibraryId} market={strategies.find(s => s.id === libraryId)?.book_id ?? strategies[0]?.book_id ?? market} />}
+      </main>}
       {error ? <div className="global-error" role="alert"><span>{error}</span><button onClick={() => setError("")} aria-label="关闭提示">×</button></div> : null}
       {page === "overview" ? <>
         <StrategyOverview markets={markets} accounts={accounts} runner={runner}
@@ -356,6 +435,8 @@ export function App() {
           <button disabled={runnerBusy || !runner} onClick={() => controlRunner("toggle")}>{runner?.running ? "暂停策略调度" : "启动策略调度"}</button></div>
       </> : null}
       {page === "history" ? <HistoryPage /> : null}
+      {["overview", "history"].includes(page) && <div className="overview-page"><TrendBooks /></div>}
+      {page === "indices" ? <IndicesPage /> : null}
       {page === "observatory" ? <ObservatoryPage /> : null}
       {page === "portfolio" ? <PortfolioPage /> : null}
       {page === "research" ? <CloseloopPage /> : null}
@@ -363,14 +444,20 @@ export function App() {
         <div className="desk-context">
           <div className="markets" aria-label="选择策略账户">{markets.filter((m) => m.id !== "cl" && (DESK_MARKET_IDS as readonly string[]).includes(m.id)).map((m) =>
             <button key={m.id} disabled={submitting} aria-pressed={m.id === market} className={m.id === market ? "active" : ""} onClick={() => switchMarket(m.id)}>{marketUi(m.id).label}</button>)}</div>
-          <form className="search" onSubmit={onSearch}><input aria-label="标的代码" disabled={submitting} value={query} onChange={(e) => setQuery(e.target.value.toUpperCase())} placeholder="输入标的代码" />
+          <form className="search" onSubmit={onSearch}><input aria-label="标的代码" disabled={submitting} value={query} onChange={(e) => { pendingSearch.current?.abort(); setQuery(e.target.value.toUpperCase()); }} placeholder="输入标的代码" />
             <button type="submit" disabled={symbolLoading || submitting || !query.trim()}>{symbolLoading ? "加载中…" : "查看行情"}</button></form>
         </div>
         <div className="book-context"><strong>{ui.label}</strong><span className={`status-pill ${state.tone}`}>{state.label}</span>
-          <span>可用现金 {fmt(account?.cash)} {account?.currency}</span><span className="session">{currentMarket?.session_hours} · 延迟行情</span>
+          <span>可用现金 {fmt(account?.cash)} {account?.currency}</span><span className="session">{currentMarket?.session_hours} · 延迟行情 {quote?.timestamp?.slice(0, 10)}</span>
           {state.detail ? <details className="status-detail"><summary>查看账户阻塞原因</summary><p>{state.detail}</p></details> : null}
         </div>
       </> : null}
+      {page === "watchlist" ? (
+        <Poly60Sg41Watchlist
+          disabled={submitting}
+          onOpen={openWatchlistSymbol}
+        />
+      ) : null}
       {page === "desk" ? (
       <main className="dashboard desk-dashboard" aria-busy={blotterLoading}>
         <ResizableCard id="chart" className="chart" loading={symbolLoading} minWidth={360} minHeight={280}>
@@ -407,11 +494,27 @@ export function App() {
               ))}
             </div>
           </div>
-          {symbolError ? <details className="quote-error" role="alert">
-            <summary>{quote ? "行情刷新失败，保留上次行情；手动下单已暂停" : "行情暂不可用，手动下单已暂停"}</summary>
-            <p>{symbolError}</p>
+          {symbolError ? <details className="quote-error" open role="alert">
+            <summary>{quote ? "部分数据不可用，已暂停手动下单" : "报价暂不可用，已暂停手动下单"}</summary>
+            <p>{symbolError}</p><button onClick={() => void loadSymbol(market, symbol)}>重新加载</button>
           </details> : null}
-          <KLineChart bars={bars} />
+          {interval === "1h" && ["us","us_book","hk","hk_theme"].includes(market) && <p className="hint">Yahoo Finance · {market.startsWith("us") ? "纽约" : "香港"}时间 · 最近已完成柱起点 {bars[bars.length-1]?.time.slice(0,16).replace("T"," ") ?? "加载中"} · 含时段边界短柱，策略信号仍按日线</p>}
+          <KLineChart bars={bars} overlays={trendOverlays} crosses={trendCrosses} viewKey={market + ":" + symbol + ":" + interval} />
+          <details className="trend-fold"><summary>趋势线设置</summary>
+          <TrendLinePanel
+            key={watchPreset || "custom"}
+            barVersion={interval==="1h" ? bars[bars.length-1]?.time : undefined}
+            watchPreset={watchPreset}
+            market={market}
+            symbol={symbol}
+            interval={interval}
+            onResult={(result) => {
+              setTrendOverlays(result?.series ?? []);
+              setTrendCrosses(result?.crosses ?? []);
+            }}
+          />
+          </details>
+          <InstrumentProfileCard market={market} symbol={symbol} />
           <ReasonBanner signals={signals?.signals ?? []} />
         </ResizableCard>
 
@@ -457,6 +560,7 @@ export function App() {
           ) : null}
         </ResizableCard>
 
+        <TrendBooks />
         <div className="desk-tabs">
           {([
             ["blotter", "账户记录"],

@@ -1,0 +1,32 @@
+{
+  "candidate_count": 172,
+  "current_qualified": 75,
+  "audit_documents": 339,
+  "standard_audit_documents": 336,
+  "source_hashes_verified": 1116,
+  "runs_checked": 18,
+  "fills_checked": 3092,
+  "coverage": [
+    {
+      "mode": "strict",
+      "name_days": 41624,
+      "qualified_name_days": 10295,
+      "fraction": 0.24733326926773017,
+      "missing_pledge_name_days": 17008
+    },
+    {
+      "mode": "announcement_approximate",
+      "name_days": 41624,
+      "qualified_name_days": 19031,
+      "fraction": 0.4572121852777244,
+      "missing_pledge_name_days": 17008
+    }
+  ],
+  "base_pnl_reconciled": true,
+  "limitations": [
+    "Current candidate selection bias",
+    "Historical financial vintages incomplete",
+    "Missing pledge evidence blocks entry",
+    "No independent untouched OOS period"
+  ]
+}

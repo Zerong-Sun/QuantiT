@@ -1,0 +1,6361 @@
+{
+  "list": [
+    {
+      "art_code": "AN202610221830809458",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-10-22 20:20:12:291",
+      "eiTime": "2026-10-22 20:20:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-23 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于调减2026年度日常关联交易预计额度及2027年度日常关联交易预计的公告",
+      "title_ch": "九阳股份:关于调减2026年度日常关联交易预计额度及2027年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610221830809441",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2026-10-22 20:19:10:689",
+      "eiTime": "2026-10-22 20:19:41:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002242%26fn%3D%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%26reportDate%3D2026-09-30%26reportType%3D2026%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002242%26fn%3D%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%26reportDate%3D2026-09-30%26reportType%3D2026%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-23 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2026年三季度报告",
+      "title_ch": "九阳股份:2026年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610221830809431",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-10-22 20:19:10:687",
+      "eiTime": "2026-10-22 20:20:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-23 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于第一期员工持股计划第四个锁定期届满的提示性公告",
+      "title_ch": "九阳股份:关于第一期员工持股计划第四个锁定期届满的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610221830809438",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-10-22 20:19:10:599",
+      "eiTime": "2026-10-22 20:19:41:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-23 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于召开2026年第三次临时股东会的通知",
+      "title_ch": "九阳股份:关于召开2026年第三次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610221830809446",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-10-22 20:19:10:576",
+      "eiTime": "2026-10-22 20:20:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-23 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:第七届董事会第八次会议决议公告",
+      "title_ch": "九阳股份:第七届董事会第八次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610221830809440",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002005001",
+          "column_name": "三季度报告全文（英文）"
+        }
+      ],
+      "display_time": "2026-10-22 20:19:10:545",
+      "eiTime": "2026-10-22 20:19:41:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2026-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-23 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份有限公司2026年第三季度报告英文版",
+      "title_ch": "",
+      "title_en": "九阳股份:九阳股份有限公司2026年第三季度报告英文版"
+    },
+    {
+      "art_code": "AN202610221830809425",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003005",
+          "column_name": "股权转让"
+        }
+      ],
+      "display_time": "2026-10-22 20:18:08:262",
+      "eiTime": "2026-10-22 20:18:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-23 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于转让杭州泰美置业有限公司股权的公告",
+      "title_ch": "九阳股份:关于转让杭州泰美置业有限公司股权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610221830809426",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-22 20:18:08:247",
+      "eiTime": "2026-10-22 20:22:23:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-23 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:天源评报【2026】0982号-九阳小家电有关土地收储评估报告",
+      "title_ch": "九阳股份:天源评报【2026】0982号-九阳小家电有关土地收储评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610221830809427",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-10-22 20:18:08:191",
+      "eiTime": "2026-10-22 20:18:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-23 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于政府收储子公司部分土地的公告",
+      "title_ch": "九阳股份:关于政府收储子公司部分土地的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610211830769731",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "2026-10-21 21:44:17:258",
+      "eiTime": "2026-10-21 21:44:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-22 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:股票交易异常波动公告",
+      "title_ch": "九阳股份:股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610121830371924",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "2026-10-12 20:12:05:488",
+      "eiTime": "2026-10-12 20:12:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-13 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份股票交易异常波动公告",
+      "title_ch": "九阳股份:九阳股份股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202610081830218733",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "2026-10-08 20:37:08:233",
+      "eiTime": "2026-10-08 20:39:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-10-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-10-09 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份股票交易异常波动公告",
+      "title_ch": "九阳股份:九阳股份股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609291830004916",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "2026-09-29 20:36:09:314",
+      "eiTime": "2026-09-29 20:37:09:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份股票交易异常波动公告",
+      "title_ch": "九阳股份:九阳股份股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202609071829097369",
+      "codes": [
+        {
+          "ann_type": "INV",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "050003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-09-07 15:55:06:375",
+      "eiTime": "2026-09-07 15:54:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-09-07 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-09-07 12:00:00",
+      "source_type": "324",
+      "title": "九阳股份:2026年9月投资者关系活动记录表",
+      "title_ch": "九阳股份:2026年9月投资者关系活动记录表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828420835",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-08-25 18:08:26:351",
+      "eiTime": "2026-08-25 18:09:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:国浩律师(上海)事务所关于九阳股份有限公司2026年第二次临时股东会的法律意见书",
+      "title_ch": "九阳股份:国浩律师(上海)事务所关于九阳股份有限公司2026年第二次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608251828420840",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-08-25 18:08:26:350",
+      "eiTime": "2026-08-25 18:09:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-26 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2026年第二次临时股东会决议公告",
+      "title_ch": "九阳股份:关于2026年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608211828259243",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-21 15:54:11:072",
+      "eiTime": "2026-08-21 15:55:08:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2026年半年度报告摘要(英文版)",
+      "title_ch": "",
+      "title_en": "九阳股份:2026年半年度报告摘要(英文版)"
+    },
+    {
+      "art_code": "AN202608211828259232",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-08-21 15:54:10:948",
+      "eiTime": "2026-08-21 15:54:43:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2026半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "九阳股份:2026半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608210006743696",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2026-08-21 15:53:47:233",
+      "eiTime": "2026-08-21 15:54:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2026年半年度报告摘要",
+      "title_ch": "九阳股份:2026年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202608210006743697",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2026-08-21 15:53:47:191",
+      "eiTime": "2026-08-21 15:54:19:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002242%26fn%3D%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002242%26fn%3D%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%26reportDate%3D2026-06-30%26reportType%3D2026%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2026半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-08-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-08-22 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2026年半年度报告",
+      "title_ch": "九阳股份:2026年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607291827454712",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-07-29 16:20:04:252",
+      "eiTime": "2026-07-29 16:20:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2026年员工持股计划(修订稿)",
+      "title_ch": "九阳股份:九阳股份2026年员工持股计划(修订稿)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607291827454713",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        },
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-07-29 16:20:04:242",
+      "eiTime": "2026-07-29 16:20:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2026年员工持股计划管理办法(修订稿)",
+      "title_ch": "九阳股份:九阳股份2026年员工持股计划管理办法(修订稿)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607291827454710",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-07-29 16:20:04:240",
+      "eiTime": "2026-07-29 16:24:20:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2026年员工持股计划(修订稿)摘要",
+      "title_ch": "九阳股份:九阳股份2026年员工持股计划(修订稿)摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607291827454708",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-07-29 16:20:04:243",
+      "eiTime": "2026-07-29 16:20:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于召开2026年第二次临时股东会的通知",
+      "title_ch": "九阳股份:关于召开2026年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607291827454716",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-07-29 16:20:04:238",
+      "eiTime": "2026-07-29 16:20:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:国浩律师(上海)事务所关于九阳股份有限公司调整2026年员工持股计划相关事项之法律意见书",
+      "title_ch": "九阳股份:国浩律师(上海)事务所关于九阳股份有限公司调整2026年员工持股计划相关事项之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607291827454717",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2026-07-29 16:20:04:232",
+      "eiTime": "2026-07-29 16:21:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份有限公司董事会薪酬与考核委员会关于调整2026年员工持股计划相关事项的核查意见",
+      "title_ch": "九阳股份:九阳股份有限公司董事会薪酬与考核委员会关于调整2026年员工持股计划相关事项的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607291827454709",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-07-29 16:20:04:235",
+      "eiTime": "2026-07-29 16:21:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:第七届董事会第六次会议决议公告",
+      "title_ch": "九阳股份:第七届董事会第六次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202607291827454711",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-07-29 16:20:04:182",
+      "eiTime": "2026-07-29 16:21:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-07-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-07-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于调整2026年员工持股计划相关事项的公告",
+      "title_ch": "九阳股份:关于调整2026年员工持股计划相关事项的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606291826534391",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-06-29 15:51:07:209",
+      "eiTime": "2026-06-29 15:52:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于公司2026年员工持股计划实施进展暨完成股票购买的公告",
+      "title_ch": "九阳股份:关于公司2026年员工持股计划实施进展暨完成股票购买的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606291826534353",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-06-29 15:50:05:359",
+      "eiTime": "2026-06-29 15:51:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2026年员工持股计划第一次持有人会议决议公告",
+      "title_ch": "九阳股份:2026年员工持股计划第一次持有人会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606231823773520",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-06-23 17:23:12:422",
+      "eiTime": "2026-06-23 17:24:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-24 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:国浩律师(上海)事务所关于九阳股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_ch": "九阳股份:国浩律师(上海)事务所关于九阳股份有限公司2026年第一次临时股东会的法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202606231823773521",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-06-23 17:23:12:369",
+      "eiTime": "2026-06-23 17:24:16:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-06-24 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2026年第一次临时股东会决议公告",
+      "title_ch": "九阳股份:关于2026年第一次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012448",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:309",
+      "eiTime": "2026-05-29 16:14:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:《公司章程》(2026年5月)",
+      "title_ch": "九阳股份:《公司章程》(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012458",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:279",
+      "eiTime": "2026-05-29 16:14:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于召开2026年第一次临时股东会的通知",
+      "title_ch": "九阳股份:关于召开2026年第一次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012451",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:275",
+      "eiTime": "2026-05-29 16:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2026年度董事、高级管理人员薪酬方案的公告",
+      "title_ch": "九阳股份:关于2026年度董事、高级管理人员薪酬方案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012454",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:278",
+      "eiTime": "2026-05-29 16:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事、高级管理人员薪酬管理制度(2026年5月)",
+      "title_ch": "九阳股份:董事、高级管理人员薪酬管理制度(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012447",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:287",
+      "eiTime": "2026-05-29 16:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:累积投票制实施细则(2026年5月)",
+      "title_ch": "九阳股份:累积投票制实施细则(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012459",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:276",
+      "eiTime": "2026-05-29 16:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会议事规则(2026年5月)",
+      "title_ch": "九阳股份:董事会议事规则(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012457",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        },
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:259",
+      "eiTime": "2026-05-29 16:14:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于修订《公司章程》及修订、制定部分管理制度的公告",
+      "title_ch": "九阳股份:关于修订《公司章程》及修订、制定部分管理制度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012444",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:251",
+      "eiTime": "2026-05-29 16:14:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:内部控制及风险管理制度(2026年5月)",
+      "title_ch": "九阳股份:内部控制及风险管理制度(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012456",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:254",
+      "eiTime": "2026-05-29 16:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:会计师事务所选聘制度(2026年5月)",
+      "title_ch": "九阳股份:会计师事务所选聘制度(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012446",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:246",
+      "eiTime": "2026-05-29 16:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:第七届董事会第五次会议决议公告",
+      "title_ch": "九阳股份:第七届董事会第五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012453",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:231",
+      "eiTime": "2026-05-29 16:14:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:信息披露管理制度(2026年5月)",
+      "title_ch": "九阳股份:信息披露管理制度(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012455",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:230",
+      "eiTime": "2026-05-29 16:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会提名委员会实施细则(2026年5月)",
+      "title_ch": "九阳股份:董事会提名委员会实施细则(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012450",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:219",
+      "eiTime": "2026-05-29 16:14:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:股东会议事规则(2026年5月)",
+      "title_ch": "九阳股份:股东会议事规则(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012445",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2026-05-29 16:14:13:220",
+      "eiTime": "2026-05-29 16:15:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于调整2026年度日常关联交易预计的公告",
+      "title_ch": "九阳股份:关于调整2026年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012387",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-05-29 16:13:13:234",
+      "eiTime": "2026-05-29 16:14:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于公司2026年员工持股计划实施进展的公告",
+      "title_ch": "九阳股份:关于公司2026年员工持股计划实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012386",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-05-29 16:13:13:212",
+      "eiTime": "2026-05-29 16:14:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会秘书工作制度(2026年5月)",
+      "title_ch": "九阳股份:董事会秘书工作制度(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605291823012389",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-05-29 16:13:13:176",
+      "eiTime": "2026-05-29 16:14:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:舆情管理制度(2026年5月)",
+      "title_ch": "九阳股份:舆情管理制度(2026年5月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202605081822071408",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "2026-05-08 16:31:19:259",
+      "eiTime": "2026-05-08 16:32:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-05-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-05-09 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于参加2026年山东辖区上市公司投资者网上集体接待日活动的公告",
+      "title_ch": "九阳股份:关于参加2026年山东辖区上市公司投资者网上集体接待日活动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821753365",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "2026-04-29 21:35:29:867",
+      "eiTime": "2026-04-29 17:51:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年度权益分派实施公告",
+      "title_ch": "九阳股份:2025年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821743167",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-04-29 21:34:19:396",
+      "eiTime": "2026-04-29 16:33:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于公司2026年员工持股计划实施进展的公告",
+      "title_ch": "九阳股份:关于公司2026年员工持股计划实施进展的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604291821743162",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002004001",
+          "column_name": "一季度报告全文(英文)"
+        }
+      ],
+      "display_time": "2026-04-29 21:33:00:390",
+      "eiTime": "2026-04-29 16:33:08:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2026年第一季度报告(英文版)",
+      "title_ch": "",
+      "title_en": "九阳股份:2026年第一季度报告(英文版)"
+    },
+    {
+      "art_code": "AN202604291821742752",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "2026-04-29 21:33:31:760",
+      "eiTime": "2026-04-29 16:30:40:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2026年一季度报告",
+      "title_ch": "九阳股份:2026年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821386757",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-04-21 18:20:12:332",
+      "eiTime": "2026-04-21 18:20:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2025年度股东会法律意见书",
+      "title_ch": "九阳股份:九阳股份2025年度股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821386747",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-04-21 18:20:12:288",
+      "eiTime": "2026-04-21 18:20:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2026年员工持股计划",
+      "title_ch": "九阳股份:九阳股份2026年员工持股计划",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202604211821386754",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2026-04-21 18:20:12:275",
+      "eiTime": "2026-04-21 18:20:51:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-04-22 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2025年度股东会决议公告",
+      "title_ch": "九阳股份:关于2025年度股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820775574",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-03-26 20:35:22:435",
+      "eiTime": "2026-03-26 20:35:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2026年员工持股计划(草案)",
+      "title_ch": "九阳股份:九阳股份2026年员工持股计划(草案)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820775569",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "2026-03-26 20:35:22:355",
+      "eiTime": "2026-03-26 20:35:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2026年员工持股计划(草案)摘要",
+      "title_ch": "九阳股份:九阳股份2026年员工持股计划(草案)摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820775586",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "2026-03-26 20:35:22:342",
+      "eiTime": "2026-03-26 20:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于公司及控股子公司利用闲置自有资金购买理财产品的公告",
+      "title_ch": "九阳股份:关于公司及控股子公司利用闲置自有资金购买理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820775593",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        },
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-03-26 20:35:22:295",
+      "eiTime": "2026-03-26 20:36:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份有限公司董事会薪酬与考核委员会关于公司2026年员工持股计划相关事项的核查意见",
+      "title_ch": "九阳股份:九阳股份有限公司董事会薪酬与考核委员会关于公司2026年员工持股计划相关事项的核查意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820775561",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        },
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2026-03-26 20:35:22:263",
+      "eiTime": "2026-03-26 20:35:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2026年员工持股计划管理办法",
+      "title_ch": "九阳股份:九阳股份2026年员工持股计划管理办法",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820775588",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2026-03-26 20:35:22:248",
+      "eiTime": "2026-03-26 20:35:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:国浩律师(上海)事务所关于九阳股份有限公司2026员工持股计划(草案)之法律意见书",
+      "title_ch": "九阳股份:国浩律师(上海)事务所关于九阳股份有限公司2026员工持股计划(草案)之法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774727",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:519",
+      "eiTime": "2026-03-26 20:03:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事2025年度述职报告(魏紫)",
+      "title_ch": "九阳股份:独立董事2025年度述职报告(魏紫)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774694",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:464",
+      "eiTime": "2026-03-26 20:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2025年度利润分配预案的公告",
+      "title_ch": "九阳股份:关于2025年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774696",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:449",
+      "eiTime": "2026-03-26 20:03:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事2025年度述职报告(赵文杰)",
+      "title_ch": "九阳股份:独立董事2025年度述职报告(赵文杰)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774692",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:433",
+      "eiTime": "2026-03-26 20:03:56:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002242%26fn%3D%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002242%26fn%3D%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%26reportDate%3D2025-12-31%26reportType%3D2025%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年年度报告",
+      "title_ch": "九阳股份:2025年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774716",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:439",
+      "eiTime": "2026-03-26 20:03:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会对会计师事务所2025年度履职情况的评估报告",
+      "title_ch": "九阳股份:董事会对会计师事务所2025年度履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774705",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        },
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:414",
+      "eiTime": "2026-03-26 20:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会对独立董事独立性评估的专项意见",
+      "title_ch": "九阳股份:董事会对独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774718",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:418",
+      "eiTime": "2026-03-26 20:03:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事2025年度述职报告(邬爱其-已离任)",
+      "title_ch": "九阳股份:独立董事2025年度述职报告(邬爱其-已离任)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774688",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:409",
+      "eiTime": "2026-03-26 20:03:56:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:第七届董事会第三次会议决议公告",
+      "title_ch": "九阳股份:第七届董事会第三次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774690",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:408",
+      "eiTime": "2026-03-26 20:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于举行2025年年度报告网上业绩说明会的公告",
+      "title_ch": "九阳股份:关于举行2025年年度报告网上业绩说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774685",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:383",
+      "eiTime": "2026-03-26 20:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年年度报告摘要",
+      "title_ch": "九阳股份:2025年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774710",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:373",
+      "eiTime": "2026-03-26 20:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于公司及控股子公司2026年开展外汇套期保值业务的公告",
+      "title_ch": "九阳股份:关于公司及控股子公司2026年开展外汇套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774723",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:362",
+      "eiTime": "2026-03-26 20:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:内部控制审计报告",
+      "title_ch": "九阳股份:内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774702",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:354",
+      "eiTime": "2026-03-26 20:03:56:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年企业社会责任报告(英文版)",
+      "title_ch": "",
+      "title_en": "九阳股份:2025年企业社会责任报告(英文版)"
+    },
+    {
+      "art_code": "AN202603261820774689",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:340",
+      "eiTime": "2026-03-26 20:03:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于拟续聘公司2026年度会计师事务所的公告",
+      "title_ch": "九阳股份:关于拟续聘公司2026年度会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774711",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:336",
+      "eiTime": "2026-03-26 20:03:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事2025年度述职报告(刘红霞-已离任)",
+      "title_ch": "九阳股份:独立董事2025年度述职报告(刘红霞-已离任)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774701",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:344",
+      "eiTime": "2026-03-26 20:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年年度审计报告",
+      "title_ch": "九阳股份:2025年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774698",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:331",
+      "eiTime": "2026-03-26 20:03:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事2025年度述职报告(窦军生)",
+      "title_ch": "九阳股份:独立董事2025年度述职报告(窦军生)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774709",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:305",
+      "eiTime": "2026-03-26 20:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于开展外汇套期保值业务的可行性分析报告",
+      "title_ch": "九阳股份:关于开展外汇套期保值业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774731",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:296",
+      "eiTime": "2026-03-26 20:03:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2025年度内部控制自我评价报告",
+      "title_ch": "九阳股份:关于2025年度内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774700",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:297",
+      "eiTime": "2026-03-26 20:03:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于召开2025年度股东会的通知",
+      "title_ch": "九阳股份:关于召开2025年度股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774722",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:263",
+      "eiTime": "2026-03-26 20:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:非经营性资金占用及其他关联资金往来情况的专项审计报告",
+      "title_ch": "九阳股份:非经营性资金占用及其他关联资金往来情况的专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774714",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:23:197",
+      "eiTime": "2026-03-26 20:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:上市公司2025年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "九阳股份:上市公司2025年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774667",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:12:405",
+      "eiTime": "2026-03-26 20:03:32:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年年度报告摘要(英文版)",
+      "title_ch": "",
+      "title_en": "九阳股份:2025年年度报告摘要(英文版)"
+    },
+    {
+      "art_code": "AN202603261820774675",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:12:471",
+      "eiTime": "2026-03-26 20:03:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年企业社会责任报告",
+      "title_ch": "九阳股份:2025年企业社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774673",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:12:467",
+      "eiTime": "2026-03-26 20:03:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事2025年度述职报告(韩世远-已离任)",
+      "title_ch": "九阳股份:独立董事2025年度述职报告(韩世远-已离任)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774664",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:12:473",
+      "eiTime": "2026-03-26 20:04:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:审计委员会对2025年度会计师事务所履行监督职责情况的报告",
+      "title_ch": "九阳股份:审计委员会对2025年度会计师事务所履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202603261820774666",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "2026-03-26 20:03:12:265",
+      "eiTime": "2026-03-26 20:04:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2026-03-27 00:00:00",
+      "product_code": "",
+      "sort_date": "2026-03-27 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于为经销商提供担保的公告",
+      "title_ch": "九阳股份:关于为经销商提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511171783110145",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-11-17 17:59:16:371",
+      "eiTime": "2025-11-17 17:59:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-18 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2025年第三次临时股东会法律意见书",
+      "title_ch": "九阳股份:九阳股份2025年第三次临时股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511171783110154",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-11-17 17:59:16:310",
+      "eiTime": "2025-11-17 18:00:24:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-18 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-18 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2025年第三次临时股东会决议公告",
+      "title_ch": "九阳股份:关于2025年第三次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202511161782416877",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004007",
+          "column_name": "股票交易异常波动"
+        }
+      ],
+      "display_time": "2025-11-16 15:31:25:386",
+      "eiTime": "2025-11-16 15:32:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-11-17 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-11-17 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份股票交易异常波动公告",
+      "title_ch": "九阳股份:九阳股份股票交易异常波动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770066547",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-10-27 18:25:22:872",
+      "eiTime": "2025-10-27 18:26:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于调增2025年度日常关联交易预计额度及2026年度日常关联交易预计公告",
+      "title_ch": "九阳股份:关于调增2025年度日常关联交易预计额度及2026年度日常关联交易预计公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770067194",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-10-27 18:25:22:795",
+      "eiTime": "2025-10-27 18:26:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:第七届董事会第二次会议决议公告",
+      "title_ch": "九阳股份:第七届董事会第二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770066513",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "2025-10-27 18:25:22:692",
+      "eiTime": "2025-10-27 18:26:06:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002242%26fn%3D%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002242%26fn%3D%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%26reportDate%3D2025-09-30%26reportType%3D2025%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025三季度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年三季度报告",
+      "title_ch": "九阳股份:2025年三季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770067176",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-10-27 18:25:22:491",
+      "eiTime": "2025-10-27 18:26:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于公司境外业务运营模式调整暨关联交易的公告",
+      "title_ch": "九阳股份:关于公司境外业务运营模式调整暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202510271770067195",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002005001",
+          "column_name": "三季度报告全文（英文）"
+        }
+      ],
+      "display_time": "2025-10-27 18:25:22:435",
+      "eiTime": "2025-10-27 18:26:06:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份有限公司2025年第三季度报告(英文版)",
+      "title_ch": "",
+      "title_en": "九阳股份:九阳股份有限公司2025年第三季度报告(英文版)"
+    },
+    {
+      "art_code": "AN202510271770067167",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-10-27 18:25:22:374",
+      "eiTime": "2025-10-27 18:26:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-10-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-10-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于召开2025年第三次临时股东会的通知",
+      "title_ch": "九阳股份:关于召开2025年第三次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509151744263747",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-09-15 19:17:08:448",
+      "eiTime": "2025-09-15 19:17:30:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-16 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2025年第二次临时股东会法律意见书",
+      "title_ch": "九阳股份:九阳股份2025年第二次临时股东会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509151744265375",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-15 19:17:08:540",
+      "eiTime": "2025-09-15 19:18:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-16 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于选举第七届董事会职工代表董事的公告",
+      "title_ch": "九阳股份:关于选举第七届董事会职工代表董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509151744265398",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-09-15 19:17:08:441",
+      "eiTime": "2025-09-15 19:18:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-16 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:第七届董事会第一次会议决议公告",
+      "title_ch": "九阳股份:第七届董事会第一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509151744265368",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-09-15 19:17:08:423",
+      "eiTime": "2025-09-15 19:17:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-16 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-16 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2025年第二次临时股东会决议公告",
+      "title_ch": "九阳股份:关于2025年第二次临时股东会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202509091740733688",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001003",
+          "column_name": "召开股东大会提示性公告"
+        }
+      ],
+      "display_time": "2025-09-09 15:45:09:291",
+      "eiTime": "2025-09-09 15:45:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-09-10 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-09-10 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于召开公司2025年第二次临时股东会的提示性公告",
+      "title_ch": "九阳股份:关于召开公司2025年第二次临时股东会的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565117",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:908",
+      "eiTime": "2025-08-29 21:13:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事和高级管理人员所持本公司股份及其变动管理制度(2025年8月)",
+      "title_ch": "九阳股份:董事和高级管理人员所持本公司股份及其变动管理制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565128",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:881",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:投资者关系管理制度(2025年8月)",
+      "title_ch": "九阳股份:投资者关系管理制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565140",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:902",
+      "eiTime": "2025-08-29 21:13:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:外汇套期保值业务管理制度(2025年8月)",
+      "title_ch": "九阳股份:外汇套期保值业务管理制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565113",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:902",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:股东会议事规则(2025年8月)",
+      "title_ch": "九阳股份:股东会议事规则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565150",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:881",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于召开公司2025年第二次临时股东会的通知",
+      "title_ch": "九阳股份:关于召开公司2025年第二次临时股东会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565122",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:881",
+      "eiTime": "2025-08-29 21:13:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于调减2025年度日常关联交易预计的公告",
+      "title_ch": "九阳股份:关于调减2025年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565155",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:907",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会薪酬与考核委员会实施细则(2025年8月)",
+      "title_ch": "九阳股份:董事会薪酬与考核委员会实施细则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565129",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:934",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事候选人声明与承诺-窦军生",
+      "title_ch": "九阳股份:独立董事候选人声明与承诺-窦军生",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565118",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:903",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年半年度报告摘要(英文版)",
+      "title_ch": "",
+      "title_en": "九阳股份:2025年半年度报告摘要(英文版)"
+    },
+    {
+      "art_code": "AN202508291736565121",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:907",
+      "eiTime": "2025-08-29 21:13:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事提名人声明与承诺-魏紫",
+      "title_ch": "九阳股份:独立董事提名人声明与承诺-魏紫",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565109",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:802",
+      "eiTime": "2025-08-29 21:14:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事候选人声明与承诺-赵文杰",
+      "title_ch": "九阳股份:独立董事候选人声明与承诺-赵文杰",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565123",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:800",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事、高级管理人员离职管理制度(2025年8月)",
+      "title_ch": "九阳股份:董事、高级管理人员离职管理制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565134",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:802",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:信息披露管理制度(2025年8月)",
+      "title_ch": "九阳股份:信息披露管理制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565141",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:802",
+      "eiTime": "2025-08-29 21:14:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:防范控股股东、实际控制人及其他关联方占用公司资金制度(2025年8月)",
+      "title_ch": "九阳股份:防范控股股东、实际控制人及其他关联方占用公司资金制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565124",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:744",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会提名委员会实施细则(2025年8月)",
+      "title_ch": "九阳股份:董事会提名委员会实施细则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565145",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:744",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份有限公司第六届董事会提名委员会关于第七届董事会独立董事候选人任职资格的审核意见",
+      "title_ch": "九阳股份:九阳股份有限公司第六届董事会提名委员会关于第七届董事会独立董事候选人任职资格的审核意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565144",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:802",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:重大信息内部报告制度(2025年8月)",
+      "title_ch": "九阳股份:重大信息内部报告制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565126",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:703",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事工作制度(2025年8月)",
+      "title_ch": "九阳股份:独立董事工作制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565132",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:902",
+      "eiTime": "2025-08-29 21:13:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:内幕信息知情人登记管理制度(2025年8月)",
+      "title_ch": "九阳股份:内幕信息知情人登记管理制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565114",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:692",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:总经理工作细则(2025年8月)",
+      "title_ch": "九阳股份:总经理工作细则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565156",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:881",
+      "eiTime": "2025-08-29 21:14:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于公司董事会换届选举的公告",
+      "title_ch": "九阳股份:关于公司董事会换届选举的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565120",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:800",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关联交易管理制度(2025年8月)",
+      "title_ch": "九阳股份:关联交易管理制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565137",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:703",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会秘书工作制度(2025年8月)",
+      "title_ch": "九阳股份:董事会秘书工作制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565125",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:704",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事候选人声明与承诺-魏紫",
+      "title_ch": "九阳股份:独立董事候选人声明与承诺-魏紫",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565111",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:704",
+      "eiTime": "2025-08-29 21:13:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:《公司章程》(2025年8月)",
+      "title_ch": "九阳股份:《公司章程》(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565149",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:542",
+      "eiTime": "2025-08-29 21:13:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:半年报董事会决议公告",
+      "title_ch": "九阳股份:半年报董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565147",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:704",
+      "eiTime": "2025-08-29 21:13:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:对外担保制度(2025年8月)",
+      "title_ch": "九阳股份:对外担保制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565142",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:432",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:累积投票制实施细则(2025年8月)",
+      "title_ch": "九阳股份:累积投票制实施细则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565131",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002002",
+          "column_name": "半年度报告摘要"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:526",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年半年度报告摘要",
+      "title_ch": "九阳股份:2025年半年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565146",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:703",
+      "eiTime": "2025-08-29 21:13:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "九阳股份:半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565136",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:391",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会议事规则(2025年8月)",
+      "title_ch": "九阳股份:董事会议事规则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565154",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:483",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:财务报告内部控制制度(2025年8月)",
+      "title_ch": "九阳股份:财务报告内部控制制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565116",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:391",
+      "eiTime": "2025-08-29 21:14:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:半年报监事会决议公告",
+      "title_ch": "九阳股份:半年报监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565153",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002005",
+          "column_name": "半年度财务报告"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:432",
+      "eiTime": "2025-08-29 21:13:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年半年度财务报告",
+      "title_ch": "九阳股份:2025年半年度财务报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565133",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001002001",
+          "column_name": "半年度报告全文"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:432",
+      "eiTime": "2025-08-29 21:13:52:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002242%26fn%3D%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002242%26fn%3D%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%26reportDate%3D2025-06-30%26reportType%3D2025%E5%8D%8A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2025半年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年半年度报告",
+      "title_ch": "九阳股份:2025年半年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565130",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:432",
+      "eiTime": "2025-08-29 21:13:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会审计委员会实施细则(2025年8月)",
+      "title_ch": "九阳股份:董事会审计委员会实施细则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565115",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003002",
+          "column_name": "议事规则/实施细则"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:392",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会战略委员会实施细则(2025年8月)",
+      "title_ch": "九阳股份:董事会战略委员会实施细则(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565112",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:705",
+      "eiTime": "2025-08-29 21:14:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:年报信息披露重大差错责任追究制度(2025年8月)",
+      "title_ch": "九阳股份:年报信息披露重大差错责任追究制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565110",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:432",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:对外投资管理制度(2025年8月)",
+      "title_ch": "九阳股份:对外投资管理制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565139",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:432",
+      "eiTime": "2025-08-29 21:13:52:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事提名人声明与承诺-窦军生",
+      "title_ch": "九阳股份:独立董事提名人声明与承诺-窦军生",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565152",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:704",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事提名人声明与承诺-赵文杰",
+      "title_ch": "九阳股份:独立董事提名人声明与承诺-赵文杰",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565135",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        },
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:391",
+      "eiTime": "2025-08-29 21:14:05:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于修订《公司章程》及修订、制定部分管理制度的公告",
+      "title_ch": "九阳股份:关于修订《公司章程》及修订、制定部分管理制度的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202508291736565151",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003001",
+          "column_name": "管理办法/制度"
+        }
+      ],
+      "display_time": "2025-08-29 21:13:21:206",
+      "eiTime": "2025-08-29 21:14:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-08-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-08-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:内部审计制度(2025年8月)",
+      "title_ch": "九阳股份:内部审计制度(2025年8月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507281717181097",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002004",
+          "column_name": "股本变动"
+        },
+        {
+          "column_code": "001002007003009005",
+          "column_name": "回购实施公告"
+        }
+      ],
+      "display_time": "2025-07-28 16:35:05:438",
+      "eiTime": "2025-07-28 16:35:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-29 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-29 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于部分回购股份注销完成暨股份变动公告",
+      "title_ch": "九阳股份:关于部分回购股份注销完成暨股份变动公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507111707047356",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "2025-07-11 18:55:04:427",
+      "eiTime": "2025-07-11 18:56:06:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-12 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2025年第一次临时股东大会决议公告",
+      "title_ch": "九阳股份:关于2025年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507111707047354",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "2025-07-11 18:55:04:427",
+      "eiTime": "2025-07-11 18:55:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-12 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2025年第一次临时股东大会法律意见书",
+      "title_ch": "九阳股份:九阳股份2025年第一次临时股东大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507111707048561",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001007",
+          "column_name": "公司注册资本变更"
+        }
+      ],
+      "display_time": "2025-07-11 18:55:04:356",
+      "eiTime": "2025-07-11 18:55:29:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-12 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-12 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于注销部分回购股份减少注册资本暨通知债权人的公告",
+      "title_ch": "九阳股份:关于注销部分回购股份减少注册资本暨通知债权人的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202507081705179535",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001003",
+          "column_name": "召开股东大会提示性公告"
+        }
+      ],
+      "display_time": "2025-07-08 16:07:10:782",
+      "eiTime": "2025-07-08 16:07:44:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-07-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-07-09 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于召开公司2025年第一次临时股东大会的提示性公告",
+      "title_ch": "九阳股份:关于召开公司2025年第一次临时股东大会的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506231696228775",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001004",
+          "column_name": "公司经营范围变更"
+        },
+        {
+          "column_code": "001002005003",
+          "column_name": "公司章程修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-23 18:27:07:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-24 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于变更注册资本、调整经营范围及修订《公司章程》的公告",
+      "title_ch": "九阳股份:关于变更注册资本、调整经营范围及修订《公司章程》的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506231696226655",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-23 18:26:03:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-24 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于召开公司2025年第一次临时股东大会的通知",
+      "title_ch": "九阳股份:关于召开公司2025年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506231696226656",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-23 18:25:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-24 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:第六届董事会第十五次会议决议公告",
+      "title_ch": "九阳股份:第六届董事会第十五次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506231696226654",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001002",
+          "column_name": "公司章程"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-23 18:25:47:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-24 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:《公司章程》(2025年6月)",
+      "title_ch": "九阳股份:《公司章程》(2025年6月)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202506231696226650",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003009001002",
+          "column_name": "回购方案修订"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-06-23 18:26:11:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-06-24 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-06-24 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于变更部分回购股份用途并注销的公告",
+      "title_ch": "九阳股份:关于变更部分回购股份用途并注销的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505121671654000",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001004003",
+          "column_name": "调研活动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-12 16:51:31:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-13 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-13 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于参加2025年山东辖区上市公司投资者网上集体接待日活动的公告",
+      "title_ch": "九阳股份:关于参加2025年山东辖区上市公司投资者网上集体接待日活动的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505081669492754",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-08 17:14:21:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-09 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-09 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于公司总经理辞职的公告",
+      "title_ch": "九阳股份:关于公司总经理辞职的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202505071669038521",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001005",
+          "column_name": "分配方案实施"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-05-07 21:30:49:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-05-08 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-05-08 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2024年度权益分派实施公告",
+      "title_ch": "九阳股份:2024年度权益分派实施公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664565877",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001003001",
+          "column_name": "一季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:47:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年一季度报告",
+      "title_ch": "九阳股份:2025年一季度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504291664564229",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002004001",
+          "column_name": "一季度报告全文(英文)"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-29 19:44:30:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-04-30 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-30 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2025年第一季度报告(英文版)",
+      "title_ch": "",
+      "title_en": "九阳股份:2025年第一季度报告(英文版)"
+    },
+    {
+      "art_code": "AN202504211660041802",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001004",
+          "column_name": "分配方案决议公告"
+        },
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 19:47:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2024年年度股东大会决议公告",
+      "title_ch": "九阳股份:关于2024年年度股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202504211660041799",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-04-21 19:47:53:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-04-22 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-04-22 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2024年年度股东大会法律意见书",
+      "title_ch": "九阳股份:九阳股份2024年年度股东大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648271187",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005001008002",
+          "column_name": "审计机构变更"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 19:26:37:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于续聘公司2025年度会计师事务所的公告",
+      "title_ch": "九阳股份:关于续聘公司2025年度会计师事务所的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256334",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001001",
+          "column_name": "独立董事候选人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事候选人声明与承诺",
+      "title_ch": "九阳股份:独立董事候选人声明与承诺",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256336",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001002",
+          "column_name": "独立董事提名人声明"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事提名人声明与承诺",
+      "title_ch": "九阳股份:独立董事提名人声明与承诺",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256312",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事年度述职报告",
+      "title_ch": "九阳股份:独立董事年度述职报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256281",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:44:33:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2024年企业社会责任报告(英文版)",
+      "title_ch": "",
+      "title_en": "九阳股份:九阳股份2024年企业社会责任报告(英文版)"
+    },
+    {
+      "art_code": "AN202503271648256316",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006009",
+          "column_name": "资金占用"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:上市公司2024年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_ch": "九阳股份:上市公司2024年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256376",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于开展外汇套期保值业务的可行性分析报告",
+      "title_ch": "九阳股份:关于开展外汇套期保值业务的可行性分析报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256300",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001001",
+          "column_name": "年度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:27:000",
+      "financial_report": {
+        "android_url": "dfcft://router/h5?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002242%26fn%3D%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "ios_url": "eastmoney://wireless/h5/trade?url=https%3A%2F%2Femh5.eastmoney.com%2Fextend%2Findex.html%3Ffc%3D002242%26fn%3D%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%26reportDate%3D2024-12-31%26reportType%3D2024%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%26color%3Dw%23%2FHS_VFR",
+        "title": "一张图读懂2024年度报告"
+      },
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2024年年度报告",
+      "title_ch": "九阳股份:2024年年度报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256377",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会对会计师事务所2024年度履职情况的评估报告",
+      "title_ch": "九阳股份:董事会对会计师事务所2024年度履职情况的评估报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256347",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002001",
+          "column_name": "保荐/核查意见"
+        },
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:年度关联方资金占用专项审计报告",
+      "title_ch": "九阳股份:年度关联方资金占用专项审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256305",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:监事会2024年度工作报告",
+      "title_ch": "九阳股份:监事会2024年度工作报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256296",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003003",
+          "column_name": "社会责任报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:44:33:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2024年社会责任报告",
+      "title_ch": "九阳股份:2024年社会责任报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256257",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:27:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2024年年度报告摘要(英文版)",
+      "title_ch": "",
+      "title_en": "九阳股份:2024年年度报告摘要(英文版)"
+    },
+    {
+      "art_code": "AN202503271648256357",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001003",
+          "column_name": "专项说明/独立意见"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会对独立董事独立性评估的专项意见",
+      "title_ch": "九阳股份:董事会对独立董事独立性评估的专项意见",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256295",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2024年年度审计报告",
+      "title_ch": "九阳股份:2024年年度审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256367",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事2024年度述职报告(刘红霞)",
+      "title_ch": "九阳股份:独立董事2024年度述职报告(刘红霞)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256361",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002005",
+          "column_name": "审计报告"
+        },
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:内部控制审计报告",
+      "title_ch": "九阳股份:内部控制审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256299",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:审计委员会对2024年度会计师事务所履行监督职责情况的报告",
+      "title_ch": "九阳股份:审计委员会对2024年度会计师事务所履行监督职责情况的报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256379",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003003004",
+          "column_name": "内部控制报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:内部控制自我评价报告",
+      "title_ch": "九阳股份:内部控制自我评价报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256273",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003001001004",
+          "column_name": "独立董事述职报告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:独立董事2024年度述职报告(邬爱其)",
+      "title_ch": "九阳股份:独立董事2024年度述职报告(邬爱其)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256372",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006012003",
+          "column_name": "投资理财"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于公司及控股子公司利用闲置自有资金购买理财产品的公告",
+      "title_ch": "九阳股份:关于公司及控股子公司利用闲置自有资金购买理财产品的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256287",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于召开公司2024年年度股东大会的通知",
+      "title_ch": "九阳股份:关于召开公司2024年年度股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256365",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于补选第六届董事会独立董事的公告",
+      "title_ch": "九阳股份:关于补选第六届董事会独立董事的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256370",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001001002",
+          "column_name": "年度报告摘要"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:39:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2024年年度报告摘要",
+      "title_ch": "九阳股份:2024年年度报告摘要",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256353",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2024年度利润分配预案的公告",
+      "title_ch": "九阳股份:关于2024年度利润分配预案的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256328",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于公司及控股子公司2025年开展外汇套期保值业务的公告",
+      "title_ch": "九阳股份:关于公司及控股子公司2025年开展外汇套期保值业务的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256262",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于举行2024年年度报告网上说明会的公告",
+      "title_ch": "九阳股份:关于举行2024年年度报告网上说明会的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256344",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:19:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:监事会决议公告",
+      "title_ch": "九阳股份:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256266",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:27:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2024年度计提资产减值准备的公告",
+      "title_ch": "九阳股份:关于2024年度计提资产减值准备的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256325",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002006011003",
+          "column_name": "提供/对外担保公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于为经销商提供担保的公告",
+      "title_ch": "九阳股份:关于为经销商提供担保的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256359",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:年度股东大会通知",
+      "title_ch": "九阳股份:年度股东大会通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256355",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:18:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于会计政策变更的公告",
+      "title_ch": "九阳股份:关于会计政策变更的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503271648256304",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002002001001",
+          "column_name": "分配预案"
+        },
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        },
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-27 18:41:10:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-28 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-28 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会决议公告",
+      "title_ch": "九阳股份:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202503141644369514",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002005002",
+          "column_name": "高管人员任职变动"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-03-14 15:44:32:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-03-15 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-03-15 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于独立董事任期满六年辞职的公告",
+      "title_ch": "九阳股份:关于独立董事任期满六年辞职的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202501221642451871",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002004001",
+          "column_name": "业绩预告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2025-01-22 17:07:45:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2025-01-23 00:00:00",
+      "product_code": "",
+      "sort_date": "2025-01-23 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2024年年度业绩预告",
+      "title_ch": "九阳股份:九阳股份2024年年度业绩预告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412251641428077",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001003002002",
+          "column_name": "法律意见书"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-25 18:49:46:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-26 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份2024年第一次临时股东大会法律意见书",
+      "title_ch": "九阳股份:九阳股份2024年第一次临时股东大会法律意见书",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412251641428082",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003003",
+          "column_name": "股东大会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-25 18:50:14:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-26 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-26 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2024年第一次临时股东大会决议公告",
+      "title_ch": "九阳股份:关于2024年第一次临时股东大会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412021641144500",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-02 19:04:25:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-03 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份(香港)科技创新中心有限公司审计报告",
+      "title_ch": "九阳股份:九阳股份(香港)科技创新中心有限公司审计报告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412021641144502",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002003001002",
+          "column_name": "召开股东大会通知"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-02 19:00:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-03 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于召开公司2024年第一次临时股东大会的通知",
+      "title_ch": "九阳股份:关于召开公司2024年第一次临时股东大会的通知",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412021641144501",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-02 19:00:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-03 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:第六届监事会第十一次会议决议公告",
+      "title_ch": "九阳股份:第六届监事会第十一次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412021641144488",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-02 18:59:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-03 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于2025年度日常关联交易预计的公告",
+      "title_ch": "九阳股份:关于2025年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412021641144487",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-02 18:59:36:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-03 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于全资子公司引入投资者进行增资扩股暨关联交易的公告",
+      "title_ch": "九阳股份:关于全资子公司引入投资者进行增资扩股暨关联交易的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202412021641144489",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-12-02 19:00:12:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-12-03 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-12-03 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:第六届董事会第十二次会议决议公告",
+      "title_ch": "九阳股份:第六届董事会第十二次会议决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640612878",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002008",
+          "column_name": "其他"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 20:08:28:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:禄诚评报【2024】090号-深圳甲壳虫(无附件)",
+      "title_ch": "九阳股份:禄诚评报【2024】090号-深圳甲壳虫(无附件)",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640612882",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007003005",
+          "column_name": "股权转让"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 20:05:59:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于转让深圳甲壳虫智能有限公司股权的公告",
+      "title_ch": "九阳股份:关于转让深圳甲壳虫智能有限公司股权的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640612658",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001002005001",
+          "column_name": "三季度报告全文（英文）"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 19:59:37:000",
+      "language": "1",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:九阳股份有限公司2024年第三季度报告英文版",
+      "title_ch": "",
+      "title_en": "九阳股份:九阳股份有限公司2024年第三季度报告英文版"
+    },
+    {
+      "art_code": "AN202410301640612548",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007009",
+          "column_name": "员工持股计划"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 19:57:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于第一期员工持股计划第二个锁定期届满的提示性公告",
+      "title_ch": "九阳股份:关于第一期员工持股计划第二个锁定期届满的提示性公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640612545",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002007005",
+          "column_name": "关联交易"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 19:57:34:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:关于调整2024年度日常关联交易预计的公告",
+      "title_ch": "九阳股份:关于调整2024年度日常关联交易预计的公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640612547",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002010",
+          "column_name": "监事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 19:58:13:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:监事会决议公告",
+      "title_ch": "九阳股份:监事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640612553",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001002009",
+          "column_name": "董事会决议公告"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 19:57:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:董事会决议公告",
+      "title_ch": "九阳股份:董事会决议公告",
+      "title_en": ""
+    },
+    {
+      "art_code": "AN202410301640612538",
+      "codes": [
+        {
+          "ann_type": "A,SZA",
+          "inner_code": "42775101387414",
+          "market_code": "0",
+          "short_name": "九阳股份",
+          "stock_code": "002242"
+        }
+      ],
+      "columns": [
+        {
+          "column_code": "001001001004001",
+          "column_name": "三季度报告全文"
+        }
+      ],
+      "display_time": "",
+      "eiTime": "2024-10-30 19:57:38:000",
+      "language": "0",
+      "listing_state": "0",
+      "notice_date": "2024-10-31 00:00:00",
+      "product_code": "",
+      "sort_date": "2024-10-31 12:00:00",
+      "source_type": "331",
+      "title": "九阳股份:2024年三季度报告",
+      "title_ch": "九阳股份:2024年三季度报告",
+      "title_en": ""
+    }
+  ],
+  "coverage_start": "2024-10-24",
+  "coverage_end": "2026-10-25",
+  "last_query_total": 215,
+  "last_query_fetched": 215
+}
