@@ -197,7 +197,6 @@ def _spy_us_ticks(runner: PaperRunner, monkeypatch: pytest.MonkeyPatch) -> list[
         "_tick_hk_theme",
         "_tick_hk_warrants",
         "_tick_cn_quality",
-        "_tick_cn_etf",
     ):
         monkeypatch.setattr(runner, name, lambda force=False: [])
     return called

@@ -281,6 +281,7 @@ export interface StrategyExperimentReport {
   strategies: {
     id: string;
     name: string;
+    mode?: "archived" | "shadow";
     portfolio: { top_k: number; rebalance: number };
     test: ExperimentMetrics;
     double_cost_test: ExperimentMetrics;

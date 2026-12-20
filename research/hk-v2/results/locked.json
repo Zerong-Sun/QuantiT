@@ -1,0 +1,15 @@
+{
+  "key": "early-1-10-strict",
+  "params": {
+    "entry": "early",
+    "learn": true,
+    "slots": 5,
+    "size": 0.1,
+    "vol": true,
+    "hold": 10,
+    "exit": "atr",
+    "gate": "strict",
+    "cost": 0.0025,
+    "borrow": 0.03
+  }
+}

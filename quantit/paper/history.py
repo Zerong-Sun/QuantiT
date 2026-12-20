@@ -17,7 +17,6 @@ from zoneinfo import ZoneInfo
 import pandas as pd
 
 from quantit.data.macro import DEFAULT_MACRO_SYMBOLS
-from quantit.features.cn_regime import compute_cn_etf_scores
 from quantit.features.regime import compute_theme_scores
 from quantit.markets.cn import CNAdapter
 from quantit.markets.assets import asset_class
@@ -25,19 +24,20 @@ from quantit.markets.hk import HKAdapter, all_hstech_symbols
 from quantit.markets.registry import MarketRegistry
 from quantit.markets.types import Quote
 from quantit.markets.us import USAdapter
-from quantit.paper.books import DESK_BOOK_IDS, get_book, venue_of
+from quantit.paper.books import ACTIVE_DESK_BOOK_IDS, ARCHIVED_HISTORIES, get_book, venue_of
 from quantit.paper.broker import PaperBroker
 from quantit.paper.db import create_session
 from quantit.paper.history_data import adjusted, atomic_json, cn_symbol, digest, load_bundle, nominal_prices, quality_issues
+from quantit.paper.history_protocol import freeze_protocol
 from quantit.paper.models import Order, RecoveryDay
 from quantit.paper.recovery import BOOK_SYMBOLS, REFERENCES, copy_database, session_close
 from quantit.paper.runner import PaperRunner
 from quantit.research.params import active_params_path
 from quantit.research.universes import US_QUALITY
 
-VERSION = 1
+VERSION = 2
 NAMES = {"us": "美股质量", "us_book": "美股 MA/RSI（股票）", "hk": "港股质量",
-         "hk_theme": "港股科技主题（股票/ETF）", "cn": "A 股质量", "cn_etf": "行业 ETF"}
+         "hk_theme": "港股科技主题（股票/ETF）", "cn": "A 股质量"}
 LIMITATIONS = [
     "真实历史日线的模拟成交，不是实际券商成交；固定当前股票池和规则，不是历史时点成分重建",
     "前一完整交易日信号，下一交易日开盘加滑点；没有逐笔订单簿或排队成交数据",
@@ -324,7 +324,9 @@ def read_days(path: Path) -> list[dict]:
         engine.dispose()
 
 
-def run_book(root, strategy, book, raw, signal_frames, calendar, config, scores, hk_scores, cn_scores, start, end, feed_id):
+def run_book(root, strategy, book, raw, signal_frames, calendar, config, scores, hk_scores, start, end, feed_id):
+    if strategy in ARCHIVED_HISTORIES or book in ARCHIVED_HISTORIES:
+        raise ValueError(f"Archived history is read-only: {strategy}")
     path = root / "books" / f"{strategy}.db"
     path.parent.mkdir(parents=True, exist_ok=True)
     previous = read_days(path)
@@ -364,7 +366,6 @@ def run_book(root, strategy, book, raw, signal_frames, calendar, config, scores,
             else:
                 runner = HistoryRunner(broker, us_watch=US_QUALITY, hk_warrants=(),
                                        hk_scores=hk_scores.loc[hk_scores.index < day] if not hk_scores.empty else hk_scores,
-                                       cn_scores=cn_scores.loc[cn_scores.index < day] if not cn_scores.empty else cn_scores,
                                        recovery_mode=True)
                 runner.tick(markets=(book,))
                 if runner.last_error:
@@ -423,11 +424,13 @@ def run(root: Path, feed: Path, signals: Path, start: str, end: str) -> dict:
 
 def history_contract(root: Path, start: str, signal_strategies: dict, frozen: Path) -> dict:
     contract = {"version": VERSION, "start": start, "signal_strategies": signal_strategies,
+                "archived": sorted(ARCHIVED_HISTORIES),
                 "parameters_sha256": digest(frozen),
                 "rule_source": {str(p): digest(p) for p in sorted((Path(__file__).parents[1] / "strategy").glob("*.py"))},
                 "engine_sha256": digest(Path(__file__)),
                 "execution_sources": {p.name: digest(p) for p in [
                     Path(__file__).with_name("broker.py"), Path(__file__).with_name("runner.py"),
+                    Path(__file__).with_name("books.py"),
                     Path(__file__).with_name("history_data.py"), Path(__file__).with_name("history_hk_lots.json"),
                     Path(__file__).with_name("history_actions.json")]},
                 "initial_cash": {"us": 100000, "hk": 1000000, "cn": 1000000},
@@ -453,7 +456,8 @@ def _run(root: Path, feed: Path, signals: Path, start: str, end: str) -> dict:
     signal_manifest = json.loads((signals / "manifest.json").read_text())
     if signal_manifest["start"] != start:
         raise ValueError("Prediction start differs from history start")
-    for name in signal_manifest["strategies"]:
+    active_models = [s for s in signal_manifest["strategies"] if s not in ARCHIVED_HISTORIES]
+    for name in active_models:
         if digest(signals / f"{name}.parquet") != signal_manifest.get("files", {}).get(name):
             raise ValueError(f"Changed or unverified model predictions: {name}")
     params = active_params_path()
@@ -465,21 +469,17 @@ def _run(root: Path, feed: Path, signals: Path, start: str, end: str) -> dict:
     os.environ["QUANTIT_ACTIVE_PARAMS"] = str(frozen)
     clear_params_cache()
     contract = history_contract(root, start, signal_manifest["strategies"], frozen)
-    protocol = root / "protocol.json"
-    if protocol.exists() and json.loads(protocol.read_text()) != contract:
-        raise ValueError("Frozen history contract changed; create a separate history instead")
-    atomic_json(protocol, contract)
+    freeze_protocol(root, contract)
     macro_parts = [signal_frames[s]["close"].rename(name) for name, s in DEFAULT_MACRO_SYMBOLS.items() if s in frames]
     macros = pd.concat(macro_parts, axis=1).sort_index() if macro_parts else pd.DataFrame()
     # US close becomes available on the following Asian calendar day.
     macros.index = macros.index + pd.Timedelta(days=1)
     macros = macros.ffill()
     hk_scores = compute_theme_scores({s: signal_frames[s] for s in all_hstech_symbols() if s in frames}, macros)
-    cn_scores = compute_cn_etf_scores({s: signal_frames[s] for s in BOOK_SYMBOLS["cn_etf"] if s in frames}, macros)
     rows = []
     data_issues = {symbol: quality_issues(frame, feed_manifest["symbols"][symbol]["venue"])
                    for symbol, frame in frames.items()}
-    for strategy in (*DESK_BOOK_IDS, *signal_manifest["strategies"]):
+    for strategy in (*ACTIVE_DESK_BOOK_IDS, *active_models):
         model_config = signal_manifest["strategies"].get(strategy)
         book = "cn" if model_config else strategy
         venue = venue_of(book)
@@ -500,7 +500,7 @@ def _run(root: Path, feed: Path, signals: Path, start: str, end: str) -> dict:
         else:
             ledger, errors = run_book(root, strategy, book, raw, signal_frames, reference.index,
                                      model_config["portfolio"] if model_config else {}, predictions,
-                                     hk_scores, cn_scores, start, end, str(feed))
+                                     hk_scores, start, end, str(feed))
         latest = ledger[-1] if ledger else {}
         record = {"id": strategy, "name": model_config["name"] if model_config else NAMES[strategy],
                   "currency": get_book(book).currency, "initial_cash": get_book(book).cash,
@@ -519,6 +519,11 @@ def _run(root: Path, feed: Path, signals: Path, start: str, end: str) -> dict:
         atomic_json(root / f"{strategy}.json", record)
         rows.append(record)
         print(strategy, len(ledger), record["equity"], errors, flush=True)
+    # Preserve earlier report entries without opening retired SQLite accounts.
+    previous = root / "report.json"
+    if previous.is_file():
+        rows.extend({**row, "archived": True} for row in json.loads(previous.read_text())["strategies"]
+                    if row["id"] in ARCHIVED_HISTORIES)
     report = {"start": start, "requested_end": end, "updated_at": datetime.now(timezone.utc).isoformat(),
               "mode": "isolated daily paper history", "limitations": LIMITATIONS + (["A股质量含策略版本切换：旧动量历史不能作为新估值修复规则的收益证据"] if contract.get("strategy_transitions") else []), "strategies": rows,
               "strategy_transitions": contract.get("strategy_transitions", []),

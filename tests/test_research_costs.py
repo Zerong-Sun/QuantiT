@@ -125,7 +125,7 @@ class TestResearchCostWiring:
     def test_cn_studies_use_cn_profile_schedule(self) -> None:
         from quantit.research.search import research_cost_kwargs
 
-        for strategy_id in ("cn_quality_book", "cn_etf_rotation"):
+        for strategy_id in ("cn_quality_book", "cn_legacy_momentum"):
             kwargs = research_cost_kwargs(strategy_id)
             assert kwargs["commission_rate"] == CN_PROFILE.commission_rate
             assert kwargs["slippage_rate"] == CN_PROFILE.slippage_rate

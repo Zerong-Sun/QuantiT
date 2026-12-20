@@ -25,7 +25,7 @@ PAPER_BOOKS: tuple[PaperBook, ...] = (
     PaperBook("hk", "hk", "hk_quality_book", 1_000_000.0, "HK quality TSMOM", "HKD"),
     PaperBook("hk_theme", "hk", "theme_rotation", 1_000_000.0, "HK HSTECH rotation", "HKD"),
     PaperBook("cn", "cn", "cn_quality_book", 1_000_000.0, "CN quality value swing", "CNY"),
-    PaperBook("cn_etf", "cn", "cn_etf_rotation", 1_000_000.0, "CN industry ETF", "CNY"),
+    PaperBook("cn_etf", "cn", "", 1_000_000.0, "CN industry ETF", "CNY"),
     PaperBook("cl", "cl", "closeloop", 1_000_000.0, "Closeloop CSI300", "CNY"),
 )
 
@@ -39,11 +39,16 @@ DESK_BOOK_IDS: tuple[str, ...] = tuple(book.book_id for book in PAPER_BOOKS if b
 # ``QUANTIT_US_BOOK_AUTO=1`` (or an explicit ``markets=`` that includes it).
 # Keep original book IDs available for marks, manual position management and frozen replays.
 PAUSED_STRATEGIES = {
-    "cn_etf": "2026-12-15 暂停行业轮动。回放最大回撤 32.75%，平均仓位 99.6%。保留持仓估值，不再自动调仓。",
+    "cn_etf": "行业轮动已删除。历史回放亏损 27.17%，最大回撤 32.75%。保留持仓估值与人工管理。",
 }
-AUTO_DESK_BOOK_IDS: tuple[str, ...] = tuple(
-    bid for bid in DESK_BOOK_IDS if bid != "us_book" and bid not in PAUSED_STRATEGIES
-)
+ACTIVE_DESK_BOOK_IDS = tuple(bid for bid in DESK_BOOK_IDS if bid not in PAUSED_STRATEGIES)
+AUTO_DESK_BOOK_IDS = tuple(bid for bid in ACTIVE_DESK_BOOK_IDS if bid != "us_book")
+
+# Retain each original model's ledger, including failed trials, for read-only audit.
+ARCHIVED_MODELS = frozenset({
+    "momentum_20", "momentum_60", "alpha158_lgbm_h1", "alpha158_lgbm_h5", "alpha158_lgbm_h10",
+})
+ARCHIVED_HISTORIES = ARCHIVED_MODELS.union(PAUSED_STRATEGIES)
 
 _VENUE_ALIAS: dict[str, str] = {book.book_id: book.venue for book in PAPER_BOOKS}
 

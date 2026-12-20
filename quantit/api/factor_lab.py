@@ -8,6 +8,13 @@ from pathlib import Path
 
 from fastapi import Request, Response
 
+from quantit.paper.books import ARCHIVED_MODELS
+
+# Old generated catalogs on disk must not restore removed strategy candidates.
+RETIRED_CANDIDATES = {f"daily_{name}" for name in ARCHIVED_MODELS} | {
+    f"{venue}_reversal" for venue in ("us", "hk", "cn", "industry")
+}
+
 FILES = (
     "mining",
     "shadow",
@@ -72,6 +79,7 @@ def snapshot(version):
             continue
         for field in result:
             result[field].extend(data.get(field, []))
+    result["strategies"] = [s for s in result["strategies"] if s["id"] not in RETIRED_CANDIDATES]
     if focus is not None:
         result["focus"] = focus
     raw = json.dumps(result, ensure_ascii=False, separators=(",", ":")).encode()

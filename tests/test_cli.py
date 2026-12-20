@@ -25,7 +25,7 @@ def test_research_help(capsys: pytest.CaptureFixture[str], monkeypatch: pytest.M
     out = capsys.readouterr().out
     assert "--strategy" in out
     assert "--promote" in out
-    assert "cn_etf_rotation" in out
+    assert "cn_etf_rotation" not in out
     assert "hk_quality_book" in out
     assert "cn_quality_book" in out
 

@@ -24,7 +24,7 @@ const descriptions: Record<string, string> = {
   hk: "港股质量组合 · 趋势配置",
   hk_theme: "恒生科技主题 · 行业轮动",
   cn: "A 股经营韧性 · 区间波段",
-  cn_etf: "行业 ETF · 主题轮动",
+  cn_etf: "行业 ETF · 归档账户，仅手动管理",
 };
 
 export function StrategyOverview({ markets, accounts, runner, onOpen, onResearch }: {
@@ -66,7 +66,7 @@ export function StrategyOverview({ markets, accounts, runner, onOpen, onResearch
         </article>;
       })}
     </div>
-    <aside className="research-link"><div><h2>因子与模型研究</h2><p>查看 Alpha101 因子、Alpha158 模型策略和独立回测结果。</p></div>
+    <aside className="research-link"><div><h2>因子与模型研究</h2><p>查看 Alpha101 因子和已归档的模型回测记录。</p></div>
       <button onClick={onResearch}>打开研究空间 →</button></aside>
   </main>;
 }

@@ -84,7 +84,7 @@ def default_research_cash(strategy_id: str) -> float:
     """Match paper seed cash so walk-forward PnL is not a 10× HK/CN toy book."""
     if strategy_id in {"hk_quality_book", "theme_rotation"}:
         return float(PAPER_CASH["hk"])
-    if strategy_id in {"cn_quality_book", "cn_etf_rotation"}:
+    if strategy_id in {"cn_quality_book", "cn_legacy_momentum"}:
         return float(PAPER_CASH["cn"])
     return float(PAPER_CASH["us"])
 

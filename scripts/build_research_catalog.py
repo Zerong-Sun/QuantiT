@@ -11,7 +11,6 @@ from quantit.research.factor_lab import french
 ROOT = Path.home() / ".quantit/research/factor_lab"
 OUT = ROOT / "results"
 EXT = ROOT / "external"
-ALPHA = Path.home() / ".quantit/closeloop/experiments/alpha158-2026-10-20-v1"
 REGIONS = {"usa": "us", "chn": "cn", "hkg": "hk"}
 OSAP = "https://huggingface.co/datasets/OpenSourceAP/CrossSection/resolve/Data-Release-2026.10/"
 THEMES = {
@@ -36,7 +35,6 @@ NAMES = dict(
     mom="跳过近月的动量",
     residual="残差动量",
     defensive="低波动与低贝塔",
-    reversal="短期反转",
     balanced="趋势、残差与低波组合",
     ridge="岭回归",
     tree="LightGBM",
@@ -178,6 +176,7 @@ def strategy(key, name, venue, source, description, a, b):
 
 
 def daily(path):
+    """Reconcile archived daily curves without enrolling them in the catalog."""
     frame = pd.read_csv(path, index_col="date")
     grouped = frame.groupby(frame.index.str[:7])
     return pd.DataFrame(
@@ -242,7 +241,7 @@ def strategies():
     )
     for venue, frame in [*data.groupby("venue"), ("etf", etfs)]:
         for key, a in frame.groupby("name"):
-            if key != "equal":
+            if key not in {"equal", "reversal"}:
                 yield strategy(
                     venue + "_" + key,
                     NAMES[key],
@@ -273,17 +272,6 @@ def strategies():
             else "25 格等权对照，未扣证券级成本。",
             grid[[key]].rename(columns={key: "net"}),
             grid[[base]].rename(columns={base: "net"}),
-        )
-    for path in sorted(ALPHA.glob("*-curve.csv")):
-        key = path.stem.removesuffix("-curve")
-        yield strategy(
-            "daily_" + key,
-            key,
-            "cn",
-            "Qlib 本地实验 2026-10-20",
-            "日净收益按月复合，对照原实验基准。首尾为不完整月份。",
-            daily(path),
-            daily(ALPHA / "benchmark.csv"),
         )
 
 

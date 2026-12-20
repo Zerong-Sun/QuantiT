@@ -1,3 +1,10 @@
+import { StrategyLab } from "./components/StrategyLab";
+import { Round3 } from "./components/Round3";
+import { SystemRisk } from "./components/SystemRisk";
+import { EquityRisk } from "./components/EquityRisk";
+import { StrategyPaper } from "./components/StrategyPaper";
+import { UsAuto } from "./components/UsAuto";
+import { HkAuto } from "./components/HkAuto";
 import { FactorLab } from "./components/FactorLab";
 import { Coverage, Compare } from "./components/MarketData";
 import { useEffect, useRef, useState, type FormEvent } from "react";
@@ -43,8 +50,8 @@ type DeskTab = "blotter" | "strategies" | "notes";
 const areas = [
   { title: "组合监控", pages: [["overview", "运行总览"], ["portfolio", "资产组合"], ["history", "逐日历史"], ["coverage", "数据来源"]] },
   { title: "市场观察", pages: [["watchlist", "观察股单"], ["indices", "指数看板"], ["observatory", "宏观、新闻与因子表现"]] },
-  { title: "模拟交易", pages: [["desk", "模拟交易"]] },
-  { title: "策略研究", pages: [["factor-lab", "因子研究室"], ["library", "策略与股票池"], ["research", "模型实验与闭环"], ["compare", "趋势与因子检验"]] },
+  { title: "模拟交易", pages: [["desk", "模拟交易"], ["strategy-paper", "策略模拟"], ["hk-auto", "港股多空"], ["us-auto", "美股多空"]] },
+  { title: "策略研究", pages: [["factor-lab", "因子研究室"], ["equity-lab", "美股策略验证"], ["equity-risk", "美股仓位风控"], ["system-risk", "系统风险与宏观事件"], ["futures", "美国期货"], ["round3", "第三轮验收"], ["library", "策略与股票池"], ["research", "模型实验与闭环"], ["compare", "趋势与因子检验"]] },
 ] as const;
 type Page = typeof areas[number]["pages"][number][0];
 
@@ -401,6 +408,14 @@ export function App() {
         {area.pages.map(([id, label]) => <button key={id} aria-current={id === page ? "page" : undefined}
           onClick={() => goPage(id)}>{label}</button>)}
       </nav>}
+      {page === "strategy-paper" && <StrategyPaper />}
+      {page === "us-auto" && <UsAuto />}
+      {page === "hk-auto" && <HkAuto />}
+      {page === "equity-lab" && <StrategyLab key="equity" kind="equity" />}
+      {page === "futures" && <StrategyLab key="futures" kind="futures" />}
+      {page === "round3" && <Round3 />}
+      {page === "system-risk" && <SystemRisk />}
+      {page === "equity-risk" && <EquityRisk />}
       {page === "factor-lab" && <FactorLab />}
       {page === "coverage" && <Coverage />}
       {page === "compare" && <Compare />}

@@ -7,8 +7,6 @@ import zipfile
 
 import numpy as np
 import pandas as pd
-from lightgbm import LGBMRegressor
-from sklearn.linear_model import Ridge
 
 from quantit.research.us_returns import adjusted
 
@@ -115,6 +113,9 @@ def ff3_residual(returns, factors):
 
 
 def forecasts(x, y, first=FIRST):
+    from lightgbm import LGBMRegressor
+    from sklearn.linear_model import Ridge
+
     # Rank labels suppress sensitivity to price scale and return outliers.
     X = pd.concat({k:v.stack(future_stack=True) for k,v in x.items()},axis=1).dropna()
     X = X.loc[X.index.get_level_values(0).isin(y.index)]
@@ -215,7 +216,7 @@ def experiment(root,venue):
     models = forecasts(x,y)
     common = models["ridge"].notna()
     scores = {"equal": x["mom"], "mom":x["mom"], "residual":x["residual"],
-              "defensive": x["lowvol"]+x["beta"], "reversal":x["rev1"],
+              "defensive": x["lowvol"]+x["beta"],
               "balanced":x["mom"]+x["residual"]+x["lowvol"], **models,
               "tree_no_buffer":models["tree"]}
     if venue=="industry":

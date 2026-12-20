@@ -1,0 +1,12 @@
+{
+  "entry": "trend6",
+  "learn": true,
+  "slots": 3,
+  "size": 0.05,
+  "vol": false,
+  "hold": 10,
+  "exit": "atr_only",
+  "gate": "strict",
+  "cost": 0.001,
+  "borrow": 0.03
+}

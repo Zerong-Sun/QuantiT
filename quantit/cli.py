@@ -254,7 +254,8 @@ def main() -> None:
     )
 
     research = sub.add_parser("research", help="Walk-forward parameter study (OOS vs buy-and-hold)")
-    research.add_argument("--strategy", default="tsmom", help="tsmom, us_book, ma_crossover, rsi_mean_reversion, theme_rotation, cn_etf_rotation, hk_quality_book, cn_quality_book")
+    research.add_argument("--strategy", default="tsmom", choices=("tsmom", "us_book", "ma_crossover",
+                          "rsi_mean_reversion", "theme_rotation", "hk_quality_book", "cn_quality_book"))
     research.add_argument("--symbols", default="", help="Comma-separated symbols (default: US quality book, not Nasdaq)")
     research.add_argument("--start", default="2012-01-01")
     research.add_argument("--end", default="2024-12-31")

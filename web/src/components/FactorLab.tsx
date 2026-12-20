@@ -34,7 +34,7 @@ const distinct = (xs:string[]) => Array.from(new Set(xs.filter(Boolean)));
 const ratio = (x:number) => (x*100).toFixed(1)+"%";
 
 type PlotRow = { date: string; v: number; b?: number };
-function Plot({ data, title, reference, format, bars=false }: {
+export function Plot({ data, title, reference, format, bars=false }: {
   data: PlotRow[]; title: string; reference?: string; format:(x:number)=>string; bars?:boolean;
 }) {
   const box = useRef<HTMLDivElement>(null);

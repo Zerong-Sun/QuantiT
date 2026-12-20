@@ -12,7 +12,7 @@ import inspect
 from typing import Any, Callable
 
 from quantit.features.regime import DEMAND_WEIGHT, INTL_WEIGHT, POLICY_WEIGHT
-from quantit.markets.cn import CN_ETF_NAMES, CN_ETF_THEMES, CN_STOCK_UNIVERSE
+from quantit.markets.cn import CN_STOCK_UNIVERSE
 from quantit.markets.hk import HK_NAMES, HSTECH_THEMES
 from quantit.research.universes import CN_QUALITY, HK_QUALITY
 from quantit.strategy.cn_book import CNQualityBookStrategy
@@ -94,13 +94,6 @@ def _theme_universe() -> dict[str, list[dict[str, str]]]:
     out: dict[str, list[dict[str, str]]] = {}
     for theme, members in HSTECH_THEMES.items():
         out[theme] = [{"symbol": s, "name": HK_NAMES.get(s, s)} for s in members]
-    return out
-
-
-def _cn_etf_universe() -> dict[str, list[dict[str, str]]]:
-    out: dict[str, list[dict[str, str]]] = {}
-    for theme, members in CN_ETF_THEMES.items():
-        out[theme] = [{"symbol": s, "name": CN_ETF_NAMES.get(s, s)} for s in members]
     return out
 
 
@@ -276,45 +269,6 @@ def _cn_quality_entry() -> dict[str, Any]:
     }
 
 
-def _cn_etf_entry() -> dict[str, Any]:
-    return {
-        "id": "cn_etf_rotation",
-        "name": "CN Industry ETF Rotation",
-        "class_name": ThemeRotationStrategy.__name__,
-        "markets": ["cn"],
-        "book_id": "cn_etf",
-        "horizon": "Daily, multi-asset",
-        "summary": (
-            "Allocate onshore A-share industry ETFs from precomputed regime scores. "
-            "Rebalances each session; turnover_band skips tiny quantity changes."
-        ),
-        "thesis": (
-            "Long-horizon onshore industry-ETF allocation. Capital rotates across "
-            "semiconductors, new energy / NEV, healthcare, and defense — not single-name "
-            "A-shares and not intraday. Composite score mixes ETF demand versus CSI 300, "
-            "an industrial-policy calendar, and international macros."
-        ),
-        "rules": [
-            "Rebalance each session (paper: at most once per calendar day). Skip a name if the qty change vs current is within turnover_band.",
-            "Score = demand + policy + international (weights below), each clipped to [-2, 2].",
-            "Demand is theme relative volume plus cumulative return versus 510300.SS.",
-            "If the best theme score is below cash_threshold, invest only risk_off_invested and hold the rest in cash.",
-            "Otherwise softmax theme scores into weights; equal-weight when the score range is inside equal_weight_band.",
-            "Spread each theme's weight equally across members that have a quote that day.",
-            "If a name cannot fill one 100-share lot at this book size, its weight goes to 510300.SS (CSI 300 ETF) or stays cash.",
-            "Onshore ETFs are stamp-duty exempt; T+1 still applies.",
-            "Live on the cn_etf account (research OOS failed; isolated so it cannot damage the CN quality book).",
-        ],
-        "parameters": _params(ThemeRotationStrategy, skip=frozenset({"scores", "themes"})),
-        "universe": _cn_etf_universe(),
-        "score_weights": {
-            "demand": DEMAND_WEIGHT,
-            "policy": POLICY_WEIGHT,
-            "international": INTL_WEIGHT,
-        },
-    }
-
-
 def _tsmom_entry() -> dict[str, Any]:
     return {
         "id": "tsmom",
@@ -379,14 +333,16 @@ _BUILDERS: dict[str, Callable[[], dict[str, Any]]] = {
     "hk_quality_book": _hk_quality_entry,
     "cn_quality_book": _cn_quality_entry,
     "theme_rotation": _theme_entry,
-    "cn_etf_rotation": _cn_etf_entry,
     "closeloop": _closeloop_entry,
 }
 
 
 def list_strategies(market: str | None = None) -> list[dict[str, Any]]:
     """Return catalog entries, optionally filtered by market or book id."""
-    from quantit.paper.books import venue_of
+    from quantit.paper.books import PAUSED_STRATEGIES, venue_of
+
+    if market in PAUSED_STRATEGIES:
+        return []
 
     entries = [builder() for builder in _BUILDERS.values()]
     if market:

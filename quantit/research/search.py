@@ -13,7 +13,7 @@ from quantit.markets.cn import CN_PROFILE
 from quantit.research.specs import get_spec
 from quantit.strategy.base import Context, Strategy
 
-CN_RESEARCH_STRATEGIES = frozenset({"cn_quality_book", "cn_legacy_momentum", "cn_etf_rotation"})
+CN_RESEARCH_STRATEGIES = frozenset({"cn_quality_book", "cn_legacy_momentum"})
 
 
 def research_cost_kwargs(strategy_id: str) -> dict[str, Any]:

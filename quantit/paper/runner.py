@@ -15,8 +15,7 @@ import pandas as pd
 from quantit.features.regime import scores_to_theme_weights
 from quantit.markets.assets import us_option_root
 from quantit.markets.hk import HSTECH_THEMES, all_hstech_symbols
-from quantit.markets.cn import CN_ETF_FALLBACK, CN_ETF_THEMES, all_cn_etf_symbols
-from quantit.paper.books import AUTO_DESK_BOOK_IDS, DESK_BOOK_IDS
+from quantit.paper.books import AUTO_DESK_BOOK_IDS, DESK_BOOK_IDS, PAUSED_STRATEGIES
 from quantit.paper.broker import PaperBroker
 from quantit.paper.models import RecoveryDay, RunnerMark, StrategyState
 from quantit.markets.assets import multiplier
@@ -58,32 +57,6 @@ def load_hk_theme_scores() -> pd.DataFrame | None:
         calendar = df.index if calendar is None else calendar.union(df.index)
     macros = MacroLoader(loader).load(start, end, calendar=calendar, skip_missing=True)
     scores = compute_theme_scores(ohlcv, macros)
-    if scores is None or scores.empty:
-        return None
-    return scores
-
-
-def load_cn_theme_scores() -> pd.DataFrame | None:
-    """Best-effort daily CN industry-ETF scores. Returns None if bars are missing."""
-    from quantit.data.cn_csv import CompositeCNProvider
-    from quantit.data.loader import DataLoader
-    from quantit.data.macro import MacroLoader
-    from quantit.data.provider import FailoverProvider, YahooFinanceProvider
-    from quantit.features.cn_regime import compute_cn_etf_scores
-    from quantit.policy.calendar import PolicyCalendar
-
-    end = pd.Timestamp.utcnow().strftime("%Y-%m-%d")
-    start = (pd.Timestamp.utcnow() - pd.Timedelta(days=420)).strftime("%Y-%m-%d")
-    symbols = list(dict.fromkeys([*all_cn_etf_symbols(), CN_ETF_FALLBACK]))
-    loader = DataLoader(provider=FailoverProvider(CompositeCNProvider(), YahooFinanceProvider()))
-    ohlcv = loader.load_multi(symbols, start, end, skip_missing=True)
-    if not ohlcv:
-        return None
-    calendar = None
-    for df in ohlcv.values():
-        calendar = df.index if calendar is None else calendar.union(df.index)
-    macros = MacroLoader().load(start, end, calendar=calendar, skip_missing=True)
-    scores = compute_cn_etf_scores(ohlcv, macros, calendar=PolicyCalendar.load_cn())
     if scores is None or scores.empty:
         return None
     return scores
@@ -166,8 +139,6 @@ class PaperRunner:
         hk_warrants: tuple[str, ...] = HK_WARRANT_WATCHLIST,
         hk_scores: pd.DataFrame | None = None,
         hk_score_loader: Callable[[], pd.DataFrame | None] | None = None,
-        cn_scores: pd.DataFrame | None = None,
-        cn_score_loader: Callable[[], pd.DataFrame | None] | None = None,
         us_option_picker: Callable[[str, float, date], str | None] | None = None,
         interval_sec: int = 60,
         eval_interval_sec: float = 0.0,
@@ -179,8 +150,6 @@ class PaperRunner:
         self.hk_warrants = hk_warrants
         self.hk_scores = hk_scores
         self.hk_score_loader = hk_score_loader
-        self.cn_scores = cn_scores
-        self.cn_score_loader = cn_score_loader
         self.us_option_picker = us_option_picker
         self.interval_sec = interval_sec
         # Minimum seconds between per-symbol live evaluations (0 disables the
@@ -241,7 +210,6 @@ class PaperRunner:
                 "hk_theme": list(all_hstech_symbols()) + list(self.hk_etfs),
                 "hk_warrants": list(self.hk_warrants),
                 "cn": list(self._cn_active_universe()),
-                "cn_etf": list(all_cn_etf_symbols()) + [CN_ETF_FALLBACK],
             },
             "actions": list(reversed(self.actions[-40:])),
             "books": dict(self.book_status),
@@ -298,6 +266,9 @@ class PaperRunner:
         unknown = wanted - set(DESK_BOOK_IDS) - {"cl"}
         if unknown:
             raise ValueError(f"Unknown paper books: {sorted(unknown)}")
+        retired = wanted.intersection(PAUSED_STRATEGIES)
+        if retired:
+            raise ValueError(f"Retired paper strategies: {sorted(retired)}")
         wanted.discard("cl")
         produced: list[dict[str, Any]] = []
         with self._tick_lock:
@@ -307,7 +278,6 @@ class PaperRunner:
                 "hk": (self._tick_hk_quality,),
                 "hk_theme": (self._tick_hk_theme, self._tick_hk_warrants),
                 "cn": (self._tick_cn_quality,),
-                "cn_etf": (self._tick_cn_etf,),
             }
             def run_book(book: str) -> list[dict[str, Any]]:
                 rows: list[dict[str, Any]] = []
@@ -872,87 +842,6 @@ class PaperRunner:
             allow_buys=not self._drawdown_breached("hk"),
         )
         self._mark("hk", "HK-QUALITY-BOOK", session.date())
-        return orders
-
-    def _tick_cn_etf(self, force: bool = False) -> list[dict[str, Any]]:
-        if not force and self._already("cn_etf", "CN-ETF-ROTATION"):
-            return []
-        now = self.broker.now()
-        if not self._due("cn_etf", "CN-ETF-ROTATION", now, force):
-            return []
-        self._note_eval("cn_etf", "CN-ETF-ROTATION", now)
-
-        adapter = self.broker.adapter_for("cn_etf")
-        end = pd.Timestamp(self.broker.now())
-        start = end - pd.Timedelta(days=400)
-        try:
-            calendar_bars = adapter.fetch_bars(CN_ETF_FALLBACK, "1d", start, end)
-        except (ValueError, KeyError):
-            return []
-        calendar = pd.DatetimeIndex(calendar_bars.index).normalize()
-        ts = pd.Timestamp(self.broker.now()).normalize()
-        if calendar.empty:
-            return []
-        asof = calendar[calendar <= ts]
-        if asof.empty:
-            return []
-        session = asof[-1]
-        if not force and self._marked_on("cn_etf", "CN-ETF-ROTATION", session.date()):
-            return []
-
-        scores = self.cn_scores
-        if scores is None and self.cn_score_loader is not None:
-            try:
-                scores = self.cn_score_loader()
-            except Exception as exc:
-                raise ValueError(f"CN scores: {exc}") from exc
-        if scores is None or scores.empty:
-            raise ValueError("CN theme scores unavailable")
-
-        row = scores.asof(session)
-        if row is None or not isinstance(row, pd.Series) or row.isna().all():
-            return []
-        theme_scores = {k: float(v) for k, v in row.items() if k in CN_ETF_THEMES}
-        if not theme_scores:
-            return []
-        cn_cfg = strategy_params("cn_etf_rotation")
-        strat = ThemeRotationStrategy(
-            scores=scores,
-            themes=CN_ETF_THEMES,
-            cash_threshold=float(cn_cfg.get("cash_threshold", -0.5)),
-            risk_off_invested=float(cn_cfg.get("risk_off_invested", 0.40)),
-            equal_weight_band=float(cn_cfg.get("equal_weight_band", 0.25)),
-            turnover_band=float(cn_cfg.get("turnover_band", 0.02)),
-        )
-        theme_w = scores_to_theme_weights(
-            theme_scores,
-            cash_threshold=strat.cash_threshold,
-            risk_off_invested=strat.risk_off_invested,
-            equal_weight_band=strat.equal_weight_band,
-        )
-        members = list(all_cn_etf_symbols()) + [CN_ETF_FALLBACK]
-        prices = self._book_prices(adapter, members, "cn_etf")
-        target = strat._expand_to_symbols(theme_w, prices)
-        account = self.broker.get_account("cn_etf")
-        equity = account.cash
-        for pos in self.broker.list_positions("cn_etf"):
-            px = prices.get(pos.symbol)
-            if px:
-                equity += px * pos.quantity
-        lot_sizes = {sym: adapter.lot_size(sym) for sym in set(prices) | set(target)}
-        target = feasible_hk_weights(
-            target, prices, equity, lot_sizes, fallback=CN_ETF_FALLBACK
-        )
-        orders = self._rebalance_hk(
-            target,
-            prices,
-            session,
-            turnover_band=strat.turnover_band,
-            force=force,
-            market_id="cn_etf",
-            why=f"CN ETF theme rotation rebalance {session.date()}",
-        )
-        self._mark("cn_etf", "CN-ETF-ROTATION", session.date())
         return orders
 
     def _tick_cn_quality(self, force: bool = False) -> list[dict[str, Any]]:

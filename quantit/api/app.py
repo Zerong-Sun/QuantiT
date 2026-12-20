@@ -44,7 +44,7 @@ from quantit.paper.broker import PaperBroker
 from quantit.paper.db import create_session, session_on
 from quantit.paper.notes import NoteBook
 from quantit.paper.overview import build_overview
-from quantit.paper.runner import PaperRunner, load_cn_theme_scores, load_hk_theme_scores
+from quantit.paper.runner import PaperRunner, load_hk_theme_scores
 from quantit.markets.derivatives import yahoo_atm_call
 from quantit.strategy.catalog import get_strategy, list_strategies
 from quantit.strategy.signals import evaluate_signals
@@ -106,7 +106,6 @@ def create_app(
             runner.eval_interval_sec = 1800.0
         if owned:
             runner.hk_score_loader = load_hk_theme_scores
-            runner.cn_score_loader = load_cn_theme_scores
             runner.us_option_picker = yahoo_atm_call
 
     if closeloop_worker is None:
@@ -291,7 +290,8 @@ def create_app(
             df = adapter.fetch_bars(canonical, "1d", start_ts, end_ts)
         except ValueError as exc:
             raise HTTPException(status_code=400, detail=str(exc)) from exc
-        bundle = evaluate_signals(venue_of(market), canonical, df)
+        scope = market if market in PAUSED_STRATEGIES else venue_of(market)
+        bundle = evaluate_signals(scope, canonical, df)
         return SignalBundleOut(**bundle)
 
     @app.get("/api/v1/notes", response_model=List[NoteOut])
@@ -433,7 +433,7 @@ def create_app(
         return _order_out(order)
 
     @app.get("/api/health")
-    def health() -> dict:
+    async def health() -> dict:
         return {"status": "ok"}
 
     app.get("/api/v1/factor-lab")(factor_lab)

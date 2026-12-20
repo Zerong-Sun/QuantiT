@@ -7,6 +7,7 @@ from scripts.prepare_factor_lab import ROOT
 def main():
     out = ROOT/"results"
     data = pd.read_csv(out/"monthly.csv")
+    data = data[data.name != "reversal"]
     etfs = pd.read_csv(out/"sector_etfs.csv").rename(columns={"strategy":"name"})
     etfs["venue"] = "etf"
     frame = pd.concat([data,etfs],ignore_index=True)
@@ -38,7 +39,7 @@ tr[aria-selected=true]{background:#def1e6}tbody tr{cursor:pointer}button{backgro
 <section style="overflow:auto"><table><thead><tr><th>选择方法</th><th>累计收益</th><th>相对等权</th><th>年化收益</th><th>月末最大回撤</th><th>月均双边换手</th></tr></thead><tbody></tbody></table></section>
 <p id="notes">三地个股使用当前可得股票池，存在幸存者和选样偏差。美国 49 行业是学术组合，无法原样成交。行业 ETF 为独立检验，SPY 仅作额外对照。相对等权是累计收益之差。未计税务、汇兑、冲击成本与精确手数。月度回撤不含月内跌幅。结果仅供研究。</p>
 </main><script>
-const data=__DATA__, names={equal:"同池等权",mom:"12−1 动量",residual:"残差动量",ff3:"三因子残差动量",defensive:"低波动与低贝塔",reversal:"上月反转",balanced:"动量＋残差动量＋低波动",ridge:"岭回归",tree:"LightGBM",blend:"岭回归与树模型平均排名",tree_no_buffer:"LightGBM 无持有缓冲",SPY:"SPY"};
+const data=__DATA__, names={equal:"同池等权",mom:"12−1 动量",residual:"残差动量",ff3:"三因子残差动量",defensive:"低波动与低贝塔",balanced:"动量＋残差动量＋低波动",ridge:"岭回归",tree:"LightGBM",blend:"岭回归与树模型平均排名",tree_no_buffer:"LightGBM 无持有缓冲",SPY:"SPY"};
 const $=x=>document.querySelector(x),pct=x=>(100*x).toFixed(2)+"%",fmt=x=>x.toFixed(1);
 let active="residual";
 function render(){

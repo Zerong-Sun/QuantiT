@@ -22,7 +22,7 @@ export function StrategyDesk({
 }) {
   const selected = strategies.find((s) => s.id === selectedId) ?? strategies[0];
   if (!selected) {
-    return <p className="empty">No strategies registered.</p>;
+    return <p className="empty">{market === "cn_etf" ? "行业轮动策略已删除，归档账户仅支持手动管理。历史回放保留在逐日历史的归档区。" : "该账户没有已注册策略。"}</p>;
   }
   const bookMarket =
     selected.markets.find((id) => usesNameCodeLabel(id)) ?? selected.markets[0] ?? market;

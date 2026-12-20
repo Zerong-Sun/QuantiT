@@ -107,7 +107,7 @@ def test_daily_atomic_rollback_retry_and_idempotence(tmp_path, monkeypatch):
     frame['open'] = 11
     args = dict(root=tmp_path, strategy='us', book='us', raw={'SPY':frame,'AAPL':frame},
                 signal_frames={'SPY':frame,'AAPL':frame}, calendar=frame.index,
-                config={}, scores=None, hk_scores=pd.DataFrame(), cn_scores=pd.DataFrame(),
+                config={}, scores=None, hk_scores=pd.DataFrame(),
                 start='2024-07-02', end='2024-07-04', feed_id='test')
     def tick(self, **kwargs):
         self.broker.place_order('us','AAPL','buy',1)
@@ -207,7 +207,7 @@ def test_service_refresh_failure_still_runs_rule_books(tmp_path,monkeypatch):
     source=tmp_path/'source'; source.mkdir()
     pd.DataFrame({'dummy':[1]}).to_parquet(source/'panel.parquet')
     signals=tmp_path/'signals';signals.mkdir()
-    (signals/'manifest.json').write_text(json.dumps({'data_asof':'2026-10-19'}))
+    (signals/'manifest.json').write_text(json.dumps({'data_asof':'2026-10-19', 'strategies': {'another_model': {}}}))
     monkeypatch.setattr(service,'request_symbols',lambda *a:{'510300.SS':'cn'})
     monkeypatch.setattr(service,'download',lambda *a,**kw:{'symbols':{'510300.SS':{'last':'2026-10-20'}}})
     commands=[]
@@ -333,5 +333,77 @@ def test_cn_version_boundary_cannot_backfill_old_days(tmp_path):
     (tmp_path / 'strategy-transitions.json').write_text(json.dumps([
         {'book': 'cn', 'effective_from': '2026-10-24'}]))
     days, errors = run_book(tmp_path, 'cn', 'cn', {}, {}, pd.bdate_range('2026-07-01', periods=3),
-                            {}, None, pd.DataFrame(), pd.DataFrame(), '2026-07-01', '2026-07-31', 'test')
+                            {}, None, pd.DataFrame(), '2026-07-01', '2026-07-31', 'test')
     assert days == [] and errors == []
+
+
+def test_archive_is_read_only_even_without_predictions(tmp_path):
+    from quantit.api.history import read_report
+    from quantit.paper.books import ARCHIVED_HISTORIES
+
+    records = [{"id": name} for name in sorted(ARCHIVED_HISTORIES)] + [{"id": "cn"}]
+    original = json.dumps({"strategies": records})
+    (tmp_path / "report.json").write_text(original)
+    rows = read_report(tmp_path)["strategies"]
+    assert {row["id"] for row in rows if not row["archived"]} == {"cn"}
+    assert (tmp_path / "report.json").read_text() == original
+    for name in ARCHIVED_HISTORIES:
+        with pytest.raises(ValueError, match="read-only"):
+            run_book(tmp_path, name, "cn", {}, {}, [], {}, None, None, "", "", "")
+    assert not (tmp_path / "books").exists()
+
+
+def test_frozen_archive_transition_preserves_original_and_rejects_other_changes(tmp_path):
+    from copy import deepcopy
+    from quantit.paper.history import history_contract
+    from quantit.paper.history_protocol import _CHANGES, freeze_protocol
+
+    frozen = tmp_path / "parameters.yaml"
+    frozen.write_text("{}")
+    current = history_contract(tmp_path, "2026-07-01", {}, frozen)
+    old = deepcopy(current)
+    old["version"] = 1
+    old.pop("archived")
+    old["execution_sources"].pop("books.py")
+    old["engine_sha256"] = _CHANGES["history.py"][0]
+    for key in ("execution_sources", "rule_source"):
+        for path in old[key]:
+            if Path(path).name in _CHANGES:
+                old[key][path] = _CHANGES[Path(path).name][0]
+    path = tmp_path / "protocol.json"
+    path.write_text(json.dumps(old))
+    sidecar = tmp_path / "protocol-v2.json"
+    for wrong in [dict(current, parameters_sha256="changed"), dict(current, engine_sha256="changed")]:
+        with pytest.raises(ValueError, match="contract changed"):
+            freeze_protocol(tmp_path, wrong)
+    assert not sidecar.exists()
+    freeze_protocol(tmp_path, current)
+    freeze_protocol(tmp_path, current)
+    assert json.loads(sidecar.read_text()) == current
+    assert json.loads(path.read_text()) == old
+    sidecar.write_text("{}")
+    with pytest.raises(ValueError, match="contract changed"):
+        freeze_protocol(tmp_path, current)
+
+
+def test_retired_models_no_longer_require_qlib_data_or_refresh(tmp_path, monkeypatch):
+    from datetime import datetime, timezone
+    from quantit.paper.books import ARCHIVED_MODELS
+    from scripts import run_history_service as service
+
+    signals = tmp_path / "signals"
+    signals.mkdir()
+    (signals / "manifest.json").write_text(json.dumps({"strategies": dict.fromkeys(ARCHIVED_MODELS)}))
+    def download(feed, symbols, start, end):
+        assert "512480.SS" not in symbols
+        assert "510300.SS" in symbols  # reference calendar
+        return {"symbols": {"510300.SS": {"last": "2026-10-20"}}}
+    monkeypatch.setattr(service, "download_cycle", download)
+    commands = []
+    def execute(root, argv, stage):
+        commands.append(argv)
+        (root / "report.json").write_text(json.dumps({"strategies": [{"id": "us", "status": "ready"}]}))
+    monkeypatch.setattr(service, "command", execute)
+    config = {"start": "2026-07-01", "signals": str(signals)}
+    service.cycle(tmp_path, config, now=datetime(2026, 10, 20, 14, tzinfo=timezone.utc))
+    assert len(commands) == 1 and "quantit.paper.history" in commands[0]

@@ -65,7 +65,7 @@ export function CloseloopPage() {
   return (
     <>
       <div className="research-header">
-        <div className="page-heading"><div><p className="eyebrow">STRATEGY RESEARCH</p><h1>因子与模型研究</h1><p>Alpha101 因子账户与模型策略实验分别评估；模型策略当前仅作独立回测。</p></div>
+        <div className="page-heading"><div><p className="eyebrow">STRATEGY RESEARCH</p><h1>因子与模型研究</h1><p>Alpha101 因子单独评估。历史模型实验仅供复核。</p></div>
           <div className="research-actions"><span className={`status-pill ${status?.running ? "success" : "neutral"}`}>{status ? status.running ? "研究运行中" : "研究已暂停" : "连接中"}</span>
             <button disabled={busy || !status} onClick={() => run(() => api.closeloopStep())}>{busy ? "处理中…" : "评估下一个因子"}</button>
             <button disabled={busy || !status} onClick={() => run(() => status?.running ? api.closeloopStop() : api.closeloopStart())}>{status?.running ? "暂停研究" : "启动研究"}</button></div>

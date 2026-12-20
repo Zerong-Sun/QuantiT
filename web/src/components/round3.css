@@ -1,0 +1,61 @@
+.r3 { display:grid; grid-template-columns:minmax(0,1fr); gap:18px; }
+.r3 .page-heading { display:flex; margin:0; flex-wrap:wrap; gap:14px; }
+.r3 .page-heading a { text-decoration:none; padding:9px 14px; border-radius:7px; color:white; background:#185b44; }
+.r3 .page-heading a:hover { background:#0e392b; }
+.r3 .r3-review,.r3-grid { display:grid; grid-template-columns:minmax(0,1.9fr) minmax(335px,1fr); gap:18px; align-items:start; }
+.r3-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.r3 .fl-detail h2 { margin:0 0 9px; font-size:19px; }
+.r3 .fl-detail p { margin:10px 0; }
+.r3 .fl-detail p:last-child { margin-bottom:0; }
+.r3 .fl-detail details { margin-bottom:0; }
+.r3 .fl-table { max-height:none; }
+.r3 .fl-table table { font-size:13px; border-collapse:separate; border-spacing:0; }
+.r3 .fl-table th { color:#51665b; }
+.r3 .fl-table td:first-child { white-space:normal; }
+.r3 .fl-table tr:last-child td { border-bottom:0; }
+.r3 .r3-matrix td:first-child { white-space:nowrap; }
+.r3-matrix small { margin-left:10px; }
+.r3-matrix button { padding:4px 9px; }
+.r3-matrix button[aria-pressed="true"] { background:#154f3c; color:white; border-color:#154f3c; }
+.r3-active { background:#eaf5ee; }
+.r3-switch label { max-width:100%; white-space:nowrap; }
+.r3-switch select { text-overflow:ellipsis; font-size:14px; color:var(--forest); font-weight:600; scroll-margin-top:150px; }
+.r3 .r3-controls { margin-bottom:12px; }
+.r3 .fl-plot svg > text { font-size:10px; }
+.r3 .fl-plot svg > text[text-anchor="start"] { transform:translateX(-8px); }
+.r3 .fl-plot svg > text[text-anchor="end"] { transform:translateX(8px); }
+.r3 .r3-robust { background:#f1f6f4; padding:11px 15px; border-radius:7px; font-size:13px; }
+.r3 .r3-verdict h2 { margin:12px 0 0; }
+.r3-verdict ul { margin:0; padding:0; list-style:none; }
+.r3-verdict li { border-top:1px solid var(--line-light); padding:10px 0; font-size:13px; display:flex; gap:14px; }
+.r3-verdict li:last-child { padding-bottom:0; }
+.r3-verdict li strong { flex-shrink:0; }
+.r3-verdict button { margin-top:16px; font-size:13px; }
+.r3 .r3-verdict .r3-protocol { margin-top:16px; padding-top:12px; border-top:1px solid var(--line-light); }
+.r3-warn { color:#904418; background:#fff1de; border-radius:5px; padding:3px 9px; font-size:12px; }
+.r3-no { color:#a54839; }
+.r3-ok { color:#17674e; }
+@media(max-width:1030px) {
+  .r3 .r3-review,.r3-grid { grid-template-columns:minmax(0,1fr); }
+  .r3-verdict { grid-row:1; }
+  .r3-verdict ul { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 18px; }
+}
+@media(max-width:850px) {
+  .r3-matrix thead { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
+  .r3-matrix table,.r3-matrix tbody { display:block; }
+  .r3-matrix tr { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); padding:10px; gap:9px; border-top:1px solid var(--line); }
+  .r3 .r3-matrix tr td { border-bottom:0; padding:0; text-align:left; font-size:13px; }
+  .r3 .r3-matrix td:first-child { grid-column:1/-1; }
+  .r3 .r3-matrix td[data-column]::before { content:attr(data-column); color:#566c60; font-size:11px; display:block; }
+}
+@media(max-width:650px) {
+  .r3 { gap:12px; }
+  .r3 .page-heading>.fl-flex { width:100%; }
+  .r3 .page-heading a { padding:8px 10px; }
+  .r3 .fl-table th,.r3 .fl-table td { padding:8px 6px; font-size:12px; }
+  .r3 .r3-matrix tr td[data-column="复核双倍成本年化"]::before { content:"复核双费年化"; }
+  .r3-verdict ul { display:block; }
+  .r3-verdict li { padding:6px 0; }
+  .r3-switch label { width:100%; }
+  .r3-switch select { flex:1; }
+}

@@ -2,7 +2,7 @@
 """Continue isolated paper histories after market closes; no brokerage connection.
 
 Run with the research Python (.venv311). Price downloads and model predictions
-are versioned. Execution is delegated to the project's paper Python (.venv).
+are versioned. Use the existing paper Python (.venv) when present, otherwise this interpreter.
 An unsuccessful book resumes its last committed day on the next attempt.
 """
 from __future__ import annotations
@@ -24,6 +24,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+from quantit.paper.books import ARCHIVED_MODELS
 from quantit.paper.history_data import atomic_json, download, request_symbols, cn_symbol, digest
 from closeloop.data.listing_events import DELISTED
 
@@ -144,10 +145,13 @@ def cycle(root: Path, config: dict, *, now: datetime | None = None):
     version = now.strftime('%Y%m%dT%H%M%SZ')
     feed = root/'feeds'/version
     status(root,'running',stage='下载收盘行情')
-    panel = pd.read_parquet(Path(config['source_data'])/'panel.parquet')
+    signals = Path(state.get('signals',config['signals']))
+    manifest = json.loads((signals/'manifest.json').read_text())
+    # Do not refresh a CSI300 panel or predict for retired controls.
+    needs_models = bool(set(manifest['strategies']) - ARCHIVED_MODELS)
+    panel = pd.read_parquet(Path(config['source_data'])/'panel.parquet') if needs_models else None
     feed_info = download_cycle(feed,request_symbols(panel),config['start'],end)
     require_download(feed_info)
-    signals = Path(state.get('signals',config['signals']))
     model_issue = None
     cn_info = feed_info['symbols'].get('510300.SS',{})
     cn_end = cn_info.get('last')
@@ -157,8 +161,7 @@ def cycle(root: Path, config: dict, *, now: datetime | None = None):
         frame = pd.read_parquet(feed/cn_info['file'])
         eligible = frame.index[frame.index <= pd.Timestamp(cn_cutoff)]
         cn_end = str(eligible[-1].date()) if len(eligible) else None
-    old_asof = json.loads((signals/'manifest.json').read_text())['data_asof']
-    if cn_end and cn_end > old_asof:
+    if needs_models and cn_end and cn_end > manifest['data_asof']:
         destination = root/'model-data'/version
         new_signals = root/'signals'/version
         try:
@@ -171,11 +174,13 @@ def cycle(root: Path, config: dict, *, now: datetime | None = None):
         except (RuntimeError,TimeoutError) as exc:
             model_issue = str(exc)
             logging.exception('Model refresh failed; existing rule books may continue')
-    command(root,[str(ROOT/'.venv/bin/python'),'-m','quantit.paper.history','--root',str(root),
+    legacy = ROOT / ".venv/bin/python"
+    executor = str(legacy) if legacy.is_file() else sys.executable
+    command(root,[executor,'-m','quantit.paper.history','--root',str(root),
                   '--feed',str(feed),'--signals',str(signals),'--start',config['start'],'--end',end],
             '逐日续跑各策略')
     report = json.loads((root/'report.json').read_text())
-    failures = [s['id'] for s in report['strategies'] if s['status']=='blocked']
+    failures = [s['id'] for s in report['strategies'] if not s.get('archived') and s['status']=='blocked']
     missing = [s for s,r in feed_info['symbols'].items() if 'error' in r]
     if failures or missing or model_issue:
         # Do not mark successful: the next hourly pass retries without replaying

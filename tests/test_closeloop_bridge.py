@@ -314,8 +314,9 @@ def test_background_loop_books_cl_once_per_day(tmp_path, monkeypatch) -> None:
     create_app(broker=broker, registry=registry, closeloop_worker=worker)
     worker.start_background()
     try:
-        deadline = time.time() + 2.0
-        while time.time() < deadline:
+        # A cold Qlib/MLflow import can take several seconds on the research runtime.
+        deadline = time.monotonic() + 30.0
+        while time.monotonic() < deadline:
             pos = broker.get_position("cl", "SH600000")
             if pos is not None and pos.quantity >= 100:
                 break

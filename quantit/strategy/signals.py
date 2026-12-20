@@ -8,7 +8,7 @@ from typing import Any
 import pandas as pd
 
 from quantit.features.technical import RSIFeature, SMAFeature, VolatilityFeature
-from quantit.markets.cn import CN_ETF_NAMES, CN_STOCK_UNIVERSE, canonical_cn_symbol, cn_theme_of
+from quantit.markets.cn import CN_STOCK_UNIVERSE, canonical_cn_symbol
 from quantit.markets.hk import HK_NAMES, theme_of
 from quantit.research.params import strategy_params, us_primary
 from quantit.research.universes import CN_QUALITY, HK_QUALITY
@@ -340,37 +340,6 @@ def cn_quality_signal(symbol: str) -> dict[str, Any]:
     return out
 
 
-def cn_etf_signal(symbol: str) -> dict[str, Any]:
-    entry = get_strategy("cn_etf_rotation") or {}
-    canonical = canonical_cn_symbol(symbol)
-    theme = cn_theme_of(canonical)
-    label = CN_ETF_NAMES.get(canonical, symbol)
-    values: dict[str, Any] = {
-        "theme": theme,
-        "name": label,
-        "score_weights": entry.get("score_weights"),
-    }
-    out = {
-        "strategy_id": "cn_etf_rotation",
-        "name": entry.get("name", "CN Industry ETF Rotation"),
-        "action": "watch",
-        "reason": "",
-        "values": values,
-    }
-    if theme is None:
-        out["action"] = "hold"
-        out["reason"] = (
-            f"{symbol} is outside the A-share industry ETF rotation universe "
-            "(semis / ev / healthcare / defense). No sleeve weight."
-        )
-        return out
-    out["reason"] = (
-        f"{symbol} ({label}) sits in the {theme} sleeve. "
-        "Membership only — the book rebalances each session; this card is not a single-name buy/sell."
-    )
-    return out
-
-
 _SIGNAL_FNS = {
     "ma_crossover": lambda bars, symbol: ma_signal(bars),
     "rsi_mean_reversion": lambda bars, symbol: rsi_signal(bars),
@@ -378,7 +347,6 @@ _SIGNAL_FNS = {
     "hk_quality_book": lambda bars, symbol: hk_quality_signal(symbol),
     "cn_quality_book": lambda bars, symbol: cn_quality_signal(symbol),
     "theme_rotation": lambda bars, symbol: theme_signal(symbol),
-    "cn_etf_rotation": lambda bars, symbol: cn_etf_signal(symbol),
 }
 
 

@@ -10,6 +10,8 @@ import sqlite3
 
 from fastapi import FastAPI, HTTPException
 
+from quantit.paper.books import ARCHIVED_HISTORIES
+
 
 def history_root() -> Path:
     return Path(os.environ.get('QUANTIT_HISTORY_ROOT', str(Path.home()/'.quantit/history/2026-07-01')))
@@ -19,7 +21,10 @@ def read_report(root: Path) -> dict:
     path = root/'report.json'
     if not path.is_file():
         return {'ready': False, 'strategies': [], 'limitations': [], 'start': '2026-07-01'}
-    return {'ready': True, **json.loads(path.read_text())}
+    report = json.loads(path.read_text())
+    for row in report['strategies']:
+        row['archived'] = row['id'] in ARCHIVED_HISTORIES
+    return {'ready': True, **report}
 
 
 def service_status(root: Path) -> dict:
