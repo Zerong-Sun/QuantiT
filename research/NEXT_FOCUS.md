@@ -4,7 +4,7 @@
 
 ## 运行前瞻观察
 
-在 /Users/kongde/project-b/QuantiT 执行。数据目录为 ~/.quantit/research/factor_lab，账本为 validation/focus.sqlite3。定期检查仅允许写研究文件和独立账本，禁止变更账户、交易指令、初始样本或观察策略。
+在仓库根目录执行。数据目录为 ~/.quantit/research/factor_lab，账本为 validation/focus.sqlite3。定期检查仅允许写研究文件和独立账本，禁止变更账户、交易指令、初始样本或观察策略。
 
 1. 用 `.venv/bin/python -c 'from scripts.update_focus import refresh; refresh()'` 读取账本并刷新 results/focus.json。检查 items 中 progress 的 decisions、completed、pending、ready 和 earliestTrade。首期在 2026-12-16 登记，最早观察 12 月 17 日。初始登记不算换仓。只有相邻两个目标期之间的净收益结算才算一次。完整 12 次至少需要 13 期连续决策，首次评估最早为 2027 年 12 月。
 2. 当月已登记、首次开盘已留存且无待结算期间时结束。若需数据，用 `.venv/bin/python -m scripts.prepare_forward` 把 110 列美股和 57 列港股的行情、复权与开盘宽表写入 forward 下独立时间目录。以命令打印的目录为 SNAP。仅取各交易所本地前一日及以前的行情。SQ 用 XYZ 延续，ROKU 保留历史。遇到公司行动、缺券、数据滞后或代码变更，先查原始披露，不得填价。

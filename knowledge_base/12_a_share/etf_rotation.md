@@ -42,16 +42,9 @@ $$
 - 国际分给出「全球折现率和美元是否允许给成长/北向估值」
 - 月频匹配这些变量的变化速度，而不是捕捉 ETF 日内折溢价
 
-## 5. 实际应用
+## 5. 退役记录
 
-```text
-CSV/AkShare OHLCV + Macro + YAML
-        → compute_cn_etf_scores
-        → ThemeRotationStrategy(themes=CN_ETF_THEMES)
-        → Backtester.run(dict of frames)
-```
-
-示例：`examples/cn_etf_rotation.py`。纸面：`PaperRunner._tick_cn`。
+2026-12-20 已移除执行器和示例。保留公式用于解释[冻结回放与清仓记录](../../research/RETIREMENT_20261220.md)。
 
 ## 6. 局限性
 

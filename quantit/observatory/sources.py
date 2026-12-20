@@ -36,7 +36,15 @@ def get_bytes(url, params=None):
 def download_dataset(provider, dataset, country=None):
     if provider == "FRED":
         url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={dataset}"
-        return get_bytes(url), "csv", {"download_url": url}
+        try:
+            return get_bytes(url), "csv", {"download_url": url}
+        except requests.HTTPError as exc:
+            if exc.response is None or exc.response.status_code != 403:
+                raise
+            # FRED publishes a separate table for the same series. Keep the
+            # original HTML and its URL so the alternate input can be audited.
+            url = f"https://fred.stlouisfed.org/data/{dataset}"
+            return get_bytes(url), "html", {"download_url": url}
     if provider == "东方财富宏观数据":
         data = get_bytes("https://datacenter-web.eastmoney.com/api/data/v1/get",
                          {"reportName": dataset, "columns": "ALL", "pageNumber": 1, "pageSize": 2000,
@@ -110,9 +118,32 @@ def normalize(values, frequency, now=None):
     return result
 
 
+def fred_table(meta, payload):
+    """Read FRED's first 1,000 rows and any overflow rows, without running scripts."""
+    page = payload.decode("utf-8")
+    fields = dict(re.findall(r'<th scope="row">([^<]+)</th>\s*<td>([^<]+)</td>', page))
+    freq = {"M": "Monthly", "Q": "Quarterly"}[meta["frequency"]]
+    if fields.get("Series ID") != meta["dataset"] or fields.get("Frequency") != freq:
+        raise ValueError("Unexpected FRED table identity")
+    bounds = fields.get("Date Range", "").split(" to ")
+    if len(bounds) != 2 or not all(re.fullmatch(r"\d{4}-\d\d-\d\d", day) for day in bounds):
+        raise ValueError("Missing FRED date range")
+    table = page.partition('<table id="data-table-observations"')[2].partition("</table>")[0]
+    rows = re.findall(r'<th scope="row"[^>]*>([^<]+)</th>\s*<td[^>]*>([^<]+)</td>', table)
+    overflow = page.partition('<div id="extra-rows">')[2].partition("</div>")[0]
+    rows.extend(re.findall(r"#(\d{4}-\d\d-\d\d)\|[ \t]*([^\s<]+)", overflow))
+    expected = pd.date_range(*bounds, freq="MS" if freq == "Monthly" else "QS")
+    if [day for day, _ in rows] != expected.strftime("%Y-%m-%d").tolist():
+        raise ValueError("Incomplete FRED table")
+    return pd.Series([float(value) if value.strip() != "." else np.nan for _, value in rows],
+                     index=expected)
+
+
 def parse_series(meta, payload, now=None):
     provider, dataset = meta["provider"], meta["dataset"]
-    if provider == "FRED":
+    if provider == "FRED" and payload.lstrip().startswith(b"<"):
+        raw = fred_table(meta, payload)
+    elif provider == "FRED":
         frame = pd.read_csv(io.BytesIO(payload), na_values=["."])
         if dataset not in frame or "observation_date" not in frame:
             raise ValueError("Unexpected FRED schema")
