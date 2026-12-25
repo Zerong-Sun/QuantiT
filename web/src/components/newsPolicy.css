@@ -1,0 +1,27 @@
+.news-policy-board { padding: 18px 20px 22px; }
+.news-policy-toolbar { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: flex-start; }
+.news-policy-toolbar h2 { margin: 0 0 6px; }
+.news-policy-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.news-policy-filters { display: flex; flex-wrap: wrap; gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--line-light); }
+.news-policy-filters label, .news-policy-form label { display: grid; gap: 6px; color: var(--ink-muted); font-size: 11px; }
+.news-policy-search { flex: 1; min-width: 180px; }
+.news-policy-form { display: grid; gap: 10px; margin: 16px 0; padding: 14px; background: #f6f8f7; border-radius: 8px; }
+.news-policy-form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+.news-policy-sources { display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--ink-muted); font-size: 11px; margin: 14px 0; }
+.news-policy-sources .source-warning { color: #a26e3c; }
+.news-policy-list { display: grid; gap: 0; }
+.news-policy-list article { padding: 16px 0; border-bottom: 1px solid var(--line-light); }
+.news-policy-meta { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; color: var(--ink-muted); font-size: 11px; margin-bottom: 8px; }
+.news-policy-list a, .news-policy-list strong { display: block; color: var(--ink); text-decoration: none; font-size: 16px; line-height: 1.55; font-weight: 550; overflow-wrap: anywhere; }
+.news-policy-list a:hover { color: var(--sky); }
+.news-policy-list p { margin: 8px 0 0; color: var(--ink-muted); font-size: 13px; }
+.news-policy-badge { background: #f0f4f1; color: var(--ink-muted); padding: 2px 7px; border-radius: 4px; font-size: 10px; }
+.news-policy-badge.category-policy { background: #eef4fb; color: #2b5f8a; }
+.news-policy-badge.category-macro { background: #f7f1e6; color: #8a6230; }
+.news-policy-badge.market-us { background: #eaf3ee; color: #1f6a4a; }
+.news-policy-badge.market-hk { background: #f3eef8; color: #5d4a86; }
+.news-policy-badge.market-cn { background: #fbeeee; color: #8a3d3d; }
+@media (max-width: 760px) {
+  .news-policy-filters { gap: 10px; }
+  .news-policy-toolbar { flex-direction: column; }
+}

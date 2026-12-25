@@ -180,6 +180,41 @@ def _cmd_news(args: argparse.Namespace) -> None:
         print()
 
 
+def _cmd_news_policy(args: argparse.Namespace) -> None:
+    from quantit.news_policy.service import refresh_news_policy
+    from quantit.news_policy.store import NewsPolicyStore
+
+    store = NewsPolicyStore()
+    if args.news_policy_command == "refresh":
+        result = refresh_news_policy(store)
+        print(
+            f"inserted={result['inserted']} updated={result['updated']} "
+            f"total={result['total']} at {result['updated_at']}"
+        )
+        for source in result["sources"]:
+            state = source["error"] or f"{source['item_count']} items"
+            print(f"  {source['id']}: {state}")
+        return
+    rows = store.query(
+        market=args.market,
+        category=args.category,
+        days=args.days or None,
+        symbol=args.symbol or None,
+        q=args.q or None,
+        limit=args.limit,
+    )
+    if not rows:
+        print("No news or policy items in the local archive.")
+        return
+    for row in rows:
+        stamp = (row.get("published_at") or row.get("fetched_at") or "")[:19]
+        print(f"[{stamp}] {row['market']} {row['category']} | {row['source']}")
+        print(f"    {row['title']}")
+        if row.get("url"):
+            print(f"    {row['url']}")
+        print()
+
+
 def _cmd_serve(args: argparse.Namespace) -> None:
     try:
         import uvicorn
@@ -269,6 +304,17 @@ def main() -> None:
     brief.add_argument("--lookback", type=int, default=7)
     brief.add_argument("--llm", action="store_true", help="Optional LLM JSON proposal (not auto-merged)")
 
+    news_policy = sub.add_parser("news-policy", help="Refresh or list the local news and policy archive")
+    news_policy_sub = news_policy.add_subparsers(dest="news_policy_command")
+    news_policy_sub.add_parser("refresh", help="Fetch public feeds into the local SQLite archive")
+    news_policy_list = news_policy_sub.add_parser("list", help="List archived news and policy items")
+    news_policy_list.add_argument("--market", choices=("US", "HK", "CN", "GLOBAL"))
+    news_policy_list.add_argument("--category", choices=("policy", "macro", "market", "sector", "company"))
+    news_policy_list.add_argument("--days", type=int, default=7)
+    news_policy_list.add_argument("--symbol", default="")
+    news_policy_list.add_argument("--q", default="")
+    news_policy_list.add_argument("--limit", type=int, default=20)
+
     args = parser.parse_args()
 
     if args.command == "backtest":
@@ -281,6 +327,11 @@ def main() -> None:
         _cmd_research(args)
     elif args.command == "brief":
         _cmd_brief(args)
+    elif args.command == "news-policy":
+        if args.news_policy_command not in {"refresh", "list"}:
+            news_policy.print_help()
+            raise SystemExit(2)
+        _cmd_news_policy(args)
     else:
         parser.print_help()
 

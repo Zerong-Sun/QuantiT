@@ -12,7 +12,9 @@ import { api } from "./api";
 import { StrategyOverview, bookState } from "./components/StrategyOverview";
 import { BookLedger } from "./components/BookLedger";
 import { KLineChart } from "./components/KLineChart";
+import { NewsPolicyBoard } from "./components/NewsPolicyBoard";
 import { NotesBoard } from "./components/NotesBoard";
+import "./components/newsPolicy.css";
 import { CloseloopPage } from "./components/CloseloopPage";
 import { HistoryPage } from "./components/HistoryPage";
 import { ObservatoryPage } from "./components/ObservatoryPage";
@@ -46,7 +48,7 @@ import type {
 } from "./types";
 
 const POLL_MS = 15_000;
-type DeskTab = "blotter" | "strategies" | "notes";
+type DeskTab = "blotter" | "strategies" | "notes" | "news";
 const areas = [
   { title: "组合监控", pages: [["overview", "运行总览"], ["portfolio", "资产组合"], ["history", "逐日历史"], ["coverage", "数据来源"]] },
   { title: "市场观察", pages: [["watchlist", "观察股单"], ["indices", "指数看板"], ["observatory", "宏观、新闻与因子表现"]] },
@@ -566,6 +568,7 @@ export function App() {
             ["blotter", "账户记录"],
             ["strategies", "策略说明"],
             ["notes", "研究笔记"],
+            ["news", "新闻与政策"],
           ] as const).map(([id, label]) => (
             <button key={id} className={desk === id ? "active" : ""} onClick={() => setDesk(id)}>
               {label}
@@ -604,6 +607,11 @@ export function App() {
                 setNotes(await api.notes());
               }}
             />
+          </ResizableCard>
+        ) : null}
+        {desk === "news" ? (
+          <ResizableCard id="news-policy" title="新闻与政策" className="wide" minWidth={360} minHeight={280}>
+            <NewsPolicyBoard />
           </ResizableCard>
         ) : null}
       </main>
