@@ -21,7 +21,7 @@ python3.11 -m venv .venv311
 source .venv311/bin/activate
 python -m pip install -c constraints-py311.txt -e '.[paper,strategy-lab,hk-auto]' pytest
 (cd web && npm ci && npm run build)
-QUANTIT_RUNNER=0 QUANTIT_CLOSELOOP=0 QUANTIT_OBSERVATORY=0 QUANTIT_WATCHLIST=0 quantit serve --no-open
+QUANTIT_RUNNER=0 QUANTIT_CLOSELOOP=0 QUANTIT_OBSERVATORY=0 QUANTIT_WATCHLIST=0 QUANTIT_NEWS_POLICY=0 quantit serve --no-open
 ```
 
 在另一终端执行 `curl -fsS http://127.0.0.1:8000/api/health`，应收到 `{"status":"ok"}`。开发前端可在 `web/` 执行 `npm run dev`，默认代理至 8000 端口。请通过 HTTP 打开页面。
@@ -34,7 +34,7 @@ QUANTIT_RUNNER=0 QUANTIT_CLOSELOOP=0 QUANTIT_OBSERVATORY=0 QUANTIT_WATCHLIST=0 q
 |---|---|
 | 组合监控 | [总览](http://127.0.0.1:8000/overview) · [资产组合](http://127.0.0.1:8000/portfolio) · [逐日回放](http://127.0.0.1:8000/history) · [数据覆盖](http://127.0.0.1:8000/coverage) |
 | 市场观察 | [观察股单](http://127.0.0.1:8000/watchlist) · [指数](http://127.0.0.1:8000/indices) · [宏观与新闻](http://127.0.0.1:8000/observatory) |
-| 模拟交易 | [交易台](http://127.0.0.1:8000/desk) · [策略模拟](http://127.0.0.1:8000/strategy-paper) · [港股多空与轮证](http://127.0.0.1:8000/hk-auto) · [美股多空](http://127.0.0.1:8000/us-auto) |
+| 模拟交易 | [交易台](http://127.0.0.1:8000/desk)（含新闻与政策） · [策略模拟](http://127.0.0.1:8000/strategy-paper) · [港股多空与轮证](http://127.0.0.1:8000/hk-auto) · [美股多空](http://127.0.0.1:8000/us-auto) |
 | 策略研究 | [因子](http://127.0.0.1:8000/factor-lab) · [美股](http://127.0.0.1:8000/equity-lab) · [仓位](http://127.0.0.1:8000/equity-risk) · [系统风险](http://127.0.0.1:8000/system-risk) · [期货](http://127.0.0.1:8000/futures) · [第三轮](http://127.0.0.1:8000/round3) · [策略库](http://127.0.0.1:8000/library) · [模型闭环](http://127.0.0.1:8000/research) · [趋势比较](http://127.0.0.1:8000/compare) |
 
 读图时先看账户和时间。交易台按延迟行情模拟撮合，逐日回放按上一收盘信号和下一开盘重建，策略模拟将开户后的前瞻账和历史复核分开展示。不同币种、起点和成交口径的净值不能直接相加。
@@ -43,7 +43,7 @@ QUANTIT_RUNNER=0 QUANTIT_CLOSELOOP=0 QUANTIT_OBSERVATORY=0 QUANTIT_WATCHLIST=0 q
 
 | 位置 | 负责内容 |
 |---|---|
-| [quantit/data](quantit/data/) · [markets](quantit/markets/) · [observatory](quantit/observatory/) | 价格与公司行动、市场规则、宏观与新闻缓存 |
+| [quantit/data](quantit/data/) · [markets](quantit/markets/) · [observatory](quantit/observatory/) · [news_policy](quantit/news_policy/) | 价格与公司行动、市场规则、宏观与新闻缓存、新闻政策库 |
 | [features](quantit/features/) · [strategy](quantit/strategy/) · [policy](quantit/policy/) | 特征、策略规则、政策日历 |
 | [engine](quantit/engine/) · [analysis](quantit/analysis/) · [research](quantit/research/) | 回测撮合、绩效、滚动训练和研究发布 |
 | [paper](quantit/paper/) · [api](quantit/api/) · [web/src](web/src/) | 账户和历史、FastAPI、React 页面 |
