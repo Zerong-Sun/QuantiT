@@ -32,7 +32,7 @@ QUANTIT_RUNNER=0 QUANTIT_CLOSELOOP=0 QUANTIT_OBSERVATORY=0 QUANTIT_WATCHLIST=0 Q
 
 | 分区 | 页面 |
 |---|---|
-| 组合监控 | [总览](http://127.0.0.1:8000/overview) · [资产组合](http://127.0.0.1:8000/portfolio) · [逐日回放](http://127.0.0.1:8000/history) · [数据覆盖](http://127.0.0.1:8000/coverage) |
+| 组合监控 | [总览](http://127.0.0.1:8000/overview) · [自动与提醒](http://127.0.0.1:8000/runtime) · [资产组合](http://127.0.0.1:8000/portfolio) · [逐日回放](http://127.0.0.1:8000/history) · [数据覆盖](http://127.0.0.1:8000/coverage) |
 | 市场观察 | [观察股单](http://127.0.0.1:8000/watchlist) · [指数](http://127.0.0.1:8000/indices) · [宏观与新闻](http://127.0.0.1:8000/observatory) |
 | 模拟交易 | [交易台](http://127.0.0.1:8000/desk)（含新闻与政策） · [策略模拟](http://127.0.0.1:8000/strategy-paper) · [港股多空与轮证](http://127.0.0.1:8000/hk-auto) · [美股多空](http://127.0.0.1:8000/us-auto) |
 | 策略研究 | [因子](http://127.0.0.1:8000/factor-lab) · [美股](http://127.0.0.1:8000/equity-lab) · [仓位](http://127.0.0.1:8000/equity-risk) · [系统风险](http://127.0.0.1:8000/system-risk) · [期货](http://127.0.0.1:8000/futures) · [第三轮](http://127.0.0.1:8000/round3) · [策略库](http://127.0.0.1:8000/library) · [模型闭环](http://127.0.0.1:8000/research) · [趋势比较](http://127.0.0.1:8000/compare) |

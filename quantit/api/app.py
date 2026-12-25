@@ -15,6 +15,7 @@ from quantit.api.frontend import mount_frontend
 from quantit.api.factor_lab import factor_lab
 from quantit.api.history import attach_history_routes
 from quantit.api.news_policy import attach_news_policy_routes
+from quantit.api.runtime_status import attach_runtime_routes
 from quantit.api.observatory import attach_observatory_routes
 from quantit.api.trendlines import attach_trendline_routes
 from quantit.api.instrument_profile import attach_instrument_profile_routes
@@ -152,6 +153,7 @@ def create_app(
     attach_history_routes(app)
     attach_observatory_routes(app, observatory)
     attach_news_policy_routes(app, news_policy)
+    attach_runtime_routes(app, runner)
     display = registry
     store = None
     if owned:

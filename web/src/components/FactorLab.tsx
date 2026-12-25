@@ -116,6 +116,44 @@ function Evidence({ source, advice }: { source:string; advice:string }) {
   </>;
 }
 
+const COMPARE_LIMIT = 8;
+type SortKey = "name" | "return" | "drawdown" | "ic" | "asof";
+
+function strategyMetrics(entry: Strategy) {
+  const series = entry.series.filter(r => finite(r.net) && finite(r.base));
+  if (!series.length) return { months: 0, total: null as number | null, excess: null as number | null, drawdown: null as number | null, annual: null as number | null, asof: entry.asof || "" };
+  const { nav, base, drawdown } = strategyStats(series, false);
+  return {
+    months: series.length,
+    total: nav / 100 - 1,
+    excess: (nav - base) / 100,
+    drawdown,
+    annual: series.length >= 12 ? (nav / 100) ** (12 / series.length) - 1 : null,
+    asof: last(series).date,
+  };
+}
+
+function factorMarket(entry: Factor, venue: string) {
+  return entry.markets.find(m => !venue || m.venue === venue) ?? entry.markets[0];
+}
+
+function factorMetrics(entry: Factor, venue: string) {
+  const market = factorMarket(entry, venue);
+  return {
+    ic: market && finite(market.ic) ? market.ic : null,
+    n: market && finite(market.n) ? market.n : null,
+    asof: market?.asof || "",
+    venue: market?.venue || "",
+    selected: !!market?.selected,
+  };
+}
+
+function compareValue(value: number | null, kind: "pct" | "num" | "text", text = "") {
+  if (kind === "text") return text || "—";
+  if (value === null) return "—";
+  return kind === "pct" ? pct(value) : decimal(value);
+}
+
 function strategyStats(data: Month[], stress:boolean) {
   let nav = 100, base = 100, peak = 100, bPeak = 100;
   const path = data.map(r=>{
@@ -394,19 +432,68 @@ function Catalog({data,section}:{data:Research;section:Section}) {
   const [page,go] = useState(0);
   const [tested,setTested] = useState(false);
   const [selectedOnly,setSelectedOnly] = useState(false);
+  const [sort,setSort] = useState<SortKey>("name");
+  const [pageSize,setPageSize] = useState(22);
+  const [picked,setPicked] = useState<string[]>([]);
+  const [view,setView] = useState<"detail"|"compare">("detail");
   const entries:Item[] = data[section];
   const categories = distinct(entries.map(category));
   const markets = distinct(entries.flatMap(marketsOf));
   const q = query.trim().toLowerCase();
-  const visible = entries.filter(e=>(!group || category(e)===group) && (!venue || marketsOf(e).includes(venue))
+  const filtered = entries.filter(e=>(!group || category(e)===group) && (!venue || marketsOf(e).includes(venue))
     && (!selectedOnly || ("markets" in e && e.markets.some(m=>(!venue || m.venue===venue) && m.selected)))
     && (!tested || ("markets" in e && e.markets.some(m=>(!venue || m.venue===venue) && m.series?.length)))
     && (!q || [e.name,e.id,e.description,subtitle(e),"formula" in e?e.formula:""].join(" ").toLowerCase().includes(q)));
-  const size = 22;
+  const visible = [...filtered].sort((a,b)=>{
+    if (sort==="name") return a.name.localeCompare(b.name,"zh-CN");
+    const metric = (item:Item) => {
+      if (sort==="return" && "venue" in item && "series" in item) return strategyMetrics(item).total;
+      if (sort==="drawdown" && "venue" in item && "series" in item) return strategyMetrics(item).drawdown;
+      if (sort==="ic" && "markets" in item) return factorMetrics(item, venue).ic;
+      if (sort==="asof") {
+        if ("venue" in item && "series" in item) return strategyMetrics(item).asof;
+        if ("markets" in item) return factorMetrics(item, venue).asof;
+      }
+      return null;
+    };
+    const left = metric(a), right = metric(b);
+    if (typeof left==="string" || typeof right==="string") return String(right||"").localeCompare(String(left||""));
+    if (left===null && right===null) return a.name.localeCompare(b.name,"zh-CN");
+    if (left===null) return 1;
+    if (right===null) return -1;
+    return sort==="drawdown" ? left-right : right-left;
+  });
+  const size = pageSize<=0 ? Math.max(visible.length,1) : pageSize;
   const rows = visible.slice(page*size,(page+1)*size);
-  const active = rows.find(r=>identity(r)===chosen) ?? rows[0];
+  const active = visible.find(r=>identity(r)===chosen) ?? rows[0];
+  const selected = picked.map(id=>entries.find(e=>identity(e)===id)).filter((e): e is Item => !!e);
   function reset(){go(0);select("");}
-  return <div className="fl-layout">
+  function togglePick(item:Item){
+    const id = identity(item);
+    setPicked(current => current.includes(id) ? current.filter(x=>x!==id) : current.length>=COMPARE_LIMIT ? current : [...current,id]);
+  }
+  const sortOptions: [SortKey,string][] = section==="strategies"
+    ? [["name","名称"],["return","累计收益"],["drawdown","最大回撤"],["asof","数据截至"]]
+    : section==="factors"
+      ? [["name","名称"],["ic","Rank IC"],["asof","数据截至"]]
+      : [["name","名称"]];
+  return <>
+    <div className="fl-compare-bar">
+      <div className="fl-flex">
+        <strong>已选 {selected.length} / {COMPARE_LIMIT} 项用于对比</strong>
+        <div className="fl-segment">
+          <button aria-pressed={view==="detail"} onClick={()=>setView("detail")}>单项详情</button>
+          <button aria-pressed={view==="compare"} onClick={()=>setView("compare")} disabled={selected.length<2}>对比视图</button>
+        </div>
+      </div>
+      <div className="fl-flex">
+        <button onClick={()=>setPicked(rows.map(identity).slice(0,COMPARE_LIMIT))} disabled={!rows.length}>选择本页</button>
+        <button onClick={()=>setPicked([])} disabled={!picked.length}>清空对比</button>
+      </div>
+      {!!selected.length && <div className="fl-picks">{selected.map(item=>
+        <button key={identity(item)} onClick={()=>togglePick(item)}>{item.name} ×</button>)}</div>}
+    </div>
+    <div className="fl-layout">
     <aside>
       <div className="fl-filters">
         <input aria-label="搜索研究目录" type="search" placeholder="搜索名称、代号或关键词" value={query} onChange={e=>{search(e.target.value);reset();}}/>
@@ -414,6 +501,14 @@ function Catalog({data,section}:{data:Research;section:Section}) {
           <option value="">全部市场</option>{markets.map(m=><option key={m} value={m}>{venueName(m)}</option>)}</select>}
         {categories.length>0 && <select aria-label="研究分类" value={group} onChange={e=>{setGroup(e.target.value);reset();}}>
           <option value="">{section==="projects"?"全部状态":"全部分类"}</option>{categories.map(c=><option key={c}>{c}</option>)}</select>}
+        <select aria-label="研究排序" value={sort} onChange={e=>{setSort(e.target.value as SortKey); go(0);}}>
+          {sortOptions.map(([id,label])=><option key={id} value={id}>按{label}排序</option>)}
+        </select>
+        <select aria-label="每页条数" value={pageSize} onChange={e=>{setPageSize(Number(e.target.value)); go(0);}}>
+          <option value={22}>每页 22 项</option>
+          <option value={50}>每页 50 项</option>
+          <option value={0}>显示全部匹配项</option>
+        </select>
         {section==="factors" && <label><input type="checkbox" checked={selectedOnly} onChange={e=>{setSelectedOnly(e.target.checked);reset();}}/>仅看训练期入选</label>}
         {section==="factors" && <label><input type="checkbox" checked={tested} onChange={e=>{setTested(e.target.checked);reset();}}/>仅看有实测序列的因子</label>}
       </div>
@@ -421,18 +516,112 @@ function Catalog({data,section}:{data:Research;section:Section}) {
         {visible.length>size && <div><button aria-label="研究目录上一页" disabled={!page} onClick={()=>go(page-1)}>‹</button>
           {page+1} / {Math.ceil(visible.length/size)}
           <button aria-label="研究目录下一页" disabled={(page+1)*size>=visible.length} onClick={()=>go(page+1)}>›</button></div>}</div>
-      <div className="fl-list" key={[page,query,group,venue,String(tested),String(selectedOnly)].join("-")}>{rows.map(r=>
-        <button key={identity(r)} aria-pressed={active===r} onClick={()=>select(identity(r))}>
-          <strong>{r.name}</strong><small>{subtitle(r)}</small>
-        </button>)}</div>
+      <div className="fl-list" key={[page,query,group,venue,String(tested),String(selectedOnly),sort,String(pageSize)].join("-")}>{rows.map(r=>
+        <div className="fl-list-row" key={identity(r)}>
+          <label className="fl-pick">
+            <input type="checkbox" aria-label={"对比 "+r.name} checked={picked.includes(identity(r))}
+              disabled={!picked.includes(identity(r)) && picked.length>=COMPARE_LIMIT}
+              onChange={()=>togglePick(r)}/>
+          </label>
+          <button aria-pressed={active===r} onClick={()=>{select(identity(r)); setView("detail");}}>
+            <strong>{r.name}</strong><small>{subtitle(r)}</small>
+            {"venue" in r && "series" in r ? <small>累计 {pct(strategyMetrics(r).total)} · 回撤 {pct(strategyMetrics(r).drawdown)}</small> : null}
+            {"markets" in r ? <small>IC {decimal(factorMetrics(r, venue).ic)}</small> : null}
+          </button>
+        </div>)}</div>
     </aside>
+    {view==="compare" && selected.length>=2 ? <ComparePanel items={selected} venue={venue} section={section}/> :
     <article className="fl-detail">
       {!active ? <p className="fl-empty">没有匹配项。请调整关键词或筛选条件。</p> :
         "markets" in active ? <FactorPanel key={identity(active)+venue+String(selectedOnly)} entry={active} filter={venue || (selectedOnly ? active.markets.find(m=>m.selected)?.venue ?? "" : "")}/> :
         "venue" in active ? <StrategyPanel key={identity(active)} entry={active}/> :
         <ProjectPanel entry={active}/>}
-    </article>
-  </div>;
+    </article>}
+  </div>
+  </>;
+}
+
+function ComparePanel({items, venue, section}:{items:Item[]; venue:string; section:Section}) {
+  const strategies = items.filter((item): item is Strategy => "venue" in item && "series" in item);
+  const factors = items.filter((item): item is Factor => "markets" in item);
+  const projects = items.filter((item): item is Project => "status" in item && !("markets" in item) && !("series" in item));
+  const factorVenues = distinct(factors.flatMap(item => item.markets.map(m => m.venue)));
+  return <section className="fl-compare" aria-label="组合对比">
+    <h2>组合与对照</h2>
+    <p className="fl-caption">只使用目录里已有的序列和字段。策略收益来自历史月度回放，不是交易台或前瞻模拟账户收益。缺测的格子显示为 —。</p>
+    {!!strategies.length && <>
+      <h3>策略对照表</h3>
+      <div className="fl-table fl-variants" tabIndex={0} role="region" aria-label="策略对照表">
+        <table>
+          <thead><tr>{["策略","市场","月数","累计收益","累计超额","年化收益","月末最大回撤","截至"].map(h=><th key={h}>{h}</th>)}</tr></thead>
+          <tbody>{strategies.map(item=>{
+            const m = strategyMetrics(item);
+            return <tr key={identity(item)}>
+              <td>{item.name}</td><td>{venueName(item.venue)}</td><td>{m.months || "—"}</td>
+              <td>{compareValue(m.total,"pct")}</td><td>{m.excess===null?"—":points(m.excess)}</td>
+              <td>{m.annual===null?(m.months?"不足一年":"—"):pct(m.annual)}</td>
+              <td>{compareValue(m.drawdown,"pct")}</td><td>{m.asof || "—"}</td>
+            </tr>;
+          })}</tbody>
+        </table>
+      </div>
+      {strategies.length>=2 && <div className="fl-table fl-matrix" tabIndex={0} role="region" aria-label="策略收益差矩阵">
+        <h3>累计收益差矩阵</h3>
+        <p className="fl-caption">格子为行策略累计收益减去列策略累计收益，单位为收益本身。区间或市场不同的策略仍分列，便于对照，但不能当成同一账户。</p>
+        <table>
+          <thead><tr><th>行 \\ 列</th>{strategies.map(item=><th key={identity(item)}>{item.name}</th>)}</tr></thead>
+          <tbody>{strategies.map(row=>{
+            const left = strategyMetrics(row).total;
+            return <tr key={identity(row)}><th>{row.name}</th>{strategies.map(col=>{
+              const right = strategyMetrics(col).total;
+              const diff = left===null || right===null ? null : left-right;
+              return <td key={identity(col)}>{diff===null?"—":points(diff)}</td>;
+            })}</tr>;
+          })}</tbody>
+        </table>
+      </div>}
+    </>}
+    {!!factors.length && <>
+      <h3>因子对照表</h3>
+      <div className="fl-table fl-variants" tabIndex={0} role="region" aria-label="因子对照表">
+        <table>
+          <thead><tr>{["因子","分类","市场","Rank IC","截面数","截至","训练期入选"].map(h=><th key={h}>{h}</th>)}</tr></thead>
+          <tbody>{factors.map(item=>{
+            const m = factorMetrics(item, venue);
+            return <tr key={identity(item)}>
+              <td>{item.name}</td><td>{item.group}</td><td>{m.venue?venueName(m.venue):"—"}</td>
+              <td>{compareValue(m.ic,"num")}</td><td>{compareValue(m.n,"num")}</td>
+              <td>{m.asof || "—"}</td><td>{m.selected?"是":"否"}</td>
+            </tr>;
+          })}</tbody>
+        </table>
+      </div>
+      {factorVenues.length>0 && <div className="fl-table fl-matrix" tabIndex={0} role="region" aria-label="因子市场 IC 矩阵">
+        <h3>因子 × 市场 Rank IC</h3>
+        <p className="fl-caption">只填目录中已公布的 IC。没有该市场实测时留空。</p>
+        <table>
+          <thead><tr><th>因子</th>{factorVenues.map(v=><th key={v}>{venueName(v)}</th>)}</tr></thead>
+          <tbody>{factors.map(item=><tr key={identity(item)}>
+            <th>{item.name}</th>
+            {factorVenues.map(v=>{
+              const market = item.markets.find(m=>m.venue===v);
+              return <td key={v}>{market && finite(market.ic)?decimal(market.ic):"—"}</td>;
+            })}
+          </tr>)}</tbody>
+        </table>
+      </div>}
+    </>}
+    {!!projects.length && <>
+      <h3>开源项目对照</h3>
+      <div className="fl-table" tabIndex={0}>
+        <table>
+          <thead><tr>{["项目","状态","说明"].map(h=><th key={h}>{h}</th>)}</tr></thead>
+          <tbody>{projects.map(item=><tr key={identity(item)}><td>{item.name}</td><td>{item.status}</td><td>{item.evidence || item.description}</td></tr>)}</tbody>
+        </table>
+      </div>
+    </>}
+    {section==="strategies" && !strategies.length ? <p className="fl-empty">当前选择里没有可对比的策略序列。</p> : null}
+  </section>;
 }
 
 export function FactorLab() {
@@ -454,7 +643,7 @@ export function FactorLab() {
   },[revision]);
   return <main className="overview-page factor-lab">
     <div className="page-heading"><div><p className="eyebrow">FACTOR RESEARCH</p><h1>因子研究室</h1>
-      <p>检索策略、因子和开源项目。模拟结果仅供研究，不会触发交易。</p></div></div>
+      <p>检索策略、因子和开源项目。可多选后按已有收益、回撤或 IC 排序对照。模拟结果仅供研究，不会触发交易。</p></div></div>
     {error ? <p role="alert">{error} <button onClick={()=>retry(x=>x+1)}>重试</button></p> :
       !data ? <p role="status">正在读取研究数据…</p> : <>
         <div className="fl-flex fl-head"><div className="fl-segment">

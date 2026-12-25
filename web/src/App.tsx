@@ -6,6 +6,7 @@ import { StrategyPaper } from "./components/StrategyPaper";
 import { UsAuto } from "./components/UsAuto";
 import { HkAuto } from "./components/HkAuto";
 import { FactorLab } from "./components/FactorLab";
+import { RuntimeBoard } from "./components/RuntimeBoard";
 import { Coverage, Compare } from "./components/MarketData";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { api } from "./api";
@@ -50,7 +51,7 @@ import type {
 const POLL_MS = 15_000;
 type DeskTab = "blotter" | "strategies" | "notes" | "news";
 const areas = [
-  { title: "组合监控", pages: [["overview", "运行总览"], ["portfolio", "资产组合"], ["history", "逐日历史"], ["coverage", "数据来源"]] },
+  { title: "组合监控", pages: [["overview", "运行总览"], ["runtime", "自动与提醒"], ["portfolio", "资产组合"], ["history", "逐日历史"], ["coverage", "数据来源"]] },
   { title: "市场观察", pages: [["watchlist", "观察股单"], ["indices", "指数看板"], ["observatory", "宏观、新闻与因子表现"]] },
   { title: "模拟交易", pages: [["desk", "模拟交易"], ["strategy-paper", "策略模拟"], ["hk-auto", "港股多空"], ["us-auto", "美股多空"]] },
   { title: "策略研究", pages: [["factor-lab", "因子研究室"], ["equity-lab", "美股策略验证"], ["equity-risk", "美股仓位风控"], ["system-risk", "系统风险与宏观事件"], ["futures", "美国期货"], ["round3", "第三轮验收"], ["library", "策略与股票池"], ["research", "模型实验与闭环"], ["compare", "趋势与因子检验"]] },
@@ -419,6 +420,10 @@ export function App() {
       {page === "system-risk" && <SystemRisk />}
       {page === "equity-risk" && <EquityRisk />}
       {page === "factor-lab" && <FactorLab />}
+      {page === "runtime" && <RuntimeBoard onOpen={(next, book) => {
+        if (next === "desk" && book) { goPage("desk"); void switchMarket(book); return; }
+        if (areas.some(group => group.pages.some(([id]) => id === next))) goPage(next as Page);
+      }} />}
       {page === "coverage" && <Coverage />}
       {page === "compare" && <Compare />}
       {page === "library" && <main className="overview-page">

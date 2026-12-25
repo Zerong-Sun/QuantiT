@@ -73,4 +73,16 @@ H="$HOME/.quantit/history/2026-07-01"
 
 `launchctl print "gui/$(id -u)/com.quantit.history"` 可查单个任务。标签相互独立，关闭浏览器不会停止服务。安装脚本会更改调度，请先确认没有手工运行的同类任务。
 
+定时提醒与上述自动任务分开。提醒只读报告，不写账户。时刻按 Asia/Shanghai 登记在 `quantit/ops/runtime.py`，工作台 `/runtime` 读取该清单；当前环境读不到 launchd 或仓库外的 Codex 文件时，仍显示登记时刻，本机是否加载标为未知。
+
+| 提醒 | 时刻 |
+|---|---|
+| 月度重点跟踪 | 周一、周四 09:30 |
+| 港股开盘 | 交易日 09:35 |
+| 港股半日市收盘前 | 半日市 11:45 |
+| 港股午间 | 交易日 12:05 |
+| 港股全日市收盘前 | 全日市 15:45 |
+| 美股开盘后约 30 分钟 | 工作日 22:00 与 23:00 |
+| 美股收盘前 | 周二至周六 00:45、01:45、03:45、04:45 |
+
 CLI 的 `quantit news --symbol AAPL` 依赖 Finnhub 密钥。`quantit news-policy refresh` 从公开订阅源更新 `news/news_policy.sqlite3`，`quantit news-policy list` 只读本地库。`quantit brief` 写入 `research/briefs/`，可选 `--llm` 仅生成 `research/policy_proposals/` 提案。需要的本机变量见 [.env.example](../.env.example)，新闻不会自动修改 [主题日历](../quantit/policy/data/hstech_regimes.yaml)。
