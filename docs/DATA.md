@@ -84,5 +84,6 @@ H="$HOME/.quantit/history/2026-07-01"
 | 港股全日市收盘前 | 全日市 15:45 |
 | 美股开盘后约 30 分钟 | 工作日 22:00 与 23:00 |
 | 美股收盘前 | 周二至周六 00:45、01:45、03:45、04:45 |
+| 特殊与重大事件汇报 | 每日 12:00，含周末与节假日（cron `0 12 * * *`） |
 
 CLI 的 `quantit news --symbol AAPL` 依赖 Finnhub 密钥。`quantit news-policy refresh` 从公开订阅源更新 `news/news_policy.sqlite3`，`quantit news-policy list` 只读本地库。`quantit brief` 写入 `research/briefs/`，可选 `--llm` 仅生成 `research/policy_proposals/` 提案。需要的本机变量见 [.env.example](../.env.example)，新闻不会自动修改 [主题日历](../quantit/policy/data/hstech_regimes.yaml)。

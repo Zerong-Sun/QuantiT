@@ -29,12 +29,18 @@ def test_documented_jobs_cover_launchd_and_reminders():
         "com.quantit.us-auto",
         "com.quantit.strategy-paper",
     }
-    assert len(REMINDER_JOBS) == 7
+    assert len(REMINDER_JOBS) == 8
     assert all(job["times"] for job in REMINDER_JOBS)
     names = {job["name"] for job in REMINDER_JOBS}
     assert "月度重点跟踪" in names
     assert "港股开盘提醒" in names
     assert "美股收盘前提醒" in names
+    noon = next(job for job in REMINDER_JOBS if job["id"] == "special-events")
+    assert noon["name"] == "特殊与重大事件汇报"
+    assert noon["times"] == ("每日 12:00",)
+    assert noon["cron"] == "0 12 * * *"
+    assert "不写账户" in noon["purpose"]
+    assert "不改策略参数" in noon["purpose"]
 
 
 def test_missing_local_books_are_reported_honestly(tmp_path, monkeypatch):
@@ -145,7 +151,12 @@ def test_runtime_api_is_read_only(tmp_path, monkeypatch):
     assert response.status_code == 200
     body = response.json()
     assert body["timezone"] == "Asia/Shanghai"
-    assert len(body["reminders"]) == 7
+    assert len(body["reminders"]) == 8
+    noon = next(job for job in body["reminders"] if job["id"] == "special-events")
+    assert noon["name"] == "特殊与重大事件汇报"
+    assert noon["times"] == ["每日 12:00"]
+    assert noon["writes_accounts"] is False
+    assert noon["read_only"] is True
     assert body["news"]["empty"] is True
     assert Path(tmp_path / "news.sqlite3").exists() is False
     assert client.post("/api/v1/runtime-status").status_code == 405

@@ -461,7 +461,7 @@ function Catalog({data,section}:{data:Research;section:Section}) {
     if (left===null && right===null) return a.name.localeCompare(b.name,"zh-CN");
     if (left===null) return 1;
     if (right===null) return -1;
-    return sort==="drawdown" ? left-right : right-left;
+    return right-left;
   });
   const size = pageSize<=0 ? Math.max(visible.length,1) : pageSize;
   const rows = visible.slice(page*size,(page+1)*size);
@@ -473,7 +473,7 @@ function Catalog({data,section}:{data:Research;section:Section}) {
     setPicked(current => current.includes(id) ? current.filter(x=>x!==id) : current.length>=COMPARE_LIMIT ? current : [...current,id]);
   }
   const sortOptions: [SortKey,string][] = section==="strategies"
-    ? [["name","名称"],["return","累计收益"],["drawdown","最大回撤"],["asof","数据截至"]]
+    ? [["name","名称"],["return","累计收益"],["drawdown","最大回撤（较小优先）"],["asof","数据截至"]]
     : section==="factors"
       ? [["name","名称"],["ic","Rank IC"],["asof","数据截至"]]
       : [["name","名称"]];

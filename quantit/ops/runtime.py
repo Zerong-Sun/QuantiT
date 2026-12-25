@@ -138,6 +138,15 @@ REMINDER_JOBS = (
         "related": ("us", "us_book", "us-auto"),
         "purpose": "美股收盘前只读报告，不写账户。",
     },
+    {
+        "id": "special-events",
+        "name": "特殊与重大事件汇报",
+        "times": ("每日 12:00",),
+        "weekdays": "每日，含周末与节假日",
+        "cron": "0 12 * * *",
+        "related": ("news-policy", "observatory"),
+        "purpose": "汇报特殊与重大事件。只读报告，不写账户，不改策略参数。",
+    },
 )
 
 DESK_CONDITIONS = {

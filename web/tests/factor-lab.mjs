@@ -174,6 +174,8 @@ try {
   await click(/^策略对比/);
   await root.getByLabel("研究排序").selectOption("return");
   assert.match(await root.locator(".fl-list button").first().innerText(), /高收益样例/);
+  await root.getByLabel("研究排序").selectOption("drawdown");
+  assert.match(await root.locator(".fl-list button").first().innerText(), /高收益样例/);
   await root.getByLabel("对比 高收益样例").check();
   await root.getByLabel("对比 低收益样例").check();
   await click("对比视图");
