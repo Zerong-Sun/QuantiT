@@ -14,6 +14,7 @@ from quantit.api.closeloop_bridge import LoopWorker, attach_closeloop_routes, ma
 from quantit.api.frontend import mount_frontend
 from quantit.api.factor_lab import factor_lab
 from quantit.api.history import attach_history_routes
+from quantit.api.hk_matrix import attach_hk_matrix_routes
 from quantit.api.news_policy import attach_news_policy_routes
 from quantit.api.observatory import attach_observatory_routes
 from quantit.api.trendlines import attach_trendline_routes
@@ -150,6 +151,7 @@ def create_app(
     app.state.closeloop_worker = closeloop_worker
     attach_closeloop_routes(app, broker, closeloop_worker)
     attach_history_routes(app)
+    attach_hk_matrix_routes(app)
     attach_observatory_routes(app, observatory)
     attach_news_policy_routes(app, news_policy)
     display = registry

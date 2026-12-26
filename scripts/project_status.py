@@ -18,6 +18,7 @@ FACTORS = "research/factor_lab"
 # directories and pinned model copies are deliberately outside the active inventory.
 STORES = {
     "paper.db": ("accounts", None),
+    "research/hk_matrix/forward/observations.sqlite3": ("registration", "registered_at"),
     "research/hk_matrix/20261226.sqlite3": ("release", "cutoff"),
     "market/daily.sqlite3": ("daily", "day"),
     "market/hourly.sqlite3": ("hourly", "datetime(t,'unixepoch')"),
@@ -115,7 +116,22 @@ def inspect(root, relative, table, date_expr):
         n, latest = db.execute(f'SELECT count(*), max({date_expr or "NULL"}) FROM "{table}"').fetchone()
         require(n > 0, f"empty table: {table}")
         info = dict(table=table, rows=n, latest=latest)
-        if table == "release":
+        if table == "registration":
+            from quantit.research.hk_matrix import shadow
+            require(n == 1 and hashlib.sha256(shadow.PLAN.read_bytes()).hexdigest() == shadow.DIGEST,
+                    "HK observation protocol differs")
+            snapshot = shadow.summary(db, datetime.now(shadow.HK))
+            require(not db.execute("SELECT 1 FROM samples WHERE day < ? OR captured >= entry||'T09:00:00' "
+                                   "OR substr(captured,1,10) < day", (snapshot["firstSession"],)).fetchone(),
+                    "invalid HK observation timestamp")
+            require(not db.execute("SELECT 1 FROM samples GROUP BY track,day "
+                                   "HAVING count(*) != CASE track WHEN 'put' THEN 5 ELSE 1 END").fetchone(),
+                    "incomplete HK observation cohort")
+            info.update(first_session=snapshot["firstSession"], checked=snapshot["checkedAt"],
+                        service_error=snapshot["error"], tracks=[{k: t[k] for k in
+                        ("id", "signalDays", "pending", "settled", "skipped", "missedDays", "error")}
+                        for t in snapshot["tracks"]])
+        elif table == "release":
             require(n == 1 and latest == "2026-12-11", "HK matrix cutoff differs")
             info.update(check_hk_matrix(db))
         elif table == "artifacts":
