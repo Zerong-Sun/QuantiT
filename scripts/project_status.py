@@ -18,6 +18,7 @@ FACTORS = "research/factor_lab"
 # directories and pinned model copies are deliberately outside the active inventory.
 STORES = {
     "paper.db": ("accounts", None),
+    "research/hk_matrix/20261226.sqlite3": ("release", "cutoff"),
     "market/daily.sqlite3": ("daily", "day"),
     "market/hourly.sqlite3": ("hourly", "datetime(t,'unixepoch')"),
     "cache/watchlist_signals/signals.sqlite3": ("signals", "day"),
@@ -84,6 +85,25 @@ def check_forward(db, doc):
     return len(logged)
 
 
+def check_hk_matrix(db):
+    version, currency, plan = db.execute("SELECT version,currency,plan FROM release").fetchone()
+    protocol = Path(__file__).resolve().parents[1]/"research/hk-matrix/PLAN.md"
+    require((version, currency) == ("HK-Matrix-1", "HKD") and
+            plan == hashlib.sha256(protocol.read_bytes()).hexdigest(), "HK study protocol differs")
+    counts = db.execute("SELECT split,cost,count(DISTINCT model) FROM matrix GROUP BY split,cost").fetchall()
+    require(sorted(counts) == [(s, c, 4140) for s in ("review", "train", "validation")
+                               for c in (.0025, .005)], "incomplete HK matrix")
+    frozen = {row[0] for row in db.execute("SELECT model FROM locked")}
+    require(len(frozen) == 4 and frozen == {row[0] for row in db.execute("SELECT model FROM decisions")},
+            "HK selections differ")
+    for table, count in (("hkex_sources", 12), ("wheel_summary", 72), ("hkex_summary", 72),
+                         ("pricing_decision", 3), ("fits", 9)):
+        require(db.execute(f"SELECT count(*) FROM {table}").fetchone()[0] == count, f"incomplete {table}")
+    require(not db.execute("SELECT 1 FROM fits WHERE last_exit >= first_oos").fetchone(), "unmatured labels")
+    return dict(version=version, candidates=4128, selected=len(frozen),
+                passed=db.execute("SELECT sum(eligible) FROM decisions").fetchone()[0])
+
+
 def inspect(root, relative, table, date_expr):
     path = root / relative
     require(path.is_file(), "missing file")
@@ -95,7 +115,10 @@ def inspect(root, relative, table, date_expr):
         n, latest = db.execute(f'SELECT count(*), max({date_expr or "NULL"}) FROM "{table}"').fetchone()
         require(n > 0, f"empty table: {table}")
         info = dict(table=table, rows=n, latest=latest)
-        if table == "artifacts":
+        if table == "release":
+            require(n == 1 and latest == "2026-12-11", "HK matrix cutoff differs")
+            info.update(check_hk_matrix(db))
+        elif table == "artifacts":
             folder = path.parent.relative_to(root / LAB).as_posix()
             info["version"] = publication(db, PUBLICATIONS[folder])
         elif table == "accounts":

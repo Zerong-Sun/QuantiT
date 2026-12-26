@@ -64,7 +64,7 @@ def fetch(root=WIDE):
         list(pool.map(load,symbols))
 
 
-def dated(rows, reports):
+def dated(rows, reports, *, first_filing=False):
     """Only match a named single calendar year to a December financial year-end."""
     stamps = {}
     for doc in reports:
@@ -74,7 +74,8 @@ def dated(rows, reports):
         year=int(next(iter(years)))
         stamp=pd.to_datetime(doc["time"],format="%d/%m/%Y %H:%M").normalize()
         if stamp.year==year+1 and stamp.month<=6:
-            stamps[year]=max(stamps.get(year,stamp),stamp)
+            choose = min if first_filing else max
+            stamps[year]=choose(stamps.get(year,stamp),stamp)
     data=[]
     for row in rows:
         end=pd.Timestamp(row["REPORT_DATE"])
