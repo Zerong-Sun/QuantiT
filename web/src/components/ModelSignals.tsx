@@ -1,4 +1,5 @@
 import type { HkSnapshot } from "./HkAuto";
+import { HkForwardLink } from "./HkForward";
 import type { UsSnapshot } from "./UsAuto";
 import { useStrategySnapshot } from "./StrategyPaper";
 import { hkScanTime, oldHkScan, usePaperReport } from "./usePaperReport";
@@ -86,6 +87,7 @@ export function ModelSignals() {
           </footer>
         </article>
       </div>
+      <HkForwardLink />
       <div className="model-other">
         <a href="/us-auto">
           <b>美股多空 →</b>

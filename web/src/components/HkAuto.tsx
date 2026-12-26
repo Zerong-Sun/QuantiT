@@ -1,5 +1,6 @@
 import { hkScanTime, oldHkScan, usePaperReport } from "./usePaperReport";
 import { Wheel, type WheelData } from "./Wheel";
+import { HkForward } from "./HkForward";
 import { HkStudy } from "./HkStudy";
 import { useState } from "react";
 import "./hkAuto.css";
@@ -81,11 +82,12 @@ const reasons = (x: Pick) =>
     .filter(Boolean)
     .join(" · ") || "基础条件";
 export function HkAuto() {
-  const { data, error } = usePaperReport<HkSnapshot>("hk-auto");
   const [params, setParams] = useState(
     () => new URLSearchParams(location.search),
   );
   const wheel = params.get("view") === "wheel";
+  const forward = params.get("view") === "forward";
+  const { data, error } = usePaperReport<HkSnapshot>("hk-auto", !forward);
   const [stamp, choose] = useState("");
   const direction = params.get("side");
   const filter =
@@ -94,13 +96,13 @@ export function HkAuto() {
       : direction === (wheel ? "put" : "short")
         ? -1
         : 0;
-  function navigate(toWheel: boolean, next = 0) {
+  function navigate(to: "stock" | "wheel" | "forward", next = 0) {
     const query = new URLSearchParams();
-    if (toWheel) query.set("view", "wheel");
+    if (to !== "stock") query.set("view", to);
     if (next)
       query.set(
         "side",
-        toWheel ? (next > 0 ? "call" : "put") : next > 0 ? "long" : "short",
+        to === "wheel" ? (next > 0 ? "call" : "put") : next > 0 ? "long" : "short",
       );
     window.history.replaceState(
       history.state,
@@ -108,13 +110,42 @@ export function HkAuto() {
       "/hk-auto" + (query.size ? "?" + query : ""),
     );
     setParams(query);
-    if (toWheel !== wheel) choose("");
+    if (to !== "stock") choose("");
   }
   const r = data?.report;
+  const tabs = (
+    <div className="ha-head">
+      <button
+        aria-pressed={!wheel && !forward}
+        onClick={() => navigate("stock", wheel ? 0 : filter)}
+      >
+        正股 {r ? r.version ?? "V1" : ""}
+      </button>
+      <button
+        aria-pressed={wheel}
+        onClick={() => navigate("wheel", wheel ? filter : 0)}
+      >
+        轮证 AA · 认购 / 认沽
+      </button>
+      <button aria-pressed={forward} onClick={() => navigate("forward")}>
+        前瞻跟踪
+      </button>
+    </div>
+  );
+  if (forward)
+    return (
+      <main className="overview-page ha">
+        <small>独立研究　/　香港时间　·　港元</small>
+        <h1>港股正股与轮证 <span>仅跟踪</span></h1>
+        {tabs}
+        <HkForward />
+      </main>
+    );
   if (!r)
     return (
-      <main className="overview-page">
+      <main className="overview-page ha">
         <h1>港股正股与轮证</h1>
+        {tabs}
         {error
           ? "读取失败，稍后自动重试"
           : data?.status?.error || "等待首次扫描"}
@@ -170,25 +201,12 @@ export function HkAuto() {
             : stockError || "请核对交易日及更新时间。"}
         </p>
       )}
-      <div className="ha-head">
-        <button
-          aria-pressed={!wheel}
-          onClick={() => navigate(false, wheel ? 0 : filter)}
-        >
-          正股 {r.version ?? "V1"}
-        </button>
-        <button
-          aria-pressed={wheel}
-          onClick={() => navigate(true, wheel ? filter : 0)}
-        >
-          轮证 AA · 认购 / 认沽
-        </button>
-      </div>
+      {tabs}
       {wheel ? (
         <Wheel
           data={r.wheel}
           filter={filter}
-          select={(v) => navigate(true, v)}
+          select={(v) => navigate("wheel", v)}
         />
       ) : (
         <>
@@ -214,7 +232,7 @@ export function HkAuto() {
                 <button
                   key={v}
                   aria-pressed={filter === v}
-                  onClick={() => navigate(false, v)}
+                  onClick={() => navigate("stock", v)}
                 >
                   {["全部", "做多", "做空"][i]}
                 </button>

@@ -46,10 +46,11 @@ function checkPaperSnapshot(path: string, body: unknown) {
 }
 
 // Reading a published snapshot must never trigger a strategy evaluation.
-export function usePaperReport<T>(path: string) {
+export function usePaperReport<T>(path: string, enabled = true) {
   const [data, set] = useState<T>();
   const [error, fail] = useState(false);
   useEffect(() => {
+    if (!enabled) return;
     let disposed = false;
     let active: AbortController | undefined;
     async function load() {
@@ -85,6 +86,6 @@ export function usePaperReport<T>(path: string) {
       window.clearInterval(timer);
       document.removeEventListener("visibilitychange", load);
     };
-  }, [path]);
+  }, [path, enabled]);
   return { data, error };
 }

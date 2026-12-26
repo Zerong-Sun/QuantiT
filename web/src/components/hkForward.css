@@ -1,0 +1,45 @@
+.model-signals .hf-link {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 24px;
+  margin: 14px 0 2px;
+  padding: 13px 18px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #fff;
+}
+.hf-link span { font-size: 13px; font-weight: 400; color: var(--ink-muted); }
+.hf-link span:last-child { margin-left: auto; }
+.hf .ha-head a { font-weight: 600; text-decoration: none; }
+.hf .ha-head a:hover { text-decoration: underline; }
+.hf select { max-width: 100%; }
+.hf dl { display: grid; margin: 0; gap: 12px; }
+.hf-time, .hf-counts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.hf-time { padding-top: 12px; border-top: 1px solid var(--line-light); }
+.hf dt { color: var(--ink-muted); font-size: 12px; }
+.hf dd { margin: 0; font-weight: 600; }
+.hf-tracks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 10px; }
+.hf-track { padding: 18px; border: 1px solid var(--line); border-radius: 12px; background: white; }
+.hf-track header { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; justify-content: space-between; }
+.hf-track h3 { margin: 0; }
+.hf-track p { margin: 8px 0 14px; overflow-wrap: anywhere; }
+.hf-track dd { font-size: 20px; }
+.hf-track .hf-returns { grid-template-columns: 1fr 1fr; background: #eff5f1; padding: 12px; border-radius: 8px; margin: 14px 0; }
+.hf-empty { margin: 0; padding: 18px 0; text-align: center; background: #f6f8f7; border-radius: 8px; }
+.hf [role="alert"] { overflow-wrap: anywhere; }
+.hf td[data-label="正股"] { white-space: normal; max-width: 18rem; }
+@media (max-width: 1000px) {
+  .hf-tracks { grid-template-columns: 1fr; }
+  .hf-track { padding: 14px; }
+  .hf-time { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .hf-link span:last-child { margin-left: 0; }
+  .hf-time dd { font-size: 13px; }
+  .hf table, .hf tbody { display: block; }
+  .hf thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .hf tr { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; border-top: 1px solid var(--line); padding: 12px 0; }
+  .hf td { border: 0; padding: 0; white-space: normal; overflow-wrap: anywhere; }
+  .hf td::before { content: attr(data-label); display: block; font-size: 11px; color: var(--ink-muted); }
+}
