@@ -19,6 +19,7 @@ FACTORS = "research/factor_lab"
 STORES = {
     "paper.db": ("accounts", None),
     "research/hk_matrix/forward/observations.sqlite3": ("registration", "registered_at"),
+    "research/hk_matrix/20261226-call-flex10.sqlite3": ("call_release", "aa_cutoff"),
     "research/hk_matrix/20261226.sqlite3": ("release", "cutoff"),
     "market/daily.sqlite3": ("daily", "day"),
     "market/hourly.sqlite3": ("hourly", "datetime(t,'unixepoch')"),
@@ -131,6 +132,11 @@ def inspect(root, relative, table, date_expr):
                         service_error=snapshot["error"], tracks=[{k: t[k] for k in
                         ("id", "signalDays", "pending", "settled", "skipped", "missedDays", "error")}
                         for t in snapshot["tracks"]])
+        elif table == "call_release":
+            from scripts.hk_call_study import verify
+            calls = verify(db)
+            info.update(hkex_cutoff=db.execute("SELECT hkex_cutoff FROM call_release").fetchone()[0],
+                        comparisons={k: len(v) for k, v in calls.items()})
         elif table == "release":
             require(n == 1 and latest == "2026-12-11", "HK matrix cutoff differs")
             info.update(check_hk_matrix(db))

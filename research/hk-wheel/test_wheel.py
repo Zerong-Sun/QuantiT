@@ -154,3 +154,90 @@ def test_one_day_shadow(tmp_path, monkeypatch):
     assert not last["holds"]
     assert last["trades"][0]["pnl"] == pytest.approx(137)
     assert not (tmp_path / "2026-12-22.json").exists()
+
+
+def _call_quote(close, opening=.2, volume=1e6):
+    return {"11111": pd.Series(dict(open=opening, volume=volume, close=close))}
+
+
+def _call_order():
+    return dict(orders=[dict(code="11111", side=1, stock="00700", qty=10000,
+                             exit_policy="call_flex10", deadline="2027-01-13")])
+
+
+@pytest.mark.parametrize("offset", range(1, 11))
+def test_call_can_sell_on_any_of_ten_opens(offset):
+    book = _call_order()
+    for i in range(offset):
+        price = .17 if i == offset - 1 and offset < 10 else .2
+        book = ledger(book, str(i), _call_quote(price))
+        assert not book["trades"]
+    order = book["holds"][0]
+    assert order["exit_signal"] == str(offset - 1)
+    assert order["exit_reason"] == ("limit" if offset == 10 else "stop")
+    traded = ledger(book, str(offset), _call_quote(.45, opening=.165))
+    assert not traded["holds"] and traded["trades"][0]["age"] == offset
+    assert traded["trades"][0]["sell"] == .165
+    assert traded["trades"][0]["pnl"] == pytest.approx(10000*(.165*.985 - .2*1.015))
+
+
+def test_call_uses_only_frozen_closes_and_locks_first_sell():
+    book = ledger(_call_order(), "T", _call_quote(.25))
+    assert book["holds"][0]["peak"] == .25
+    preview = ledger(book, "1", _call_quote(.10), final=False)
+    assert "exit_reason" not in preview["holds"][0]
+    # No trade cannot update the peak or trigger a sale at a stale price.
+    book = ledger(book, "1", _call_quote(.10, volume=0))
+    assert book["holds"][0]["mark"] == .25 and "exit_reason" not in book["holds"][0]
+    book = ledger(book, "2", _call_quote(.225))
+    assert book["holds"][0]["exit_reason"] == "trail"
+    book = ledger(book, "3", _call_quote(.32, opening=0))
+    book = ledger(book, "4", _call_quote(.16, volume=0))
+    sale = ledger(book, "5", _call_quote(.18, opening=.3))["trades"][0]
+    assert sale["exit_signal"] == "2" and sale["exit_delay"] == 2
+    assert sale["exit_reason"] == "trail" and sale["sell"] == .3
+
+
+def test_call_waits_through_suspension_after_limit():
+    book = ledger(_call_order(), "0", _call_quote(.2))
+    for day in range(1, 12):
+        book = ledger(book, str(day), _call_quote(.1, volume=0))
+        assert not book["trades"]
+    sale = ledger(book, "12", _call_quote(.2))["trades"][0]
+    assert (sale["exit_reason"], sale["exit_signal"], sale["exit_delay"]) == ("limit", "9", 2)
+
+
+def test_only_new_main_aa_calls_use_flexible_window(tmp_path, monkeypatch):
+    import wheel
+    import exchange_calendars as xc
+
+    cal = xc.get_calendar("XHKG")
+    rows = [dict(stock="00700", side=1, move=.09), dict(stock="09988", side=-1, move=.08)]
+    monkeypatch.setattr(wheel.requests, "get", lambda *a, **kw: type("Response", (), {
+        "content": b"", "raise_for_status": lambda self: None})())
+    monkeypatch.setattr(wheel, "roster", lambda content: pd.DataFrame({"stock": ["00700", "09988"]}))
+    monkeypatch.setattr(wheel, "shortlist", lambda stock, side, *a: [
+        dict(stock=stock, side=side, code="11111" if side == 1 else "22222", qty=10000)])
+
+    def orders(day, hold=3):
+        return wheel.scan(day, "16:20", True, pd.Timestamp(day), cal, rows=rows,
+                          folder=tmp_path, start=day, hold=hold)["orders"]
+
+    assert all("exit_policy" not in p for p in orders("2026-12-24") + orders("2026-12-28", 1))
+    call, put = orders("2026-12-28")
+    assert call["exit_policy"] == "call_flex10" and call["deadline"] == "2027-01-13"
+    assert "exit_policy" not in put
+    late = wheel.scan("2026-12-28", "16:20", True, pd.Timestamp("2026-12-29 09:00"),
+                      cal, rows=rows, folder=tmp_path, start="2026-12-28")
+    assert late["call_missed"] and late["orders"] == [put]
+    # A missed session must settle an earlier instruction without adding a signal.
+    wheel.write(tmp_path/"2026-12-28.json", dict(holds=[], orders=[call]))
+    bars = pd.DataFrame(dict(open=[.2, .185, .22], close=[.15, .22, .23], volume=1e6),
+                        index=["2026-12-29", "2026-12-30", "2026-12-31"])
+    monkeypatch.setattr(wheel, "daily", lambda code: bars.copy())
+    record = wheel.scan("2026-12-31", "12:20", True, pd.Timestamp("2026-12-31"), cal,
+                        rows=[], folder=tmp_path)
+    assert record["trades"][0]["exit_signal"] == "2026-12-29"
+    assert record["trades"][0]["exit"] == "2026-12-30"
+    assert record["trades"][0]["reconstructed"]
+    assert not record["orders"] and not record["holds"]

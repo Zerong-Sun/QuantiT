@@ -7,7 +7,13 @@ import pandas as pd
 
 def replay(ds, bars, choices, h, stop=None, take=None, *, mode="turn",
            move=0.06, ratio=1.2, start="2026-06", end="2026-12-17",
-           cost=COST, max_days=183):
+           cost=COST, max_days=183, call_policy=None):
+    if call_policy is not None:
+        import exchange_calendars as xc
+        from quantit.research.hk_matrix.call_exit import FIXED, FLEX, WINDOW
+        if call_policy not in (FIXED, FLEX):
+            raise ValueError("Unknown call exit policy")
+        calendar = xc.get_calendar("XHKG")
     dates = ds["00700"].loc[start:end].index
     sig = {t: signals(d, mode, move, ratio) for t, d in ds.items()}
     state = {"orders": [], "holds": []}
@@ -34,7 +40,11 @@ def replay(ds, bars, choices, h, stop=None, take=None, *, mode="turn",
                         continue
                     qty = int(9000 / (a.price * (1 + cost) * a.lot)) * a.lot
                     if qty:
-                        orders.append(dict(stock=t, code=a.code, side=s, qty=qty))
+                        order = dict(stock=t, code=a.code, side=s, qty=qty)
+                        if s == 1 and call_policy is not None:
+                            deadline = calendar.session_offset(dates[i + 1], WINDOW)
+                            order.update(exit_policy=call_policy, deadline=str(deadline.date()))
+                        orders.append(order)
                         break
         state["orders"] = orders
         rows.append(

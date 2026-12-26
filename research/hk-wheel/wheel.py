@@ -2,14 +2,17 @@
 
 from concurrent.futures import ThreadPoolExecutor
 import json
+from math import isfinite
 import pandas as pd
 import requests
+from quantit.research.hk_matrix.call_exit import FLEX, FIXED, WINDOW, decide
 from feeds import ROOT, CACHE, SYMS, hourly, daily, roster, URL
 from signals import features, signals
 from study import liquid
 
 COST = 0.015
 START = "2026-12-17"
+FLEX_START = "2026-12-28"
 CAPITAL = 1000000
 
 
@@ -19,19 +22,45 @@ def write(path, data):
     tmp.replace(path)
 
 
-def ledger(prev, day, quotes, hold=3, stop=None, take=None, *, cost=COST):
+def _call_policy(pos):
+    policy = pos.get("exit_policy")
+    if policy is not None and (policy not in (FLEX, FIXED) or pos.get("side") != 1):
+        raise ValueError("未知退出规则或合约方向不符")
+    return policy
+
+
+def _observe(pos, day, final):
+    """Only a frozen close can arm an exit. Never revise a pending sell."""
+    policy = _call_policy(pos)
+    if not policy or not final or pos.get("exit_reason"):
+        return pos
+    if policy == FLEX:
+        close = None if pos["stale"] else pos["mark"]
+        pos["peak"], reason = decide(pos["buy"], pos.get("peak"), close, pos["age"])
+    else:
+        reason = "limit" if pos["age"] >= WINDOW else None
+    if reason:
+        pos.update(exit_reason=reason, exit_signal=day)
+    return pos
+
+
+def ledger(prev, day, quotes, hold=3, stop=None, take=None, *, cost=COST, final=True):
     cash = prev.get("cash", CAPITAL)
     holds = []
     trades = prev.get("trades", [])[:]
     for pos in prev.get("holds", []):
         b = quotes[pos["code"]]
-        ret = pos["mark"] / pos["buy"] - 1
-        exit_now = (
-            pos["age"] >= hold
-            or (stop is not None and ret <= -stop)
-            or (take is not None and ret >= take)
-        )
-        if exit_now and b.volume > 0 and b.open > 0:
+        if _call_policy(pos):
+            # At the open, only yesterday's instruction is known.
+            exit_now = bool(pos.get("exit_reason"))
+        else:
+            ret = pos["mark"] / pos["buy"] - 1
+            exit_now = (
+                pos["age"] >= hold
+                or (stop is not None and ret <= -stop)
+                or (take is not None and ret >= take)
+            )
+        if exit_now and b.volume > 0 and isfinite(b.open) and b.open > 0:
             proceeds = pos["qty"] * b.open * (1 - cost)
             cash += proceeds
             trades.append(
@@ -43,34 +72,25 @@ def ledger(prev, day, quotes, hold=3, stop=None, take=None, *, cost=COST):
                 )
             )
         else:
-            holds.append(
-                dict(
-                    pos,
-                    age=pos["age"] + 1,
-                    mark=float(b.close) if b.volume > 0 else pos["mark"],
-                    stale=bool(b.volume <= 0),
-                )
-            )
+            valid = b.volume > 0 and isfinite(b.close) and b.close > 0
+            updated = dict(pos, age=pos["age"] + 1,
+                           mark=float(b.close) if valid else pos["mark"], stale=not valid)
+            if exit_now and pos.get("exit_reason"):
+                updated["exit_delay"] = pos.get("exit_delay", 0) + 1
+            holds.append(_observe(updated, day, final))
     for pick in prev.get("orders", []):
         b = quotes[pick["code"]]
-        if len(holds) >= 2 or not b.volume > 0 or not b.open > 0 or b.open < 0.08:
+        if len(holds) >= 2 or not b.volume > 0 or not isfinite(b.open) or b.open < 0.08:
             continue
         qty = pick["qty"]
         paid = float(qty * b.open * (1 + cost))
         if paid > min(10000, cash) or qty > b.volume:
             continue
         cash -= paid
-        holds.append(
-            dict(
-                **pick,
-                entry=day,
-                paid=paid,
-                buy=float(b.open),
-                age=1,
-                mark=float(b.close),
-                stale=False,
-            )
-        )
+        valid = isfinite(b.close) and b.close > 0
+        opened = dict(**pick, entry=day, paid=paid, buy=float(b.open), age=1,
+                      mark=float(b.close if valid else b.open), stale=not valid)
+        holds.append(_observe(opened, day, final))
     return dict(
         holds=holds,
         cash=float(cash),
@@ -144,10 +164,23 @@ def shortlist(stock, side, day, next_day, w, get):
     return sorted(choices, key=lambda x: (-x["amount"], x["code"]))[:1]
 
 
+def _recover(book):
+    """Carry the distinction between a missed-session replay and a timely scan."""
+    return {
+        **book,
+        **{key: [dict(p, reconstructed=True) if p.get("exit_policy") == FLEX else p
+                 for p in book.get(key, [])] for key in ("holds", "orders")},
+    }
+
+
 def scan(day, slot, final, now, cal, *, rows=None, hold=3, folder=None, start=START):
     folder = CACHE if folder is None else folder
     current = pd.Timestamp(day)
     tomorrow = cal.next_session(day).tz_localize(None)
+    flexible = day >= FLEX_START and hold == 3
+    # Before the first scheduled scan the scheduler can still serve yesterday.
+    # Never create a late call after the next session's auction has started.
+    late = flexible and pd.Timestamp(now).tz_localize(None) >= tomorrow + pd.Timedelta(hours=9)
     prevday = str(cal.previous_session(day).date())
     path = folder / (prevday + ".json")
     # After a missed session replay only outstanding instructions. Never invent an entry signal.
@@ -162,7 +195,7 @@ def scan(day, slot, final, now, cal, *, rows=None, hold=3, folder=None, start=ST
                 p["code"]: daily(p["code"]).loc[k]
                 for p in back["holds"] + back["orders"]
             }
-            back = dict(**ledger(back, k, prices, hold), orders=[], day=k, missed=True)
+            back = dict(**ledger(_recover(back), k, prices, hold), orders=[], day=k, missed=True)
             write(folder / (k + ".json"), back)
     prev = json.loads(path.read_text()) if path.exists() else {}
     bars = {}
@@ -177,7 +210,7 @@ def scan(day, slot, final, now, cal, *, rows=None, hold=3, folder=None, start=ST
     quotes = {}
     for p in prev.get("holds", []) + prev.get("orders", []):
         quotes[p["code"]] = get(p["code"]).loc[current]
-    account = ledger(prev, day, quotes, hold)
+    account = ledger(_recover(prev) if late else prev, day, quotes, hold, final=final)
     close = cal.session_close(day).tz_convert("Asia/Hong_Kong").tz_localize(None)
     when = close if final else pd.Timestamp(now).tz_localize(None)
     if rows is None:
@@ -185,7 +218,7 @@ def scan(day, slot, final, now, cal, *, rows=None, hold=3, folder=None, start=ST
             rows = list(pool.map(lambda t: refresh(t, when, final), SYMS.values()))
     rows.sort(key=lambda r: (-abs(r["side"]), -r["move"]))
     orders = []
-    watch = [r for r in rows if r["side"]]
+    watch = [r for r in rows if r["side"] and not (late and r["side"] == 1)]
     if watch and final:
         res = requests.get(URL, timeout=20)
         res.raise_for_status()
@@ -198,8 +231,16 @@ def scan(day, slot, final, now, cal, *, rows=None, hold=3, folder=None, start=ST
             if any(p["stock"] == r["stock"] for p in account["holds"]):
                 continue
             orders += shortlist(r["stock"], r["side"], current, tomorrow, w, get)
+    # Stamp only new main-sleeve calls. Existing instructions, the one-day
+    # control, puts and historical replays retain their original exit rules.
+    if flexible:
+        for order in orders:
+            if order["side"] == 1:
+                deadline = cal.session_offset(tomorrow, WINDOW).date().isoformat()
+                order.update(exit_policy=FLEX, deadline=deadline)
     return dict(
         **account,
+        **({"call_missed": True} if late else {}),
         day=day,
         slot=slot,
         stamp=now.strftime("%Y-%m-%d %H:%M"),
