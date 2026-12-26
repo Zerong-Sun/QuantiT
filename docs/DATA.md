@@ -23,6 +23,7 @@
 | 港股正股与轮证矩阵 | `research/hk_matrix/20261226.sqlite3`、`rates/`、`hkex/` | [HK-Matrix-1](../research/hk-matrix/README.md) 离线发布。行情与财报另依赖 validation/hk_expanded、indices_cache、宏观库和 hk-wheel。按年备份港交所月包。只读检查锁定组、模型标签到期及矩阵完整性 |
 | 因子与影子账户 | `research/factor_lab/` 下的 `results/`、`shadow_decisions.sqlite3`、`validation/focus.sqlite3` | 因子目录、月度目标和结算分开维护。数据库与导出必须用同一模型和月份 |
 | 宏观及事件 | `observatory/series/`、`observatory/raw/`、`observatory/news.json` | API 后台约 6 小时查宏观，15 分钟查新闻。FRED CSV 返回 403 时校验同源公开表，失败保留旧值。首次发布日期和修订后的所属期需要区分 |
+| 新闻与政策 | `news/news_policy.sqlite3` | 交易台「新闻与政策」读取本地库。公开 RSS / 金管局接口写入 feed 条目，也可手工补记。路径可用 `QUANTIT_NEWS_POLICY_DB` 重定向。来源失败保留旧条目，不补造新闻。`QUANTIT_NEWS_POLICY=0` 关闭后台刷新 |
 | 本地原始研究 | `strategy-lab/` 下的 `equity.sqlite3`、`futures.sqlite3`、`macro.sqlite3`、`vx-early.sqlite3` | 个股面板、真实 VX 合约、滞后宏观、早期压力样本。原档和下载摘要随版本保存 |
 | 研究发布 | `strategy-lab/` 下的 `*-study.sqlite3`、`equity-v2.sqlite3`、`*-v2.json`、`round3/` 至 `round5/` | 三代另有股票和期货训练库。三至五代有 5 份 review.sqlite3，含四代 proxy 和 recovery。API 校验 artifacts 摘要后只读返回 |
 | 研究前瞻 | `strategy-lab/strategy-paper.sqlite3`、`strategy-paper.json`、`forward/` | events 保存开户、信号、成交与估值，studies 固定研究版本。检查 JSON 中版本、持仓、待执行和现金是否与最新事件相同 |
@@ -73,4 +74,4 @@ H="$HOME/.quantit/history/2026-07-01"
 
 `launchctl print "gui/$(id -u)/com.quantit.history"` 可查单个任务。标签相互独立，关闭浏览器不会停止服务。安装脚本会更改调度，请先确认没有手工运行的同类任务。
 
-CLI 的 `quantit news --symbol AAPL` 依赖 Finnhub 密钥。`quantit brief` 写入 `research/briefs/`，可选 `--llm` 仅生成 `research/policy_proposals/` 提案。需要的本机变量见 [.env.example](../.env.example)，新闻不会自动修改 [主题日历](../quantit/policy/data/hstech_regimes.yaml)。
+CLI 的 `quantit news --symbol AAPL` 依赖 Finnhub 密钥。`quantit news-policy refresh` 从公开订阅源更新 `news/news_policy.sqlite3`，`quantit news-policy list` 只读本地库。`quantit brief` 写入 `research/briefs/`，可选 `--llm` 仅生成 `research/policy_proposals/` 提案。需要的本机变量见 [.env.example](../.env.example)，新闻不会自动修改 [主题日历](../quantit/policy/data/hstech_regimes.yaml)。

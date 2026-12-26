@@ -181,6 +181,22 @@ def auto(root, key):
     return dict(day=data["day"], slot=data["slot"], final=data["final"])
 
 
+def news_policy(root):
+    path = root / "news" / "news_policy.sqlite3"
+    if not path.is_file():
+        return dict(present=False, rows=0, latest=None, source_errors=[])
+    with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True, timeout=8)) as db:
+        db.execute("BEGIN")
+        require(db.execute("PRAGMA quick_check").fetchall() == [("ok",)], "news policy quick_check failed")
+        rows, latest = db.execute(
+            "SELECT count(*), max(COALESCE(published_at, fetched_at)) FROM items"
+        ).fetchone()
+        failures = [row[0] for row in db.execute("SELECT source_id FROM source_status WHERE error IS NOT NULL AND error != ''")]
+        last_refresh = db.execute("SELECT value FROM meta WHERE key='last_refresh_at'").fetchone()
+    return dict(present=True, rows=rows, latest=latest, last_refresh=last_refresh[0] if last_refresh else None,
+                source_errors=failures)
+
+
 def observatory(root):
     from quantit.observatory.catalog import SERIES, NEWS_SOURCES
     directory = root / "observatory"
@@ -210,6 +226,7 @@ def audit(root):
     run("snapshots", "history", history)
     run("snapshots", "factors", factors)
     run("snapshots", "observatory", observatory)
+    run("snapshots", "news_policy", news_policy)
     for name in ("us-auto", "hk-auto"):
         run("snapshots", name, auto, name)
     return result

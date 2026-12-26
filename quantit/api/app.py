@@ -14,10 +14,12 @@ from quantit.api.closeloop_bridge import LoopWorker, attach_closeloop_routes, ma
 from quantit.api.frontend import mount_frontend
 from quantit.api.factor_lab import factor_lab
 from quantit.api.history import attach_history_routes
+from quantit.api.news_policy import attach_news_policy_routes
 from quantit.api.observatory import attach_observatory_routes
 from quantit.api.trendlines import attach_trendline_routes
 from quantit.api.instrument_profile import attach_instrument_profile_routes
 from quantit.api.watchlist_signals import attach_watchlist_signal_routes
+from quantit.news_policy.service import NewsPolicyWorker
 from quantit.observatory.service import ObservatoryWorker
 from quantit.api.schemas import (
     AccountOut,
@@ -111,6 +113,7 @@ def create_app(
     if closeloop_worker is None:
         closeloop_worker = make_worker() if owned else LoopWorker(force_fixture=True)
     observatory = ObservatoryWorker()
+    news_policy = NewsPolicyWorker()
 
     @asynccontextmanager
     async def lifespan(_app: FastAPI):
@@ -122,10 +125,13 @@ def create_app(
             closeloop_worker.start_background()
         if owned and os.environ.get("QUANTIT_OBSERVATORY", "1") != "0":
             observatory.start()
+        if owned and os.environ.get("QUANTIT_NEWS_POLICY", "1") != "0":
+            news_policy.start()
         if owned and os.environ.get("QUANTIT_WATCHLIST", "1") != "0":
             _app.state.scanner.schedule()
         yield
         _app.state.scanner.stop.set()
+        news_policy.stop()
         observatory.stop()
         runner.stop()
         closeloop_worker.stop()
@@ -145,6 +151,7 @@ def create_app(
     attach_closeloop_routes(app, broker, closeloop_worker)
     attach_history_routes(app)
     attach_observatory_routes(app, observatory)
+    attach_news_policy_routes(app, news_policy)
     display = registry
     store = None
     if owned:
