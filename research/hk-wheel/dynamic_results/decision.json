@@ -1,0 +1,14 @@
+{
+  "rule": "p80_x2_3d",
+  "checks": {
+    "training": false,
+    "validation": false,
+    "beats_strict": true,
+    "drawdown": true
+  },
+  "passed": false,
+  "plan": "ce3041797746e749b2ccedbf0faac586a3f290e6dcb679d353007eecd5a393b4",
+  "stocks": 24,
+  "calls": 1611,
+  "candidate_rows": 460
+}
