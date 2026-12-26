@@ -21,6 +21,7 @@
 | 逐日回放 | `history/2026-07-01/` 下的 `books/*.db`、`feeds/`、`signals/`、`protocol*.json`、`report.json` | 五本续跑，六本只读。先导入原始 OHLCV、股息和拆股，再逐日记账和导出。旧协议及历史路径需要保留 |
 | 港美多空、轮证 | `us-auto/`、`hk-auto/`、`hk-wheel/` | 登录任务按时段写 JSON。查看 report、status 及各时间点快照。轮证账嵌入港股报告，原始快照独立 |
 | 港股正股与轮证矩阵 | `research/hk_matrix/20261226.sqlite3`、`rates/`、`hkex/` | [HK-Matrix-1](../research/hk-matrix/README.md) 离线发布。行情与财报另依赖 validation/hk_expanded、indices_cache、宏观库和 hk-wheel。按年备份港交所月包。只读检查锁定组、模型标签到期及矩阵完整性 |
+| 港股前瞻观察 | `research/hk_matrix/forward/observations.sqlite3`、同目录 `inputs/` 和 `collector.log` | [HK-Matrix-F1](../research/hk-matrix/FORWARD.md) 保存登记、每日排名、信号、漏采、结算及采集状态。备份时包含独立行情缓存和港交所原包。界面只读 |
 | 因子与影子账户 | `research/factor_lab/` 下的 `results/`、`shadow_decisions.sqlite3`、`validation/focus.sqlite3` | 因子目录、月度目标和结算分开维护。数据库与导出必须用同一模型和月份 |
 | 宏观及事件 | `observatory/series/`、`observatory/raw/`、`observatory/news.json` | API 后台约 6 小时查宏观，15 分钟查新闻。FRED CSV 返回 403 时校验同源公开表，失败保留旧值。首次发布日期和修订后的所属期需要区分 |
 | 新闻与政策 | `news/news_policy.sqlite3` | 交易台「新闻与政策」读取本地库。公开 RSS / 金管局接口写入 feed 条目，也可手工补记。路径可用 `QUANTIT_NEWS_POLICY_DB` 重定向。来源失败保留旧条目，不补造新闻。`QUANTIT_NEWS_POLICY=0` 关闭后台刷新 |
@@ -29,7 +30,7 @@
 | 研究前瞻 | `strategy-lab/strategy-paper.sqlite3`、`strategy-paper.json`、`forward/` | events 保存开户、信号、成交与估值，studies 固定研究版本。检查 JSON 中版本、持仓、待执行和现金是否与最新事件相同 |
 | A 股、闭环及外围缓存 | `cn_durable/`、`cn_quality/`、`closeloop/`、`indices_cache/`、`cache/` | 财报、公告、估值与行业证据，Qlib 面板、因子实验及指数缓存。缺失时按模块显示不可用、暂停新增或进入样例模式 |
 
-33 个核心 SQLite 文件包括 1 个交易台库、3 个行情观察库、2 个因子库、11 个历史库、1 个港股矩阵库和 15 个策略研究及前瞻库。备份、归档副本、模型副本与复现实验不重复计数。JSON、Parquet、CSV 和原始下载另计。检查器只对指定发布物做内容校验，不承诺校验全部外部文件。
+34 个核心 SQLite 文件包括 1 个交易台库、3 个行情观察库、2 个因子库、11 个历史库、2 个港股矩阵与观察库和 15 个策略研究及前瞻库。新闻政策库按可选快照单列。备份、归档副本、模型副本与复现实验不重复计数。JSON、Parquet、CSV 和原始下载另计。检查器只对指定发布物做内容校验，不承诺校验全部外部文件。
 
 ## 恢复和同步顺序
 
@@ -45,6 +46,16 @@
 .venv311/bin/python -m scripts.strategy_paper
 .venv311/bin/python -m scripts.check_history_ledger
 ```
+
+### 港股前瞻观察
+
+只读接口为 `GET /api/v1/hk-matrix/forward` 和 `GET /api/v1/hk-matrix/report`。后者需要 `research/hk_matrix/20261226.html`。网页不触发采集。用 `scripts.project_status` 分别核对登记、最近检查时间、漏采和待结算数量。超过一小时无检查时页面提示异常。
+
+登记前需具备冻结的港股矩阵发布库、成分公告、财报和估值输入。使用首页的 Python 3.11 环境，季度公告解析另依赖 PyMuPDF（本机 1.24.14）。在 macOS 运行 `.venv311/bin/python -m scripts.install_hk_forward` 会**创建登记并安装当前用户的定时任务**。已有账本不重置，配置不同的同名任务不覆盖。手动执行 `.venv311/bin/python -m scripts.hk_forward` 仅按当前时间检查并推进。停用本次登录的调度可用 `launchctl bootout "gui/$(id -u)/com.quantit.hk-forward"`，保留账本。
+
+按 XHKG 日历在港股收盘至少 30 分钟且香港时间 15:30 后采集，正常全日市从 16:30 开始。下一交易日 09:00 前应保持登录、机器唤醒且可联网。新浪行情、滞后宏观及港交所月包按日期缓存，月包可能次日凌晨才发布。窗口内缺数重试，逾时记录漏采，已有登记仍可等待结算。0823.HK 缺复权文件，按新浪与腾讯双源核对的原价处理，未计分派。
+
+按上月末成分，名单已核验至 2027 年 3 月。4 月起在 `forward/inputs/hsi_reviews.json` 按季度顺序追加官方恒指公告记录，JSON 数组每项含公告文件名时间戳 `stamp`（YYYYMMDDTHHMMSS）和 PDF 的 `sha256`。程序验证名单连续性，缺记录暂停。估值按月更新并滞后 31 日，已披露年报沿用研究输入，报告期超过 730 日剔除。新年报需另核公告并更新输入，勿改旧信号和冻结发布库。
 
 ### 历史回放限流时
 
@@ -71,6 +82,7 @@ H="$HOME/.quantit/history/2026-07-01"
 | `com.quantit.history` | [逐日服务](../scripts/run_history_service.py) | 按各市场收盘窗口续跑，失败保留上次数据 |
 | `com.quantit.us-auto` · `com.quantit.hk-auto` | [美股](../scripts/us_auto.py) · [港股](../scripts/hk_auto.py) | 每 180 秒检查时段，港股另发布轮证账 |
 | `com.quantit.strategy-paper` | [策略模拟](../scripts/strategy_paper.py) | 每 30 分钟检查开户版本和可执行窗口 |
+| `com.quantit.hk-forward` | [港股前瞻采集](../scripts/hk_forward.py) | 登录时启动，每 15 分钟检查。仅写独立研究目录，不调用交易台 |
 
 `launchctl print "gui/$(id -u)/com.quantit.history"` 可查单个任务。标签相互独立，关闭浏览器不会停止服务。安装脚本会更改调度，请先确认没有手工运行的同类任务。
 
