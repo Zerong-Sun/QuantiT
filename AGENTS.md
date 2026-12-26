@@ -17,8 +17,9 @@
 | 美股与 VX 训练、风险研究 | [strategy_lab](quantit/research/strategy_lab/) 内按代查 equity、vx、round3、exposure、system 模块。版本库经 [只读 API](quantit/api/strategy_lab.py) 提供图表和下载 |
 | 前瞻模型账户 | [paper.py](quantit/research/strategy_lab/paper.py) 的 WATCH 与事件账 → [forward.py](quantit/research/strategy_lab/forward.py) 的登记、估值与发布 |
 | 港美多空、轮证 | [HK 调度](scripts/hk_auto.py)、[US 调度](scripts/us_auto.py) 导入 [research 下的独立模型](research/README.md)。hk-scan-20261217 仍提供 V2 所需输入 |
-| 因子研究和影子目标 | [因子构建](quantit/research/factor_lab.py)、[发布目录](scripts/build_research_catalog.py)、[月度登记](scripts/update_focus.py)、[API](quantit/api/factor_lab.py) |
-| 新闻与政策 | [本地库](quantit/news_policy/store.py) → [公开源刷新](quantit/news_policy/service.py) → [API](quantit/api/news_policy.py) → 交易台「新闻与政策」。失败保留旧条目，不补造新闻 |
+| 因子研究和影子目标 | [因子构建](quantit/research/factor_lab.py)、[发布目录](scripts/build_research_catalog.py)、[月度登记](scripts/update_focus.py)、[API](quantit/api/factor_lab.py)、研究室对比视图 |
+| 自动运行与提醒 | [运行目录](quantit/ops/runtime.py) → [只读 API](quantit/api/runtime_status.py) → 组合监控「自动与提醒」。提醒时刻写在仓库内，不写账户 |
+| 新闻与政策 | [本地库](quantit/news_policy/store.py) → [公开源刷新](quantit/news_policy/service.py) → [API](quantit/api/news_policy.py) → 交易台「新闻与政策」和运行对照页背景栏。失败保留旧条目，不补造新闻，不进入策略参数 |
 | 页面与路由 | [前端导航](web/src/App.tsx)、[API 路由](quantit/api/app.py)、[静态回退](quantit/api/frontend.py)、[组件](web/src/components/) 和 [UI 验收](web/tests/) |
 
 ## 修改边界

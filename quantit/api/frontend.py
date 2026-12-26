@@ -14,7 +14,7 @@ from .strategy_lab import attach_strategy_lab
 # Keep the built UI and the install instructions addressable at the same
 # paths. Unknown API paths must remain real 404s instead of returning HTML.
 PAGES = (
-    "overview", "portfolio", "history", "coverage",
+    "overview", "runtime", "portfolio", "history", "coverage",
     "watchlist", "indices", "observatory",
     "desk", "strategy-paper", "hk-auto", "us-auto",
     "factor-lab", "equity-lab", "equity-risk", "system-risk",

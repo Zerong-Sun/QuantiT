@@ -15,6 +15,15 @@ try {
   const root = page.locator(".factor-lab");
   const chart = root.locator(".fl-plot svg");
   const click = name=>root.getByRole("button",{name,exact:typeof name==="string"}).click();
+  await root.getByRole("heading",{name:"因子研究室"}).waitFor();
+  const liveCatalog = await page.evaluate(async()=>{
+    const response = await fetch("/api/v1/factor-lab");
+    if (!response.ok) return false;
+    const data = await response.json();
+    return Array.isArray(data.strategies) && data.strategies.length>0;
+  });
+  const checkNarrow = async()=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth));
+  if (liveCatalog) {
   await chart.waitFor();
   await click("回撤");
   await click("月收益");
@@ -62,7 +71,6 @@ try {
   await chart.waitFor();
   await click(/^重点跟踪/);
   const cards = root.locator(".fl-focus-cards button");
-  const checkNarrow = async()=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth));
   if (process.env.QUANTIT_REQUIRE_FOCUS==="1") assert.equal(await cards.count(),3);
   if (await cards.count()) {
     for (const card of await cards.all()) {
@@ -94,6 +102,9 @@ try {
   } else {
     await root.getByText(/暂无重点跟踪快照/).waitFor();
   }
+  } else {
+    console.log("本机没有因子研究室快照，跳过实盘目录交互，改用夹具核对对比视图");
+  }
 
   // Exercise all focus controls even on a fresh installation without local research results.
   const variant = {
@@ -114,6 +125,7 @@ try {
     {...item,id:"empty",name:"等待回放",variants:[],holdings:[],forwardMonths:1}]}}}));
   await page.reload();
   await click(/^重点跟踪/);
+  const cards = root.locator(".fl-focus-cards button");
   await root.getByText(/尚无完整前瞻月份/).waitFor();
   assert.match(await root.locator(".fl-robustness").innerText(),/-3.00 个百分点/);
   assert.match(await root.locator(".fl-robustness").innerText(),/-4.00% 至 9.00%/);
@@ -137,6 +149,45 @@ try {
   await page.reload();
   await click(/^重点跟踪/);
   await root.getByText(/暂无重点跟踪快照/).waitFor();
+  await page.unroute(pattern);
+
+  const compareFeed = {
+    notes:[], projects:[],
+    factors:[
+      {id:"mom",name:"动量",description:"样例",advice:"",group:"价格",formula:"r12",source:"fixture",
+        markets:[{venue:"us",n:40,asof:"2026-11",ic:0.04,unit:"原值",series:[{date:"2026-11",value:1.2}],top:[]}]},
+      {id:"val",name:"价值",description:"样例",advice:"",group:"估值",formula:"bp",source:"fixture",
+        markets:[{venue:"us",n:40,asof:"2026-11",ic:0.02,unit:"原值",series:[{date:"2026-11",value:0.8}],top:[]},
+          {venue:"hk",n:30,asof:"2026-11",ic:0.01,unit:"原值",series:[{date:"2026-11",value:0.7}],top:[]}]},
+    ],
+    strategies:[
+      {id:"alpha",name:"高收益样例",description:"回放",advice:"",source:"fixture",venue:"us",
+        series:[{date:"2026-01",net:0.10,base:0.02,stress:0.09,stressBase:0.02,turnover:0.2},
+          {date:"2026-02",net:0.05,base:0.01,stress:0.04,stressBase:0.01,turnover:0.1}]},
+      {id:"beta",name:"低收益样例",description:"回放",advice:"",source:"fixture",venue:"us",
+        series:[{date:"2026-01",net:-0.04,base:0.02,stress:-0.05,stressBase:0.02,turnover:0.2},
+          {date:"2026-02",net:0.01,base:0.01,stress:0.00,stressBase:0.01,turnover:0.1}]},
+    ],
+  };
+  await page.route(pattern,route=>route.fulfill({json:compareFeed}));
+  await page.reload();
+  await click(/^策略对比/);
+  await root.getByLabel("研究排序").selectOption("return");
+  assert.match(await root.locator(".fl-list button").first().innerText(), /高收益样例/);
+  await root.getByLabel("研究排序").selectOption("drawdown");
+  assert.match(await root.locator(".fl-list button").first().innerText(), /高收益样例/);
+  await root.getByLabel("对比 高收益样例").check();
+  await root.getByLabel("对比 低收益样例").check();
+  await click("对比视图");
+  await root.getByRole("region",{name:"策略对照表"}).waitFor();
+  await root.getByRole("region",{name:"策略收益差矩阵"}).waitFor();
+  assert.match(await root.locator(".fl-compare").innerText(), /高收益样例/);
+  await click(/^因子库/);
+  await root.getByLabel("对比 动量").check();
+  await root.getByLabel("对比 价值").check();
+  await click("对比视图");
+  await root.getByRole("region",{name:"因子市场 IC 矩阵"}).waitFor();
+  assert.match(await root.locator(".fl-compare").innerText(), /0\.04/);
   await page.unroute(pattern);
   assert.deepEqual(errors,[]);
   console.log("因子研究室验收通过");
