@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from contextlib import closing
 from datetime import datetime, time, timedelta
+from functools import lru_cache
 from pathlib import Path
 import re
 import sqlite3
@@ -27,6 +28,26 @@ def cutoff(venue, now=None):
     while day.weekday() >= 5:
         day -= timedelta(days=1)
     return pd.Timestamp(day)
+
+
+@lru_cache(maxsize=32)
+def _display_session(venue, day):
+    """Do not flag the last HK/US close as missing on exchange holidays."""
+    if venue not in ("hk", "us"):
+        return day
+    try:
+        import exchange_calendars as xc
+    except ImportError:  # Optional for a paper-only installation.
+        return day
+    calendar = xc.get_calendar("XHKG" if venue == "hk" else "XNYS")
+    if not calendar.first_session <= day <= calendar.last_session:
+        return day
+    return calendar.date_to_session(day, direction="previous")
+
+
+def display_cutoff(venue):
+    """Adjust display freshness only. Do not alter ingestion or account cutoffs."""
+    return _display_session(venue, cutoff(venue))
 
 
 def clean(frame, venue):
@@ -168,7 +189,7 @@ class DailyReader(DataProvider):
         begin, finish = (pd.Timestamp(d).tz_localize(None).normalize() for d in (start,end))
         with LOCKS[hash((venue,symbol)) % len(LOCKS)]:
             frame = self.store.read(venue, symbol)
-            target = min(cutoff(venue),finish)
+            target = min(display_cutoff(venue),finish)
             if (frame is None or frame.index[-1] < target) and self.checked.get(symbol,0) < clock.monotonic():
                 for name,basis,load in sources(venue,symbol):
                     try:

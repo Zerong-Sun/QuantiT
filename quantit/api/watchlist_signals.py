@@ -22,6 +22,7 @@ from fastapi import FastAPI, HTTPException, Query
 from pydantic import BaseModel, Field
 
 from quantit.analysis.trendlines import polynomial_regression, savitzky_golay, ema, sma
+from quantit.data.daily_store import display_cutoff
 from quantit.paper.books import venue_of
 
 RULE_ID = "poly60_sg41_full_position_v1"
@@ -439,8 +440,7 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
         if not refresh and not chart and method == "poly":
             hit = _read_cache(latest)
             if hit and hit.get("symbol") == canonical and hit.get("market") == market:
-                from quantit.data.daily_store import cutoff
-                return dict(hit, cached=True, stale=hit["asof"] < str(cutoff(venue_of(market)).date()))
+                return dict(hit, cached=True, stale=hit["asof"] < str(display_cutoff(venue_of(market)).date()))
         end_ts = pd.Timestamp.utcnow()
         start_ts = end_ts - pd.Timedelta(days=365 * 4)
         live_df: pd.DataFrame | None = None
@@ -539,8 +539,7 @@ def compute_one(registry, market: str, symbol: str, entry: float, sell: float, *
         }
         previous = float(gap.iloc[-2]) if len(gap) > 1 and math.isfinite(gap.iloc[-2]) else None
         prev = None if previous is None else "buy" if previous >= entry else "sell" if previous <= -sell else "none"
-        from quantit.data.daily_store import cutoff
-        out["stale"] = idx < cutoff(venue_of(market))
+        out["stale"] = idx < display_cutoff(venue_of(market))
         out["previous"] = prev
         out["change"] = ("首条" if prev is None else "持续" if prev == action else
                          "退出" if action == "none" else "新增" if prev == "none" else "反转")
@@ -602,10 +601,9 @@ class WatchScanner:
         with self.lock:
             if self.running:
                 return
-            from quantit.data.daily_store import cutoff
             versions = source_versions(self.store)
             ready = {(r["market"],r["symbol"]) for r in latest_snapshot(self.method)
-                     if r["stamp"] and r["asof"] >= str(cutoff(r["market"]).date())
+                     if r["stamp"] and r["asof"] >= str(display_cutoff(r["market"]).date())
                      and versions.get((r["market"],r["symbol"])) == (r["asof"],r["stamp"])}
             requested = [x for x in self.universe if (allowed is None or tuple(x) in allowed)
                          and (not failed_only or x[1] in self.errors)]
@@ -812,9 +810,8 @@ def attach_watchlist_signal_routes(app: FastAPI, registry, store=None) -> None:
     @app.get("/api/v1/watchlist/snapshot")
     def snapshot(method: Method = "poly", trend: bool = False, blue: bool = False):
         scanner = worker_for(method)
-        from quantit.data.daily_store import cutoff
         pool, allowed = scope(trend, blue)
-        dates = {v: str(cutoff(v).date()) for v in ("us","hk","cn")}
+        dates = {v: str(display_cutoff(v).date()) for v in ("us","hk","cn")}
         items = [dict(r, stale=r["asof"] < dates[r["market"]]) for r in latest_snapshot(method)
                  if (r["market"], r["symbol"]) in allowed]
         symbols = {sym for _, sym in allowed}

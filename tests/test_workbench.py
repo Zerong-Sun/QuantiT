@@ -132,6 +132,42 @@ def test_cutoff_excludes_unfinished_and_weekend():
     assert cutoff("hk",datetime(2026,12,13,11,tzinfo=timezone.utc)) == pd.Timestamp("2026-12-11")
 
 
+def test_watchlist_does_not_refresh_unchanged_holiday_closes(setup, monkeypatch):
+    pytest.importorskip("exchange_calendars")
+    client, _, _ = setup
+    scanner = client.app.state.scanner
+    scanner.universe = [next(pair for pair in scanner.universe if pair[0] == venue)
+                        for venue in ("hk", "us")]
+    versions = {(venue, symbol): ("2026-12-24", "frozen") for venue, symbol in scanner.universe}
+    monkeypatch.setattr(watch, "source_versions", lambda store: versions)
+    monkeypatch.setattr(watch, "latest_snapshot", lambda method: [
+        dict(market=v, symbol=s, asof=day, stamp=stamp) for (v, s), (day, stamp) in versions.items()
+    ])
+    christmas = pd.Timestamp("2026-12-25")
+    monkeypatch.setattr("quantit.data.daily_store.cutoff", lambda venue: christmas)
+    assert watch.display_cutoff("cn") == christmas
+    scanner.start()
+    assert scanner.skipped == 2 and not scanner.running
+    url = "/api/v1/watchlist/snapshot"
+    rows = client.get(url).json()["items"]
+    assert len(rows) == 2 and not any(row["stale"] for row in rows)
+    monkeypatch.setattr("quantit.data.daily_store.cutoff", lambda venue: pd.Timestamp("2026-12-28"))
+    assert all(row["stale"] for row in client.get(url).json()["items"])
+
+
+def test_recomputing_watch_signal_on_holiday_reuses_daily_bars(tmp_path, monkeypatch):
+    pytest.importorskip("exchange_calendars")
+    from quantit.data import daily_store as ds
+    monkeypatch.setattr(ds, "cutoff", lambda venue: pd.Timestamp("2026-12-25"))
+    monkeypatch.setattr(ds, "sources", lambda *_: pytest.fail("unexpected holiday download"))
+    store = ds.DailyStore(tmp_path/"daily.sqlite3")
+    frame = pd.DataFrame({k: [2., 3.] for k in ds.COLUMNS}, index=pd.date_range("2026-12-23", periods=2))
+    for market, symbol in [("hk", "0700.HK"), ("us", "AAPL")]:
+        store.save(market, symbol, "fixture", "qfq", frame)
+        bars = ds.DailyReader(market, None, store).fetch(symbol, "2026-12-23", "2026-12-26")
+        assert bars.index[-1] == pd.Timestamp("2026-12-24")
+
+
 def test_retired_instrument_is_archived_without_padding(tmp_path,monkeypatch):
     from scripts import run_history_service as svc
     from quantit.paper.history_data import digest
