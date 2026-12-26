@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from typing import Literal
+from typing import Literal, Optional
 
 from fastapi import FastAPI, HTTPException, Query
 from pydantic import BaseModel, Field
@@ -23,7 +23,7 @@ class ManualItemIn(BaseModel):
     tags: list[str] = Field(default_factory=list)
     source: str = Field(default="desk", max_length=80)
     url: str = Field(default="", max_length=500)
-    published_at: str | None = None
+    published_at: Optional[str] = None
 
 
 def attach_news_policy_routes(app: FastAPI, worker: NewsPolicyWorker | None = None) -> None:
@@ -31,8 +31,8 @@ def attach_news_policy_routes(app: FastAPI, worker: NewsPolicyWorker | None = No
 
     @app.get("/api/v1/news-policy")
     def list_items(
-        market: str | None = Query(None),
-        category: str | None = Query(None),
+        market: Optional[str] = Query(None),
+        category: Optional[str] = Query(None),
         days: int = Query(7),
         symbol: str = Query("", max_length=20),
         q: str = Query("", max_length=100),
@@ -68,7 +68,7 @@ def attach_news_policy_routes(app: FastAPI, worker: NewsPolicyWorker | None = No
     def refresh():
         try:
             if worker is not None:
-                return refresh_news_policy(worker.store)
+                return worker.refresh()
             return refresh_news_policy(store)
         except Exception as exc:
             # Refresh must never take down the desk; return diagnostics instead.

@@ -352,3 +352,10 @@ def test_api_rejects_invalid_filters(tmp_path, monkeypatch):
     assert client.get("/api/v1/news-policy?days=9").status_code == 422
     bad = client.post("/api/v1/news-policy", json={"title": "", "category": "policy", "market": "US"})
     assert bad.status_code == 422
+
+
+def test_manual_refresh_respects_running_worker(tmp_path, monkeypatch):
+    client = _client(tmp_path, monkeypatch)
+    from quantit.news_policy.service import NewsPolicyWorker
+    monkeypatch.setattr(NewsPolicyWorker, "refresh", lambda self: {"busy": True})
+    assert client.post("/api/v1/news-policy/refresh").json() == {"busy": True}
