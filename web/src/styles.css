@@ -496,3 +496,31 @@ tbody tr:hover { background: #f8faf9; }
 .line-editor input { width: 74px; }
 .watch-page select { max-width: 100%; }
 .pair-choice label { display: inline-flex; align-items: center; gap: 4px; }
+
+.model-signals { margin-bottom: 30px; font-variant-numeric: tabular-nums; }
+.model-pair, .model-other { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+.model-pair article { display: flex; flex-direction: column; padding: 20px 24px; background: white; border: 1px solid var(--line); border-radius: 12px; }
+.model-pair header, .model-pair footer, .model-other a { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 18px; }
+.model-pair header { justify-content: space-between; margin-bottom: 16px; }
+.model-pair h2 { margin: 0; }
+.model-pair header span { background: var(--bg-board); padding: 3px 10px; border-radius: 6px; font-size: 12px; }
+.model-pair strong { font-size: 21px; font-weight: 600; }
+.model-pair p { margin: 4px 0 8px; color: var(--ink-muted); }
+.model-pair small { margin-top: auto; color: var(--ink-muted); }
+.model-pair footer { padding-top: 18px; }
+.model-signals a { text-decoration: none; font-weight: 550; }
+.model-signals a:hover { text-decoration: underline; }
+.model-pair footer a:first-child { border-radius: 7px; padding: 8px 15px; background: var(--forest); color: white; }
+.model-other a { margin: 12px 0; padding: 12px 18px; background: #e7eeea; border-radius: 8px; color: #50645c; font-size: 13px; font-weight: 400; }
+.model-other b { color: var(--forest); font-size: 14px; }
+.model-signals details { font-size: 13px; color: #526762; }
+.model-signals details a { display: inline-block; margin: 10px 22px 0 0; }
+.model-signals details p { margin: 10px 0; }
+.strategy-card .book-number { color: var(--ink-muted); }
+@media (max-width: 800px) {
+  .model-pair, .model-other { grid-template-columns: 1fr; gap: 10px; }
+  .model-pair article { padding: 16px; }
+  .model-pair strong { font-size: 18px; }
+  .model-other { margin: 10px 0; }
+  .model-other a { margin: 0; }
+}

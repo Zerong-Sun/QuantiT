@@ -1,4 +1,6 @@
-import type { Account, Market, Runner } from "../types";
+import { ModelSignals } from "./ModelSignals";
+import { usePaperReport } from "./usePaperReport";
+import type { Account, Market, Runner, CloseloopStatus } from "../types";
 import { marketUi } from "../markets/config";
 
 export function bookState(runner: Runner | null, id: string) {
@@ -22,7 +24,7 @@ const descriptions: Record<string, string> = {
   us: "质量股票池 · 趋势与波动率控制",
   us_book: "均线 / RSI · 期权附加模块",
   hk: "港股质量组合 · 趋势配置",
-  hk_theme: "恒生科技主题 · 行业轮动",
+  hk_theme: "主题评分轮动 · 附加轮证用均线 / RSI，独立于 AA",
   cn: "A 股经营韧性 · 区间波段",
   cn_etf: "行业 ETF · 归档账户，仅手动管理",
 };
@@ -31,29 +33,32 @@ export function StrategyOverview({ markets, accounts, runner, onOpen, onResearch
   markets: Market[]; accounts: Account[]; runner: Runner | null;
   onOpen: (id: string) => void; onResearch: () => void;
 }) {
+  const loop = usePaperReport<CloseloopStatus>("closeloop/status");
   const books = markets.filter((m) => m.id !== "cl");
   const blocked = books.filter((b) => bookState(runner, b.id).tone === "warning").length;
   const complete = books.filter((b) => runner?.recovery?.[b.id]?.status === "complete").length;
   return <main className="overview-page">
     <div className="page-heading">
-      <div><p className="eyebrow">STRATEGY MONITOR</p><h1>运行总览</h1>
-        <p>先看运行状态，再进入账户查看行情、持仓和执行记录。</p></div>
-      <span className="environment-label">模拟交易 · 资金按账户隔离</span>
+      <div><p className="eyebrow">独立模拟 · 信号与计划</p><h1>运行总览</h1>
+        <p>港美多空和轮证盘中只预览，收盘确认计划，下一交易日开盘模拟成交。</p></div>
+      <span className="environment-label">按账户独立记账 · 未连接券商</span>
     </div>
+    <ModelSignals />
+    <div className="section-heading"><h2>交易台 · 策略账户</h2><span>下方调度只管理交易台，不影响上方独立模拟</span></div>
     <div className="overview-metrics">
-      <div><span>模拟账户</span><strong>{books.length || "—"}</strong><small>自动调度 {runner?.auto_books?.length ?? "—"} · 最近状态为已评估 {runner ? Object.values(runner.books ?? {}).filter(b => b.state === "evaluated").length : "—"}</small></div>
+      <div><span>交易台账户</span><strong>{books.length || "—"}</strong><small>自动调度 {runner?.auto_books?.length ?? "—"} · 已评估 {runner ? Object.values(runner.books ?? {}).filter(b => b.state === "evaluated").length : "—"}</small></div>
       <div><span>历史恢复完成</span><strong>{runner ? complete : "—"}</strong><small>按各市场完整交易日补跑</small></div>
-      <div><span>需要关注</span><strong className={blocked ? "warning-text" : ""}>{runner ? blocked : "—"}</strong><small>阻塞账户不影响其他策略</small></div>
+      <div><span>需要检查</span><strong className={blocked ? "warning-text" : ""}>{runner ? blocked : "—"}</strong><small>阻塞账户不影响其他策略</small></div>
     </div>
-    <div className="section-heading"><h2>策略账户</h2><span>现金按原币种展示，不跨币种相加</span></div>
+
     {!books.length ? <p className="empty">正在连接策略账户…</p> : null}
     <div className="strategy-grid">
-      {books.map((book, i) => {
+      {books.map((book) => {
         const state = bookState(runner, book.id);
         const account = accounts.find((a) => a.market_id === book.id);
         const recovery = runner?.recovery?.[book.id];
         return <article className="strategy-card" key={book.id}>
-          <div className="strategy-card-top"><span className="book-number">0{i + 1}</span>
+          <div className="strategy-card-top"><span className="book-number">{!runner ? "—" : runner.paused_strategies?.[book.id] ? "归档" : runner.auto_books?.includes(book.id) ? "自动调度" : "手动评估"}</span>
             <span className={`status-pill ${state.tone}`}>{state.label}</span></div>
           <h3>{marketUi(book.id).label}</h3><p>{descriptions[book.id]}</p>
           <div className="book-cash"><span>可用现金 · {book.currency}</span>
@@ -66,7 +71,7 @@ export function StrategyOverview({ markets, accounts, runner, onOpen, onResearch
         </article>;
       })}
     </div>
-    <aside className="research-link"><div><h2>因子与模型研究</h2><p>查看 Alpha101 因子和已归档的模型回测记录。</p></div>
+    <aside className="research-link"><div><h2>因子与模型研究</h2><p>Alpha101 · {loop.error ? "状态读取失败" : !loop.data ? "等待连接" : loop.data.running ? "研究循环运行中" : "研究循环已暂停"} · {loop.data?.can_trade ? "可模拟交易" : "仅研究"}</p></div>
       <button onClick={onResearch}>打开研究空间 →</button></aside>
   </main>;
 }

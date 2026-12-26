@@ -1,4 +1,5 @@
 import names from "../data/hkNames.json";
+import { hkScanTime } from "./usePaperReport";
 type Row = {
   stock: string;
   move: number;
@@ -13,6 +14,7 @@ type Order = {
   stock: string;
   expiry: string;
   qty: number;
+  price?: number;
   side: number;
   age: number;
   mark: number;
@@ -37,7 +39,22 @@ const pct = (n: number) => (n * 100).toFixed(2) + "%";
 const money = (n: number) => Math.round(n).toLocaleString("zh-HK");
 const label = (x: Order) =>
   name(x.stock) + (x.side > 0 ? " 认购 " : " 认沽 ") + x.code;
-export function Wheel({ data: d }: { data?: WheelData }) {
+function result(row: Row) {
+  if (row.side) return row.side > 0 ? "AA 认购" : "AA 认沽";
+  if (row.move < 0.06) return "波动不足";
+  if (row.ratio < 1.2) return "未放大";
+  return row.turn ? "成交或数据未达标" : "反转未确认";
+}
+
+export function Wheel({
+  data: d,
+  filter,
+  select,
+}: {
+  data?: WheelData;
+  filter: number;
+  select: (side: number) => void;
+}) {
   if (!d || d.error)
     return (
       <section role="alert">
@@ -45,8 +62,136 @@ export function Wheel({ data: d }: { data?: WheelData }) {
       </section>
     );
   const aa = d.rows.filter((x) => x.side);
+  const rows = filter ? aa.filter((x) => x.side === filter) : d.rows;
+  const orders = d.orders.filter((x) => !filter || x.side === filter);
+  const direction = filter === 1 ? "认购" : filter === -1 ? "认沽" : "全部";
+  const count = filter ? rows.length : aa.length;
   return (
     <>
+      <section className="ha-signal">
+        <div className="ha-head">
+          <h2>小时波动与方向确认</h2>
+          {[0, 1, -1].map((side, i) => (
+            <button
+              key={side}
+              aria-pressed={filter === side}
+              onClick={() => select(side)}
+            >
+              {["全部正股", "仅认购", "仅认沽"][i]}
+            </button>
+          ))}
+        </div>
+        <div className="ha-verdict">
+          <small>
+            {hkScanTime(d)} · {d.final ? "收盘确认" : "盘中预演，未下单"}
+          </small>
+          <h2>
+            {direction} · {count} 只正股达到 AA ·{" "}
+            {d.final ? orders.length + " 笔合约计划" : "收盘后筛合约"}
+          </h2>
+          {!count && (
+            <p>
+              暂无{filter ? direction : ""}信号。查看全部正股可核对未达标原因。
+            </p>
+          )}
+          {!!count && d.final && !orders.length && (
+            <p>
+              正股已达标，未生成该方向的合约计划。仍需通过期限、流动性、整手预算和仓位检查。
+            </p>
+          )}
+          {d.final &&
+            orders.map((x) => (
+              <p key={x.code}>
+                <b>{label(x)}</b> · {x.expiry} 到期 · {money(x.qty)} 份
+                {x.price != null && " · 筛选价 HK$ " + x.price.toFixed(3)} ·
+                下一开盘模拟，可能跳过
+              </p>
+            ))}
+          <div className="ha-criteria">
+            <div>
+              正股波动与反转<b>≥ 6%　且 ≥ 1.2 倍</b>近 3 日小时收益折算成 5
+              日波动，与此前 20 日比较。向上反转看认购，向下看认沽。
+            </div>
+            <div>
+              合约距下一开盘的剩余期限<b>90–183 天</b>每笔按含费 9,000
+              港元取整手，下一开盘含费超 1 万港元则跳过。
+            </div>
+          </div>
+        </div>
+        <p>
+          <b>AA 只表示正股通过筛选。</b>还要看合约代码和计划。9
+          组历史实验均亏损，模拟未验证实际盘口成交。
+        </p>
+        {!!rows.length && (
+          <div className="ha-list">
+            <table>
+              <thead>
+                <tr>
+                  {[
+                    "筛选结果",
+                    "正股",
+                    "5 日波动 ≥ 6%",
+                    "相对波动 ≥ 1.2 倍",
+                    "反转方向",
+                    "小时线起点",
+                  ].map((x) => (
+                    <th key={x}>{x}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {rows.map((x) => (
+                  <tr key={x.stock}>
+                    <td>
+                      <span
+                        className={`status-pill ${x.side ? "success" : "neutral"}`}
+                      >
+                        {result(x)}
+                      </span>
+                    </td>
+                    <td>
+                      <b>{name(x.stock)}</b> <small>{x.stock}</small>
+                    </td>
+                    <td data-label="5 日波动">
+                      {pct(x.move)} {x.move >= 0.06 ? "达标" : "不足"}
+                    </td>
+                    <td data-label="相对波动">
+                      {x.ratio.toFixed(2)}× {x.ratio >= 1.2 ? "达标" : "不足"}
+                    </td>
+                    <td data-label="反转">
+                      {x.turn > 0 ? "向上" : x.turn < 0 ? "向下" : "未确认"}
+                    </td>
+                    <td data-label="小时起点">{x.asof}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+        {!rows.length && (
+          <button onClick={() => select(0)}>
+            查看 {d.rows.length} 只正股的筛选结果
+          </button>
+        )}
+        <details>
+          <summary>反转和成交条件怎么看？</summary>
+          <p>
+            认购要求昨日价格低于或等于 60
+            日均线减一个标准差，今日回升、尾段走高且处于当日区间上方
+            40%。认沽方向相反。还需至少 5 条小时数据、估算成交额达到 1
+            亿港元并通过异常波动检查。表中显示首个未通过的条件。
+          </p>
+          <p>
+            正股长期趋势观察 ·{" "}
+            {d.rows
+              .filter((x) => x.trend)
+              .map((x) => name(x.stock))
+              .join("、") || "无"}
+            　价格高于 120 日线且 60 日线高于 20 日前。
+          </p>
+        </details>
+      </section>
+      <h2>三日持有模拟 · 全部方向</h2>
       <section className="ha-stats">
         <div>
           轮证模拟资产 · HKD<b>{money(d.equity)}</b>
@@ -64,21 +209,11 @@ export function Wheel({ data: d }: { data?: WheelData }) {
           </b>
         </div>
         <div>
-          下次开盘计划<b>{d.orders.length} 笔</b>
+          全部合约计划<b>{d.final ? d.orders.length + " 笔" : "待收盘"}</b>
         </div>
       </section>
       <section>
-        <h2>
-          {d.final ? "收盘确认" : "盘中预览"} · {d.stamp}
-        </h2>
-        <p>
-          {d.orders
-            .map(
-              (x) => label(x) + " · " + x.expiry + " 到期 · " + x.qty + " 份",
-            )
-            .join("，") ||
-            (aa.length ? "等待合约筛选或没有可用仓位" : "无 AA 信号，暂不开仓")}
-        </p>
+        <h2>轮证持仓 · {d.holds.length} 笔</h2>
         {d.holds.map((x) => (
           <p key={x.code}>
             {label(x)}　{x.qty} 份　买入 {x.buy}　估值 {x.mark}{" "}
@@ -87,8 +222,8 @@ export function Wheel({ data: d }: { data?: WheelData }) {
           </p>
         ))}
         <p>
-          独立模拟 · 仅买入认购或认沽证 · 剩余 90–183 天 · 每笔上限 1 万港元 ·
-          持有 3 个交易日后于下次开盘退出，零成交顺延。
+          一日持有对照另行记账，本页只展示三日主模拟。最多两仓 · 单边成本假设
+          1.5% · 持有 3 个交易日后于下次开盘退出，零成交顺延。
         </p>
         <details>
           <summary>平仓记录 · {d.trades.length} 笔</summary>
@@ -101,60 +236,6 @@ export function Wheel({ data: d }: { data?: WheelData }) {
               </p>
             ))}
         </details>
-      </section>
-      <section>
-        <h2>小时波动与方向确认</h2>
-        <p>
-          近 3 日小时收益折算的 5 日波动 ≥6%，且达到此前 20 日的 1.2
-          倍。还需价格偏离后反转、尾段同向及成交达标。AA
-          表示条件满足，尚未通过盈利验证。
-        </p>
-        <div className="ha-list">
-          <table>
-            <thead>
-              <tr>
-                {["正股", "小时线起点", "近期波动", "相对波动", "筛选结果"].map(
-                  (x) => (
-                    <th key={x}>{x}</th>
-                  ),
-                )}
-              </tr>
-            </thead>
-            <tbody>
-              {d.rows.map((x) => (
-                <tr key={x.stock}>
-                  <td>
-                    {name(x.stock)} <small>{x.stock}</small>
-                  </td>
-                  <td>{x.asof}</td>
-                  <td>{pct(x.move)}</td>
-                  <td>{x.ratio.toFixed(2)}×</td>
-                  <td>
-                    {x.side
-                      ? x.side > 0
-                        ? "AA 认购"
-                        : "AA 认沽"
-                      : x.move < 0.06
-                        ? "波动不足"
-                        : x.ratio < 1.2
-                          ? "未放大"
-                          : !x.turn
-                            ? "反转未确认"
-                            : "成交或数据不足"}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p>
-          正股长期趋势观察 ·{" "}
-          {d.rows
-            .filter((x) => x.trend)
-            .map((x) => name(x.stock))
-            .join("、") || "无"}
-          　价格高于 120 日线且 60 日线高于 20 日前。
-        </p>
       </section>
       <section>
         <h2>轮证历史检验 · 2026 年 6 月至 12 月 17 日</h2>

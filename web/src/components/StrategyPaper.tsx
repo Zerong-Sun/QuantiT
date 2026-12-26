@@ -54,7 +54,7 @@ function bookId() {
   return new URLSearchParams(location.search).get("book") ?? "";
 }
 
-function useSnapshot() {
+export function useStrategySnapshot() {
   const [snapshot, setSnapshot] = useState<Snapshot>();
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
@@ -278,7 +278,7 @@ function Detail({ book }: { book: Book }) {
 
 export function StrategyPaper() {
   const [selected, select] = useState(bookId);
-  const {snapshot, error, loading, refresh} = useSnapshot();
+  const {snapshot, error, loading, refresh} = useStrategySnapshot();
   const books = snapshot?.books ?? [];
   const match = books.find(b => b.id === selected);
   const book = match ?? books.find(b => b.created && b.generation === 2) ?? books.find(b => b.created) ?? books[0];

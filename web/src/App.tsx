@@ -50,7 +50,7 @@ type DeskTab = "blotter" | "strategies" | "notes";
 const areas = [
   { title: "组合监控", pages: [["overview", "运行总览"], ["portfolio", "资产组合"], ["history", "逐日历史"], ["coverage", "数据来源"]] },
   { title: "市场观察", pages: [["watchlist", "观察股单"], ["indices", "指数看板"], ["observatory", "宏观、新闻与因子表现"]] },
-  { title: "模拟交易", pages: [["desk", "模拟交易"], ["strategy-paper", "策略模拟"], ["hk-auto", "港股多空"], ["us-auto", "美股多空"]] },
+  { title: "模拟交易", pages: [["desk", "交易台"], ["strategy-paper", "策略模拟"], ["hk-auto", "港股正股与轮证"], ["us-auto", "美股多空"]] },
   { title: "策略研究", pages: [["factor-lab", "因子研究室"], ["equity-lab", "美股策略验证"], ["equity-risk", "美股仓位风控"], ["system-risk", "系统风险与宏观事件"], ["futures", "美国期货"], ["round3", "第三轮验收"], ["library", "策略与股票池"], ["research", "模型实验与闭环"], ["compare", "趋势与因子检验"]] },
 ] as const;
 type Page = typeof areas[number]["pages"][number][0];
@@ -101,6 +101,10 @@ export function App() {
   const [deskLoading, setDeskLoading] = useState(true);
   const [page, setPage] = useState<Page>(readPage);
   const area = areas.find(group => group.pages.some(([id]) => id === page))!;
+  useEffect(() => {
+    const title = area.pages.find(([id]) => id === page)?.[1];
+    document.title = title + " · QuantiT";
+  }, [area, page]);
   const [libraryId, setLibraryId] = useState("");
   const blotterGen = useRef(0);
   const symbolLoadGen = useRef(0);
@@ -402,7 +406,7 @@ export function App() {
             aria-current={area === group ? "page" : undefined}
             onClick={() => goPage(group.pages[0][0])}>{group.title}</button>)}
         </nav>
-        <span className={`status-pill ${runner?.running ? "success" : "neutral"}`}>{runner ? runner.running ? "调度运行中" : "调度已暂停" : "连接中"}</span>
+        <span className={`status-pill ${runner?.running ? "success" : "neutral"}`}>{runner ? runner.running ? "交易台调度中" : "交易台已暂停" : "连接中"}</span>
       </header>
       {area.pages.length > 1 && <nav className="subpages" aria-label={area.title}>
         {area.pages.map(([id, label]) => <button key={id} aria-current={id === page ? "page" : undefined}
@@ -430,7 +434,7 @@ export function App() {
       {page === "overview" ? <>
         <StrategyOverview markets={markets} accounts={accounts} runner={runner}
           onOpen={(id) => { goPage("desk"); void switchMarket(id); }} onResearch={() => goPage("research")} />
-        <div className="runner-controls"><span>策略调度 · 最近评估 {runner?.last_tick ? new Date(runner.last_tick.endsWith("Z") ? runner.last_tick : `${runner.last_tick}Z`).toLocaleString("zh-CN") : "—"}</span>
+        <div className="runner-controls"><span>交易台调度 · 最近评估 {runner?.last_tick ? new Date(runner.last_tick.endsWith("Z") ? runner.last_tick : `${runner.last_tick}Z`).toLocaleString("zh-CN") : "—"}</span>
           <button disabled={runnerBusy || !runner} onClick={() => controlRunner("tick")}>{runnerBusy ? "处理中…" : "评估自动策略"}</button>
           <button disabled={runnerBusy || !runner} onClick={() => controlRunner("toggle")}>{runner?.running ? "暂停策略调度" : "启动策略调度"}</button></div>
       </> : null}

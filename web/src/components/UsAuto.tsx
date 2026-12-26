@@ -1,5 +1,6 @@
+import { usePaperReport } from "./usePaperReport";
 import { UsValue, type ValueScan } from "./UsValue";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import study from "../data/usStudy.json";
 import "./hkAuto.css";
 type Stock = { code: string; side: number; price: number };
@@ -38,7 +39,7 @@ type Report = Scan & {
   holds: Hold[];
   trades: (Hold & { fill: number; exit: string })[];
 };
-type Body = {
+export type UsSnapshot = {
   report: Report | null;
   status: { error: string | null; stamp: string } | null;
 };
@@ -193,32 +194,9 @@ function Research() {
   );
 }
 export function UsAuto() {
-  const [data, set] = useState<Body>();
-  const [error, fail] = useState(false);
+  const { data, error } = usePaperReport<UsSnapshot>("us-auto");
   const [filter, select] = useState(0);
   const [slot, choose] = useState("");
-  useEffect(() => {
-    let live = true;
-    async function load() {
-      try {
-        const res = await fetch("/api/v1/us-auto", { cache: "no-store" });
-        if (!res.ok) throw Error();
-        const body = await res.json();
-        if (live) {
-          set(body);
-          fail(false);
-        }
-      } catch {
-        if (live) fail(true);
-      }
-    }
-    void load();
-    const timer = setInterval(load, 30000);
-    return () => {
-      live = false;
-      clearInterval(timer);
-    };
-  }, []);
   const r = data?.report;
   if (!r)
     return (
