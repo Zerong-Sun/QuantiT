@@ -20,6 +20,7 @@
 | 日线、趋势、小时 | `market/daily.sqlite3`、`market/hourly.sqlite3`、`cache/watchlist_signals/signals.sqlite3` | 日线按来源隔离，异常行留在 daily_quarantine。趋势账户在 trend_books。小时柱按交易所时段收齐。展示库不能替代公司行动或成交行情 |
 | 逐日回放 | `history/2026-07-01/` 下的 `books/*.db`、`feeds/`、`signals/`、`protocol*.json`、`report.json` | 五本续跑，六本只读。先导入原始 OHLCV、股息和拆股，再逐日记账和导出。旧协议及历史路径需要保留 |
 | 港美多空、轮证 | `us-auto/`、`hk-auto/`、`hk-wheel/` | 登录任务按时段写 JSON。查看 report、status 及各时间点快照。轮证账嵌入港股报告，原始快照独立 |
+| 港股正股与轮证矩阵 | `research/hk_matrix/20261226.sqlite3`、`rates/`、`hkex/` | [HK-Matrix-1](../research/hk-matrix/README.md) 离线发布。行情与财报另依赖 validation/hk_expanded、indices_cache、宏观库和 hk-wheel。按年备份港交所月包。只读检查锁定组、模型标签到期及矩阵完整性 |
 | 因子与影子账户 | `research/factor_lab/` 下的 `results/`、`shadow_decisions.sqlite3`、`validation/focus.sqlite3` | 因子目录、月度目标和结算分开维护。数据库与导出必须用同一模型和月份 |
 | 宏观及事件 | `observatory/series/`、`observatory/raw/`、`observatory/news.json` | API 后台约 6 小时查宏观，15 分钟查新闻。FRED CSV 返回 403 时校验同源公开表，失败保留旧值。首次发布日期和修订后的所属期需要区分 |
 | 本地原始研究 | `strategy-lab/` 下的 `equity.sqlite3`、`futures.sqlite3`、`macro.sqlite3`、`vx-early.sqlite3` | 个股面板、真实 VX 合约、滞后宏观、早期压力样本。原档和下载摘要随版本保存 |
@@ -27,7 +28,7 @@
 | 研究前瞻 | `strategy-lab/strategy-paper.sqlite3`、`strategy-paper.json`、`forward/` | events 保存开户、信号、成交与估值，studies 固定研究版本。检查 JSON 中版本、持仓、待执行和现金是否与最新事件相同 |
 | A 股、闭环及外围缓存 | `cn_durable/`、`cn_quality/`、`closeloop/`、`indices_cache/`、`cache/` | 财报、公告、估值与行业证据，Qlib 面板、因子实验及指数缓存。缺失时按模块显示不可用、暂停新增或进入样例模式 |
 
-32 个核心 SQLite 文件包括 1 个交易台库、3 个行情观察库、2 个因子库、11 个历史库和 15 个策略研究及前瞻库。备份、归档副本、模型副本与复现实验不重复计数。JSON、Parquet、CSV 和原始下载另计。检查器只对指定发布物做内容校验，不承诺校验全部外部文件。
+33 个核心 SQLite 文件包括 1 个交易台库、3 个行情观察库、2 个因子库、11 个历史库、1 个港股矩阵库和 15 个策略研究及前瞻库。备份、归档副本、模型副本与复现实验不重复计数。JSON、Parquet、CSV 和原始下载另计。检查器只对指定发布物做内容校验，不承诺校验全部外部文件。
 
 ## 恢复和同步顺序
 

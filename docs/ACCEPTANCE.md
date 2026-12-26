@@ -4,6 +4,12 @@
 
 工程验收检查页面、数据和执行逻辑。策略验收检查事先规定的收益、风险和对照条件。账户已开户只说明正在收集样本。**本次没有将新模型晋级到交易台，也没有重置账户。**
 
+## 2026-12-26 港股新增验收
+
+[港股多因子矩阵](../research/hk-matrix/README.md) 采用截至 2026-12-11 的共同样本。24,840 条组合结果包含三段、两档费用、4,128 个候选和 12 个基准。验证锁定的 IC 组合复核累计 +51.26%，同池等权 +25.19%，日最大回撤 −11.50%。2025 年落后且多重检验未过，合计 8/10。其余三组分别 7、6、3 项。六种同方向选证模型复核均未胜最活跃合约。旧版 [动态 AA](../research/hk-wheel/DYNAMIC_RESULTS.md) 六份结果可复现。仅研究，未重置或修改账户。
+
+本机共 33 个核心库通过检查，五本运行回放和六本归档仍为 1,269 个账户交易日。历史服务另有下载限流，观测站的欧盟年度 CPI、欧盟年度失业率和香港年度 GDP 来源报错，均未用作矩阵特征。全量 Python 验收 842 项通过，跳过手动联网采集、可选 PyPortfolioOpt 和缺少本地港股质量行情缓存三项。隔离快照上 10/10 浏览器套件通过。构建仍有主包大小警告。下文 12 月 21 日的历史数字保留原口径。
+
 ## 研究方向
 
 | 方向 | 本次可复核的结果 | 判断与证据 |
@@ -38,11 +44,11 @@
 
 ## 工程验收与复跑
 
-以下命令从仓库根目录运行。`tests/` 之外还有三套独立港股用例。全量检查需要本地研究缓存、相关模型依赖及 Chrome。浏览器套件需要已构建且能读到本地结果的 API，观察列表测试会刷新信号缓存。
+以下命令从仓库根目录运行。`tests/` 之外还有四套独立港股用例。全量检查需要本地研究缓存、相关模型依赖及 Chrome。浏览器套件需要已构建且能读到本地结果的 API，观察列表测试会刷新信号缓存。
 
 ```sh
 export JOBLIB_MULTIPROCESSING=0 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
-.venv311/bin/python -m pytest -q -rs tests research/hk-scan-20261217/test_replay.py research/hk-v2/test_lab.py research/hk-wheel/test_wheel.py
+.venv311/bin/python -m pytest -q -rs tests research/hk-scan-20261217/test_replay.py research/hk-v2/test_lab.py research/hk-wheel/test_wheel.py research/hk-wheel/test_dynamic_aa.py
 .venv311/bin/python -m scripts.project_status
 .venv311/bin/python -m scripts.check_history_ledger
 (cd web && npm run build && npm run test:acceptance)
