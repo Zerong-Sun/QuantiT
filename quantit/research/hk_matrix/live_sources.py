@@ -123,12 +123,22 @@ def _download(symbol, asof):
         frame = _sina_history(CSI).loc[:asof].tail(370)
     else:
         frame = _stock(symbol[:4].zfill(5), asof)
+    return _validated(frame, symbol, asof)
+
+
+def _validated(frame, symbol, asof):
+    if (not isinstance(frame.index, pd.DatetimeIndex) or frame.index.tz is not None
+            or not frame.index.is_unique or not frame.index.is_monotonic_increasing
+            or not frame.index.equals(frame.index.normalize())
+            or not frame.columns.is_unique or not set(COLUMNS).issubset(frame)):
+        raise ValueError(f"{symbol} invalid daily history")
+    frame = frame[COLUMNS]
     latest = asof
     if symbol == "CSI":
         cal = xc.get_calendar("XSHG")
         if asof <= cal.last_session.tz_localize(None):
             latest = cal.date_to_session(asof, direction="previous")
-        elif not frame.empty and asof-frame.index[-1] <= pd.Timedelta(days=12):
+        elif not frame.empty and asof-pd.Timedelta(days=12) <= frame.index[-1] <= asof:
             latest = frame.index[-1]
     if frame.empty or frame.index[-1] != latest.tz_localize(None):
         raise ValueError(f"{symbol} daily bars not updated to {latest.date()}")
@@ -157,7 +167,8 @@ def quote(folder, asof, symbol):
                 if attempt:
                     raise
                 time.sleep(.5)
-    return pd.read_parquet(BytesIO(path.read_bytes()))
+    # A concurrent fetch may have won the link. Validate the actual pinned file.
+    return _validated(pd.read_parquet(BytesIO(path.read_bytes())), symbol, asof)
 
 
 def quotes(folder, asof, symbols):

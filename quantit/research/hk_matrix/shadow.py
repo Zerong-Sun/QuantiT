@@ -15,6 +15,7 @@ JOURNAL = DIR / "forward/observations.sqlite3"
 REPORT = DIR / "20261226.html"
 PLAN = Path(__file__).resolve().parents[3] / "research/hk-matrix/FORWARD.md"
 DIGEST = "71572ad6f564580bae4c1b84dd72f29f71113056baaebe9c73a79017d1e292aa"
+LOCK_SHA = "2227092a17a6b1c8d4fa4e2c9861fc4e052a1a2ee48c7712a5938bf4da0e79d1"
 VERSION = "HK-Matrix-F1"
 TRACKS = {"ic": "IC 多因子选股", "rule": "基本面与低风险组合", "put": "弱势股认沽"}
 
@@ -41,9 +42,23 @@ def encode(obj):
     return json.dumps(obj, ensure_ascii=False, allow_nan=False, separators=(",", ":"))
 
 
+def first_session(now):
+    import exchange_calendars as xc
+
+    if now.utcoffset() is None:
+        raise ValueError("登记时间缺少时区")
+    cal = xc.get_calendar("XHKG")
+    d = cal.date_to_session(now.astimezone(HK).date().isoformat(), direction="next")
+    return (d if now < cal.session_close(d) else cal.next_session(d)).date().isoformat()
+
+
 def initialize(db, now, first, lock):
     if hashlib.sha256(PLAN.read_bytes()).hexdigest() != DIGEST:
         raise ValueError("前瞻协议摘要不符")
+    if lock != LOCK_SHA or first != first_session(now):
+        raise ValueError("研究锁定表或首个跟踪日不符")
+    # SQLite REPLACE issues implicit deletes only visible to recursive triggers.
+    db.execute("PRAGMA recursive_triggers=ON")
     db.executescript("BEGIN;\n"+SCHEMA)
     with db:
         for table in ("registration", "rankings", "samples", "outcomes", "gaps"):
@@ -54,8 +69,10 @@ def initialize(db, now, first, lock):
 
 
 def registration(db):
-    row = db.execute("SELECT version,registered_at,first_session,plan FROM registration WHERE id=1").fetchone()
-    if not row or row[0] != VERSION or row[3] != DIGEST:
+    row = db.execute("SELECT version,registered_at,first_session,plan,study_lock "
+                     "FROM registration WHERE id=1").fetchone()
+    if (not row or row[0] != VERSION or row[3] != DIGEST or row[4] != LOCK_SHA
+            or row[2] != first_session(datetime.fromisoformat(row[1]))):
         raise ValueError("前瞻登记与协议不符")
     return row[1], row[2]
 
@@ -70,11 +87,12 @@ def summary(db, now):
     tracks = []
     for key, name in TRACKS.items():
         args = (key,)
-        last, count, pending, settled, skipped, net, benchmark = db.execute("""
+        last, count, pending, settled, skipped, net, benchmark, paired, zero = db.execute("""
             SELECT max(day), count(DISTINCT day),
               count(CASE WHEN status IS NULL AND (track!='put' OR contract IS NOT NULL) THEN 1 END),
               count(o.net), count(CASE WHEN status='no_entry' OR (track='put' AND contract IS NULL) THEN 1 END),
-              avg(o.net), avg(o.benchmark)
+              avg(o.net), avg(o.benchmark), count(o.benchmark),
+              count(CASE WHEN status='zero_recovery' THEN 1 END)
             FROM samples s LEFT JOIN outcomes o ON s.id=o.sample WHERE track=?""", args).fetchone()
         gaps = db.execute("SELECT count(*) FROM gaps WHERE track=?", args).fetchone()[0]
         recent = []
@@ -90,7 +108,8 @@ def summary(db, now):
             warnings.append(f"有 {gaps} 个应登记交易日漏采，未追开。")
         tracks.append(dict(id=key, name=name, horizon=5 if key=="put" else 20, lastSignal=last,
                            signalDays=count, pending=pending, settled=settled, skipped=skipped,
-                           meanNet=net, benchmark=benchmark, recent=recent, missedDays=gaps,
+                           meanNet=net, benchmark=benchmark if paired == settled else None,
+                           benchmarkCount=paired, zeroRecovery=zero, recent=recent, missedDays=gaps,
                            error=" ".join(filter(None, warnings)) or None))
     return dict(registeredAt=registered, firstSession=first, checkedAt=checked, nextSession=next_day,
                 tracks=tracks, error=problems.get("service"))

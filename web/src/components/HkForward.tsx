@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { usePaperReport } from "./usePaperReport";
+import { isDay, usePaperReport } from "./usePaperReport";
 import "./hkForward.css";
 
 const statuses = {
@@ -38,6 +38,8 @@ type Track = {
   skipped: number;
   meanNet: number | null;
   benchmark: number | null;
+  benchmarkCount?: number;
+  zeroRecovery?: number;
   error: string | null;
   recent: Sample[];
 };
@@ -51,15 +53,45 @@ type Forward = {
   tracks: Track[];
 };
 
+const text = (v: unknown) => typeof v === "string" && v.trim().length > 0;
+const count = (n: number) => Number.isSafeInteger(n) && n >= 0;
+const nullableNumber = (v: unknown) => v === null || Number.isFinite(v);
+
+function validSample(s: Sample) {
+  return isDay(s?.day) && isDay(s.entry) && isDay(s.due) && (s.exit === null || isDay(s.exit)) &&
+    Array.isArray(s.symbols) && s.symbols.length > 0 && s.symbols.every(text) &&
+    (s.contract === null || text(s.contract)) && text(s.status) &&
+    Object.prototype.hasOwnProperty.call(statuses, s.status) &&
+    nullableNumber(s.net) && nullableNumber(s.benchmark);
+}
+
+function validTrack(t: Track) {
+  return text(t?.name) && ["ic", "rule", "put"].includes(t.id) &&
+    t.horizon === (t.id === "put" ? 5 : 20) &&
+    [t.signalDays, t.pending, t.settled, t.skipped].every(count) &&
+    [t.zeroRecovery, t.benchmarkCount].every(n => n === undefined || (count(n) && n <= t.settled)) &&
+    (t.lastSignal === null || isDay(t.lastSignal)) && (t.error === null || text(t.error)) &&
+    nullableNumber(t.meanNet) && nullableNumber(t.benchmark) &&
+    Array.isArray(t.recent) && t.recent.every(validSample);
+}
+
+function validForward(data: Forward) {
+  if (!Array.isArray(data?.tracks) || typeof data.reportAvailable !== "boolean" ||
+      !(data.error === null || text(data.error))) return false;
+  if (data.registeredAt === null) return !data.tracks.length;
+  return text(data.registeredAt) && Number.isFinite(Date.parse(data.registeredAt)) &&
+    isDay(data.firstSession) && (data.checkedAt === null || text(data.checkedAt)) &&
+    (data.nextSession === null || isDay(data.nextSession)) &&
+    data.tracks.length === 3 && data.tracks.every(validTrack) &&
+    new Set(data.tracks.map(t => t.id)).size === 3;
+}
+
 function useForward() {
-  const { data, error } = usePaperReport<Forward>("hk-matrix/forward");
-  if (data && (!Array.isArray(data.tracks) || !data.tracks.every((track) =>
-    track?.name && ["ic", "rule", "put"].includes(track.id) &&
-    Array.isArray(track.recent) && track.recent.every((row) =>
-      Array.isArray(row?.symbols) && row.status in statuses
-    )
-  ))) return { data: undefined, error: true };
-  return { data, error };
+  return usePaperReport<Forward>("hk-matrix/forward", true, validForward);
+}
+
+function missingBenchmark(t: Track) {
+  return t.settled > 0 && (t.benchmarkCount !== t.settled || t.benchmark === null);
 }
 
 function timestamp(time: string | null) {
@@ -89,7 +121,7 @@ export function HkForwardLink() {
   let state = error ? "读取异常" : "读取中";
   if (data && !error) {
     const issue = data.error ? "更新异常" :
-      data.tracks.some((t) => t.error) ? "有数据缺口" : "仅研究";
+      data.tracks.some((t) => t.error || missingBenchmark(t)) ? "有数据缺口" : "仅研究";
     state = registration(data) + " · " + (checkWarning(data) || issue);
   }
   return (
@@ -103,13 +135,14 @@ export function HkForwardLink() {
 
 function TrackSummary({ track: t }: { track: Track }) {
   const put = t.id === "put";
-  const status = t.error ? "有数据缺口" : t.pending ? "待结算" :
+  const gap = !!t.error || missingBenchmark(t);
+  const status = gap ? "有数据缺口" : t.pending ? "待结算" :
     t.settled ? "已有结算" : t.signalDays ? "暂无结算" : "等待首次信号";
   return (
     <article className="hf-track" aria-label={t.name}>
       <header>
         <h3>{t.name}</h3>
-        <span className={"status-pill " + (t.error ? "warning" : "neutral")}>{status}</span>
+        <span className={"status-pill " + (gap ? "warning" : "neutral")}>{status}</span>
       </header>
       <p>{ranking[t.id]}{put ? "逐日取后五名，每只单独跟踪。" : "每 20 个交易日取前五名，每期记一组。"}</p>
       <dl className="hf-counts">
@@ -120,8 +153,13 @@ function TrackSummary({ track: t }: { track: Track }) {
       </dl>
       <dl className="hf-returns">
         <div><dt>平均净收益</dt><dd>{t.settled ? pct(t.meanNet) : "—"}</dd></div>
-        <div><dt>{put ? "正股跌幅均值" : "同池等权均值"}</dt><dd>{t.settled ? pct(t.benchmark) : "—"}</dd></div>
+        <div><dt>{put ? "正股跌幅均值" : "同池等权均值"}</dt><dd>{t.settled && !missingBenchmark(t) ? pct(t.benchmark) : "—"}</dd></div>
       </dl>
+      {t.settled > 0 && <p>
+        对照样本 {t.benchmarkCount ?? "—"} / {t.settled}
+        {put && <> · 已结算中按零回收 {t.zeroRecovery ?? "—"} 笔</>}
+        {missingBenchmark(t) && "。对照数据不全，暂不展示对照均值。"}
+      </p>}
       <small>持有 {t.horizon} 个交易日 · 最近信号 {t.lastSignal ?? "—"}</small>
       {t.error && <p role="alert">{t.error}</p>}
     </article>
@@ -134,7 +172,7 @@ function Recent({ track }: { track: Track }) {
   return (
     <>
       <p>{put
-        ? "按下一交易日收盘价入场，单边成本 1.5%。对照取同期正股跌幅，未扣费用。同一只股票的信号可能重叠。收盘价不能证明实际可成交。"
+        ? "按下一交易日收盘价入场，持满 5 个交易日按收盘价退出，单边成本 1.5%。无成交最多顺延 3 个交易日，仍无成交按零回收。整日资料缺失则等待补齐。对照取实际持有期内正股跌幅，未扣费用。信号可能重叠，收盘价不能证明实际可成交。"
         : "按下一交易日开盘价入场，持满 20 个交易日后按开盘价退出，单边成本 0.25%。与同期股票池等权组合比较。"}
       </p>
       {!track.recent.length ? (
@@ -157,7 +195,7 @@ function Recent({ track }: { track: Track }) {
                     <td data-label="计划入场">{s.entry ?? "—"}</td>
                     <td data-label="计划到期">{s.due ?? "—"}</td>
                     <td data-label="实际退出">{s.exit ?? "—"}</td>
-                    <td data-label="状态">{statuses[s.status]}</td>
+                    <td data-label="状态">{statuses[s.status]}{s.exit && s.exit > s.due && "（顺延）"}</td>
                     <td data-label="净收益">{done ? pct(s.net) : "—"}</td>
                     <td data-label={benchmark}>{done ? pct(s.benchmark) : "—"}</td>
                   </tr>

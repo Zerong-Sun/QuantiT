@@ -81,6 +81,11 @@ try {
     assert(ruleText.includes(text), text);
   assert.match(ruleText, /原 24 股 AA 回放.*平仓 10 笔.*平均持有 5.3 个交易日.*净亏 4,604 港元.*仅供探索/);
   await page.getByText(/固定持有 10 日的结果，未检验新认购/).waitFor();
+  const history = page.locator("section").filter({ hasText: "固定持有期历史对照" });
+  assert.deepEqual(await history.locator("tbody tr td:nth-child(5)").allTextContents(),
+    ["13 / 1", "11 / 1", "9 / 1"]);
+  assert.match(await history.innerText(), /每档的单笔指标来自 33 个可重叠信号/);
+  assert.match(await history.innerText(), /未预扣期末未平仓退出费/);
   await page.getByRole("button", { name: "仅认沽" }).click();
   await page.reload();
   await pressed("仅认沽");
@@ -155,6 +160,8 @@ try {
   await page.getByRole("button", { name: "仅认沽" }).click();
   assert.equal(await missed.count(), 0);
   await verdict.getByText(/未生成该方向/).waitFor();
+  await page.goto(base);
+  await page.locator(".model-pair").getByText(/已错过认购登记窗口，未追开/).waitFor();
   delete w.call_missed;
   Object.assign(w, { stamp: "2026-12-28 16:21", orders: [call] });
   await page.goto(new URL("/hk-auto?view=wheel&side=call", base).href);
@@ -183,15 +190,24 @@ try {
   await page.reload();
   await active.getByText(/待下一开盘卖出/).waitFor();
   assert.match(await active.innerText(), /2027-01-04 触发止损/);
-  Object.assign(w, { day: "2027-01-05", stamp: "2027-01-05 16:20" });
-  Object.assign(flex, { age: 5, stale: true, exit_delay: 1, reconstructed: true });
+  Object.assign(w, { day: "2027-01-05", stamp: "2027-01-05 12:00", final: false });
+  Object.assign(flex, { age: 5, stale: true });
+  await page.reload();
+  await active.getByText(/退出指令已锁定，今日成交待确认/).waitFor();
+  assert.doesNotMatch(await active.innerText(), /顺延/);
+  Object.assign(w, { stamp: "2027-01-05 16:20", final: true });
+  Object.assign(flex, { exit_delay: 1, reconstructed: true });
   await page.reload();
   await active.getByText(/退出顺延/).waitFor();
   assert.match(await active.innerText(), /沿用旧价/);
   assert.match(await active.innerText(), /已顺延 1 个交易日/);
   assert.match(await active.innerText(), /含漏日回放/);
+  Object.assign(w, { day: "2027-01-06", stamp: "2027-01-06 12:00", final: false });
+  await page.reload();
+  await active.getByText(/今日成交待确认/).waitFor();
+  assert.match(await active.innerText(), /已顺延 1 个交易日/);
   Object.assign(w, {
-    day: "2027-01-13", stamp: "2027-01-13 16:20", holds: [],
+    day: "2027-01-13", stamp: "2027-01-13 12:00", holds: [],
     trades: [
       { ...legacy, ...position, entry: "2026-12-18", age: 3, exit: "2026-12-23", sell: 0.11, pnl: 68 },
       { ...flex, exit: "2027-01-06", sell: 0.08, pnl: -227 },
@@ -201,9 +217,15 @@ try {
         exit_signal: "2027-01-12", exit: "2027-01-13", sell: 0.1, pnl: -30 },
     ],
   });
-  await page.reload();
-  await portfolio.getByText(/平仓记录 · 4 笔/).click();
   const trade = (code) => portfolio.locator("details p").filter({ hasText: code }).innerText();
+  await page.reload();
+  await portfolio.getByText(/平仓记录 · 4 笔（含盘中预演）/).click();
+  assert.match(await trade("44444"), /盘中预演/);
+  assert.doesNotMatch(await trade("22222"), /盘中预演/);
+  Object.assign(w, { stamp: "2027-01-13 16:20", final: true });
+  await page.reload();
+  await portfolio.getByText("平仓记录 · 4 笔", { exact: true }).click();
+  assert.doesNotMatch(await trade("44444"), /盘中预演/);
   assert.match(await trade("11111"), /固定持有 3 日/);
   assert.match(await trade("22222"), /2027-01-06 卖出 0.08.*触发止损.*已顺延 1 个交易日.*含漏日回放/);
   assert.match(await trade("33333"), /2027-01-04 触发回撤止盈/);
@@ -237,6 +259,19 @@ try {
   await page.goto(new URL("/hk-auto?view=wheel", base).href);
   await page.getByRole("alert").filter({ hasText: "轮证数据缺失" }).waitFor();
   assert.match(await page.locator("main.ha h1").innerText(), /更新异常/);
+  // A missing quote or malformed policy must not blank the whole workbench
+  // or silently turn into a zero-signal, zero-equity or fixed-three-day claim.
+  for (const malformed of [
+    { rows: [] }, { rows: [{ ...w.rows[0], ratio: null }] }, { equity: null },
+    { orders: [{ ...call, price: "bad" }] }, { holds: [{ ...flex, exit_policy: "unknown" }] },
+    { trades: [{ ...flex, exit: "2027-01-06", sell: 0.08, pnl: null }] },
+    { error: { message: "bad" } },
+  ]) {
+    r.wheel = { ...w, ...malformed };
+    await page.reload();
+    await page.getByRole("alert").filter({ hasText: "轮证快照格式异常" }).waitFor();
+    assert.equal(await page.locator(".ha-stats").count(), 0);
+  }
   r.wheel = { day: w.day };
   await page.goto(base);
   await wheelCard.getByText("轮证快照格式异常").waitFor();

@@ -3,6 +3,7 @@ from collections import Counter
 import sys
 
 import exchange_calendars as xc
+import numpy as np
 import pandas as pd
 
 import portfolio
@@ -13,6 +14,18 @@ from study import contracts, options
 
 POLICIES = ("fixed3", FIXED, FLEX)
 COSTS = (0.015, 0.03)
+
+
+def check_bars(bars):
+    """Five consecutive observations in options() must be five exchange sessions."""
+    calendar = xc.get_calendar("XHKG")
+    for code, frame in bars.items():
+        days = frame.index
+        if (frame.empty or not days.is_monotonic_increasing or not days.is_unique
+                or not days.equals(calendar.sessions_in_range(days[0], days[-1]).tz_localize(None))):
+            raise ValueError(f"Incomplete AA warrant sessions for {code}")
+        if not np.isfinite(frame.volume).all() or (frame.volume < 0).any():
+            raise ValueError(f"Invalid AA warrant volume for {code}")
 
 
 def replay(ds, bars, choices, policy, cost, start, end):
@@ -53,8 +66,9 @@ def summarize(nav, trades, holds, policy, cost):
 def main():
     ds = dataset()
     roster, bars = contracts()
-    if len(ds) != 24 or len(bars) != 2182:
-        raise ValueError("Expected the original 24-stock, 2182-warrant research cache")
+    if len(ds) != 24 or len(bars) != 2182 or sum(map(len, bars.values())) != 213073:
+        raise ValueError("Expected the original 24-stock, 2182-warrant, 213073-row research cache")
+    check_bars(bars)
     choices = options(roster, bars)
     results = []
     for period in ("full", "validation"):

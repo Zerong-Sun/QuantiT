@@ -33,7 +33,9 @@ def install():
             raise RuntimeError("Unknown running LaunchAgent with this label")
         print("Already installed:", LABEL)
         return
-    subprocess.run([sys.executable, "-m", "scripts.hk_forward", "--register"], cwd=repo, check=True)
+    # RunAtLoad owns the first tick. A temporary feed failure must not prevent
+    # reinstallation of the retry job for a previously registered journal.
+    subprocess.run([sys.executable, "-m", "scripts.hk_forward", "--register-only"], cwd=repo, check=True)
     if not target.exists():
         with target.open("xb") as f:
             plistlib.dump(desired, f)

@@ -6,7 +6,7 @@ from math import isfinite
 import pandas as pd
 import requests
 from quantit.research.hk_matrix.call_exit import FLEX, FIXED, WINDOW, decide
-from feeds import ROOT, CACHE, SYMS, hourly, daily, roster, URL
+from feeds import CACHE, SYMS, hourly, daily, roster, URL
 from signals import features, signals
 from study import liquid
 
@@ -14,6 +14,16 @@ COST = 0.015
 START = "2026-12-17"
 FLEX_START = "2026-12-28"
 CAPITAL = 1000000
+HK = "Asia/Hong_Kong"
+
+
+def _now():
+    return pd.Timestamp.now(tz=HK)
+
+
+def _local(value):
+    stamp = pd.Timestamp(value)
+    return stamp.tz_convert(HK).tz_localize(None) if stamp.tzinfo else stamp
 
 
 def write(path, data):
@@ -27,6 +37,28 @@ def _call_policy(pos):
     if policy is not None and (policy not in (FLEX, FIXED) or pos.get("side") != 1):
         raise ValueError("未知退出规则或合约方向不符")
     return policy
+
+
+def _traded(bar):
+    if not isfinite(bar.volume) or bar.volume < 0:
+        raise ValueError("轮证成交量异常，等待行情核对")
+    return bar.volume > 0
+
+
+def _can_sell(pos, day, hold, stop, take):
+    if _call_policy(pos):
+        # An exit must already have been fixed on a preceding close.
+        reason = pos.get("exit_reason")
+        signal = pos.get("exit_signal")
+        if not reason and not signal and pos["age"] < WINDOW:
+            return False
+        if reason not in ("stop", "trail", "limit") or not signal or signal == day:
+            raise ValueError("认购退出指令缺失或交易时点不符")
+        return True
+    ret = pos["mark"] / pos["buy"] - 1
+    return (pos["age"] >= hold
+            or (stop is not None and ret <= -stop)
+            or (take is not None and ret >= take))
 
 
 def _observe(pos, day, final):
@@ -45,22 +77,19 @@ def _observe(pos, day, final):
 
 
 def ledger(prev, day, quotes, hold=3, stop=None, take=None, *, cost=COST, final=True):
+    if prev.get("day") and prev["day"] >= day:
+        raise ValueError("轮证账本交易日没有递进")
     cash = prev.get("cash", CAPITAL)
     holds = []
     trades = prev.get("trades", [])[:]
     for pos in prev.get("holds", []):
         b = quotes[pos["code"]]
-        if _call_policy(pos):
-            # At the open, only yesterday's instruction is known.
-            exit_now = bool(pos.get("exit_reason"))
-        else:
-            ret = pos["mark"] / pos["buy"] - 1
-            exit_now = (
-                pos["age"] >= hold
-                or (stop is not None and ret <= -stop)
-                or (take is not None and ret >= take)
-            )
-        if exit_now and b.volume > 0 and isfinite(b.open) and b.open > 0:
+        traded = _traded(b)
+        exit_now = _can_sell(pos, day, hold, stop, take)
+        if prev.get("day") and pos.get("exit_signal") and not (
+                pos["entry"] <= pos["exit_signal"] <= prev["day"]):
+            raise ValueError("认购退出日期与买卖时点不符")
+        if exit_now and traded and isfinite(b.open) and b.open > 0:
             proceeds = pos["qty"] * b.open * (1 - cost)
             cash += proceeds
             trades.append(
@@ -72,17 +101,19 @@ def ledger(prev, day, quotes, hold=3, stop=None, take=None, *, cost=COST, final=
                 )
             )
         else:
-            valid = b.volume > 0 and isfinite(b.close) and b.close > 0
+            valid = traded and isfinite(b.close) and b.close > 0
             updated = dict(pos, age=pos["age"] + 1,
                            mark=float(b.close) if valid else pos["mark"], stale=not valid)
-            if exit_now and pos.get("exit_reason"):
+            if final and exit_now and pos.get("exit_reason"):
                 updated["exit_delay"] = pos.get("exit_delay", 0) + 1
             holds.append(_observe(updated, day, final))
     for pick in prev.get("orders", []):
         b = quotes[pick["code"]]
-        if len(holds) >= 2 or not b.volume > 0 or not isfinite(b.open) or b.open < 0.08:
+        if len(holds) >= 2 or not _traded(b) or not isfinite(b.open) or b.open < 0.08:
             continue
         qty = pick["qty"]
+        if not isfinite(qty) or qty <= 0 or qty != int(qty):
+            raise ValueError("无效轮证份数")
         paid = float(qty * b.open * (1 + cost))
         if paid > min(10000, cash) or qty > b.volume:
             continue
@@ -169,50 +200,37 @@ def _recover(book):
     return {
         **book,
         **{key: [dict(p, reconstructed=True) if p.get("exit_policy") == FLEX else p
-                 for p in book.get(key, [])] for key in ("holds", "orders")},
+                 for p in book[key]] for key in ("holds", "orders") if key in book},
     }
 
 
-def scan(day, slot, final, now, cal, *, rows=None, hold=3, folder=None, start=START):
+def scan(day, slot, final, now, cal, *, rows=None, hold=3, folder=None, start=START, clock=None):
     folder = CACHE if folder is None else folder
     current = pd.Timestamp(day)
     tomorrow = cal.next_session(day).tz_localize(None)
     flexible = day >= FLEX_START and hold == 3
     # Before the first scheduled scan the scheduler can still serve yesterday.
     # Never create a late call after the next session's auction has started.
-    late = flexible and pd.Timestamp(now).tz_localize(None) >= tomorrow + pd.Timedelta(hours=9)
-    prevday = str(cal.previous_session(day).date())
-    path = folder / (prevday + ".json")
-    # After a missed session replay only outstanding instructions. Never invent an entry signal.
-    if day > start and not path.exists():
-        files = sorted(p for p in folder.glob("????-??-??.json") if p.stem < day)
-        if not files:
-            raise ValueError("缺少轮证起始账本")
-        back = json.loads(files[-1].read_text())
-        for dt in cal.sessions_in_range(files[-1].stem, prevday)[1:]:
-            k = str(dt.date())
-            prices = {
-                p["code"]: daily(p["code"]).loc[k]
-                for p in back["holds"] + back["orders"]
-            }
-            back = dict(**ledger(_recover(back), k, prices, hold), orders=[], day=k, missed=True)
-            write(folder / (k + ".json"), back)
-    prev = json.loads(path.read_text()) if path.exists() else {}
+    cutoff = tomorrow + pd.Timedelta(hours=9)
+    late = flexible and _local(now) >= cutoff
+    prev = _previous(folder, day, start, cal, hold)
     bars = {}
 
     def get(code):
         if code not in bars:
             f = daily(code)
             f.index = pd.to_datetime(f.index)
+            if f.index.has_duplicates or not f.index.is_monotonic_increasing:
+                raise ValueError("轮证日线重复或乱序")
             bars[code] = f.loc[:day]
         return bars[code]
 
     quotes = {}
     for p in prev.get("holds", []) + prev.get("orders", []):
         quotes[p["code"]] = get(p["code"]).loc[current]
-    account = ledger(_recover(prev) if late else prev, day, quotes, hold, final=final)
+    account = ledger(prev, day, quotes, hold, final=final)
     close = cal.session_close(day).tz_convert("Asia/Hong_Kong").tz_localize(None)
-    when = close if final else pd.Timestamp(now).tz_localize(None)
+    when = close if final else _local(now)
     if rows is None:
         with ThreadPoolExecutor(4) as pool:
             rows = list(pool.map(lambda t: refresh(t, when, final), SYMS.values()))
@@ -225,15 +243,30 @@ def scan(day, slot, final, now, cal, *, rows=None, hold=3, folder=None, start=ST
         w = roster(res.content)
         if w.empty:
             raise ValueError("轮证名单缺失")
+        # A missing session must not be replaced by an older high-volume day.
+        recent = cal.sessions_in_range(cal.session_offset(day, -4), day).tz_localize(None)
+
+        def five_sessions(code):
+            return get(code).reindex(recent)
+
         for r in watch:
             if len(account["holds"]) + len(orders) >= 2:
                 break
             if any(p["stock"] == r["stock"] for p in account["holds"]):
                 continue
-            orders += shortlist(r["stock"], r["side"], current, tomorrow, w, get)
+            orders += shortlist(r["stock"], r["side"], current, tomorrow, w, five_sessions)
     # Stamp only new main-sleeve calls. Existing instructions, the one-day
     # control, puts and historical replays retain their original exit rules.
-    if flexible:
+    completed = _local(clock() if clock is not None else now)
+    if late or (flexible and completed >= cutoff):
+        late = True
+        orders = [order for order in orders if order["side"] != 1]
+        account = _recover(account)
+        account["trades"] = [
+            dict(t, reconstructed=True) if t.get("exit_policy") == FLEX and t["exit"] == day else t
+            for t in account["trades"]
+        ]
+    elif flexible:
         for order in orders:
             if order["side"] == 1:
                 deadline = cal.session_offset(tomorrow, WINDOW).date().isoformat()
@@ -243,11 +276,63 @@ def scan(day, slot, final, now, cal, *, rows=None, hold=3, folder=None, start=ST
         **({"call_missed": True} if late else {}),
         day=day,
         slot=slot,
-        stamp=now.strftime("%Y-%m-%d %H:%M"),
+        stamp=completed.strftime("%Y-%m-%d %H:%M"),
         final=final,
         rows=rows,
         orders=orders,
     )
+
+
+def _previous(folder, day, start, cal, hold):
+    """Resume at the most recent close, including a surviving half-day snapshot."""
+    if day <= start:
+        return {}
+    missing = []
+    for session in reversed(cal.sessions_in_range(start, day)[:-1]):
+        key = session.date().isoformat()
+        slot = (cal.session_close(session).tz_convert(HK) + pd.Timedelta(minutes=20)).strftime("%H:%M")
+        book = _publication(folder, key, slot, True)
+        if book is not None:
+            break
+        missing.append(key)
+    else:
+        raise ValueError("缺少轮证起始账本")
+
+    # After a missed session replay only outstanding instructions. Never invent an entry signal.
+    for key in reversed(missing):
+        prices = {p["code"]: daily(p["code"]).loc[key] for p in book["holds"] + book["orders"]}
+        book = dict(**ledger(_recover(book), key, prices, hold), orders=[], day=key, missed=True)
+        write(folder / (key + ".json"), book)
+    return book
+
+
+def _publication(folder, day, slot, final, build=None):
+    """Recover an interrupted pair of files without reselecting a contract."""
+    snap = folder / (day + "_" + slot.replace(":", "") + ".json")
+    paths = [folder / (day + ".json"), snap] if final else [snap]
+    frozen = [json.loads(p.read_bytes()) for p in paths if p.exists()]
+    if len(frozen) == 2 and frozen[0] != frozen[1]:
+        raise ValueError("轮证收盘账与时段快照不一致，保留原件待核对")
+    if not frozen and build is None:
+        return None
+    data = frozen[0] if frozen else build()
+    if (not isinstance(data, dict) or data.get("day") != day
+            or not all(isinstance(data.get(k), list) for k in ("orders", "holds", "trades"))
+            or not all(isinstance(data.get(k), (int, float)) and isfinite(data[k])
+                       for k in ("cash", "equity"))):
+        raise ValueError("轮证账本不完整，禁止续写")
+    if data.get("missed") and build is None and len(frozen) == 1 and paths[0].exists():
+        # A reconstructed close has no contemporaneous signal snapshot.
+        if data["orders"]:
+            raise ValueError("漏采日不应产生新订单")
+        return data
+    if (data.get("slot") != slot or data.get("final") is not final
+            or not isinstance(data.get("rows"), list) or not data.get("stamp")):
+        raise ValueError("轮证快照时点不符，禁止覆盖")
+    for path in paths:
+        if not path.exists():
+            write(path, data)
+    return data
 
 
 def publish(home, now, cal, due):
@@ -256,16 +341,9 @@ def publish(home, now, cal, due):
     base = json.loads(report.read_text())
     if base.get("version") != "V2":
         return
-    key = day + "_" + slot.replace(":", "")
-    snap = CACHE / (key + ".json")
     try:
-        if snap.exists():
-            data = json.loads(snap.read_text())
-        else:
-            data = scan(day, slot, final, now, cal)
-            if final:
-                write(CACHE / (day + ".json"), data)
-            write(snap, data)
+        data = _publication(CACHE, day, slot, final,
+                            lambda: scan(day, slot, final, now, cal, clock=_now))
     except Exception as e:
         data = dict(error=str(e)[:170] or type(e).__name__, day=day, slot=slot)
     if base.get("wheel") != data:
@@ -279,14 +357,9 @@ def publish_one_day(day, slot, final, now, cal, rows):
     """Reuse the frozen signal snapshot, with separate positions and cash."""
     folder = CACHE / "one_day"
     folder.mkdir(exist_ok=True)
-    snap = folder / (day + "_" + slot.replace(":", "") + ".json")
-    if snap.exists():
-        return
     try:
-        result = scan(day, slot, final, now, cal, rows=list(rows), hold=1,
-                      folder=folder, start="2026-12-18")
-        if final:
-            write(folder / (day + ".json"), result)
-        write(snap, result)
+        _publication(folder, day, slot, final,
+                     lambda: scan(day, slot, final, now, cal, rows=list(rows), hold=1,
+                                  folder=folder, start="2026-12-18"))
     except Exception as exc:
         write(folder / "last_error.json", dict(day=day, slot=slot, error=str(exc)[:170]))

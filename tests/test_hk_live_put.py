@@ -116,6 +116,10 @@ def test_absent_inactive_and_reused_code_never_fill(tmp_path, feed):
     ([quote("2026-01-02", close="-")], "closing price"),
     ([quote("2026-01-02", turnover="-")], "volume or turnover"),
     ([quote("2026-01-02", volume=0)], "missing all market trades"),
+    ([quote("2026-01-02", strike=0)], "put terms"),
+    ([quote("2026-01-02", ratio=-10)], "put terms"),
+    ([quote("2026-01-02", strike_ccy="-")], "put terms"),
+    ([quote("2026-01-02", issuer="  ")], "put terms"),
 ])
 def test_bad_archive_never_committed(tmp_path, feed, rows, error):
     files, _ = feed
@@ -134,3 +138,17 @@ def test_modified_cache_fails_closed(tmp_path, feed):
     cache.write_bytes(archive([quote(day, close=.12)]))
     with pytest.raises(ValueError, match="digest"):
         live_put.settlements(tmp_path, day, [])
+
+
+def test_pinned_archive_with_a_hole_does_not_block_a_corrected_snapshot(tmp_path, feed):
+    files, requests = feed
+    contract = "17000/2025-12-01"
+    files["DW01.zip"] = archive([quote("2026-01-02"), quote("2026-01-06")])
+    assert live_put.settlements(tmp_path, "2026-01-06", [contract])[contract] == .08
+    files["DW01.zip"] = archive([quote("2026-01-02"), quote("2026-01-05", close=.11),
+                                quote("2026-01-06", close=.20)])
+    for _ in range(2):
+        assert live_put.settlements(tmp_path, "2026-01-05", [contract])[contract] == .11
+        assert live_put.settlements(tmp_path, "2026-01-06", [contract])[contract] == .08
+    assert requests == ["DW01.zip"] * 2
+    assert len(list(tmp_path.rglob("*.zip"))) == 2

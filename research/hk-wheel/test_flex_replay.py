@@ -80,3 +80,27 @@ def test_entry_day_stop_and_future_quote_independence():
     stats = flex.summarize(*out, "call_flex10", .015)
     assert stats["stop"] == 1 and stats["call_mean_days"] == 1
     assert stats["call_realized"] == pytest.approx(80000*(.075*.985-.1*1.015))
+
+
+def test_daily_archive_gap_is_not_a_session_with_no_trades():
+    _, bars, _ = inputs()
+    frame = bars["11111"]
+    frame.loc["2026-11-04", "volume"] = 0
+    flex.check_bars({"11111": frame.iloc[:-1]})  # A shorter listing is legitimate.
+    for bad in (frame.drop("2026-11-04"), pd.concat([frame, frame.iloc[-1:]]), frame.iloc[::-1]):
+        with pytest.raises(ValueError, match="Incomplete AA warrant sessions for 11111"):
+            flex.check_bars({"11111": bad})
+    frame.loc["2026-11-04", "volume"] = float("inf")
+    with pytest.raises(ValueError, match="Invalid AA warrant volume"):
+        flex.check_bars({"11111": frame})
+
+
+def test_missing_open_retains_sell_instruction_and_includes_delay():
+    market = inputs()
+    f = market[1]["11111"]
+    f.loc["2026-11-03", "close"] = .08
+    f.loc["2026-11-04", ["open", "close"]] = [float("nan"), .15]
+    nav, trades, holds = run(market, "call_flex10")
+    trade = trades[trades.side == 1].iloc[0]
+    assert (trade.exit_signal, trade.exit_reason, trade.exit) == ("2026-11-03", "stop", "2026-11-05")
+    assert flex.summarize(nav, trades, holds, "call_flex10", .015)["call_delayed"] == 1

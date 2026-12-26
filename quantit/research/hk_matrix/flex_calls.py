@@ -1,7 +1,7 @@
 """Matched HKEX call exits on the frozen HK-Matrix-1 event set, without account access."""
 from contextlib import closing
 from hashlib import sha256
-from math import isclose
+from math import isclose, isfinite
 from pathlib import Path
 import sqlite3
 
@@ -17,7 +17,22 @@ POLICIES = ("fixed3", "fixed10", "flex10")
 LAST = call_exit.WINDOW + hkex.GRACE
 
 
-def _inputs(folder):
+def _cohorts(models, dates, expected, events):
+    """A missing contract is observable. A missing stock-day is not a no-fill."""
+    keys = ["model", "day", "symbol"]
+    counts = expected.groupby(["day", "model"]).size().unstack()
+    if (not counts.index.equals(dates) or set(counts.columns) != set(models)
+            or not counts.eq(pd.Series(models)).all().all()
+            or expected.duplicated(keys).any() or not expected[keys].equals(events[keys])):
+        raise ValueError("incomplete or duplicated call cohorts")
+    matched = events.contract.notna()
+    live = events.status != "tail"
+    if (live & (matched == events.status.eq("no_contract"))).any():
+        raise ValueError("inconsistent HKEX call match")
+    return events[matched]
+
+
+def _inputs(folder, dates):
     """One horizon suffices. Use its entry and fixed-three result as independent checks."""
     if sha256(PLAN.read_bytes()).hexdigest() != PLAN_SHA:
         raise ValueError("CALL_FLEX10.md digest changed")
@@ -28,15 +43,19 @@ def _inputs(folder):
         if release != [("HK-Matrix-1", hkex.END, "HKD", LOCK_SHA)]:
             raise ValueError("unexpected HK-Matrix-1 release")
         sources = pd.read_sql("SELECT month, sha256, plan_sha256 FROM hkex_sources", con)
-        models = {row[0] for row in con.execute("SELECT model FROM locked")}
-        signals = pd.read_sql("""
-            SELECT model, day, symbol, contract, entry_day, entry_px, net_150
-            FROM hkex_events WHERE side = 1 AND h = 3 AND contract IS NOT NULL
+        models = dict(con.execute("SELECT model, k FROM locked"))
+        expected = pd.read_sql("""
+            SELECT model, day, symbol FROM signals WHERE side = 1 ORDER BY model, day, symbol
+        """, con)
+        events = pd.read_sql("""
+            SELECT model, day, symbol, contract, status, entry_day, entry_px,
+                   exit_day, net_50, net_150, net_300
+            FROM hkex_events WHERE side = 1 AND h = 3
             ORDER BY model, day, symbol
         """, con)
-    if (len(models) != 4 or set(signals.model) != models
-            or signals.duplicated(["model", "day", "symbol"]).any()):
-        raise ValueError("incomplete or duplicated call cohorts")
+    signals = _cohorts(models, dates, expected, events)
+    if len(models) != 4 or set(signals.model) != set(models):
+        raise ValueError("incomplete call models")
     if len(sources) != 12 or not sources.plan_sha256.eq(hkex.PLAN_SHA).all():
         raise ValueError("unexpected HKEX source manifest")
     return signals, sources.set_index("month", verify_integrity=True).sha256
@@ -53,6 +72,8 @@ def _quotes(folder, signals, digests, dates):
             raise ValueError(f"changed or incomplete HKEX archive {month}")
         valid = frame.contract.isin(wanted) & (frame.side == 1) & frame.traded & (frame.close > 0)
         for r in frame.loc[valid, ["symbol", "contract", "i", "close"]].itertuples(index=False):
+            if not isfinite(r.close):
+                raise ValueError(f"invalid HKEX close for {r.contract}")
             quotes[r.symbol, r.contract, r.i] = r.close
     return quotes
 
@@ -95,24 +116,31 @@ def _summary(signals, dates, quotes):
         prices = [quotes.get((s.symbol, s.contract, i)) for i in range(s.entry, s.entry + LAST + 1)]
         buy = prices[0]
         if buy is None:
-            if not pd.isna(s.entry_px):
+            if s.status != "no_entry" or not pd.isna(s.entry_px) or not pd.isna(s.entry_day):
                 raise ValueError("lost archived call entry")
             continue
-        if s.entry_day != dates[s.entry] or not isclose(s.entry_px, buy, rel_tol=1e-12):
+        if s.entry_day != dates[s.entry] or pd.isna(s.entry_px) or not isclose(s.entry_px, buy, rel_tol=1e-12):
             raise ValueError("call entry mismatch")
         for policy in POLICIES:
             reason, due, filled, sell = _exit(prices, policy)
-            if policy == "fixed3" and not isclose(_net(buy, sell, 150), s.net_150, abs_tol=1e-12):
-                raise ValueError("fixed-three replay diverges from HKEX archive")
+            if policy == "fixed3":
+                status = "zero_recovery" if filled is None else "closed" if filled == due else "delayed"
+                exit_day = None if filled is None else dates[s.entry + filled]
+                if s.status != status or s.exit_day != exit_day:
+                    raise ValueError("fixed-three exit date or status differs")
             for bps in hkex.COST_BPS:
                 net = _net(buy, sell, bps)
+                if policy == "fixed3":
+                    reference = getattr(s, f"net_{bps}")
+                    if pd.isna(reference) or not isclose(net, reference, rel_tol=1e-12, abs_tol=1e-12):
+                        raise ValueError(f"fixed-three replay diverges at {bps} bps")
                 rows.append(dict(
                     model=s.model, policy=policy, cost_bps=bps, net=net, win=net > 0,
                     zero=filled is None, delay=filled is not None and filled > due,
                     early=policy == "flex10" and due < call_exit.WINDOW, offset=filled,
                     stop=reason == "stop", trail=reason == "trail", limit=reason == "limit",
                 ))
-    if not rows:
+    if not rows or {r["model"] for r in rows} != set(signals.model):
         raise ValueError("no complete call windows")
     stats = pd.DataFrame(rows).groupby(["model", "policy", "cost_bps"]).agg(
         n=("net", "size"), mean_net=("net", "mean"), median_net=("net", "median"),
@@ -132,7 +160,7 @@ def run(root):
     deferred fills. 'mean_exit_offset' excludes unrecovered positions.
     """
     folder = Path(root) / hkex.FOLDER
-    signals, digests = _inputs(folder)
     calendar = xc.get_calendar("XHKG").sessions_in_range(hkex.START, hkex.END)
     dates = calendar.strftime("%Y-%m-%d")
+    signals, digests = _inputs(folder, dates)
     return _summary(signals, dates, _quotes(folder, signals, digests, dates))

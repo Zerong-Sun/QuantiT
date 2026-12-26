@@ -106,6 +106,43 @@ def check_hk_matrix(db):
                 passed=db.execute("SELECT sum(eligible) FROM decisions").fetchone()[0])
 
 
+def check_hk_observations(db, snapshot):
+    from quantit.research.hk_matrix.shadow import TRACKS
+    from scripts.hk_forward import CAL, cutoff, latest, shift
+
+    def timestamp(raw):
+        stamp = datetime.fromisoformat(raw)
+        require(stamp.utcoffset() is not None, "HK observation timestamp lacks timezone")
+        return stamp
+
+    first = snapshot["firstSession"]
+    registered = timestamp(snapshot["registeredAt"])
+
+    def scheduled(track, day):
+        return (track in TRACKS and day >= first and
+                (track == "put" or (CAL.sessions_distance(first, day) - 1) % 20 == 0))
+
+    rankings = {}
+    for day, raw in db.execute("SELECT day,captured FROM rankings"):
+        stamp = timestamp(raw)
+        require(day >= first and registered <= stamp and latest(stamp) == day and stamp < cutoff(day),
+                f"invalid HK observation ranking timestamp: {day}")
+        rankings[day] = stamp
+    for track, day, raw, entry, due in db.execute("SELECT DISTINCT track,day,captured,entry,due FROM samples"):
+        require(scheduled(track, day) and rankings[day] <= timestamp(raw) < cutoff(day),
+                f"invalid HK observation timestamp: {track} {day}")
+        require(entry == shift(day, 1) and due == shift(entry, 5 if track == "put" else 20),
+                f"invalid HK observation entry or due date: {track} {day}")
+    require(not db.execute("SELECT 1 FROM samples GROUP BY track,day "
+                           "HAVING count(*) != CASE track WHEN 'put' THEN 5 ELSE 1 END").fetchone(),
+            "incomplete HK observation cohort")
+    for track, day, raw in db.execute("SELECT track,day,noticed FROM gaps"):
+        require(scheduled(track, day) and timestamp(raw) >= cutoff(day),
+                f"invalid HK observation gap: {track} {day}")
+    require(not db.execute("SELECT 1 FROM gaps JOIN samples USING(track,day)").fetchone(),
+            "HK observation gap conflicts with registered sample")
+
+
 def inspect(root, relative, table, date_expr):
     path = root / relative
     require(path.is_file(), "missing file")
@@ -122,15 +159,11 @@ def inspect(root, relative, table, date_expr):
             require(n == 1 and hashlib.sha256(shadow.PLAN.read_bytes()).hexdigest() == shadow.DIGEST,
                     "HK observation protocol differs")
             snapshot = shadow.summary(db, datetime.now(shadow.HK))
-            require(not db.execute("SELECT 1 FROM samples WHERE day < ? OR captured >= entry||'T09:00:00' "
-                                   "OR substr(captured,1,10) < day", (snapshot["firstSession"],)).fetchone(),
-                    "invalid HK observation timestamp")
-            require(not db.execute("SELECT 1 FROM samples GROUP BY track,day "
-                                   "HAVING count(*) != CASE track WHEN 'put' THEN 5 ELSE 1 END").fetchone(),
-                    "incomplete HK observation cohort")
+            check_hk_observations(db, snapshot)
             info.update(first_session=snapshot["firstSession"], checked=snapshot["checkedAt"],
                         service_error=snapshot["error"], tracks=[{k: t[k] for k in
-                        ("id", "signalDays", "pending", "settled", "skipped", "missedDays", "error")}
+                        ("id", "signalDays", "pending", "settled", "benchmarkCount", "zeroRecovery",
+                         "skipped", "missedDays", "error")}
                         for t in snapshot["tracks"]])
         elif table == "call_release":
             from scripts.hk_call_study import verify
@@ -198,8 +231,15 @@ def auto(root, key):
     require(not read(root / key / "status.json").get("error"), "scheduler reported an error")
     if key == "hk-auto":
         wheel = data["wheel"]
+        require(isinstance(wheel, dict) and not wheel.get("error"), "warrant publisher reported an error")
+        require(isinstance(data["final"], bool) and wheel.get("final") is data["final"]
+                and all(isinstance(data[k], str) and wheel.get(k) == data[k] for k in ("day", "slot")),
+                "warrant timestamp differs from V2")
         archive = root / "hk-wheel" / (wheel["day"] + "_" + wheel["slot"].replace(":", "") + ".json")
         require(read(archive) == wheel, "warrant export differs")
+        if data["final"]:
+            require(read(root / "hk-wheel" / (wheel["day"] + ".json")) == wheel,
+                    "warrant closing export differs")
     return dict(day=data["day"], slot=data["slot"], final=data["final"])
 
 

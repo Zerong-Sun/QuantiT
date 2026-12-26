@@ -109,3 +109,24 @@ def test_offline_frozen_day_score_parity():
         assert v["rule"] == pytest.approx(rule.at[s], abs=1e-7)
     q1 = live._members(wide, pd.to_datetime(["2026-12-24", "2027-01-04", "2027-03-31"]))
     assert q1.sum(axis=1).tolist() == [95, 95, 95]
+
+
+@pytest.mark.parametrize("problem", ["stale", "future", "duplicate", "invalid", "reversed"])
+def test_reject_bad_pinned_daily_bars_without_replacing_them(tmp_path, problem):
+    day = pd.Timestamp("2026-12-24")
+    bars = pd.DataFrame(1., index=pd.bdate_range(end=day, periods=2), columns=src.COLUMNS)
+    if problem == "duplicate":
+        bars.index = [day, day]
+    elif problem == "reversed":
+        bars = bars.iloc[::-1]
+    elif problem == "invalid":
+        bars.at[day, "volume"] = np.nan
+    else:
+        bars.index += pd.Timedelta(days=1 if problem == "future" else -1)
+    target = tmp_path / "daily/0700.HK.parquet"
+    target.parent.mkdir()
+    original = bars.to_parquet()
+    target.write_bytes(original)
+    with pytest.raises(ValueError, match="0700.HK"):
+        src.quote(tmp_path, day, "0700.HK")
+    assert target.read_bytes() == original

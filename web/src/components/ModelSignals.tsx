@@ -66,7 +66,7 @@ export function ModelSignals() {
             <>
               <strong>
                 认购信号 {calls.length} 只　·　
-                {wheel.final
+                {wheel.call_missed ? "已错过认购登记窗口，未追开。" : wheel.final
                   ? "认购计划 " +
                     wheel.orders.filter((x) => x.side === 1).length +
                     " 笔"

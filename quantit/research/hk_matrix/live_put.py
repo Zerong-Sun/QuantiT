@@ -18,6 +18,10 @@ CACHE = Path(FOLDER) / "forward/inputs/hkex"
 COLUMNS = {k: v for k, v in FIELDS.items() if v not in ("delta_pct", "iv_pct", "delisted")}
 
 
+class MissingSessions(ValueError):
+    """A different publication of this month may cover the required sessions."""
+
+
 def _sessions(day):
     if date.fromisoformat(day).isoformat() != day:
         raise ValueError("expected Hong Kong session YYYY-MM-DD")
@@ -45,7 +49,7 @@ def _read(raw, month, required):
     last = date.fromisoformat(frame.day.max()).isoformat()
     missing = sorted(set(required) - set(frame.day))
     if missing:
-        raise ValueError(f"HKEX missing trading dates {missing}, archive ends {last}")
+        raise MissingSessions(f"HKEX missing trading dates {missing}, archive ends {last}")
     f = frame[frame.day.isin(required)].copy()
     required_fields = ["code", "stock", "listed", "expiry", "direction", "kind", "currency"]
     if (f[required_fields].isna().any().any() or not f.code.str.fullmatch(r"\d{5}").all()
@@ -62,35 +66,45 @@ def _read(raw, month, required):
     if not f.groupby("day").traded.any().all():
         raise ValueError("HKEX missing all market trades for a trading date")
     f["contract"] = f.code + "/" + f.listed
-    puts = f[(f.currency == "HKD") & (f.strike_ccy == "HKD") & (f.kind.str.strip() == "Standard")
-             & (f.direction.str.strip() == "Put") & f.stock.str.fullmatch(r"\d{5}")].copy()
+    domestic = f[(f.currency == "HKD") & (f.kind.str.strip() == "Standard")
+                 & (f.direction.str.strip() == "Put") & f.stock.str.fullmatch(r"\d{5}")]
+    if domestic.strike_ccy.fillna("").astype(str).str.strip().eq("").any():
+        raise ValueError("incomplete HKEX put terms")
+    puts = domestic[domestic.strike_ccy == "HKD"].copy()
     # Non-standard off-book records on unrelated calls can legitimately lack a mark.
     if (puts.traded & (~np.isfinite(puts.close) | (puts.close <= 0))).any():
         raise ValueError("HKEX traded put without closing price")
-    if not np.isfinite(puts[["strike", "ratio"]]).all().all() or puts.issuer.isna().any():
+    terms = puts[["strike", "ratio"]]
+    if (not np.isfinite(terms).all().all() or (terms <= 0).any().any()
+            or puts.issuer.fillna("").astype(str).str.strip().eq("").any()):
         raise ValueError("incomplete HKEX put terms")
     return puts, last, f.groupby("day").size().to_dict()
 
 
 def _archive(root, month, required):
-    """Pin each validated snapshot by coverage and content. Ignore older snapshots."""
+    """Keep the first usable publication, including when a later file fixes a gap."""
     folder = Path(root) / CACHE / month
     url = BASE + f"DW{month[-2:]}.zip"
-    existing = sorted(p for p in folder.glob("*.zip") if p.name[:10] >= max(required))
-    if existing:
-        file = existing[0]
-        raw = file.read_bytes()
+    existing = (p for p in folder.glob("*.zip") if p.name[:10] >= max(required))
+    for target in sorted(existing, key=lambda p: (p.stat().st_mtime_ns, p.name)):
+        raw = target.read_bytes()
+        digest = sha256(raw).hexdigest()
+        if target.name != f"{target.name[:10]}_{digest}.zip":
+            raise ValueError(f"HKEX snapshot digest mismatch for {month}")
+        try:
+            puts, last, counts = _read(raw, month, required)
+        except MissingSessions:
+            continue
+        if target.name[:10] != last:
+            raise ValueError(f"HKEX snapshot date mismatch for {month}")
+        break
     else:
         response = requests.get(url, headers={"Cache-Control": "no-cache"}, timeout=90)
         response.raise_for_status()
         raw = response.content
-    digest = sha256(raw).hexdigest()
-    puts, last, counts = _read(raw, month, required)
-    target = folder / f"{last}_{digest}.zip"
-    if existing:
-        if file != target:
-            raise ValueError(f"HKEX snapshot digest or date mismatch for {month}")
-    else:
+        digest = sha256(raw).hexdigest()
+        puts, last, counts = _read(raw, month, required)
+        target = folder / f"{last}_{digest}.zip"
         folder.mkdir(parents=True, exist_ok=True)
         with NamedTemporaryFile(dir=folder) as temp:
             temp.write(raw)

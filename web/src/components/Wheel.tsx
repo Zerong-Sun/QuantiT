@@ -60,6 +60,7 @@ const policy = (x: Order) => flexible(x) ? "10 日灵活退出" : "固定持有 
 
 function exitStatus(x: Holding, d: WheelData) {
   if (!flexible(x)) return x.age >= 3 ? "待平仓" : "持有中";
+  if (!d.final && x.exit_reason) return "退出指令已锁定，今日成交待确认";
   if (x.exit_reason)
     return x.exit_delay || (x.exit_signal && x.exit_signal < d.day)
       ? "退出顺延，指令保留"
@@ -108,6 +109,7 @@ export function Wheel({
   const direction = filter === 1 ? "认购" : filter === -1 ? "认沽" : "全部";
   const count = filter ? rows.length : aa.length;
   const missedCall = d.call_missed && filter !== -1;
+  const previewTrades = !d.final && d.trades.some(x => x.exit === d.day);
   return (
     <>
       <section className="ha-signal">
@@ -165,9 +167,9 @@ export function Wheel({
             <div role="group" aria-label="认购退出规则">
               <div className="ha-criteria">
                 <div>
-                  2026-12-28 起的新认购信号<b>T+1 至 T+10 开盘退出</b>
+                  2026-12-28 起的新认购信号<b>T+1 至 T+10 开盘尝试退出</b>
                   买入开盘记为 T。从当天收盘起，每个交易日按有效收盘价判断，
-                  触发后下一开盘卖出，最晚在 T+10 开盘发起退出。
+                  触发后下一开盘卖出。最晚在 T+9 收盘锁定指令，T+10 开盘尝试退出。
                 </div>
                 <div>
                   探索性阈值<b>止损 15% · 回撤止盈 10%</b>
@@ -183,7 +185,7 @@ export function Wheel({
           )}
           <p>
             认沽和旧认购仍固定持有 3 个交易日，下一开盘卖出。
-            停牌或无成交时保留退出指令，顺延至可成交的开盘。
+            停牌、无成交或缺少有效开盘价时保留指令，实际卖出可能晚于计划。
           </p>
         </div>
         <p>
@@ -260,6 +262,7 @@ export function Wheel({
         </details>
       </section>
       <h2>轮证 AA 主模拟 · 全部方向</h2>
+      {!d.final && <p>盘中预演 · 当日资产、持仓与成交待收盘确认，顺延天数只计已收盘的交易日。</p>}
       <section className="ha-stats">
         <div>
           轮证模拟资产 · HKD<b>{money(d.equity)}</b>
@@ -296,13 +299,13 @@ export function Wheel({
           买入日为第 1 日。最多两仓，单边成本假设 1.5%。一日持有对照另行记账。
         </p>
         <details>
-          <summary>平仓记录 · {d.trades.length} 笔</summary>
+          <summary>平仓记录 · {d.trades.length} 笔{previewTrades && "（含盘中预演）"}</summary>
           {d.trades
             .slice()
             .reverse()
             .map((x) => (
               <p key={x.code + x.exit}>
-                <b>{label(x)} · 净盈亏 HK$ {money(x.pnl)}</b>
+                <b>{label(x)} · {!d.final && x.exit === d.day && "盘中预演 · "}净盈亏 HK$ {money(x.pnl)}</b>
                 <br />
                 {x.entry} 买入 {x.buy} · {x.exit} 卖出 {x.sell} · <ExitDetails item={x} />
               </p>
@@ -313,14 +316,14 @@ export function Wheel({
         <h2>固定持有期历史对照 · 2026 年 6 月至 12 月 17 日</h2>
         <p>
           下表包含固定持有 10 日的结果，未检验新认购的灵活退出规则。
-          33 个可重叠信号，单边成本假设
+          每档的单笔指标来自 33 个可重叠信号，组合按实际模拟平仓笔数另列。单边成本假设
           1.5%。按现存合约回看，存在幸存偏差。日线开盘价无法验证盘口成交。
         </p>
         <div className="ha-list">
           <table>
             <thead>
               <tr>
-                {["持有期", "单笔均值", "盈利比例", "最差单笔", "组合收益"].map(
+                {["持有期", "单笔均值", "盈利比例", "最差单笔", "组合已平 / 未平", "组合收益"].map(
                   (x) => (
                     <th key={x}>{x}</th>
                   ),
@@ -329,9 +332,9 @@ export function Wheel({
             </thead>
             <tbody>
               {[
-                ["3 日", "−4.24%", "36.4%", "−42.7%", "−0.065%"],
-                ["5 日", "−4.95%", "42.4%", "−52.7%", "−1.23%"],
-                ["10 日", "−2.49%", "57.6%", "−78.8%", "−0.16%"],
+                ["3 日", "−4.24%", "36.4%", "−42.7%", "13 / 1", "−0.065%"],
+                ["5 日", "−4.95%", "42.4%", "−52.7%", "11 / 1", "−1.23%"],
+                ["10 日", "−2.49%", "57.6%", "−78.8%", "9 / 1", "−0.16%"],
               ].map((row) => (
                 <tr key={row[0]}>
                   {row.map((x) => (
@@ -343,7 +346,7 @@ export function Wheel({
           </table>
         </div>
         <p>
-          组合按整手和两仓上限重放，含现金与未平仓市值。9
+          组合含认购与认沽，按整手和两仓上限重放。此表未预扣期末未平仓退出费，灵活退出回放已预扣。9
           组旧版退出参数均亏损。保守模型选择空仓。
         </p>
       </section>

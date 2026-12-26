@@ -1,6 +1,7 @@
 """Offline checks for handoff, source verification and read-only reconciliation."""
-from datetime import date
+from datetime import date, datetime
 import hashlib
+import json
 import sqlite3
 
 import pandas as pd
@@ -17,6 +18,86 @@ def test_missing_inventory_creates_nothing(tmp_path):
     assert audit["stores"] == {}
     assert set(project_status.STORES) <= audit["errors"].keys()
     assert not list(tmp_path.iterdir())
+
+
+@pytest.mark.parametrize("bad", ["day", "slot", "final", "error", "daily", "slot_file", None])
+def test_hk_auto_reconciles_both_warrant_archives(tmp_path, bad):
+    auto, wheel = tmp_path / "hk-auto", tmp_path / "hk-wheel"
+    auto.mkdir()
+    wheel.mkdir()
+    stamp = dict(day="2026-12-24", slot="12:20", final=True)
+    data = dict(stamp, orders=[])
+    if bad in ("day", "slot", "final", "error"):
+        data[bad] = dict(day="2026-12-23", slot="11:35", final=False, error="failed")[bad]
+    (auto / "status.json").write_text("{}")
+    (auto / "report.json").write_text(json.dumps(dict(stamp, version="V2", wheel=data)))
+    day, slot = data["day"], data["slot"].replace(":", "")
+    for kind, name in (("slot_file", f"{day}_{slot}.json"), ("daily", f"{day}.json")):
+        (wheel / name).write_text(json.dumps(dict(data, orders=["extra"]) if bad == kind else data))
+    if bad:
+        with pytest.raises(ValueError, match="warrant"):
+            project_status.auto(tmp_path, "hk-auto")
+    else:
+        assert project_status.auto(tmp_path, "hk-auto") == stamp
+
+
+def test_hk_auto_intraday_only_requires_slot(tmp_path):
+    auto, wheel = tmp_path / "hk-auto", tmp_path / "hk-wheel"
+    auto.mkdir()
+    wheel.mkdir()
+    stamp = dict(day="2026-12-24", slot="11:35", final=False)
+    (auto / "status.json").write_text("{}")
+    (auto / "report.json").write_text(json.dumps(dict(stamp, version="V2", wheel=stamp)))
+    (wheel / "2026-12-24_1135.json").write_text(json.dumps(stamp))
+    assert project_status.auto(tmp_path, "hk-auto") == stamp
+
+
+def observations(root, *, day="2026-12-28", ranked="2026-12-28T08:30:00+00:00",
+                 captured="2026-12-28T17:00:00+08:00", entry="2026-12-29",
+                 due="2027-01-27", gap=None, noticed="2026-12-29T09:00:00+08:00", put=False):
+    pytest.importorskip("exchange_calendars")
+    from quantit.research.hk_matrix import shadow
+    path = root / shadow.JOURNAL
+    path.parent.mkdir(parents=True)
+    with sqlite3.connect(path) as db:
+        shadow.initialize(db, datetime(2026, 12, 26, 15, tzinfo=shadow.HK), "2026-12-28", shadow.LOCK_SHA)
+        db.execute("INSERT INTO rankings VALUES(?,?,'{}')", (day, ranked))
+        for i in range(5 if put else 1):
+            db.execute("INSERT INTO samples(track,day,item,captured,entry,due,contract,detail) "
+                       "VALUES(?,?,?,?,?,?,?,?)", ("put" if put else "ic", day, str(i), captured, entry,
+                                                  due, str(i) if put else None, '{"symbols":[]}'))
+        if gap:
+            db.execute("INSERT INTO gaps VALUES(?,?,?)", (gap, day, noticed))
+        if put:
+            db.execute("INSERT INTO outcomes VALUES(1,?,'settled','2027-01-06',.2,.1,'{}')",
+                       ("2027-01-06T17:00:00+08:00",))
+            db.execute("INSERT INTO outcomes VALUES(2,?,'zero_recovery',NULL,-1,NULL,'{}')",
+                       ("2027-01-11T17:00:00+08:00",))
+    return project_status.inspect(root, str(shadow.JOURNAL), "registration", "registered_at")
+
+
+def test_observation_offsets_and_benchmark_counts(tmp_path):
+    tracks = observations(tmp_path, put=True, due="2027-01-06", gap="ic",
+                          captured="2026-12-29T09:59:59+09:00")["tracks"]
+    ic, _, put = tracks
+    assert ic["missedDays"] == 1
+    assert (put["settled"], put["benchmarkCount"], put["zeroRecovery"]) == (2, 1, 1)
+
+
+@pytest.mark.parametrize("invalid", [
+    dict(ranked="2026-12-28T08:29:59+00:00"), dict(ranked="2026-12-28T16:30:00"),
+    dict(captured="2026-12-28T17:00:00"), dict(captured="2026-12-29T01:00:00+00:00"),
+    dict(captured="2026-12-28T16:59:59+09:00"), dict(ranked="2026-12-28T17:00:01+08:00"),
+    dict(entry="2026-12-30"), dict(due="2027-01-28"), dict(put=True), dict(gap="ic"),
+    dict(gap="put", noticed="2026-12-29T08:59:59+08:00"), dict(gap="unknown"),
+    dict(day="2026-12-29", ranked="2026-12-29T17:00:00+08:00", captured="2026-12-29T17:00:00+08:00",
+         entry="2026-12-30", due="2027-01-28"),
+    dict(day="2026-12-24", ranked="2026-12-24T17:00:00+08:00", captured="2026-12-24T17:00:00+08:00",
+         entry="2026-12-28", due="2027-01-26"),
+])
+def test_observation_rejects_invalid_schedule(tmp_path, invalid):
+    with pytest.raises(ValueError, match="HK observation"):
+        observations(tmp_path, **invalid)
 
 
 def test_corrupt_or_incomplete_publication_is_not_accepted(tmp_path):

@@ -8,6 +8,7 @@ const browser = await chromium.launch(process.env.CHROME_PATH
 const path = "/hk-auto?view=forward";
 const track = (id, name) => ({
   id, name, horizon: id === "put" ? 5 : 20, pending: 0, settled: 0, skipped: 0,
+  benchmarkCount: 0, zeroRecovery: 0,
   error: null, lastSignal: null, signalDays: 0, meanNet: null, benchmark: null, recent: [],
 });
 const sample = {
@@ -58,9 +59,11 @@ try {
   });
   Object.assign(published.tracks[1], { error: "缺少财报数据" });
   Object.assign(published.tracks[2], {
-    signalDays: 1, settled: 2, skipped: 2, lastSignal: sample.day, meanNet: -0.49, benchmark: 0.02,
+    signalDays: 1, settled: 2, skipped: 2, lastSignal: sample.day, meanNet: -0.49,
+    // A legacy or inconsistent aggregate must not compare 1 reference with 2 outcomes.
+    benchmarkCount: 1, zeroRecovery: 1, benchmark: 0.02,
     recent: [
-      { ...sample, status: "settled", contract: "01234", net: 0.02, benchmark: 0.02, exit: sample.due },
+      { ...sample, status: "settled", contract: "01234", net: 0.02, benchmark: 0.02, exit: "2027-01-15" },
       { ...sample, status: "no_entry", contract: "34567", symbols: ["0005.HK"] },
       { ...sample, status: "zero_recovery", symbols: ["0011.HK"], contract: "12345", net: -1 },
       { ...sample, status: "no_contract", symbols: ["1000.HK"] },
@@ -71,10 +74,11 @@ try {
   assert.equal(await page.locator(".hf tbody tr").count(), 1);
   assert.match(await page.locator(".hf tbody").innerText(), /待结算/);
   assert.equal(await cards.nth(0).locator(".hf-returns dd").first().innerText(), "—");
-  assert.match(await cards.nth(2).innerText(), /-49.00%/);
+  assert.deepEqual(await cards.nth(2).locator(".hf-returns dd").allTextContents(), ["-49.00%", "—"]);
+  assert.match(await cards.nth(2).innerText(), /对照样本 1 \/ 2.*按零回收 1 笔.*对照数据不全/);
   await page.getByLabel("选择跟踪方向").selectOption("put");
   const rows = page.locator(".hf tbody");
-  for (const label of ["01234", "+2.00%", "未能入场", "按零回收", "-100.00%", "无合格合约"])
+  for (const label of ["01234", "+2.00%", "已结算（顺延）", "未能入场", "按零回收", "-100.00%", "无合格合约"])
     assert((await rows.innerText()).includes(label), label);
   await page.setViewportSize({ width: 390, height: 860 });
   assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
@@ -99,6 +103,10 @@ try {
   await forward.getByText(/距上次检查已超过 1 小时/).waitFor();
   assert.deepEqual(await cards.first().locator(".hf-returns dd").allTextContents(), ["0.00%", "—"]);
   assert.equal(await rows.getByText("0.00%", { exact: true }).count(), 1);
+  Object.assign(published.tracks[0], { benchmark: 0, benchmarkCount: 1 });
+  await page.reload();
+  await cards.first().getByText(/对照样本 1 \/ 1/).waitFor();
+  assert.deepEqual(await cards.first().locator(".hf-returns dd").allTextContents(), ["0.00%", "0.00%"]);
   await page.goto("/");
   await link.getByText(/超过 1 小时/).waitFor();
   body = { ...published, error: "前瞻采集已超过一小时未更新，请检查定时任务。" };
@@ -111,6 +119,21 @@ try {
   await forward.getByText(/尚未登记/).waitFor();
   assert.equal(await cards.count(), 0);
   assert.equal(await forward.getByRole("link").count(), 0);
+  // Success HTTP status with an incomplete or ill-typed publication is still a read error.
+  const [ic, rule, put] = published.tracks;
+  for (const malformed of [
+    { checkedAt: 123 }, { reportAvailable: "false" }, { tracks: [] }, { tracks: [ic, ic, put] },
+    { tracks: [ic, rule, { ...put, benchmarkCount: 3 }] },
+    { tracks: [ic, rule, { ...put, settled: "0" }] },
+    { tracks: [ic, rule, { ...put, recent: [{ ...sample, status: "constructor" }] }] },
+    { tracks: [ic, rule, { ...put, recent: [{ ...sample, day: {} }] }] },
+  ]) {
+    body = { ...published, ...malformed };
+    await page.reload();
+    await forward.getByText(/无法读取前瞻记录/).waitFor();
+    assert.equal(await cards.count(), 0);
+    assert.equal(await forward.getByRole("link").count(), 0);
+  }
   body = null;
   await page.reload();
   await forward.getByText(/无法读取前瞻记录/).waitFor();

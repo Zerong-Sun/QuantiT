@@ -48,9 +48,15 @@
 .venv311/bin/python -m scripts.check_history_ledger
 ```
 
+### 港股轮证收盘恢复
+
+收盘后，`scripts.project_status` 核对 V2 发布时点、内嵌的轮证导出、`hk-wheel/YYYY-MM-DD_HHMM.json` 和 `hk-wheel/YYYY-MM-DD.json`。调度再次读取时，若只剩一份完整收盘记录，会据此恢复另一份。若两份内容冲突或记录不全，保留原件并报错，核对备份后再处理。整日漏采时只重建以前的计划和持仓，不补开新计划。盘中没有收盘账，独立一日对照另存于 `one_day/`。
+
 ### 港股前瞻观察
 
 只读接口为 `GET /api/v1/hk-matrix/forward` 和 `GET /api/v1/hk-matrix/report`。后者需要 `research/hk_matrix/20261226.html`。网页不触发采集。用 `scripts.project_status` 分别核对登记、最近检查时间、漏采和待结算数量。超过一小时无检查时页面提示异常。
+
+已登记的库需要 API 与采集环境都能读取 XHKG 日历。安装器先用 `--register-only` 核对或创建登记，再由登录任务执行采集。只读验收按香港时间验证排名、样本、入场、到期和漏采。各组的 `zeroRecovery` 包含在已结算数内，`benchmarkCount` 小于已结算数时隐藏对照均值。行情暂缺时重试原日期和原合约。港交所月包按最早能覆盖所需交易日的有效归档取数，缺整日时可取后续完整版本，保留旧包。摘要不符须先核对原件。
 
 登记前需具备冻结的港股矩阵发布库、成分公告、财报和估值输入。使用首页的 Python 3.11 环境，季度公告解析另依赖 PyMuPDF（本机 1.24.14）。在 macOS 运行 `.venv311/bin/python -m scripts.install_hk_forward` 会**创建登记并安装当前用户的定时任务**。已有账本不重置，配置不同的同名任务不覆盖。手动执行 `.venv311/bin/python -m scripts.hk_forward` 仅按当前时间检查并推进。停用本次登录的调度可用 `launchctl bootout "gui/$(id -u)/com.quantit.hk-forward"`，保留账本。
 

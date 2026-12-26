@@ -41,10 +41,13 @@ def test_shared_t_plus_13_filter_no_entry_and_checked_fixed_three():
     dates = pd.bdate_range("2026-01-02", periods=15).strftime("%Y-%m-%d")
     key = "27000/2025-10-15"
     base = dict(model="m", day=dates[0], symbol="0700.HK", contract=key,
-                entry_day=dates[1], entry_px=.2, net_150=.18 * .985 / (.2 * 1.015) - 1)
+                entry_day=dates[1], entry_px=.2, status="closed", exit_day=dates[4],
+                net_50=.18 * .995 / (.2 * 1.005) - 1, net_150=.18 * .985 / (.2 * 1.015) - 1,
+                net_300=.18 * .97 / (.2 * 1.03) - 1)
     sample = pd.DataFrame([base, {**base, "day": dates[1]},  # not enough tail
                            {**base, "contract": "27001/2025-10-15",
-                            "entry_px": None, "entry_day": None, "net_150": None}])
+                            "status": "no_entry", "entry_px": None, "entry_day": None,
+                            "exit_day": None, "net_50": None, "net_150": None, "net_300": None}])
     quotes = {("0700.HK", key, 1): .2, ("0700.HK", key, 2): .17,
               ("0700.HK", key, 4): .18, ("0700.HK", key, 14): .29,
               ("0700.HK", "27001/2025-01-01", 1): .5}  # same code, different listing
@@ -61,9 +64,29 @@ def test_shared_t_plus_13_filter_no_entry_and_checked_fixed_three():
     late = flex._summary(sample, dates, quotes).query('policy == "fixed10"')
     assert (late.mean_net == -1).all() and (late.zero_recovery == 1).all()
     assert late.mean_exit_offset.isna().all()
-    sample.loc[0, "net_150"] += .02
-    with pytest.raises(ValueError, match="fixed-three"):
-        flex._summary(sample, dates, quotes)
+    for field, bad in (("exit_day", dates[5]), ("net_50", 0.), ("net_150", .1), ("net_300", None)):
+        changed = sample.copy()
+        changed.loc[0, field] = bad
+        with pytest.raises(ValueError, match="fixed-three"):
+            flex._summary(changed, dates, quotes)
+    with pytest.raises(ValueError, match="no complete"):
+        flex._summary(pd.concat([sample, sample.iloc[[2]].assign(model="unfilled")]), dates, quotes)
+
+
+def test_cohorts_must_include_each_ranked_stock_even_when_no_contract():
+    dates = pd.Index(["2026-01-02", "2026-01-05"])
+    keys = pd.DataFrame([("m", d, s) for d in dates for s in ["0700.HK", "0005.HK"]],
+                        columns=["model", "day", "symbol"])
+    events = keys.assign(status="no_contract", contract=None)
+    events.loc[0, ["status", "contract"]] = ["no_entry", "12345/2025-11-05"]
+    assert len(flex._cohorts({"m": 2}, dates, keys, events)) == 1
+    with pytest.raises(ValueError, match="incomplete"):
+        flex._cohorts({"m": 2}, dates, keys, events.iloc[:-1])
+    with pytest.raises(ValueError, match="incomplete"):
+        flex._cohorts({"m": 2}, dates, keys.iloc[:-1], events.iloc[:-1])
+    events.loc[0, "contract"] = None
+    with pytest.raises(ValueError, match="inconsistent"):
+        flex._cohorts({"m": 2}, dates, keys, events)
 
 
 def test_untraded_or_reused_contract_cannot_supply_marks(monkeypatch, tmp_path):
@@ -77,6 +100,9 @@ def test_untraded_or_reused_contract_cannot_supply_marks(monkeypatch, tmp_path):
     inputs = pd.DataFrame([dict(symbol="0700.HK", contract=contract)])
     digests = {"2026-01": "a"}
     assert flex._quotes(tmp_path, inputs, digests, dates) == {("0700.HK", contract, 0): .21}
+    frame.loc[0, "close"] = float("inf")
+    with pytest.raises(ValueError, match="invalid HKEX close"):
+        flex._quotes(tmp_path, inputs, digests, dates)
     manifest["missing_days"] = "2026-01-07"
     with pytest.raises(ValueError, match="incomplete HKEX archive"):
         flex._quotes(tmp_path, inputs, digests, dates)
