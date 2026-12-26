@@ -49,3 +49,27 @@ def test_optional_pricing_and_embedded_data(tmp_path):
     with pytest.raises(FileExistsError):
         report.render(db, out)
     assert db.read_bytes() == source
+
+
+def test_call_supplement_verified_separately_and_never_overwritten(tmp_path):
+    from contextlib import closing
+    from scripts import hk_call_study as study, project_status
+
+    path = tmp_path / study.NAME
+    study.publish(path)
+    with pytest.raises(FileExistsError):
+        study.publish(path)
+    info = project_status.inspect(tmp_path, study.NAME, "call_release", "aa_cutoff")
+    assert info["latest"] == "2026-12-17" and info["hkex_cutoff"] == "2026-12-11"
+    assert info["comparisons"] == {"aa": 12, "hkex": 36}
+    with closing(sqlite3.connect(path)) as db:
+        data = study.verify(db)
+        for r in data["hkex"]:
+            assert r["matched"] == r["n"] + r["no_entry"]
+            assert r["n"] == r["stop"] + r["trail"] + r["limit"]
+        for r in data["aa"]:
+            assert r["call_closed"] == r["stop"] + r["trail"] + r["limit"] + r["fixed3"]
+        db.execute("UPDATE aa SET call_closed = 0 WHERE policy = 'call_flex10'")
+        db.commit()
+        with pytest.raises(AssertionError):
+            study.verify(db)

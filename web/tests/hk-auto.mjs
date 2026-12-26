@@ -75,9 +75,17 @@ try {
   await page.goBack();
   await page.getByRole("link", { name: /看认购证/ }).click();
   await pressed("仅认购");
+  const rules = page.getByRole("group", { name: "认购退出规则" });
+  const ruleText = await rules.innerText();
+  for (const text of ["2026-12-28", "T+1 至 T+10", "探索性阈值", "止损 15%", "25%", "回撤止盈 10%"])
+    assert(ruleText.includes(text), text);
+  assert.match(ruleText, /原 24 股 AA 回放.*平仓 10 笔.*平均持有 5.3 个交易日.*净亏 4,604 港元.*仅供探索/);
+  await page.getByText(/固定持有 10 日的结果，未检验新认购/).waitFor();
   await page.getByRole("button", { name: "仅认沽" }).click();
   await page.reload();
   await pressed("仅认沽");
+  assert.equal(await rules.count(), 0);
+  await page.getByText(/认沽和旧认购仍固定持有 3 个交易日/).waitFor();
   // Exercise both directions and the distinction between screening and a plan.
   const snapshot = await (
     await page.request.get(new URL("/api/v1/hk-auto", base).href)
@@ -128,7 +136,80 @@ try {
   assert(!(await verdict.innerText()).includes("99999"));
   await page.getByRole("button", { name: "仅认沽" }).click();
   assert((await verdict.innerText()).includes("99999"));
+  assert.match(await verdict.innerText(), /99999.*固定持有 3 日/);
   assert.equal(await page.locator(".ha-signal tbody tr").count(), 1);
+
+  // Apply the policy saved on each instrument, never the date of the latest report.
+  const original = { ...w };
+  const put = w.orders[0];
+  const legacy = { ...put, code: "11111", stock: "00001", side: 1 };
+  const call = { ...legacy, code: "22222", exit_policy: "call_flex10", deadline: "2027-01-13" };
+  Object.assign(w, { day: "2026-12-28", stamp: "2026-12-29 09:15", call_missed: true, orders: [], holds: [], trades: [] });
+  await page.goto(new URL("/hk-auto?view=wheel&side=call", base).href);
+  const missed = verdict.getByText("已错过认购登记窗口，未追开。");
+  await missed.waitFor();
+  assert(!(await verdict.innerText()).includes("未生成该方向"));
+  await page.getByRole("button", { name: "全部正股", exact: true }).click();
+  await missed.waitFor();
+  assert(!(await verdict.innerText()).includes("未生成该方向"));
+  await page.getByRole("button", { name: "仅认沽" }).click();
+  assert.equal(await missed.count(), 0);
+  await verdict.getByText(/未生成该方向/).waitFor();
+  delete w.call_missed;
+  Object.assign(w, { stamp: "2026-12-28 16:21", orders: [call] });
+  await page.goto(new URL("/hk-auto?view=wheel&side=call", base).href);
+  await verdict.getByText(/22222.*10 日灵活退出.*2027-01-13/).waitFor();
+  const portfolio = page.getByRole("region", { name: "轮证持仓与平仓" });
+  const position = { entry: "2026-12-29", age: 4, buy: 0.1, mark: 0.11 };
+  const flex = { ...call, ...position, peak: 0.12 };
+  Object.assign(w, { day: "2027-01-04", stamp: "2027-01-04 16:20", orders: [],
+    holds: [flex, { ...put, ...position, entry: "2026-12-30", age: 3 }], trades: [] });
+  await page.reload();
+  const active = portfolio.locator("p").filter({ hasText: "22222" });
+  await active.waitFor();
+  assert.match(await active.innerText(), /收盘未触发退出/);
+  assert.match(await active.innerText(), /峰值.*0.12.*2027-01-13/);
+  assert(!(await active.innerText()).includes("待平仓"));
+  assert(!(await active.innerText()).includes("含漏日回放"));
+  assert.match(await portfolio.innerText(), /99999 · 待平仓/);
+  // A quote at the stop level during the session is not a frozen signal.
+  w.final = false;
+  flex.mark = 0.085;
+  await page.reload();
+  await active.getByText(/等待收盘判断/).waitFor();
+  assert(!(await active.innerText()).includes("触发止损"));
+  w.final = true;
+  Object.assign(flex, { exit_reason: "stop", exit_signal: w.day });
+  await page.reload();
+  await active.getByText(/待下一开盘卖出/).waitFor();
+  assert.match(await active.innerText(), /2027-01-04 触发止损/);
+  Object.assign(w, { day: "2027-01-05", stamp: "2027-01-05 16:20" });
+  Object.assign(flex, { age: 5, stale: true, exit_delay: 1, reconstructed: true });
+  await page.reload();
+  await active.getByText(/退出顺延/).waitFor();
+  assert.match(await active.innerText(), /沿用旧价/);
+  assert.match(await active.innerText(), /已顺延 1 个交易日/);
+  assert.match(await active.innerText(), /含漏日回放/);
+  Object.assign(w, {
+    day: "2027-01-13", stamp: "2027-01-13 16:20", holds: [],
+    trades: [
+      { ...legacy, ...position, entry: "2026-12-18", age: 3, exit: "2026-12-23", sell: 0.11, pnl: 68 },
+      { ...flex, exit: "2027-01-06", sell: 0.08, pnl: -227 },
+      { ...call, ...position, code: "33333", peak: 0.14, exit_reason: "trail",
+        exit_signal: "2027-01-04", exit: "2027-01-05", sell: 0.12, pnl: 167 },
+      { ...call, ...position, code: "44444", age: 10, peak: 0.12, exit_reason: "limit",
+        exit_signal: "2027-01-12", exit: "2027-01-13", sell: 0.1, pnl: -30 },
+    ],
+  });
+  await page.reload();
+  await portfolio.getByText(/平仓记录 · 4 笔/).click();
+  const trade = (code) => portfolio.locator("details p").filter({ hasText: code }).innerText();
+  assert.match(await trade("11111"), /固定持有 3 日/);
+  assert.match(await trade("22222"), /2027-01-06 卖出 0.08.*触发止损.*已顺延 1 个交易日.*含漏日回放/);
+  assert.match(await trade("33333"), /2027-01-04 触发回撤止盈/);
+  assert.match(await trade("44444"), /2027-01-12 达到时间上限/);
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  Object.assign(w, original);
   w.final = false;
   w.orders = [];
   await page.reload();

@@ -34,7 +34,7 @@ QUANTIT_RUNNER=0 QUANTIT_CLOSELOOP=0 QUANTIT_OBSERVATORY=0 QUANTIT_WATCHLIST=0 Q
 
 ## 工作台地图
 
-[运行总览](http://127.0.0.1:8000/)顶部显示独立模拟快照，下方是交易台调度。看港股先选[正股做多](http://127.0.0.1:8000/hk-auto?side=long)、[认购证](http://127.0.0.1:8000/hk-auto?view=wheel&side=call)或[认沽证](http://127.0.0.1:8000/hk-auto?view=wheel&side=put)。先核对香港时间和计划，再读分数或筛选原因。V2 按分数排序，市场过滤会排除高分候选。轮证 AA 只说明正股达标，收盘另筛合约，页面展示三日主模拟。
+[运行总览](http://127.0.0.1:8000/)顶部显示独立模拟快照，下方是交易台调度。看港股先选[正股做多](http://127.0.0.1:8000/hk-auto?side=long)、[认购证](http://127.0.0.1:8000/hk-auto?view=wheel&side=call)或[认沽证](http://127.0.0.1:8000/hk-auto?view=wheel&side=put)。先核对香港时间和计划，再读分数或筛选原因。V2 按分数排序，市场过滤会排除高分候选。轮证 AA 只说明正股达标，收盘另筛合约。12 月 28 日起，新认购按[十日窗口](research/hk-wheel/CALL_FLEX10.md)逐日判断退出，旧计划与 AA 认沽沿用三日规则。
 
 | 分区 | 页面 |
 |---|---|

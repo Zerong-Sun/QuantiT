@@ -22,6 +22,7 @@
 | 公开因子和本地研究 | [因子库](FACTOR_LAB.md) · [基本面](FUNDAMENTAL_LAB.md) · [挖掘](FACTOR_MINING_20261215.md) · [冻结汇总](factor-lab-20261215/summary.csv) | 学术多空序列、个股重建、训练期筛选及成本对照 |
 | 月度前瞻 | [三组跟踪](FOCUS_20261216.md) · [后续实验](NEXT_FOCUS.md) · [港股质量](HK_QUALITY_20261216.md) · [恒指名单](HSI_MEMBERS_20261216.md) | 港美扩容，样本覆盖与 MASTER 对照 |
 | 港股多因子与轮证矩阵 | [结论与复跑](hk-matrix/README.md) · [主方案](hk-matrix/PLAN.md) · [港交所迁移](hk-matrix/HKEX_PLAN.md) · [选证实验](hk-matrix/PRICING_PLAN.md) | 4,128 个正股候选和六种轮证选证模型，全部结果保存在独立研究库 |
+| 认购十日退出 | [预案](hk-wheel/CALL_FLEX10.md) · [回放和数据说明](hk-wheel/README.md) · [入库与复核](../scripts/hk_call_study.py) | AA 主模拟按新认购信号逐日判断退出，历史对照单独发布，预案、证据摘要见 flex_calls.py 和 hk_call_study.py |
 | 港股前瞻观察 | [HK-Matrix-F1 登记](hk-matrix/FORWARD.md) · [采集](../scripts/hk_forward.py) · [只读查询](../quantit/api/hk_matrix.py) | 固定两组正股模型与一组弱势股认沽。保留协议摘要、登记时点和漏采记录，单独建库 |
 | 独立多空 | [美股](us-auto/README.md) · [港股 V2 调度](HK_AUTO.md) · [港股 V2 研究](hk-v2/README.md) · [轮证](hk-wheel/README.md) | 这些目录含运行时导入的 Python 文件、名单、冻结参数和回放证据 |
 | 港股 V1 | [早期回放](hk-scan-20261217/backtest/README.md) | 仍为 V2 提供规则、分红函数和行情种子。`universe.json` 为原始下载名单，避免依赖已撤下的盘中扫描目录 |

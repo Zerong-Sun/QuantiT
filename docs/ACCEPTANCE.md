@@ -4,6 +4,12 @@
 
 工程验收检查页面、数据和执行逻辑。策略验收检查事先规定的收益、风险和对照条件。账户已开户只说明正在收集样本。**本次没有将新模型晋级到交易台，也没有重置账户。**
 
+## 2026-12-26 认购退出窗口
+
+[Call-Flex10](../research/hk-wheel/CALL_FLEX10.md) 逐个测试 T+1 至 T+10 的卖出机会、盘中预演、跨年半日市、无成交顺延、漏日标记及旧订单隔离。12 组 AA 和 36 组港交所结果均复跑通过。原 AA 固定三日对照复现，灵活组全期 10 笔认购平均持有 5.3 日，单边 1.5% 下认购净亏 4,604.25 港元。港交所四模型的灵活组单笔均值都为负。缺历史盘口，无法确认开盘成交可得性。仅调整新认购的模拟退出，前瞻三组协议和杠杆不变。
+
+本轮 Python 900 项通过，3 项跳过，跳过原因见下方矩阵验收。35 个核心库和 11 本历史账通过检查。浏览器验收 11/11 通过，工作台另复查认购与前瞻页面、区间和成本筛选。Vite 仍有主包大小提示。历史服务限流和三条年度宏观序列缺口仍在。
+
 ## 2026-12-26 港股前瞻与工作台更新
 
 [HK-Matrix-F1](../research/hk-matrix/FORWARD.md) 在香港时间 16:11 完成登记。首个跟踪日 12 月 28 日，三组各零样本。12 月 11 日冻结输入核对两组得分，绝对误差小于 0.0000001。12 月 24 日用内存账检查从 95 只成分股到 94 只可评分股票及实际认沽证的匹配，未导入历史记录。合成时钟另测半日市、跨年、超时漏采、缺包重试、延迟退出和零回收。
@@ -52,11 +58,11 @@
 
 ## 工程验收与复跑
 
-以下命令从仓库根目录运行。`tests/` 之外还有四套独立港股用例。全量检查需要本地研究缓存、相关模型依赖及 Chrome。浏览器套件需要已构建且能读到本地结果的 API，观察列表测试会刷新信号缓存。
+以下命令从仓库根目录运行。`tests/` 之外还有五套独立港股用例。全量检查需要本地研究缓存、相关模型依赖及 Chrome。浏览器套件需要已构建且能读到本地结果的 API，观察列表测试会刷新信号缓存。
 
 ```sh
 export JOBLIB_MULTIPROCESSING=0 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
-.venv311/bin/python -m pytest -q -rs tests research/hk-scan-20261217/test_replay.py research/hk-v2/test_lab.py research/hk-wheel/test_wheel.py research/hk-wheel/test_dynamic_aa.py
+.venv311/bin/python -m pytest -q -rs tests research/hk-scan-20261217/test_replay.py research/hk-v2/test_lab.py research/hk-wheel/test_wheel.py research/hk-wheel/test_dynamic_aa.py research/hk-wheel/test_flex_replay.py
 .venv311/bin/python -m scripts.project_status
 .venv311/bin/python -m scripts.check_history_ledger
 (cd web && npm run build && npm run test:acceptance)

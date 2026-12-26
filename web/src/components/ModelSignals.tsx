@@ -74,7 +74,10 @@ export function ModelSignals() {
               </strong>
               <p>
                 认沽信号 {wheel.rows.filter((x) => x.side === -1).length} 只 ·
-                AA 只表示达标，9 组历史实验均亏损
+                AA 只表示达标，旧版 9 组历史实验均亏损
+              </p>
+              <p>
+                2026-12-28 起新认购灵活退出，最晚 T+10 开盘发起卖出。认沽仍持有 3 日。
               </p>
             </>
           ) : (

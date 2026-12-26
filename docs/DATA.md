@@ -21,6 +21,7 @@
 | 逐日回放 | `history/2026-07-01/` 下的 `books/*.db`、`feeds/`、`signals/`、`protocol*.json`、`report.json` | 五本续跑，六本只读。先导入原始 OHLCV、股息和拆股，再逐日记账和导出。旧协议及历史路径需要保留 |
 | 港美多空、轮证 | `us-auto/`、`hk-auto/`、`hk-wheel/` | 登录任务按时段写 JSON。查看 report、status 及各时间点快照。轮证账嵌入港股报告，原始快照独立 |
 | 港股正股与轮证矩阵 | `research/hk_matrix/20261226.sqlite3`、`rates/`、`hkex/` | [HK-Matrix-1](../research/hk-matrix/README.md) 离线发布。行情与财报另依赖 validation/hk_expanded、indices_cache、宏观库和 hk-wheel。按年备份港交所月包。只读检查锁定组、模型标签到期及矩阵完整性 |
+| 认购退出检验 | `research/hk_matrix/20261226-call-flex10.sqlite3` | [补充研究](../research/hk-wheel/CALL_FLEX10.md) 保存 12 组 AA 组合、36 组港交所退出对照，按冻结证据逐项核对。生成矩阵报告时同目录自动读取。独立于前瞻库 |
 | 港股前瞻观察 | `research/hk_matrix/forward/observations.sqlite3`、同目录 `inputs/` 和 `collector.log` | [HK-Matrix-F1](../research/hk-matrix/FORWARD.md) 保存登记、每日排名、信号、漏采、结算及采集状态。备份时包含独立行情缓存和港交所原包。界面只读 |
 | 因子与影子账户 | `research/factor_lab/` 下的 `results/`、`shadow_decisions.sqlite3`、`validation/focus.sqlite3` | 因子目录、月度目标和结算分开维护。数据库与导出必须用同一模型和月份 |
 | 宏观及事件 | `observatory/series/`、`observatory/raw/`、`observatory/news.json` | API 后台约 6 小时查宏观，15 分钟查新闻。FRED CSV 返回 403 时校验同源公开表，失败保留旧值。首次发布日期和修订后的所属期需要区分 |
@@ -30,7 +31,7 @@
 | 研究前瞻 | `strategy-lab/strategy-paper.sqlite3`、`strategy-paper.json`、`forward/` | events 保存开户、信号、成交与估值，studies 固定研究版本。检查 JSON 中版本、持仓、待执行和现金是否与最新事件相同 |
 | A 股、闭环及外围缓存 | `cn_durable/`、`cn_quality/`、`closeloop/`、`indices_cache/`、`cache/` | 财报、公告、估值与行业证据，Qlib 面板、因子实验及指数缓存。缺失时按模块显示不可用、暂停新增或进入样例模式 |
 
-34 个核心 SQLite 文件包括 1 个交易台库、3 个行情观察库、2 个因子库、11 个历史库、2 个港股矩阵与观察库和 15 个策略研究及前瞻库。新闻政策库按可选快照单列。备份、归档副本、模型副本与复现实验不重复计数。JSON、Parquet、CSV 和原始下载另计。检查器只对指定发布物做内容校验，不承诺校验全部外部文件。
+35 个核心 SQLite 文件包括 1 个交易台库、3 个行情观察库、2 个因子库、11 个历史库、3 个港股矩阵、退出实验与观察库和 15 个策略研究及前瞻库。新闻政策库按可选快照单列。备份、归档副本、模型副本与复现实验不重复计数。JSON、Parquet、CSV 和原始下载另计。检查器只对指定发布物做内容校验，不承诺校验全部外部文件。
 
 ## 恢复和同步顺序
 

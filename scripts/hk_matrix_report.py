@@ -26,6 +26,14 @@ def snapshot(db):
                     hkex=rows("SELECT * FROM hkex_summary"),
                     coverage=rows("SELECT * FROM hkex_coverage WHERE symbol='ALL'")[0],
                     wheel=rows("SELECT * FROM wheel_summary"))
+        calls = db.with_name(db.stem + "-call-flex10.sqlite3")
+        if calls.is_file():
+            from scripts.hk_call_study import METADATA, verify
+            if (meta[0]["cutoff"], meta[0]["lock_sha"]) != (METADATA[2], METADATA[4]):
+                raise ValueError("call study and HK release differ")
+            with closing(sqlite3.connect(calls.resolve().as_uri() + "?mode=ro", uri=True)) as extra:
+                extra.execute("BEGIN")
+                info["calls"] = verify(extra)
         if con.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='pricing_decision'").fetchone():
             info["pricing"] = rows("SELECT * FROM pricing_decision")
             info["pricing_stats"] = rows(
@@ -152,10 +160,23 @@ th button{background:none;border:0;padding:0;border-radius:0;font-weight:inherit
 </div><p class="tight">同频等权使用相同股票池和调仓周期，匹配等权还采用相同仓位规则。训练段包含样本内拟合，复核全表仅作诊断，不用于再次选型。</p>
 </section>
 <section id="warrants" hidden>
+<div id="callStudy" class="card" hidden>
+<div class="bar"><h2>认购证 · 10 个交易日内灵活退出</h2><label>退出检验单边成本 <select id="callFee"><option value="150">1.5%</option><option value="300">3.0%</option><option value="50">0.5% · 仅港交所</option></select></label></div>
+<p>每日收盘判断，触发后下一交易日卖出。较买价跌 15% 止损。收盘峰值曾涨 25% 后，从峰值回落 10% 触发移动止盈。未触发时最晚在 T+10 尝试退出，T 为买入日。停牌或无成交可能延迟卖出。仅探索，未增加杠杆。</p>
+<div id="aaStudy">
+<div class="bar"><h3>轮证 AA 主模拟回放 · 次日开盘执行</h3><label>AA 区间 <select id="aaPeriod"><option value="full">2026-06-01 至 12-17</option><option value="validation">2026-11-02 至 12-17</option></select></label></div>
+<p id="aaNote"></p><div class="scroll" id="aaTable"></div>
+<small>原 24 股，100 万港元，最多两仓。各组独立从空仓开始，退出节奏会改变可用仓位。期末持仓估值预扣退出费。组合包含沿用三日规则的认沽，回撤按日收盘计算。存续合约样本存在偏差。</small>
+</div>
+<h3>港交所月包 · 同一批认购信号，次日收盘执行</h3>
+<p>截至 2026-12-11。三种规则统一留足 10 日及 3 日延迟窗口。以下为可重叠的单笔净收益均值，提前指原计划在 T+10 之前退出，平均持有日只计成功卖出的样本。</p>
+<div class="scroll" id="callTable"></div>
+<small>收盘价无法证明可成交。无成交顺延最多 3 日，仍无法退出按零回收压力计。下方固定期限对照另按各自到期窗口取样。</small>
+</div>
 <h2>正股排名能否迁移到轮证</h2>
 <p>前 K 名配认购，后 K 名配认沽。两组样本分开检验，每笔信号等权且可能重叠，不能把单笔均值当作账户收益。正股列为相同实际持有窗口的方向毛收益，缺价时只统计可配对样本。</p>
 <div class="filters">
-<label>持有期 <select id="hold"><option value="1">1 日</option><option value="3" selected>3 日</option><option value="5">5 日</option></select></label>
+<label>固定持有期对照 <select id="hold"><option value="1">1 日</option><option value="3" selected>3 日</option><option value="5">5 日</option></select></label>
 <label>单边成本 <select id="fee"><option value="50">0.5%</option><option value="150" selected>1.5%</option><option value="300">3.0%</option></select></label>
 <label>方向 <select id="side"><option value="0">全部</option><option value="1">认购</option><option value="-1">认沽</option></select></label></div>
 <div class="card"><h3>港交所历史月包 · 次日收盘</h3><p id="hkNote"></p><div id="hk" class="scroll"></div></div>
@@ -262,6 +283,29 @@ for(const k of filters)$(k).oninput=()=>{page=0;if(k==='split')order=-1;matrix()
 $('prev').onclick=()=>{page--;matrix()}
 $('next').onclick=()=>{page++;matrix()}
 matrix()
+if(D.calls){
+ $('callStudy').hidden=false
+ const names={call_flex10:'10 日内灵活退出',fixed3:'固定 3 日',call_fixed10:'固定 10 日'}
+ const money=n=>Number(n).toLocaleString('zh-HK',{maximumFractionDigits:2,minimumFractionDigits:2})
+ function compareCalls(){
+  const bps=+$('callFee').value
+  const rows=D.calls.aa.filter(x=>x.period===$('aaPeriod').value&&Math.round(x.cost*10000)===bps)
+  $('aaStudy').hidden=!rows.length
+  if(rows.length){
+   const flex=rows.find(x=>x.policy==='call_flex10')
+   const durations=flex.call_days.split('|').map(x=>x.split('x').join(' 日 × ')+' 笔').join('，')
+   $('aaNote').textContent='灵活组认购实际持有 '+durations+'。止损 '+flex.stop+' 笔，移动止盈 '+flex.trail+' 笔，持至上限 '+flex.limit+' 笔。'
+   $('aaTable').innerHTML=table(['退出规则','认购已平 / 未平','认购平均持有日','认购盈亏 HKD','组合盈亏 HKD','组合最大回撤'],rows.map(x=>[names[x.policy],x.call_closed+' / '+x.call_open,x.call_mean_days.toFixed(1),money(x.call_pnl),money(x.pnl),pct(x.dd)]))
+  }
+  const events=D.calls.hkex.filter(x=>x.cost_bps===bps)
+  $('callTable').innerHTML=table(['模型','入场数','10 日内灵活','固定 3 日','固定 10 日','灵活组提前','平均持有日','零回收'],events.filter(x=>x.policy==='flex10').map(x=>{
+   const control=k=>color(events.find(r=>r.model===x.model&&r.policy===k).mean_net)
+   return [family[byId.get(x.model)],x.n,color(x.mean_net),control('fixed3'),control('fixed10'),pct(x.early/x.n),x.mean_exit_offset.toFixed(1),x.zero_recovery]
+  }))
+ }
+ $('callFee').onchange=$('aaPeriod').onchange=compareCalls
+ compareCalls()
+}
 const cov=D.coverage
 $('hkNote').textContent='2026 年起，覆盖 '+cov.contracts.toLocaleString()+' 只合约，含 '+cov.delisted.toLocaleString()+' 只后来退市合约。退出最多顺延 3 日，仍无法退出按零回收。部分收盘价在当日高低价范围外。'
 function transfer(){

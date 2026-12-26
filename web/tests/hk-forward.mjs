@@ -133,6 +133,18 @@ try {
     await report.getByRole("button", { name: "正股矩阵" }).click();
     await report.getByLabel("调仓周期").selectOption("20");
     await report.getByRole("button", { name: "轮证检验" }).click();
+    // Earlier publications do not need the separate call study.
+    if (await report.locator("#callStudy").isVisible()) {
+      assert.equal(await report.locator("#aaTable tbody tr").count(), 3);
+      assert.equal(await report.locator("#callTable tbody tr").count(), 4);
+      assert.match(await report.locator("#aaNote").innerText(), /持至上限 1 笔/);
+      await report.locator("#aaPeriod").selectOption("validation");
+      assert.match(await report.locator("#aaNote").innerText(), /止损 5 笔/);
+      await report.locator("#callFee").selectOption("50");
+      assert(await report.locator("#aaStudy").isHidden());
+      await report.locator("#callFee").selectOption("300");
+      assert(await report.locator("#aaStudy").isVisible());
+    }
     await report.locator("#side").selectOption("-1");
     await report.close();
   }
