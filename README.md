@@ -41,7 +41,7 @@ QUANTIT_RUNNER=0 QUANTIT_CLOSELOOP=0 QUANTIT_OBSERVATORY=0 QUANTIT_WATCHLIST=0 Q
 | 组合监控 | [总览](http://127.0.0.1:8000/overview) · [自动与提醒](http://127.0.0.1:8000/runtime) · [资产组合](http://127.0.0.1:8000/portfolio) · [逐日回放](http://127.0.0.1:8000/history) · [数据覆盖](http://127.0.0.1:8000/coverage) |
 | 市场观察 | [观察股单](http://127.0.0.1:8000/watchlist) · [指数](http://127.0.0.1:8000/indices) · [宏观与新闻](http://127.0.0.1:8000/observatory) |
 | 模拟交易 | [交易台](http://127.0.0.1:8000/desk)（含新闻与政策） · [策略模拟](http://127.0.0.1:8000/strategy-paper) · [港股正股与轮证](http://127.0.0.1:8000/hk-auto) · [美股多空](http://127.0.0.1:8000/us-auto) |
-| 策略研究 | [因子](http://127.0.0.1:8000/factor-lab) · [美股](http://127.0.0.1:8000/equity-lab) · [仓位](http://127.0.0.1:8000/equity-risk) · [系统风险](http://127.0.0.1:8000/system-risk) · [期货](http://127.0.0.1:8000/futures) · [第三轮](http://127.0.0.1:8000/round3) · [策略库](http://127.0.0.1:8000/library) · [模型闭环](http://127.0.0.1:8000/research) · [趋势比较](http://127.0.0.1:8000/compare) |
+| 策略研究 | [因子](http://127.0.0.1:8000/factor-lab) · [美股](http://127.0.0.1:8000/equity-lab) · [仓位](http://127.0.0.1:8000/equity-risk) · [系统风险](http://127.0.0.1:8000/system-risk) · [期货](http://127.0.0.1:8000/futures) · [第三轮](http://127.0.0.1:8000/round3) · [策略库](http://127.0.0.1:8000/library) · [模型闭环](http://127.0.0.1:8000/research) · [趋势比较](http://127.0.0.1:8000/compare) · [特殊情形](http://127.0.0.1:8000/special-situations) |
 
 读图时先看账户和时间。交易台按延迟行情模拟撮合，逐日回放按上一收盘信号和下一开盘重建，策略模拟将开户后的前瞻账和历史复核分开展示。不同币种、起点和成交口径的净值不能直接相加。
 
@@ -49,7 +49,7 @@ QUANTIT_RUNNER=0 QUANTIT_CLOSELOOP=0 QUANTIT_OBSERVATORY=0 QUANTIT_WATCHLIST=0 Q
 
 | 位置 | 负责内容 |
 |---|---|
-| [quantit/data](quantit/data/) · [markets](quantit/markets/) · [observatory](quantit/observatory/) · [news_policy](quantit/news_policy/) | 价格与公司行动、市场规则、宏观与新闻缓存、新闻政策库 |
+| [quantit/data](quantit/data/) · [markets](quantit/markets/) · [observatory](quantit/observatory/) · [news_policy](quantit/news_policy/) · [special_situations](quantit/special_situations/) | 价格与公司行动、市场规则、宏观与新闻缓存、新闻政策库、特殊情形雷达 |
 | [features](quantit/features/) · [strategy](quantit/strategy/) · [policy](quantit/policy/) | 特征、策略规则、政策日历 |
 | [engine](quantit/engine/) · [analysis](quantit/analysis/) · [research](quantit/research/) | 回测撮合、绩效、滚动训练和研究发布 |
 | [paper](quantit/paper/) · [api](quantit/api/) · [web/src](web/src/) | 账户和历史、FastAPI、React 页面 |
@@ -57,4 +57,4 @@ QUANTIT_RUNNER=0 QUANTIT_CLOSELOOP=0 QUANTIT_OBSERVATORY=0 QUANTIT_WATCHLIST=0 Q
 | [tests](tests/) · [web/tests](web/tests/) | 离线回归、浏览器验收 |
 | [research](research/) · [reports](reports/README.md) · [knowledge_base](knowledge_base/README.md) | 研究证据与部分独立策略代码、历史报告、理论资料 |
 
-[Python 3.11 约束](constraints-py311.txt)记录这次验收的关键版本，不包含全部传递依赖。可选依赖 `.[dev]` 含 Jupyter 和覆盖率工具，`.[ml]` 用于 LightGBM、Torch 等模型，`.[closeloop]` 用于 Qlib 等扩展，`.[research-tools]` 提供 D-Tale 与 Memray。因子研究室的「矩阵透视」和港股前瞻页用 Perspective 查看研究表。`quantit dtale`、`quantit memray` 与 `quantit greeks` 只做本地检查，不改账户或晋级参数。可选 API 密钥只在本机配置，见 [.env.example](.env.example)。MIT。
+[Python 3.11 约束](constraints-py311.txt)记录这次验收的关键版本，不包含全部传递依赖。可选依赖 `.[dev]` 含 Jupyter 和覆盖率工具，`.[ml]` 用于 LightGBM、Torch 等模型，`.[closeloop]` 用于 Qlib 等扩展，`.[research-tools]` 提供 D-Tale、Memray 与可选 `edgartools`，`.[special-situations]` 单独安装 SEC 扫描库。特殊情形雷达只读观察零股要约、并购交割和被迫抛售，不进入策略参数。因子研究室的「矩阵透视」和港股前瞻页用 Perspective 查看研究表。`quantit dtale`、`quantit memray` 与 `quantit greeks` 只做本地检查，不改账户或晋级参数。可选 API 密钥只在本机配置，见 [.env.example](.env.example)。MIT。

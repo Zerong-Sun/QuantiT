@@ -16,12 +16,14 @@ from quantit.api.factor_lab import factor_lab
 from quantit.api.history import attach_history_routes
 from quantit.api.hk_matrix import attach_hk_matrix_routes
 from quantit.api.news_policy import attach_news_policy_routes
+from quantit.api.special_situations import attach_special_situations_routes
 from quantit.api.runtime_status import attach_runtime_routes
 from quantit.api.observatory import attach_observatory_routes
 from quantit.api.trendlines import attach_trendline_routes
 from quantit.api.instrument_profile import attach_instrument_profile_routes
 from quantit.api.watchlist_signals import attach_watchlist_signal_routes
 from quantit.news_policy.service import NewsPolicyWorker
+from quantit.special_situations.service import SpecialSituationsWorker
 from quantit.observatory.service import ObservatoryWorker
 from quantit.api.schemas import (
     AccountOut,
@@ -116,6 +118,10 @@ def create_app(
         closeloop_worker = make_worker() if owned else LoopWorker(force_fixture=True)
     observatory = ObservatoryWorker()
     news_policy = NewsPolicyWorker()
+    try:
+        special_situations = SpecialSituationsWorker()
+    except Exception:
+        special_situations = None
 
     @asynccontextmanager
     async def lifespan(_app: FastAPI):
@@ -155,6 +161,7 @@ def create_app(
     attach_hk_matrix_routes(app)
     attach_observatory_routes(app, observatory)
     attach_news_policy_routes(app, news_policy)
+    attach_special_situations_routes(app, special_situations)
     attach_runtime_routes(app, runner)
     display = registry
     store = None

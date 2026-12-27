@@ -26,6 +26,7 @@
 | 因子与影子账户 | `research/factor_lab/` 下的 `results/`、`shadow_decisions.sqlite3`、`validation/focus.sqlite3` | 因子目录、月度目标和结算分开维护。数据库与导出必须用同一模型和月份 |
 | 宏观及事件 | `observatory/series/`、`observatory/raw/`、`observatory/news.json` | API 后台约 6 小时查宏观，15 分钟查新闻。FRED CSV 返回 403 时校验同源公开表，失败保留旧值。首次发布日期和修订后的所属期需要区分 |
 | 新闻与政策 | `news/news_policy.sqlite3` | 交易台「新闻与政策」读取本地库。公开 RSS / 金管局接口写入 feed 条目，也可手工补记。路径可用 `QUANTIT_NEWS_POLICY_DB` 重定向。来源失败保留旧条目，不补造新闻。`QUANTIT_NEWS_POLICY=0` 关闭后台刷新 |
+| 特殊情形 | `special_situations/special_situations.sqlite3` | 工作台「特殊情形」只读本地扫描库。SEC 原文写入机会与六问审计。路径可用 `QUANTIT_SPECIAL_SITUATIONS_DB` 重定向。联网扫描需要 `SEC_EDGAR_USER_AGENT`。未安装 `edgartools` 或离线时降级，不补造机会 |
 | 本地原始研究 | `strategy-lab/` 下的 `equity.sqlite3`、`futures.sqlite3`、`macro.sqlite3`、`vx-early.sqlite3` | 个股面板、真实 VX 合约、滞后宏观、早期压力样本。原档和下载摘要随版本保存 |
 | 研究发布 | `strategy-lab/` 下的 `*-study.sqlite3`、`equity-v2.sqlite3`、`*-v2.json`、`round3/` 至 `round5/` | 三代另有股票和期货训练库。三至五代有 5 份 review.sqlite3，含四代 proxy 和 recovery。API 校验 artifacts 摘要后只读返回 |
 | 研究前瞻 | `strategy-lab/strategy-paper.sqlite3`、`strategy-paper.json`、`forward/` | events 保存开户、信号、成交与估值，studies 固定研究版本。检查 JSON 中版本、持仓、待执行和现金是否与最新事件相同 |
@@ -106,4 +107,4 @@ H="$HOME/.quantit/history/2026-07-01"
 | 美股收盘前 | 周二至周六 00:45、01:45、03:45、04:45 |
 | 特殊与重大事件汇报 | 每日 12:00，含周末与节假日（cron `0 12 * * *`） |
 
-CLI 的 `quantit news --symbol AAPL` 依赖 Finnhub 密钥。`quantit news-policy refresh` 从公开订阅源更新 `news/news_policy.sqlite3`，`quantit news-policy list` 只读本地库。`quantit brief` 写入 `research/briefs/`，可选 `--llm` 仅生成 `research/policy_proposals/` 提案。需要的本机变量见 [.env.example](../.env.example)，新闻不会自动修改 [主题日历](../quantit/policy/data/hstech_regimes.yaml)。
+CLI 的 `quantit news --symbol AAPL` 依赖 Finnhub 密钥。`quantit news-policy refresh` 从公开订阅源更新 `news/news_policy.sqlite3`，`quantit news-policy list` 只读本地库。`quantit special-situations scan` 扫描近期 SEC 文件并写入独立库，`list` 与 `daily-digest` 只读本地记录。`quantit brief` 写入 `research/briefs/`，可选 `--llm` 仅生成 `research/policy_proposals/` 提案。需要的本机变量见 [.env.example](../.env.example)，新闻不会自动修改 [主题日历](../quantit/policy/data/hstech_regimes.yaml)。
