@@ -1,5 +1,7 @@
-import { useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import "./FactorLab.css";
+
+const PerspectiveBoard = lazy(() => import("./PerspectiveBoard").then(mod => ({ default: mod.PerspectiveBoard })));
 
 type Reading = { date: string; value: number };
 type Market = {
@@ -626,7 +628,22 @@ function ComparePanel({items, venue, section}:{items:Item[]; venue:string; secti
 
 export function FactorLab() {
   const [data,setData] = useState<Research>();
-  const [section,setSection] = useState<Section | "focus">("strategies");
+  const [section,setSection] = useState<Section | "focus" | "matrix">("strategies");
+  const matrixRows = useMemo(() => {
+    if (!data) return [];
+    const factors = data.factors.flatMap(factor => factor.markets.map(market => ({
+      kind: "factor", id: factor.id, name: factor.name, group: factor.group, venue: market.venue,
+      ic: market.ic, n: market.n, asof: market.asof, selected: Boolean(market.selected),
+      trainIc: market.trainIc ?? null, pAdjusted: market.pAdjusted ?? null,
+    })));
+    const strategies = data.strategies.flatMap(strategy => strategy.series.map(row => ({
+      kind: "strategy", id: strategy.id, name: strategy.name, group: "strategy", venue: strategy.venue,
+      date: row.date, net: row.net, base: row.base, stress: row.stress, ic: null, n: null, asof: row.date,
+      selected: false, trainIc: null, pAdjusted: null,
+    })));
+    return [...factors, ...strategies];
+  }, [data]);
+  const matrixConfig = useMemo(() => ({plugin:"Datagrid", group_by:["kind","venue"], settings:true}), []);
   const [revision,retry] = useState(0);
   const [error,setError] = useState("");
   useEffect(()=>{
@@ -651,10 +668,16 @@ export function FactorLab() {
             {sections[k]} <span>{data[k].length}</span></button>)}
           <button aria-pressed={section==="focus"} onClick={()=>setSection("focus")}>
             重点跟踪 <span>{data.focus?.items?.length ?? 0}</span></button>
+          <button aria-pressed={section==="matrix"} onClick={()=>setSection("matrix")}>
+            矩阵透视 <span>{matrixRows.length}</span></button>
         </div></div>
         {!!data.notes?.length && <details className="fl-notes"><summary>数据范围与研究限制</summary>
           <ul>{data.notes.map((n,i)=><li key={i}>{n}</li>)}</ul></details>}
-        {section==="focus" ? <FocusPanel snapshot={data.focus}/> : <Catalog key={section} data={data} section={section}/>}
+        {section==="focus" ? <FocusPanel snapshot={data.focus}/> :
+          section==="matrix" ? <Suspense fallback={<p role="status">正在加载透视组件…</p>}>
+            <PerspectiveBoard rows={matrixRows} title="因子与策略矩阵" config={matrixConfig} />
+          </Suspense> :
+          <Catalog key={section} data={data} section={section}/>}
       </>}
   </main>;
 }

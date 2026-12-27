@@ -57,4 +57,4 @@ QUANTIT_RUNNER=0 QUANTIT_CLOSELOOP=0 QUANTIT_OBSERVATORY=0 QUANTIT_WATCHLIST=0 Q
 | [tests](tests/) · [web/tests](web/tests/) | 离线回归、浏览器验收 |
 | [research](research/) · [reports](reports/README.md) · [knowledge_base](knowledge_base/README.md) | 研究证据与部分独立策略代码、历史报告、理论资料 |
 
-[Python 3.11 约束](constraints-py311.txt)记录这次验收的关键版本，不包含全部传递依赖。可选依赖 `.[dev]` 含 Jupyter 和覆盖率工具，`.[ml]` 用于 LightGBM、Torch 等模型，`.[closeloop]` 用于 Qlib 等扩展。可选 API 密钥只在本机配置，见 [.env.example](.env.example)。MIT。
+[Python 3.11 约束](constraints-py311.txt)记录这次验收的关键版本，不包含全部传递依赖。可选依赖 `.[dev]` 含 Jupyter 和覆盖率工具，`.[ml]` 用于 LightGBM、Torch 等模型，`.[closeloop]` 用于 Qlib 等扩展，`.[research-tools]` 提供 D-Tale 与 Memray。因子研究室的「矩阵透视」和港股前瞻页用 Perspective 查看研究表。`quantit dtale`、`quantit memray` 与 `quantit greeks` 只做本地检查，不改账户或晋级参数。可选 API 密钥只在本机配置，见 [.env.example](.env.example)。MIT。

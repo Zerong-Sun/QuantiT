@@ -1,6 +1,9 @@
-import { useState } from "react";
+import { lazy, Suspense, useMemo, useState } from "react";
+
 import { isDay, usePaperReport } from "./usePaperReport";
 import "./hkForward.css";
+
+const PerspectiveBoard = lazy(() => import("./PerspectiveBoard").then(mod => ({ default: mod.PerspectiveBoard })));
 
 const statuses = {
   pending: "待结算",
@@ -214,6 +217,12 @@ export function HkForward() {
   const [selected, select] = useState<Track["id"]>("ic");
   const track = data?.tracks.find(t => t.id === selected) ?? data?.tracks[0];
   const warning = data && checkWarning(data);
+  const cohortRows = useMemo(() => (data?.tracks ?? []).flatMap(item => item.recent.map(sample => ({
+    track: item.id, name: item.name, day: sample.day, entry: sample.entry, due: sample.due,
+    exit: sample.exit, symbols: sample.symbols.join("、"), contract: sample.contract,
+    status: sample.status, net: sample.net, benchmark: sample.benchmark,
+  }))), [data]);
+  const cohortConfig = useMemo(() => ({ plugin: "Datagrid", group_by: ["track", "status"], settings: true }), []);
   return (
     <div className="hf" role="region" aria-label="港股前瞻研究">
       <section>
@@ -253,6 +262,13 @@ export function HkForward() {
             </div>
             <Recent track={track} />
           </section>
+          <Suspense fallback={<p role="status">正在加载透视组件…</p>}>
+            <PerspectiveBoard
+              rows={cohortRows}
+              title="前瞻队列透视"
+              config={cohortConfig}
+            />
+          </Suspense>
         </>
       )}
     </div>

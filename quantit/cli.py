@@ -215,6 +215,72 @@ def _cmd_news_policy(args: argparse.Namespace) -> None:
         print()
 
 
+def _cmd_dtale(args: argparse.Namespace) -> None:
+    from quantit.tools.dtale_launch import launch
+
+    session = launch(
+        args.path,
+        table=args.table,
+        host=args.host,
+        port=args.port,
+        limit=args.limit,
+        open_browser=args.open_browser,
+    )
+    url = getattr(session, "_main_url", None) or f"http://{args.host}:{args.port}"
+    print(f"D-Tale explorer: {url}")
+    if args.open_browser:
+        print("Press Ctrl+C to stop.")
+        try:
+            import time
+            while True:
+                time.sleep(1)
+        except KeyboardInterrupt:
+            print("\nStopped.")
+
+
+def _cmd_memray(args: argparse.Namespace) -> None:
+    from quantit.tools.memray_profile import profile
+
+    paths = profile(args.command, args.output_dir)
+    print(f"Memray capture: {paths['capture']}")
+    print(f"Summary: {paths['summary']}")
+    print(f"Flamegraph: {paths['flamegraph']}")
+
+
+def _cmd_greeks(args: argparse.Namespace) -> None:
+    from quantit.research.derivatives import black_scholes, implied_volatility, warrant_analytics
+
+    if args.price is not None:
+        result = warrant_analytics(
+            spot=args.spot,
+            strike=args.strike,
+            dte=args.dte,
+            warrant_price=args.price,
+            conversion_ratio=args.ratio,
+            rate=args.rate,
+            dividend=args.dividend,
+            side=args.side,
+            vol=args.vol,
+        )
+    else:
+        vol = args.vol if args.vol is not None else 0.2
+        greeks = black_scholes(args.spot, args.strike, args.dte, vol, args.rate, args.dividend, args.side)
+        solved = implied_volatility(greeks.price, args.spot, args.strike, args.dte, args.rate, args.dividend, args.side)
+        result = greeks
+        print(
+            f"price={greeks.price:.6f} delta={greeks.delta:.6f} gamma={greeks.gamma:.6f} "
+            f"theta={greeks.theta:.6f} vega={greeks.vega:.6f} iv_roundtrip={solved:.6f}"
+        )
+        return
+    payload = result.as_dict()
+    print(
+        " ".join(
+            f"{key}={payload[key]:.6f}" if isinstance(payload[key], float) else f"{key}={payload[key]}"
+            for key in ("price", "delta", "gamma", "theta", "vega", "iv", "effective_gearing", "premium_pct")
+        )
+    )
+
+
 def _cmd_serve(args: argparse.Namespace) -> None:
     try:
         import uvicorn
@@ -315,6 +381,29 @@ def main() -> None:
     news_policy_list.add_argument("--q", default="")
     news_policy_list.add_argument("--limit", type=int, default=20)
 
+    dtale = sub.add_parser("dtale", help="Open a local D-Tale explorer on Parquet, CSV, or SQLite")
+    dtale.add_argument("path", help="Parquet, CSV, or SQLite file")
+    dtale.add_argument("--table", default="", help="SQLite table name")
+    dtale.add_argument("--host", default="127.0.0.1")
+    dtale.add_argument("--port", type=int, default=40000)
+    dtale.add_argument("--limit", type=int, default=0, help="Optional row cap; 0 keeps every row")
+    dtale.add_argument("--no-open", dest="open_browser", action="store_false", default=True)
+
+    memray = sub.add_parser("memray", help="Profile a quantit command with Memray")
+    memray.add_argument("--output-dir", required=True, help="Directory for capture, summary, and flamegraph")
+    memray.add_argument("command", nargs=argparse.REMAINDER, help="quantit arguments after --")
+
+    greeks = sub.add_parser("greeks", help="Black-Scholes IV and Greeks for options or HK warrants")
+    greeks.add_argument("--spot", type=float, required=True)
+    greeks.add_argument("--strike", type=float, required=True)
+    greeks.add_argument("--dte", type=float, required=True)
+    greeks.add_argument("--vol", type=float, default=None)
+    greeks.add_argument("--price", type=float, default=None, help="Quoted option or warrant price")
+    greeks.add_argument("--ratio", type=float, default=1.0, help="HK warrant conversion ratio; 1 for US options")
+    greeks.add_argument("--rate", type=float, default=0.03)
+    greeks.add_argument("--dividend", type=float, default=0.0)
+    greeks.add_argument("--side", choices=("call", "put"), default="call")
+
     args = parser.parse_args()
 
     if args.command == "backtest":
@@ -332,6 +421,12 @@ def main() -> None:
             news_policy.print_help()
             raise SystemExit(2)
         _cmd_news_policy(args)
+    elif args.command == "dtale":
+        _cmd_dtale(args)
+    elif args.command == "memray":
+        _cmd_memray(args)
+    elif args.command == "greeks":
+        _cmd_greeks(args)
     else:
         parser.print_help()
 

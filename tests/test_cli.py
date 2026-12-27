@@ -30,6 +30,15 @@ def test_research_help(capsys: pytest.CaptureFixture[str], monkeypatch: pytest.M
     assert "cn_quality_book" in out
 
 
+def test_research_tools_help(capsys: pytest.CaptureFixture[str], monkeypatch: pytest.MonkeyPatch) -> None:
+    for command, needle in (("dtale", "--table"), ("memray", "--output-dir"), ("greeks", "--ratio")):
+        monkeypatch.setattr("sys.argv", ["quantit", command, "--help"])
+        with pytest.raises(SystemExit) as exc:
+            main()
+        assert exc.value.code == 0
+        assert needle in capsys.readouterr().out
+
+
 def test_brief_help(capsys: pytest.CaptureFixture[str], monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr("sys.argv", ["quantit", "brief", "--help"])
     with pytest.raises(SystemExit) as exc:

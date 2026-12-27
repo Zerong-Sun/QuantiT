@@ -18,6 +18,7 @@ import exchange_calendars as xc
 
 from quantit.research.hk_matrix import shadow
 from quantit.research.hk_matrix.shadow import HK, LOCK_SHA, encode, first_session
+from quantit.research.session_machine import registration_action
 
 CAL = xc.get_calendar("XHKG")
 LOG = logging.getLogger(__name__)
@@ -241,9 +242,10 @@ def advance(root, db, now, equity, puts, *, check_source=None):
                 for name in (shadow.TRACKS if i % 20 == 0 else ["put"]):
                     if (name, day) in known:
                         continue
-                    if stamp >= cutoff(day):
+                    action = registration_action(stamp, cutoff(day), day, through)
+                    if action == "gap":
                         db.execute("INSERT INTO gaps VALUES(?,?,?)", (name, day, stamp.isoformat()))
-                    elif day == through:
+                    elif action == "register":
                         needed.add(name)
         if needed:
             register_signals(root, db, through, needed, timestamp, equity, puts, errors, check_source)
