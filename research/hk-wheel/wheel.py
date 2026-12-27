@@ -5,7 +5,8 @@ import json
 from math import isfinite
 import pandas as pd
 import requests
-from quantit.research.hk_matrix.call_exit import FLEX, FIXED, WINDOW, decide
+from quantit.research.hk_matrix.call_exit import FLEX, FIXED, WINDOW
+from quantit.research.session_machine import observe_flex_position
 from feeds import CACHE, SYMS, hourly, daily, roster, URL
 from signals import features, signals
 from study import liquid
@@ -68,7 +69,7 @@ def _observe(pos, day, final):
         return pos
     if policy == FLEX:
         close = None if pos["stale"] else pos["mark"]
-        pos["peak"], reason = decide(pos["buy"], pos.get("peak"), close, pos["age"])
+        pos["peak"], reason = observe_flex_position(pos, close, day)
     else:
         reason = "limit" if pos["age"] >= WINDOW else None
     if reason:

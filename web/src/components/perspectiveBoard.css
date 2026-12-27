@@ -1,0 +1,19 @@
+.psp-board {
+  margin: 18px 0 8px;
+  padding: 16px;
+  border: 1px solid var(--line, #d5e1db);
+  border-radius: 12px;
+  background: #fff;
+}
+.psp-board header h2 { margin: 0 0 6px; font-size: 18px; }
+.psp-board header p, .psp-empty { margin: 0 0 12px; color: #53685e; font-size: 13px; }
+.psp-board perspective-viewer {
+  display: block;
+  width: 100%;
+  height: min(62vh, 640px);
+  min-height: 360px;
+}
+@media (max-width: 680px) {
+  .psp-board { padding: 12px; }
+  .psp-board perspective-viewer { min-height: 280px; height: 52vh; }
+}

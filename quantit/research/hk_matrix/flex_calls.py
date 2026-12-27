@@ -9,6 +9,7 @@ import exchange_calendars as xc
 import pandas as pd
 
 from . import call_exit, hkex
+from quantit.research.session_machine import replay_call_exit
 
 PLAN = Path(__file__).resolve().parents[3] / "research/hk-wheel/CALL_FLEX10.md"
 PLAN_SHA = "ede265093777f02ec197a68417ad01d78a0db8d20bacc9e0434305fe81fb85f2"
@@ -80,20 +81,7 @@ def _quotes(folder, signals, digests, dates):
 
 def _exit(prices, policy):
     """prices[0] is T. Never inspect a future price to decide whether to sell."""
-    if policy == "flex10":
-        peak = prices[0]
-        for age in range(1, call_exit.WINDOW + 1):
-            peak, reason = call_exit.decide(prices[0], peak, prices[age - 1], age)
-            if reason:
-                due = age  # T + age, the session *after* the decision
-                break
-        else:
-            raise ValueError("no decision by T+9")
-    elif policy in ("fixed3", "fixed10"):
-        due = 3 if policy == "fixed3" else call_exit.WINDOW
-        reason = "limit"
-    else:
-        raise ValueError("unknown call policy")
+    reason, due, _machine = replay_call_exit(prices, policy)
     for offset in range(due, due + hkex.GRACE + 1):
         if prices[offset] is not None:
             return reason, due, offset, prices[offset]
