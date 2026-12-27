@@ -25,6 +25,8 @@ try {
   await open("/", ".strategy-card");
   assert.deepEqual(await page.locator(".pages button").allTextContents(),
     ["组合监控", "市场观察", "模拟交易", "策略研究"]);
+  await open("/runtime", ".runtime-board");
+  await page.getByRole("heading", {name:"自动运行与提醒"}).waitFor();
   await open("/coverage", "tbody tr");
   await open("/compare", "tbody tr");
   assert.equal(await page.locator("tbody tr").count(), 5);

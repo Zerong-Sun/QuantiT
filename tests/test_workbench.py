@@ -37,7 +37,7 @@ def test_universe_and_deep_links(setup):
     assert sorted({(m, s) for s, m in rows}) == [tuple(v) for v in client.app.state.scanner.universe]
     assert len(set(rows)) == 123
     mount_frontend(client.app)
-    for route in ["/", "/watchlist", "/desk", "/indices", "/history", "/portfolio", "/research", "/observatory", "/library", "/coverage", "/compare"]:
+    for route in ["/", "/runtime", "/watchlist", "/desk", "/indices", "/history", "/portfolio", "/research", "/observatory", "/library", "/coverage", "/compare"]:
         assert client.get(route).status_code == 200
 
 
