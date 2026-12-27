@@ -1,0 +1,26 @@
+.special-situations-page { display: grid; gap: 18px; }
+.special-readonly { margin: 0; padding: 10px 12px; background: #f6f8f7; border-radius: 8px; color: var(--ink-muted); }
+.special-banner { padding: 18px 20px; border: 1px solid var(--line-light); border-radius: 12px; background: #fff; }
+.special-banner.has-pick { border-color: #1f6a4a; }
+.special-banner.empty { background: #faf7f1; }
+.special-banner h2 { margin: 4px 0 8px; }
+.special-toolbar { display: flex; flex-wrap: wrap; gap: 14px; align-items: end; }
+.special-toolbar label { display: grid; gap: 6px; color: var(--ink-muted); font-size: 11px; }
+.special-list { display: grid; gap: 10px; }
+.special-list article { border: 1px solid var(--line-light); border-radius: 10px; background: #fff; }
+.special-list article.daily { border-color: #1f6a4a; }
+.special-card-toggle { width: 100%; text-align: left; background: transparent; border: 0; padding: 14px 16px; display: grid; gap: 6px; cursor: pointer; }
+.special-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+.special-badge { background: #f0f4f1; color: var(--ink-muted); padding: 2px 7px; border-radius: 4px; font-size: 10px; }
+.special-badge.category-odd_lot { background: #eaf3ee; color: #1f6a4a; }
+.special-badge.category-merger_arb { background: #eef4fb; color: #2b5f8a; }
+.special-badge.category-forced_selling { background: #f7f1e6; color: #8a6230; }
+.special-badge.pick { background: #1f6a4a; color: #fff; }
+.special-metrics { color: var(--ink-muted); font-size: 12px; }
+.special-detail { padding: 0 16px 16px; }
+.special-detail dl { display: grid; gap: 10px; margin: 12px 0 0; }
+.special-detail dt { font-weight: 600; }
+.special-detail dd { margin: 4px 0 0; color: var(--ink-muted); }
+@media (max-width: 760px) {
+  .special-toolbar { flex-direction: column; align-items: stretch; }
+}

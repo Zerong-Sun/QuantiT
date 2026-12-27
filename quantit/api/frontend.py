@@ -18,7 +18,7 @@ PAGES = (
     "watchlist", "indices", "observatory",
     "desk", "strategy-paper", "hk-auto", "us-auto",
     "factor-lab", "equity-lab", "equity-risk", "system-risk",
-    "futures", "round3", "library", "research", "compare",
+    "futures", "round3", "library", "research", "compare", "special-situations",
 )
 
 _FALLBACK = """<!doctype html>

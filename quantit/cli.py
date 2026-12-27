@@ -215,6 +215,64 @@ def _cmd_news_policy(args: argparse.Namespace) -> None:
         print()
 
 
+def _cmd_special_situations(args: argparse.Namespace) -> None:
+    from quantit.special_situations.audit import EMPTY_DAY_NOTE, READ_ONLY_NOTE
+    from quantit.special_situations.service import refresh_special_situations
+    from quantit.special_situations.store import SpecialSituationsStore
+
+    store = SpecialSituationsStore()
+    command = args.special_situations_command
+    if command == "scan":
+        result = refresh_special_situations(store, scan_date=args.date or None)
+        print(
+            f"scan_date={result['scan_date']} status={result['status']} "
+            f"filings={result['filing_count']} opportunities={result['opportunity_count']} "
+            f"at {result['updated_at']}"
+        )
+        if result.get("daily_pick"):
+            pick = result["daily_pick"]
+            print(f"daily_pick={pick['ticker']} {pick['category']} {pick['source_url']}")
+        else:
+            print(result.get("empty_reason") or EMPTY_DAY_NOTE)
+        for error in result.get("errors") or []:
+            print(f"  error: {error}")
+        if result.get("notes"):
+            print(result["notes"])
+        print(READ_ONLY_NOTE)
+        return
+    digest = store.daily_digest(args.date or None)
+    if command == "daily-digest":
+        print(f"scan_date={digest.get('scan_date') or '—'}")
+        pick = digest.get("daily_pick")
+        if pick:
+            print(f"{pick['ticker']} {pick['company']} | {pick['category']} | {pick['status']}")
+            print(f"  {pick['source_url']}")
+            print(f"  {pick.get('net_spread_note') or ''}")
+            for key, value in (pick.get("audit") or {}).items():
+                print(f"  {key}: {value}")
+        else:
+            print(digest.get("empty_reason") or EMPTY_DAY_NOTE)
+        print(READ_ONLY_NOTE)
+        return
+    rows = store.query(
+        scan_date=args.date or digest.get("scan_date"),
+        category=args.category,
+        status=args.status,
+        limit=args.limit,
+    )
+    if not rows:
+        print(digest.get("empty_reason") or "No special-situation records in the local archive.")
+        return
+    for row in rows:
+        mark = " *" if row.get("is_daily_pick") else ""
+        print(
+            f"[{row['scan_date']}] {row['category']} {row['status']}{mark} "
+            f"{row['ticker']} {row['company']} | {row['filing_type']}"
+        )
+        print(f"    {row['source_url']}")
+        print()
+
+
 def _cmd_dtale(args: argparse.Namespace) -> None:
     from quantit.tools.dtale_launch import launch
 
@@ -381,6 +439,21 @@ def main() -> None:
     news_policy_list.add_argument("--q", default="")
     news_policy_list.add_argument("--limit", type=int, default=20)
 
+    special = sub.add_parser(
+        "special-situations",
+        help="Read-only special situations radar: scan SEC filings, list records, print the daily digest",
+    )
+    special_sub = special.add_subparsers(dest="special_situations_command")
+    special_scan = special_sub.add_parser("scan", help="Scan recent EDGAR filings into the local SQLite archive")
+    special_scan.add_argument("--date", default="", help="Scan date YYYY-MM-DD; default is today")
+    special_list = special_sub.add_parser("list", help="List archived special-situation records")
+    special_list.add_argument("--date", default="", help="Scan date YYYY-MM-DD")
+    special_list.add_argument("--category", choices=("odd_lot", "merger_arb", "forced_selling"))
+    special_list.add_argument("--status", choices=("candidate", "watching", "expired", "rejected"))
+    special_list.add_argument("--limit", type=int, default=20)
+    special_digest = special_sub.add_parser("daily-digest", help="Print the daily top pick or the honest empty-day note")
+    special_digest.add_argument("--date", default="", help="Scan date YYYY-MM-DD")
+
     dtale = sub.add_parser("dtale", help="Open a local D-Tale explorer on Parquet, CSV, or SQLite")
     dtale.add_argument("path", help="Parquet, CSV, or SQLite file")
     dtale.add_argument("--table", default="", help="SQLite table name")
@@ -421,6 +494,11 @@ def main() -> None:
             news_policy.print_help()
             raise SystemExit(2)
         _cmd_news_policy(args)
+    elif args.command == "special-situations":
+        if args.special_situations_command not in {"scan", "list", "daily-digest"}:
+            special.print_help()
+            raise SystemExit(2)
+        _cmd_special_situations(args)
     elif args.command == "dtale":
         _cmd_dtale(args)
     elif args.command == "memray":

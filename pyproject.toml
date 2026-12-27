@@ -37,6 +37,10 @@ research-tools = [
     "dtale>=3.14",
     "memray>=1.12",
     "scipy>=1.10",
+    "edgartools>=2.0",
+]
+special-situations = [
+    "edgartools>=2.0",
 ]
 ml = [
     "scikit-learn>=1.3",
