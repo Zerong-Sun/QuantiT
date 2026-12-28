@@ -259,6 +259,23 @@ def special_situations(root):
                 daily_pick=pick[0] if pick else None)
 
 
+def cn_etf_flow(root):
+    path = root / "cn_etf_flow" / "cn_etf_flow.sqlite3"
+    if not path.is_file():
+        return dict(present=False, rows=0, latest=None, behavior=None)
+    with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True, timeout=8)) as db:
+        db.execute("BEGIN")
+        require(db.execute("PRAGMA quick_check").fetchall() == [("ok",)], "cn etf flow quick_check failed")
+        rows, latest = db.execute("SELECT count(*), max(trade_date) FROM days").fetchone()
+        behavior = None
+        if latest:
+            found = db.execute("SELECT behavior FROM days WHERE trade_date=?", (latest,)).fetchone()
+            behavior = found[0] if found else None
+        last_sync = db.execute("SELECT value FROM meta WHERE key='last_sync_at'").fetchone()
+    return dict(present=True, rows=rows, latest=latest, behavior=behavior,
+                last_sync=last_sync[0] if last_sync else None)
+
+
 def news_policy(root):
     path = root / "news" / "news_policy.sqlite3"
     if not path.is_file():
@@ -306,6 +323,7 @@ def audit(root):
     run("snapshots", "observatory", observatory)
     run("snapshots", "news_policy", news_policy)
     run("snapshots", "special_situations", special_situations)
+    run("snapshots", "cn_etf_flow", cn_etf_flow)
     for name in ("us-auto", "hk-auto"):
         run("snapshots", name, auto, name)
     return result

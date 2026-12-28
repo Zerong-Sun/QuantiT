@@ -42,6 +42,9 @@ research-tools = [
 special-situations = [
     "edgartools>=2.0",
 ]
+cn-etf-flow = [
+    "akshare>=1.14",
+]
 ml = [
     "scikit-learn>=1.3",
     "xgboost>=2.0",
