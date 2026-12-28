@@ -1,0 +1,30 @@
+.cn-etf-flow-page { display: grid; gap: 18px; }
+.cn-flow-readonly { margin: 0; padding: 10px 12px; background: #f6f8f7; border-radius: 8px; color: var(--ink-muted); }
+.cn-flow-banner { padding: 18px 20px; border: 1px solid var(--line-light); border-radius: 12px; background: #fff; display: grid; gap: 6px; }
+.cn-flow-banner h2 { margin: 4px 0; }
+.cn-flow-banner.empty { background: #faf7f1; }
+.cn-flow-banner.defense { border-color: #1f6a4a; }
+.cn-flow-banner.accumulation { border-color: #2b5f8a; }
+.cn-flow-banner.reduction { border-color: #b44e43; }
+.cn-flow-banner.rotation { border-color: #cda453; }
+.cn-flow-metrics { display: flex; flex-wrap: wrap; gap: 10px 18px; margin: 0; color: var(--ink-muted); }
+.cn-flow-metrics strong { color: var(--ink); font-variant-numeric: tabular-nums; }
+.cn-flow-toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.cn-flow-table-wrap { overflow-x: auto; border: 1px solid var(--line-light); border-radius: 10px; background: #fff; }
+.cn-flow-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.cn-flow-table th, .cn-flow-table td { padding: 8px 12px; border-bottom: 1px solid var(--line-light); text-align: left; white-space: nowrap; }
+.cn-flow-table th { color: var(--ink-muted); font-weight: 600; font-size: 11px; }
+.cn-flow-table td.num, .cn-flow-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.cn-flow-table tr:last-child td { border-bottom: 0; }
+.cn-flow-up { color: #1f6a4a; }
+.cn-flow-down { color: #b44e43; }
+.cn-flow-flag { display: inline-block; min-width: 3em; padding: 1px 6px; border-radius: 4px; background: #f0f4f1; color: var(--ink-muted); font-size: 11px; }
+.cn-flow-flag.buy { background: #eaf3ee; color: #1f6a4a; }
+.cn-flow-flag.sell { background: #f8ecea; color: #b44e43; }
+.cn-flow-events { display: grid; gap: 8px; }
+.cn-flow-events article { display: grid; grid-template-columns: 7.5rem 1fr auto; gap: 8px 16px; align-items: baseline; padding: 12px 14px; border: 1px solid var(--line-light); border-radius: 10px; background: #fff; }
+.cn-flow-events time { color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+.cn-flow-source { margin: 0; color: var(--ink-muted); font-size: 12px; }
+@media (max-width: 760px) {
+  .cn-flow-events article { grid-template-columns: 1fr; }
+}

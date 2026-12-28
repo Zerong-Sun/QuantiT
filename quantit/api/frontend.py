@@ -15,7 +15,7 @@ from .strategy_lab import attach_strategy_lab
 # paths. Unknown API paths must remain real 404s instead of returning HTML.
 PAGES = (
     "overview", "runtime", "portfolio", "history", "coverage",
-    "watchlist", "indices", "observatory",
+    "watchlist", "indices", "observatory", "cn-etf-flow",
     "desk", "strategy-paper", "hk-auto", "us-auto",
     "factor-lab", "equity-lab", "equity-risk", "system-risk",
     "futures", "round3", "library", "research", "compare", "special-situations",

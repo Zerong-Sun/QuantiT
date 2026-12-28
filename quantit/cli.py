@@ -273,6 +273,59 @@ def _cmd_special_situations(args: argparse.Namespace) -> None:
         print()
 
 
+def _cmd_cn_etf_flow(args: argparse.Namespace) -> None:
+    from quantit.cn_etf_flow.catalog import EMPTY_REASON, READ_ONLY_NOTE, SOURCE_NOTE
+    from quantit.cn_etf_flow.service import snapshot, sync_flow
+    from quantit.cn_etf_flow.store import CnEtfFlowStore
+
+    store = CnEtfFlowStore()
+    command = args.cn_etf_flow_command
+    if command == "sync":
+        result = sync_flow(store, start=args.start or None, end=args.end or None)
+        print(
+            f"status={result.get('status')} trade_date={(result.get('latest') or {}).get('trade_date') or '—'} "
+            f"at {result.get('last_sync_at') or '—'}"
+        )
+        if result.get("busy"):
+            print("sync already running")
+        if result.get("error"):
+            print(result["error"])
+        elif result.get("latest"):
+            print(result["latest"]["summary"])
+            print(result["latest"]["cooldown_label"])
+        else:
+            print(result.get("empty_reason") or EMPTY_REASON)
+        print(READ_ONLY_NOTE)
+        return
+    view = snapshot(store, event_limit=args.limit)
+    if command == "events":
+        rows = view["events"]
+        if not rows:
+            print(view.get("empty_reason") or "No classified T+1 events in the local archive.")
+        for row in rows:
+            mark = "kept" if row["event_kept"] else "cooldown"
+            print(
+                f"[{row['trade_date']}] {mark} {row['behavior']} "
+                f"flow={row['total_flow_yi']:+.2f} z={row['flow_zscore']:+.2f}"
+            )
+        print(READ_ONLY_NOTE)
+        return
+    latest = view.get("latest")
+    if latest is None:
+        print(view.get("empty_reason") or EMPTY_REASON)
+    else:
+        print(latest["summary"])
+        print(latest["cooldown_label"])
+        for row in view["etfs"]:
+            flow = "—" if row["flow_yi"] is None else f"{row['flow_yi']:+.2f}"
+            flag = row["sync_side"] if row["sync_flag"] else "—"
+            print(f"  {row['code']} {row['name']} {row['manager']} {row['index_group']} flow={flow} sync={flag}")
+    if view.get("last_error"):
+        print(view["last_error"])
+    print(SOURCE_NOTE)
+    print(READ_ONLY_NOTE)
+
+
 def _cmd_dtale(args: argparse.Namespace) -> None:
     from quantit.tools.dtale_launch import launch
 
@@ -454,6 +507,19 @@ def main() -> None:
     special_digest = special_sub.add_parser("daily-digest", help="Print the daily top pick or the honest empty-day note")
     special_digest.add_argument("--date", default="", help="Scan date YYYY-MM-DD")
 
+    cn_flow = sub.add_parser(
+        "cn-etf-flow",
+        help="Read-only T+1 A-share broad-base ETF share flow monitor",
+    )
+    cn_flow_sub = cn_flow.add_subparsers(dest="cn_etf_flow_command")
+    cn_flow_sync = cn_flow_sub.add_parser("sync", help="Fetch T+1 closes and shares into the local SQLite archive")
+    cn_flow_sync.add_argument("--start", default="", help="Window start YYYY-MM-DD")
+    cn_flow_sync.add_argument("--end", default="", help="Window end YYYY-MM-DD")
+    cn_flow_status = cn_flow_sub.add_parser("status", help="Print the latest T+1 classification")
+    cn_flow_status.add_argument("--limit", type=int, default=20)
+    cn_flow_events = cn_flow_sub.add_parser("events", help="Print classified events after the 5-day cooldown")
+    cn_flow_events.add_argument("--limit", type=int, default=20)
+
     dtale = sub.add_parser("dtale", help="Open a local D-Tale explorer on Parquet, CSV, or SQLite")
     dtale.add_argument("path", help="Parquet, CSV, or SQLite file")
     dtale.add_argument("--table", default="", help="SQLite table name")
@@ -499,6 +565,11 @@ def main() -> None:
             special.print_help()
             raise SystemExit(2)
         _cmd_special_situations(args)
+    elif args.command == "cn-etf-flow":
+        if args.cn_etf_flow_command not in {"sync", "status", "events"}:
+            cn_flow.print_help()
+            raise SystemExit(2)
+        _cmd_cn_etf_flow(args)
     elif args.command == "dtale":
         _cmd_dtale(args)
     elif args.command == "memray":

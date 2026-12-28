@@ -16,6 +16,7 @@ from quantit.api.factor_lab import factor_lab
 from quantit.api.history import attach_history_routes
 from quantit.api.hk_matrix import attach_hk_matrix_routes
 from quantit.api.news_policy import attach_news_policy_routes
+from quantit.api.cn_etf_flow import attach_cn_etf_flow_routes
 from quantit.api.special_situations import attach_special_situations_routes
 from quantit.api.runtime_status import attach_runtime_routes
 from quantit.api.observatory import attach_observatory_routes
@@ -162,6 +163,7 @@ def create_app(
     attach_observatory_routes(app, observatory)
     attach_news_policy_routes(app, news_policy)
     attach_special_situations_routes(app, special_situations)
+    attach_cn_etf_flow_routes(app)
     attach_runtime_routes(app, runner)
     display = registry
     store = None

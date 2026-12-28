@@ -14,6 +14,7 @@ import { StrategyOverview, bookState } from "./components/StrategyOverview";
 import { BookLedger } from "./components/BookLedger";
 import { KLineChart } from "./components/KLineChart";
 import { NewsPolicyBoard } from "./components/NewsPolicyBoard";
+import { CnEtfFlowPage } from "./components/CnEtfFlowPage";
 import { SpecialSituationsPage } from "./components/SpecialSituationsPage";
 import { NotesBoard } from "./components/NotesBoard";
 import "./components/newsPolicy.css";
@@ -53,7 +54,7 @@ const POLL_MS = 15_000;
 type DeskTab = "blotter" | "strategies" | "notes" | "news";
 const areas = [
   { title: "组合监控", pages: [["overview", "运行总览"], ["runtime", "自动与提醒"], ["portfolio", "资产组合"], ["history", "逐日历史"], ["coverage", "数据来源"]] },
-  { title: "市场观察", pages: [["watchlist", "观察股单"], ["indices", "指数看板"], ["observatory", "宏观、新闻与因子表现"]] },
+  { title: "市场观察", pages: [["watchlist", "观察股单"], ["indices", "指数看板"], ["observatory", "宏观、新闻与因子表现"], ["cn-etf-flow", "宽基ETF资金"]] },
   { title: "模拟交易", pages: [["desk", "交易台"], ["strategy-paper", "策略模拟"], ["hk-auto", "港股正股与轮证"], ["us-auto", "美股多空"]] },
   { title: "策略研究", pages: [["factor-lab", "因子研究室"], ["equity-lab", "美股策略验证"], ["equity-risk", "美股仓位风控"], ["system-risk", "系统风险与宏观事件"], ["futures", "美国期货"], ["round3", "第三轮验收"], ["library", "策略与股票池"], ["research", "模型实验与闭环"], ["compare", "趋势与因子检验"], ["special-situations", "特殊情形"]] },
 ] as const;
@@ -426,6 +427,7 @@ export function App() {
       {page === "equity-risk" && <EquityRisk />}
       {page === "factor-lab" && <FactorLab />}
       {page === "special-situations" && <SpecialSituationsPage />}
+      {page === "cn-etf-flow" && <CnEtfFlowPage />}
       {page === "runtime" && <RuntimeBoard onOpen={(next, book) => {
         if (next === "desk" && book) { goPage("desk"); void switchMarket(book); return; }
         if (areas.some(group => group.pages.some(([id]) => id === next))) goPage(next as Page);
