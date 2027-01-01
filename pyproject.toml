@@ -32,6 +32,7 @@ dev = [
     "ipykernel>=6.25",
     "httpx>=0.27",
     "fastapi>=0.110",
+    "openpyxl>=3.1",
 ]
 research-tools = [
     "dtale>=3.14",
@@ -41,6 +42,10 @@ research-tools = [
 ]
 special-situations = [
     "edgartools>=2.0",
+]
+fundamentals = [
+    "edgartools>=2.0",
+    "openpyxl>=3.1",
 ]
 ml = [
     "scikit-learn>=1.3",

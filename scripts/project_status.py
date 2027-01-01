@@ -243,6 +243,18 @@ def auto(root, key):
     return dict(day=data["day"], slot=data["slot"], final=data["final"])
 
 
+def fundamentals(root):
+    path = root / "fundamentals" / "fundamentals.sqlite3"
+    if not path.is_file():
+        return dict(present=False, rows=0, latest=None)
+    with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True, timeout=8)) as db:
+        db.execute("BEGIN")
+        require(db.execute("PRAGMA quick_check").fetchall() == [("ok",)], "fundamentals quick_check failed")
+        rows, latest = db.execute("SELECT count(*), max(filing_date) FROM snapshots").fetchone()
+        last_refresh = db.execute("SELECT value FROM meta WHERE key='last_refresh_at'").fetchone()
+    return dict(present=True, rows=rows, latest=latest, last_refresh=last_refresh[0] if last_refresh else None)
+
+
 def special_situations(root):
     path = root / "special_situations" / "special_situations.sqlite3"
     if not path.is_file():
@@ -306,6 +318,7 @@ def audit(root):
     run("snapshots", "observatory", observatory)
     run("snapshots", "news_policy", news_policy)
     run("snapshots", "special_situations", special_situations)
+    run("snapshots", "fundamentals", fundamentals)
     for name in ("us-auto", "hk-auto"):
         run("snapshots", name, auto, name)
     return result

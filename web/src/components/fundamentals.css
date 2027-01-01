@@ -1,0 +1,16 @@
+.fundamentals-page { display: grid; gap: 18px; }
+.fund-readonly { margin: 0; padding: 10px 12px; background: #f6f8f7; border-radius: 8px; color: var(--ink-muted); }
+.fund-banner { padding: 18px 20px; border: 1px solid var(--line-light); border-radius: 12px; background: #fff; }
+.fund-banner.empty { background: #faf7f1; }
+.fund-toolbar { display: flex; flex-wrap: wrap; gap: 14px; align-items: end; }
+.fund-toolbar label { display: grid; gap: 6px; color: var(--ink-muted); font-size: 11px; }
+.fund-card { border: 1px solid var(--line-light); border-radius: 12px; background: #fff; padding: 16px 18px; }
+.fund-card h2 { margin-top: 0; }
+.fund-table-wrap { overflow: auto; }
+.fund-card table { width: 100%; border-collapse: collapse; }
+.fund-card th, .fund-card td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--line-light); }
+.fund-card th:first-child, .fund-card td:first-child { text-align: left; }
+.fund-check-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 760px) {
+  .fund-toolbar, .fund-check-grid { grid-template-columns: 1fr; flex-direction: column; align-items: stretch; }
+}
