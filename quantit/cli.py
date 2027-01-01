@@ -215,6 +215,67 @@ def _cmd_news_policy(args: argparse.Namespace) -> None:
         print()
 
 
+def _cmd_fundamentals(args: argparse.Namespace) -> None:
+    from quantit.fundamentals.akshare_obs import observe_cn_hk
+    from quantit.fundamentals.notes import EMPTY_NOTE, READ_ONLY_NOTE
+    from quantit.fundamentals.service import export_workbook_for, package_view, refresh_ticker
+    from quantit.fundamentals.store import FundamentalsStore
+
+    store = FundamentalsStore()
+    command = args.fundamentals_command
+    if command == "refresh":
+        view = refresh_ticker(args.ticker, store)
+        snap = view.get("snapshot") or {}
+        filing = snap.get("filing") or {}
+        print(
+            f"ticker={args.ticker.upper()} refreshed={view.get('refreshed')} "
+            f"form={filing.get('form') or '—'} period={filing.get('period') or '—'} "
+            f"filed={filing.get('filing_date') or '—'}"
+        )
+        if view.get("error"):
+            print(f"error: {view['error']}")
+        if not snap:
+            print(view.get("empty_reason") or EMPTY_NOTE)
+        print(READ_ONLY_NOTE)
+        return
+    if command == "list":
+        rows = store.list_snapshots()
+        if not rows:
+            print(EMPTY_NOTE)
+        for row in rows:
+            print(f"{row['ticker']} {row['company']} {row['form']} {row['period']} {row['filing_date']}")
+        print(READ_ONLY_NOTE)
+        return
+    if command == "show":
+        view = package_view(store.get(args.ticker))
+        snap = view.get("snapshot")
+        if not snap:
+            print(view.get("empty_reason") or EMPTY_NOTE)
+            print(READ_ONLY_NOTE)
+            return
+        filing = snap.get("filing") or {}
+        print(f"{snap['ticker']} {snap.get('company')} {filing.get('form')} {filing.get('period')} {filing.get('filing_date')}")
+        print(filing.get("edgar_url") or "")
+        dcf = view.get("dcf") or {}
+        print(f"wacc={dcf.get('wacc')} implied_price={dcf.get('implied_price')} audit_ok={view.get('audit', {}).get('ok')}")
+        print((view.get("earnings") or {}).get("consensus_note"))
+        print(READ_ONLY_NOTE)
+        return
+    if command == "export":
+        result = export_workbook_for(args.ticker, store, output=args.output or None)
+        print(result.get("path") or result.get("error"))
+        audit = result.get("audit") or {}
+        print(f"audit_ok={audit.get('ok')} formula_errors={audit.get('formula_errors')}")
+        print(READ_ONLY_NOTE)
+        return
+    if command == "observe":
+        payload = observe_cn_hk(args.market, args.symbol)
+        print(payload.get("error") or f"rows={len(payload.get('rows') or [])} source={payload.get('source')}")
+        print(READ_ONLY_NOTE)
+        return
+    raise SystemExit(2)
+
+
 def _cmd_special_situations(args: argparse.Namespace) -> None:
     from quantit.special_situations.audit import EMPTY_DAY_NOTE, READ_ONLY_NOTE
     from quantit.special_situations.service import refresh_special_situations
@@ -439,6 +500,23 @@ def main() -> None:
     news_policy_list.add_argument("--q", default="")
     news_policy_list.add_argument("--limit", type=int, default=20)
 
+    fundamentals = sub.add_parser(
+        "fundamentals",
+        help="Read-only SEC fundamentals, formula DCF workbook, and statement audit",
+    )
+    fundamentals_sub = fundamentals.add_subparsers(dest="fundamentals_command")
+    fundamentals_refresh = fundamentals_sub.add_parser("refresh", help="Fetch the latest official filing into the local SQLite archive")
+    fundamentals_refresh.add_argument("--ticker", required=True)
+    fundamentals_sub.add_parser("list", help="List archived fundamentals snapshots")
+    fundamentals_show = fundamentals_sub.add_parser("show", help="Show one archived snapshot")
+    fundamentals_show.add_argument("--ticker", required=True)
+    fundamentals_export = fundamentals_sub.add_parser("export", help="Write a formula-driven valuation workbook")
+    fundamentals_export.add_argument("--ticker", required=True)
+    fundamentals_export.add_argument("--output", default="")
+    fundamentals_observe = fundamentals_sub.add_parser("observe", help="Optional AKShare CN/HK observation")
+    fundamentals_observe.add_argument("--market", choices=("CN", "HK"), required=True)
+    fundamentals_observe.add_argument("--symbol", required=True)
+
     special = sub.add_parser(
         "special-situations",
         help="Read-only special situations radar: scan SEC filings, list records, print the daily digest",
@@ -494,6 +572,11 @@ def main() -> None:
             news_policy.print_help()
             raise SystemExit(2)
         _cmd_news_policy(args)
+    elif args.command == "fundamentals":
+        if args.fundamentals_command not in {"refresh", "list", "show", "export", "observe"}:
+            fundamentals.print_help()
+            raise SystemExit(2)
+        _cmd_fundamentals(args)
     elif args.command == "special-situations":
         if args.special_situations_command not in {"scan", "list", "daily-digest"}:
             special.print_help()

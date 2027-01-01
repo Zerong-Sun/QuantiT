@@ -21,6 +21,7 @@
 | 自动运行与提醒 | [运行目录](quantit/ops/runtime.py) → [只读 API](quantit/api/runtime_status.py) → 组合监控「自动与提醒」。提醒时刻写在仓库内，不写账户 |
 | 新闻与政策 | [本地库](quantit/news_policy/store.py) → [公开源刷新](quantit/news_policy/service.py) → [API](quantit/api/news_policy.py) → 交易台「新闻与政策」和运行对照页背景栏。失败保留旧条目，不补造新闻，不进入策略参数 |
 | 特殊情形 | [本地库](quantit/special_situations/store.py) → [SEC 扫描](quantit/special_situations/scanner.py) → [API](quantit/api/special_situations.py) → 工作台「特殊情形」。只读事件研究，不触发交易，不改晋级参数。无合格机会时记录空扫描，禁止硬凑 |
+| 基本面估值 | [本地库](quantit/fundamentals/store.py) → [SEC 读取](quantit/fundamentals/edgar.py) → [公式工作簿](quantit/fundamentals/workbook.py) → [API](quantit/api/fundamentals.py) → 工作台「基本面估值」。只读研究，不触发交易。缺 `SEC_EDGAR_USER_AGENT` 时不请求 EDGAR，不补造报表或一致预期 |
 | 页面与路由 | [前端导航](web/src/App.tsx)、[API 路由](quantit/api/app.py)、[静态回退](quantit/api/frontend.py)、[组件](web/src/components/) 和 [UI 验收](web/tests/) |
 
 ## 修改边界

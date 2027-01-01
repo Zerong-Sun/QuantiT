@@ -19,6 +19,7 @@ PAGES = (
     "desk", "strategy-paper", "hk-auto", "us-auto",
     "factor-lab", "equity-lab", "equity-risk", "system-risk",
     "futures", "round3", "library", "research", "compare", "special-situations",
+    "fundamentals",
 )
 
 _FALLBACK = """<!doctype html>

@@ -27,6 +27,7 @@
 | 宏观及事件 | `observatory/series/`、`observatory/raw/`、`observatory/news.json` | API 后台约 6 小时查宏观，15 分钟查新闻。FRED CSV 返回 403 时校验同源公开表，失败保留旧值。首次发布日期和修订后的所属期需要区分 |
 | 新闻与政策 | `news/news_policy.sqlite3` | 交易台「新闻与政策」读取本地库。公开 RSS / 金管局接口写入 feed 条目，也可手工补记。路径可用 `QUANTIT_NEWS_POLICY_DB` 重定向。来源失败保留旧条目，不补造新闻。`QUANTIT_NEWS_POLICY=0` 关闭后台刷新 |
 | 特殊情形 | `special_situations/special_situations.sqlite3` | 工作台「特殊情形」只读本地扫描库。SEC 原文写入机会与六问审计。路径可用 `QUANTIT_SPECIAL_SITUATIONS_DB` 重定向。联网扫描需要 `SEC_EDGAR_USER_AGENT`。未安装 `edgartools` 或离线时降级，不补造机会 |
+| 基本面估值 | `fundamentals/fundamentals.sqlite3` | 工作台「基本面估值」只读本地申报快照。路径可用 `QUANTIT_FUNDAMENTALS_DB` 重定向。联网读取需要 `SEC_EDGAR_USER_AGENT`。缺身份或源失败时不补造报表。详见 [FUNDAMENTALS.md](FUNDAMENTALS.md) |
 | 本地原始研究 | `strategy-lab/` 下的 `equity.sqlite3`、`futures.sqlite3`、`macro.sqlite3`、`vx-early.sqlite3` | 个股面板、真实 VX 合约、滞后宏观、早期压力样本。原档和下载摘要随版本保存 |
 | 研究发布 | `strategy-lab/` 下的 `*-study.sqlite3`、`equity-v2.sqlite3`、`*-v2.json`、`round3/` 至 `round5/` | 三代另有股票和期货训练库。三至五代有 5 份 review.sqlite3，含四代 proxy 和 recovery。API 校验 artifacts 摘要后只读返回 |
 | 研究前瞻 | `strategy-lab/strategy-paper.sqlite3`、`strategy-paper.json`、`forward/` | events 保存开户、信号、成交与估值，studies 固定研究版本。检查 JSON 中版本、持仓、待执行和现金是否与最新事件相同 |

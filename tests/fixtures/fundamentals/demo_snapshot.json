@@ -1,0 +1,67 @@
+{
+  "ticker": "DEMO",
+  "cik": "0000000001",
+  "company": "Demo Research Corp",
+  "market": "US",
+  "currency": "USD",
+  "scale": 1,
+  "source": "fixture",
+  "filing": {
+    "form": "10-K",
+    "period": "2025-12-31",
+    "filing_date": "2026-02-20",
+    "accession": "0000000001-26-000010",
+    "edgar_url": "https://www.sec.gov/Archives/edgar/data/1/000000000126000010/demo-20251231.htm"
+  },
+  "periods": ["2023-12-31", "2024-12-31", "2025-12-31"],
+  "shares": 100.0,
+  "income": {
+    "revenue": [1000.0, 1100.0, 1210.0],
+    "cogs": [400.0, 440.0, 484.0],
+    "opex": [300.0, 320.0, 340.0],
+    "da": [50.0, 55.0, 60.0],
+    "interest": [20.0, 20.0, 18.0],
+    "tax": [59.0, 67.0, 77.0],
+    "net_income": [221.0, 253.0, 291.0]
+  },
+  "balance": {
+    "cash": [200.0, 240.0, 290.0],
+    "receivables": [100.0, 110.0, 121.0],
+    "inventory": [80.0, 88.0, 97.0],
+    "other_current_assets": [0.0, 0.0, 0.0],
+    "ppe": [500.0, 520.0, 540.0],
+    "payables": [70.0, 77.0, 85.0],
+    "other_current_liabilities": [50.0, 53.0, 55.0],
+    "long_term_debt": [200.0, 180.0, 160.0],
+    "other_liabilities": [0.0, 0.0, 0.0],
+    "equity": [560.0, 648.0, 748.0],
+    "retained_earnings": [400.0, 488.0, 588.0]
+  },
+  "cashflow": {
+    "cfo": [250.0, 280.0, 310.0],
+    "capex": [-80.0, -75.0, -80.0],
+    "cfi": [-80.0, -75.0, -80.0],
+    "cff": [-130.0, -165.0, -180.0],
+    "beginning_cash": [160.0, 200.0, 240.0]
+  },
+  "thirteenf": [
+    {
+      "form": "13F-HR",
+      "filing_date": "2026-02-14",
+      "accession": "0000000001-26-000008",
+      "edgar_url": "https://www.sec.gov/Archives/edgar/data/1/000000000126000008/xslForm13F_X02/primary_doc.xml"
+    }
+  ],
+  "insiders": [
+    {
+      "form": "4",
+      "filing_date": "2026-01-15",
+      "accession": "0000000001-26-000003",
+      "edgar_url": "https://www.sec.gov/Archives/edgar/data/1/000000000126000003/xslF345X05/form4.xml",
+      "owner": "Jane Doe",
+      "transaction": "S",
+      "shares": 1000.0
+    }
+  ],
+  "notes": ["夹具快照，仅用于离线测试。"]
+}
